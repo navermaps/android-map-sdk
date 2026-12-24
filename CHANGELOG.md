@@ -1,3 +1,22 @@
+# 3.24.3
+
+Release Date: 2026-12-23
+
+### 개선
+
+- 위성·하이브리드 지도의 메모리 사용량 감소
+- 좌표를 자주 바꾸는 짧은 `PolylineOverlay`의 성능 개선
+
+# 3.24.2
+
+Release Date: 2026-11-25
+
+### 버그 수정
+
+- `InfoWindow`나 `GroundOverlay`를 지도에서 제거할 때 간헐적으로 크래시가 발생하는 문제 수정
+- 클러스터러의 최대 줌 레벨을 21로 지정하면 앱이 종료되는 문제 수정
+- `NaverMapSdk#METADATA_NAME_CACHE_LOCATION`으로 캐시 위치를 바꾼 뒤 이전 위치의 캐시 파일이 지워지지 않고 남는 문제 수정
+
 # 3.24.1
 
 Release Date: 2026-11-09
