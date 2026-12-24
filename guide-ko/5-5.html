@@ -3,11 +3,10 @@
 <html lang="" >
     <head>
         <meta charset="UTF-8">
-        <meta content="text/html; charset=utf-8" http-equiv="Content-Type">
         <title>위치 오버레이 · 네이버 지도 안드로이드 SDK</title>
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />
         <meta name="description" content="">
-        <meta name="generator" content="GitBook 3.2.3">
+        <meta name="generator" content="HonKit 6.2.2">
         
         
         
@@ -21,7 +20,7 @@
                 
             
                 
-                <link rel="stylesheet" href="gitbook/gitbook-plugin-highlight/website.css">
+                <link rel="stylesheet" href="gitbook/@honkit/honkit-plugin-highlight/website.css">
                 
             
                 
@@ -29,7 +28,7 @@
                 
             
                 
-                <link rel="stylesheet" href="gitbook/gitbook-plugin-fontsettings/website.css">
+                <link rel="stylesheet" href="gitbook/@honkit/honkit-plugin-fontsettings/website.css">
                 
             
         
@@ -70,7 +69,7 @@
     </head>
     <body>
         
-<div class="book">
+<div class="book honkit-cloak">
     <div class="book-summary">
         
             
@@ -527,8 +526,8 @@
     <li class="divider"></li>
 
     <li>
-        <a href="https://www.gitbook.com" target="blank" class="gitbook-link">
-            Published with GitBook
+        <a href="https://github.com/honkit/honkit" target="blank" class="gitbook-link">
+            Published with HonKit
         </a>
     </li>
 </ul>
@@ -566,13 +565,13 @@
     
                                 <section class="normal markdown-section">
                                 
-                                <h1 id="&#xC704;&#xCE58;-&#xC624;&#xBC84;&#xB808;&#xC774;">&#xC704;&#xCE58; &#xC624;&#xBC84;&#xB808;&#xC774;</h1>
-<p>&#xC704;&#xCE58; &#xC624;&#xBC84;&#xB808;&#xC774;&#xB294; &#xC0AC;&#xC6A9;&#xC790;&#xC758; &#xC704;&#xCE58;&#xB97C; &#xB098;&#xD0C0;&#xB0B4;&#xB294; &#xB370; &#xD2B9;&#xD654;&#xB41C; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC774;&#xB85C;, &#xC9C0;&#xB3C4;&#xC0C1;&#xC5D0; &#xB2E8; &#xD558;&#xB098;&#xB9CC; &#xC874;&#xC7AC;&#xD569;&#xB2C8;&#xB2E4;. &#xB9C8;&#xCEE4;&#xC640; &#xC720;&#xC0AC;&#xD558;&#xAC8C; &#xC544;&#xC774;&#xCF58;&#xC744; &#xC0AC;&#xC6A9;&#xD574; &#xC0AC;&#xC6A9;&#xC790;&#xC758; &#xC704;&#xCE58;&#xB97C; &#xB098;&#xD0C0;&#xB0BC; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xB610;&#xD55C; &#xC0AC;&#xC6A9;&#xC790;&#xAC00; &#xBC14;&#xB77C;&#xBCF4;&#xB294; &#xBC29;&#xD5A5;&#xC744; &#xC190;&#xC27D;&#xAC8C; &#xC9C0;&#xC815;&#xD560; &#xC218; &#xC788;&#xACE0; &#xBCF4;&#xC870; &#xC544;&#xC774;&#xCF58;, &#xADF8;&#xB9BC;&#xC790;, &#xAC15;&#xC870;&#xC6A9; &#xC6D0;&#xB3C4; &#xB098;&#xD0C0;&#xB0BC; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<h2 id="&#xAC1D;&#xCCB4;-&#xC811;&#xADFC;">&#xAC1D;&#xCCB4; &#xC811;&#xADFC;</h2>
-<p><a href="ref://../reference/com/naver/maps/map/overlay/LocationOverlay.html" target="_blank"><code>LocationOverlay</code></a> &#xAC1D;&#xCCB4;&#xB294; &#xC9C0;&#xB3C4; &#xAC1D;&#xCCB4;&#xC5D0; &#xC885;&#xC18D;&#xB418;&#xC5B4; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xD558;&#xB098;&#xC758; &#xC9C0;&#xB3C4;&#xC5D0; &#xB2E8; &#xD558;&#xB098;&#xB9CC; &#xC874;&#xC7AC;&#xD558;&#xBBC0;&#xB85C; &#xC778;&#xC2A4;&#xD134;&#xC2A4;&#xB97C; &#xC9C1;&#xC811; &#xC0DD;&#xC131;&#xD560; &#xC218; &#xC5C6;&#xACE0; <a href="ref://../reference/com/naver/maps/map/NaverMap.html#getLocationOverlay%28%29" target="_blank"><code>NaverMap.getLocationOverlay()</code></a>&#xB97C; &#xD638;&#xCD9C;&#xD574;&#xC11C; &#xC778;&#xC2A4;&#xD134;&#xC2A4;&#xB97C; &#xAC00;&#xC838;&#xC640;&#xC57C; &#xD569;&#xB2C8;&#xB2E4;. &#xB610;&#xD55C; &#xD56D;&#xC0C1; &#xC9C0;&#xB3C4;&#xC5D0; &#xCD94;&#xAC00;&#xB418;&#xC5B4; &#xC788;&#xC73C;&#xBBC0;&#xB85C; <code>map</code> &#xC18D;&#xC131;&#xC744; &#xBCC0;&#xACBD;&#xD560; &#xC218; &#xC5C6;&#xC2B5;&#xB2C8;&#xB2E4;. <code>map</code>&#xC5D0; <code>null</code>&#xC744; &#xC9C0;&#xC815;&#xD558;&#xAC70;&#xB098; &#xB2E4;&#xB978; &#xC9C0;&#xB3C4; &#xAC1D;&#xCCB4;&#xB97C; &#xC9C0;&#xC815;&#xD558;&#xB354;&#xB77C;&#xB3C4; &#xC544;&#xBB34; &#xC77C;&#xB3C4; &#xC77C;&#xC5B4;&#xB098;&#xC9C0; &#xC54A;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB530;&#xB77C;&#xC11C; &#xC704;&#xCE58; &#xC624;&#xBC84;&#xB808;&#xC774;&#xB97C; &#xBCF4;&#xC5EC;&#xC8FC;&#xAC70;&#xB098; &#xC228;&#xAE30;&#xB824;&#xBA74; &#xAC00;&#xC2DC;&#xC131;&#xC744; &#xBCC0;&#xACBD;&#xD574;&#xC57C; &#xD569;&#xB2C8;&#xB2E4;. &#xC704;&#xCE58; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC758; &#xAC00;&#xC2DC;&#xC131;&#xC740; &#xAE30;&#xBCF8;&#xC801;&#xC73C;&#xB85C; <code>false</code>&#xB85C; &#xC9C0;&#xC815;&#xB418;&#xC5B4; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xAC00;&#xC2DC;&#xC131;&#xC744; <code>true</code>&#xB85C; &#xBCC0;&#xACBD;&#xD558;&#xBA74; &#xC9C0;&#xB3C4;&#xC5D0; &#xC704;&#xCE58; &#xC624;&#xBC84;&#xB808;&#xC774;&#xAC00; &#xB098;&#xD0C0;&#xB0A9;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xC9C0;&#xB3C4;&#xB85C;&#xBD80;&#xD130; &#xC704;&#xCE58; &#xC624;&#xBC84;&#xB808;&#xC774; &#xAC1D;&#xCCB4;&#xB97C; &#xAC00;&#xC838;&#xC640; &#xAC00;&#xC2DC;&#xC131;&#xC744; <code>true</code>&#xB85C; &#xBCC0;&#xACBD;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="e63a4836ce59a0734dd46b70ccb57741" class="gbcg gbcg-codegroup">
+                                <h1 id="위치-오버레이">위치 오버레이</h1>
+<p>위치 오버레이는 사용자의 위치를 나타내는 데 특화된 오버레이이로, 지도상에 단 하나만 존재합니다. 마커와 유사하게 아이콘을 사용해 사용자의 위치를 나타낼 수 있습니다. 또한 사용자가 바라보는 방향을 손쉽게 지정할 수 있고 보조 아이콘, 그림자, 강조용 원도 나타낼 수 있습니다.</p>
+<h2 id="객체-접근">객체 접근</h2>
+<p><a href="ref://../reference/com/naver/maps/map/overlay/LocationOverlay.html" target="_blank"><code>LocationOverlay</code></a> 객체는 지도 객체에 종속되어 있습니다. 하나의 지도에 단 하나만 존재하므로 인스턴스를 직접 생성할 수 없고 <a href="ref://../reference/com/naver/maps/map/NaverMap.html#getLocationOverlay%28%29" target="_blank"><code>NaverMap.getLocationOverlay()</code></a>를 호출해서 인스턴스를 가져와야 합니다. 또한 항상 지도에 추가되어 있으므로 <code>map</code> 속성을 변경할 수 없습니다. <code>map</code>에 <code>null</code>을 지정하거나 다른 지도 객체를 지정하더라도 아무 일도 일어나지 않습니다.</p>
+<p>따라서 위치 오버레이를 보여주거나 숨기려면 가시성을 변경해야 합니다. 위치 오버레이의 가시성은 기본적으로 <code>false</code>로 지정되어 있습니다. 가시성을 <code>true</code>로 변경하면 지도에 위치 오버레이가 나타납니다.</p>
+<p>다음은 지도로부터 위치 오버레이 객체를 가져와 가시성을 <code>true</code>로 변경하는 예제입니다.</p>
+<p></p><div id="e63a4836ce59a0734dd46b70ccb57741" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-e135635ac6b4c4a046c332a9de9bfba6" class="gbcg-selector gbcg-active" data-tab="0-e135635ac6b4c4a046c332a9de9bfba6" data-tab-category="undefined">Java</a>
     <a id="select-1-301d9ddd2d592af94ac7a2617febe4d1" class="gbcg-selector" data-tab="1-301d9ddd2d592af94ac7a2617febe4d1" data-tab-category="undefined">Kotlin</a>
@@ -580,8 +579,8 @@
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-e135635ac6b4c4a046c332a9de9bfba6" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">LocationOverlay locationOverlay = naverMap.getLocationOverlay();
-locationOverlay.setVisible(<span class="hljs-keyword">true</span>);
+        <pre><code class="lang-Java"><span class="hljs-type">LocationOverlay</span> <span class="hljs-variable">locationOverlay</span> <span class="hljs-operator">=</span> naverMap.getLocationOverlay();
+locationOverlay.setVisible(<span class="hljs-literal">true</span>);
 </code></pre>
       </div>
     </div>
@@ -589,26 +588,26 @@ locationOverlay.setVisible(<span class="hljs-keyword">true</span>);
       <div>
         <h3 class="gbcg-tabname 0-e135635ac6b4c4a046c332a9de9bfba6" id="java">Java</h3>
         <div id="0-e135635ac6b4c4a046c332a9de9bfba6" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">LocationOverlay locationOverlay = naverMap.getLocationOverlay();
-locationOverlay.setVisible(<span class="hljs-keyword">true</span>);
+          <pre><code class="lang-Java"><span class="hljs-type">LocationOverlay</span> <span class="hljs-variable">locationOverlay</span> <span class="hljs-operator">=</span> naverMap.getLocationOverlay();
+locationOverlay.setVisible(<span class="hljs-literal">true</span>);
 </code></pre>
         </div>
       </div>
       <div>
         <h3 class="gbcg-tabname 1-301d9ddd2d592af94ac7a2617febe4d1" id="kotlin">Kotlin</h3>
         <div id="1-301d9ddd2d592af94ac7a2617febe4d1" class="gbcg-tab-item gbcb-Kotlin">
-          <pre><code class="lang-Kotlin"><span class="hljs-variable"><span class="hljs-keyword">val</span> locationOverlay</span> = naverMap.locationOverlay
+          <pre><code class="lang-Kotlin"><span class="hljs-keyword">val</span> locationOverlay = naverMap.locationOverlay
 locationOverlay.isVisible = <span class="hljs-literal">true</span>
 </code></pre>
         </div>
       </div>
     </div>
   </div>
-</div></p>
-<h2 id="&#xC88C;&#xD45C;&#xC640;-&#xBCA0;&#xC5B4;&#xB9C1;">&#xC88C;&#xD45C;&#xC640; &#xBCA0;&#xC5B4;&#xB9C1;</h2>
-<p><a href="ref://../reference/com/naver/maps/map/overlay/LocationOverlay.html#setPosition%28com.naver.maps.geometry.LatLng%29" target="_blank"><code>position</code></a> &#xC18D;&#xC131;&#xC744; &#xC9C0;&#xC815;&#xD558;&#xBA74; &#xC704;&#xCE58; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC758; &#xC88C;&#xD45C;&#xB97C; &#xBCC0;&#xACBD;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xCC98;&#xC74C; &#xC0DD;&#xC131;&#xB41C; &#xC704;&#xCE58; &#xC624;&#xBC84;&#xB808;&#xC774;&#xB294; &#xCE74;&#xBA54;&#xB77C;&#xC758; &#xCD08;&#xAE30; &#xC88C;&#xD45C;&#xC5D0; &#xC704;&#xCE58;&#xD574; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xC704;&#xCE58; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC758; &#xC88C;&#xD45C;&#xB97C; &#xBCC0;&#xACBD;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="b8c04d4db5a70fd0728926db05dd4b31" class="gbcg gbcg-codegroup">
+</div><p></p>
+<h2 id="좌표와-베어링">좌표와 베어링</h2>
+<p><a href="ref://../reference/com/naver/maps/map/overlay/LocationOverlay.html#setPosition%28com.naver.maps.geometry.LatLng%29" target="_blank"><code>position</code></a> 속성을 지정하면 위치 오버레이의 좌표를 변경할 수 있습니다. 처음 생성된 위치 오버레이는 카메라의 초기 좌표에 위치해 있습니다.</p>
+<p>다음은 위치 오버레이의 좌표를 변경하는 예제입니다.</p>
+<p></p><div id="b8c04d4db5a70fd0728926db05dd4b31" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-a99f50d6792f01b594c84431a25b20fc" class="gbcg-selector gbcg-active" data-tab="0-a99f50d6792f01b594c84431a25b20fc" data-tab-category="undefined">Java</a>
     <a id="select-1-856b453ecccfb249365c38030a79f5c7" class="gbcg-selector" data-tab="1-856b453ecccfb249365c38030a79f5c7" data-tab-category="undefined">Kotlin</a>
@@ -616,7 +615,7 @@ locationOverlay.isVisible = <span class="hljs-literal">true</span>
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-a99f50d6792f01b594c84431a25b20fc" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">locationOverlay.setPosition(<span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5670135</span>, <span class="hljs-number">126.9783740</span>));
+        <pre><code class="lang-Java">locationOverlay.setPosition(<span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5670135</span>, <span class="hljs-number">126.9783740</span>));
 </code></pre>
       </div>
     </div>
@@ -624,7 +623,7 @@ locationOverlay.isVisible = <span class="hljs-literal">true</span>
       <div>
         <h3 class="gbcg-tabname 0-a99f50d6792f01b594c84431a25b20fc" id="java">Java</h3>
         <div id="0-a99f50d6792f01b594c84431a25b20fc" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">locationOverlay.setPosition(<span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5670135</span>, <span class="hljs-number">126.9783740</span>));
+          <pre><code class="lang-Java">locationOverlay.setPosition(<span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5670135</span>, <span class="hljs-number">126.9783740</span>));
 </code></pre>
         </div>
       </div>
@@ -637,10 +636,10 @@ locationOverlay.isVisible = <span class="hljs-literal">true</span>
       </div>
     </div>
   </div>
-</div></p>
-<p><a href="ref://../reference/com/naver/maps/map/overlay/LocationOverlay.html#setBearing%28float%29" target="_blank"><code>bearing</code></a> &#xC18D;&#xC131;&#xC744; &#xC9C0;&#xC815;&#xD558;&#xBA74; &#xC704;&#xCE58; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC758; &#xBCA0;&#xC5B4;&#xB9C1;&#xC744; &#xBCC0;&#xACBD;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. <code>flat</code>&#xC774; <code>true</code>&#xC778; &#xB9C8;&#xCEE4;&#xC758; <code>angle</code>&#xACFC; &#xC720;&#xC0AC;&#xD558;&#xAC8C; &#xC544;&#xC774;&#xCF58;&#xC774; &#xC9C0;&#xB3C4;&#xB97C; &#xAE30;&#xC900;&#xC73C;&#xB85C; &#xD68C;&#xC804;&#xD569;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xC704;&#xCE58; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC758; &#xBCA0;&#xC5B4;&#xB9C1;&#xC744; &#xB3D9;&#xCABD; &#xBC29;&#xD5A5;&#xC73C;&#xB85C; &#xBCC0;&#xACBD;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="0d4f6cb6815a344c00a46d4f7189abd4" class="gbcg gbcg-codegroup">
+</div><p></p>
+<p><a href="ref://../reference/com/naver/maps/map/overlay/LocationOverlay.html#setBearing%28float%29" target="_blank"><code>bearing</code></a> 속성을 지정하면 위치 오버레이의 베어링을 변경할 수 있습니다. <code>flat</code>이 <code>true</code>인 마커의 <code>angle</code>과 유사하게 아이콘이 지도를 기준으로 회전합니다.</p>
+<p>다음은 위치 오버레이의 베어링을 동쪽 방향으로 변경하는 예제입니다.</p>
+<p></p><div id="0d4f6cb6815a344c00a46d4f7189abd4" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-f1f2a9307b8aa66c5533061c6552ce8b" class="gbcg-selector gbcg-active" data-tab="0-f1f2a9307b8aa66c5533061c6552ce8b" data-tab-category="undefined">Java</a>
     <a id="select-1-9680f0292da1db5dd526eca597efa4e7" class="gbcg-selector" data-tab="1-9680f0292da1db5dd526eca597efa4e7" data-tab-category="undefined">Kotlin</a>
@@ -663,19 +662,19 @@ locationOverlay.isVisible = <span class="hljs-literal">true</span>
       <div>
         <h3 class="gbcg-tabname 1-9680f0292da1db5dd526eca597efa4e7" id="kotlin">Kotlin</h3>
         <div id="1-9680f0292da1db5dd526eca597efa4e7" class="gbcg-tab-item gbcb-Kotlin">
-          <pre><code class="lang-Kotlin">locationOverlay.bearing = <span class="hljs-number">90</span>f
+          <pre><code class="lang-Kotlin">locationOverlay.bearing = <span class="hljs-number">90f</span>
 </code></pre>
         </div>
       </div>
     </div>
   </div>
-</div></p>
-<h2 id="&#xC544;&#xC774;&#xCF58;">&#xC544;&#xC774;&#xCF58;</h2>
-<p>&#xC704;&#xCE58; &#xC624;&#xBC84;&#xB808;&#xC774;&#xB294; &#xC544;&#xC774;&#xCF58;&#xC744; &#xC774;&#xC6A9;&#xD574; &#xC0AC;&#xC6A9;&#xC790;&#xC758; &#xD604;&#xC7AC; &#xC704;&#xCE58;&#xB97C; &#xB098;&#xD0C0;&#xB0C5;&#xB2C8;&#xB2E4;. &#xC544;&#xC774;&#xCF58;&#xC740; &#xC0DD;&#xB7B5;&#xD560; &#xC218; &#xC5C6;&#xC73C;&#xBA70;, &#xC774;&#xBBF8;&#xC9C0;&#xC640; &#xD06C;&#xAE30; &#xB4F1;&#xC744; &#xBCC0;&#xACBD;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<h3 id="&#xC774;&#xBBF8;&#xC9C0;">&#xC774;&#xBBF8;&#xC9C0;</h3>
-<p><a href="ref://../reference/com/naver/maps/map/overlay/LocationOverlay.html#setIcon%28com.naver.maps.map.overlay.OverlayImage%29" target="_blank"><code>icon</code></a> &#xC18D;&#xC131;&#xC744; &#xC9C0;&#xC815;&#xD574; &#xC704;&#xCE58; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC758; &#xC544;&#xC774;&#xCF58;&#xC744; &#xBCC0;&#xACBD;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xC544;&#xC774;&#xCF58;&#xC744; &#xC9C0;&#xC815;&#xD558;&#xB824;&#xBA74; &#xBA3C;&#xC800; <a href="ref://../reference/com/naver/maps/map/overlay/OverlayImage.html" target="_blank"><code>OverlayImage</code></a> &#xAC1D;&#xCCB4;&#xB97C; &#xB9CC;&#xB4E4;&#xC5B4;&#xC57C; &#xD569;&#xB2C8;&#xB2E4;. <code>OverlayImage</code>&#xB294; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC5D0;&#xC11C; &#xC0AC;&#xC6A9;&#xD560; &#xC218; &#xC788;&#xB294; &#xBE44;&#xD2B8;&#xB9F5; &#xC774;&#xBBF8;&#xC9C0;&#xB97C; &#xB098;&#xD0C0;&#xB0B4;&#xB294; &#xD074;&#xB798;&#xC2A4;&#xB85C;, &#xD329;&#xD1A0;&#xB9AC; &#xBA54;&#xC11C;&#xB4DC;&#xB97C; &#xC774;&#xC6A9;&#xD574; &#xB9AC;&#xC18C;&#xC2A4;, &#xC5D0;&#xC14B;, &#xBE44;&#xD2B8;&#xB9F5;, &#xBDF0; &#xB4F1;&#xC73C;&#xB85C;&#xBD80;&#xD130; &#xC778;&#xC2A4;&#xD134;&#xC2A4;&#xB97C; &#xC0DD;&#xC131;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xC704;&#xCE58; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC758; &#xC544;&#xC774;&#xCF58;&#xC73C;&#xB85C; &#xC0AC;&#xC6A9;&#xD560; &#xC774;&#xBBF8;&#xC9C0;&#xB294; &#xC0AC;&#xC6A9;&#xC790; &#xB2E8;&#xB9D0;&#xC758; DPI(Dots Per Inch)&#xBCC4;&#xB85C; &#xB300;&#xC751;&#xD574;&#xC57C; &#xD558;&#xBBC0;&#xB85C; <a href="https://developer.android.com/guide/topics/resources/drawable-resource" target="_blank">&#xB4DC;&#xB85C;&#xC5B4;&#xBE14; &#xB9AC;&#xC18C;&#xC2A4;</a>&#xB97C; &#xC0AC;&#xC6A9;&#xD574; &#xB9CC;&#xB4DC;&#xB294; &#xAC83;&#xC774; &#xC88B;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xC704;&#xCE58; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC5D0; &#xC544;&#xC774;&#xCF58;&#xC744; &#xC9C0;&#xC815;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="8967e40dbc2c84ef6c4e536ce459e38d" class="gbcg gbcg-codegroup">
+</div><p></p>
+<h2 id="아이콘">아이콘</h2>
+<p>위치 오버레이는 아이콘을 이용해 사용자의 현재 위치를 나타냅니다. 아이콘은 생략할 수 없으며, 이미지와 크기 등을 변경할 수 있습니다.</p>
+<h3 id="이미지">이미지</h3>
+<p><a href="ref://../reference/com/naver/maps/map/overlay/LocationOverlay.html#setIcon%28com.naver.maps.map.overlay.OverlayImage%29" target="_blank"><code>icon</code></a> 속성을 지정해 위치 오버레이의 아이콘을 변경할 수 있습니다. 아이콘을 지정하려면 먼저 <a href="ref://../reference/com/naver/maps/map/overlay/OverlayImage.html" target="_blank"><code>OverlayImage</code></a> 객체를 만들어야 합니다. <code>OverlayImage</code>는 오버레이에서 사용할 수 있는 비트맵 이미지를 나타내는 클래스로, 팩토리 메서드를 이용해 리소스, 에셋, 비트맵, 뷰 등으로부터 인스턴스를 생성할 수 있습니다. 위치 오버레이의 아이콘으로 사용할 이미지는 사용자 단말의 DPI(Dots Per Inch)별로 대응해야 하므로 <a href="https://developer.android.com/guide/topics/resources/drawable-resource" target="_blank">드로어블 리소스</a>를 사용해 만드는 것이 좋습니다.</p>
+<p>다음은 위치 오버레이에 아이콘을 지정하는 예제입니다.</p>
+<p></p><div id="8967e40dbc2c84ef6c4e536ce459e38d" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-f662573c045be8915e683205fa53b983" class="gbcg-selector gbcg-active" data-tab="0-f662573c045be8915e683205fa53b983" data-tab-category="undefined">Java</a>
     <a id="select-1-008d0c31b98ff1b723d812c8c816366a" class="gbcg-selector" data-tab="1-008d0c31b98ff1b723d812c8c816366a" data-tab-category="undefined">Kotlin</a>
@@ -704,12 +703,12 @@ locationOverlay.isVisible = <span class="hljs-literal">true</span>
       </div>
     </div>
   </div>
-</div></p>
-<p><img src="../assets/5-5-set-icon.png" alt="&#xC624;&#xBC84;&#xB808;&#xC774; &#xC544;&#xC774;&#xCF58;&#xC744; &#xC9C0;&#xC815;&#xD55C; &#xBAA8;&#xC2B5;"></p>
-<h3 id="&#xD06C;&#xAE30;">&#xD06C;&#xAE30;</h3>
-<p><a href="ref://../reference/com/naver/maps/map/overlay/LocationOverlay.html#setIconWidth%28int%29" target="_blank"><code>width</code></a>&#xC640; <a href="ref://../reference/com/naver/maps/map/overlay/LocationOverlay.html#setIconHeight%28int%29" target="_blank"><code>height</code></a> &#xC18D;&#xC131;&#xC744; &#xC9C0;&#xC815;&#xD574; &#xC544;&#xC774;&#xCF58;&#xC758; &#xD06C;&#xAE30;&#xB97C; &#xBCC0;&#xACBD;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xC704;&#xCE58; &#xC624;&#xBC84;&#xB808;&#xC774; &#xC544;&#xC774;&#xCF58;&#xC758; &#xB108;&#xBE44;&#xC640; &#xB192;&#xC774;&#xB97C; 40&#xD53D;&#xC140;&#xB85C; &#xC9C0;&#xC815;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="9705590db1929193e1ab99dd6d9cbb48" class="gbcg gbcg-codegroup">
+</div><p></p>
+<p><img src="../assets/5-5-set-icon.png" alt="오버레이 아이콘을 지정한 모습"></img></p>
+<h3 id="크기">크기</h3>
+<p><a href="ref://../reference/com/naver/maps/map/overlay/LocationOverlay.html#setIconWidth%28int%29" target="_blank"><code>width</code></a>와 <a href="ref://../reference/com/naver/maps/map/overlay/LocationOverlay.html#setIconHeight%28int%29" target="_blank"><code>height</code></a> 속성을 지정해 아이콘의 크기를 변경할 수 있습니다.</p>
+<p>다음은 위치 오버레이 아이콘의 너비와 높이를 40픽셀로 지정하는 예제입니다.</p>
+<p></p><div id="9705590db1929193e1ab99dd6d9cbb48" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-05f6103cd19a51f6de8192b654de84f2" class="gbcg-selector gbcg-active" data-tab="0-05f6103cd19a51f6de8192b654de84f2" data-tab-category="undefined">Java</a>
     <a id="select-1-bed04495ad3125ebc6d35610e57e09c2" class="gbcg-selector" data-tab="1-bed04495ad3125ebc6d35610e57e09c2" data-tab-category="undefined">Kotlin</a>
@@ -741,11 +740,11 @@ locationOverlay.iconHeight = <span class="hljs-number">40</span>
       </div>
     </div>
   </div>
-</div></p>
-<p><img src="../assets/5-5-set-icon-size.png" alt="&#xC544;&#xC774;&#xCF58;&#xC758; &#xD06C;&#xAE30;&#xB97C; &#xBCC0;&#xACBD;&#xD55C; &#xBAA8;&#xC2B5;"></p>
-<p><code>width</code> &#xB610;&#xB294; <code>height</code>&#xB97C; &#xAE30;&#xBCF8;&#xAC12;&#xC778; <code>SIZE_AUTO</code>&#xB85C; &#xC9C0;&#xC815;&#xD560; &#xACBD;&#xC6B0; &#xB108;&#xBE44; &#xB610;&#xB294; &#xB192;&#xC774;&#xAC00; &#xC774;&#xBBF8;&#xC9C0;&#xC758; &#xD06C;&#xAE30;&#xC5D0; &#xB9DE;&#xCDB0;&#xC9D1;&#xB2C8;&#xB2E4;. &#xC548;&#xB4DC;&#xB85C;&#xC774;&#xB4DC;&#xC758; <a href="https://developer.android.com/reference/android/view/ViewGroup.LayoutParams.html#WRAP_CONTENT" target="_blank"><code>WRAP_CONTENT</code></a>&#xC640; &#xC720;&#xC0AC;&#xD569;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xC704;&#xCE58; &#xC624;&#xBC84;&#xB808;&#xC774; &#xC544;&#xC774;&#xCF58;&#xC758; &#xD06C;&#xAE30;&#xB97C; &#xC790;&#xB3D9;&#xC73C;&#xB85C; &#xC9C0;&#xC815;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="80ab72cb96e2a6c9274583242e16042d" class="gbcg gbcg-codegroup">
+</div><p></p>
+<p><img src="../assets/5-5-set-icon-size.png" alt="아이콘의 크기를 변경한 모습"></img></p>
+<p><code>width</code> 또는 <code>height</code>를 기본값인 <code>SIZE_AUTO</code>로 지정할 경우 너비 또는 높이가 이미지의 크기에 맞춰집니다. 안드로이드의 <a href="https://developer.android.com/reference/android/view/ViewGroup.LayoutParams.html#WRAP_CONTENT" target="_blank"><code>WRAP_CONTENT</code></a>와 유사합니다.</p>
+<p>다음은 위치 오버레이 아이콘의 크기를 자동으로 지정하는 예제입니다.</p>
+<p></p><div id="80ab72cb96e2a6c9274583242e16042d" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-e9f1a37d9ace87baffae772ba31bff7b" class="gbcg-selector gbcg-active" data-tab="0-e9f1a37d9ace87baffae772ba31bff7b" data-tab-category="undefined">Java</a>
     <a id="select-1-be667e0d8f3ed8513a7ecf5d62580bd2" class="gbcg-selector" data-tab="1-be667e0d8f3ed8513a7ecf5d62580bd2" data-tab-category="undefined">Kotlin</a>
@@ -777,14 +776,14 @@ locationOverlay.iconHeight = LocationOverlay.SIZE_AUTO
       </div>
     </div>
   </div>
-</div></p>
-<h3 id="&#xC575;&#xCEE4;">&#xC575;&#xCEE4;</h3>
-<p><a href="ref://../reference/com/naver/maps/map/overlay/LocationOverlay.html#setAnchor%28android.graphics.PointF%29" target="_blank"><code>anchor</code></a> &#xC18D;&#xC131;&#xC744; &#xC9C0;&#xC815;&#xD558;&#xBA74; &#xC774;&#xBBF8;&#xC9C0;&#xAC00; &#xAC00;&#xB9AC;&#xD0A4;&#xB294; &#xC9C0;&#xC810;&#xACFC; &#xC704;&#xCE58; &#xC624;&#xBC84;&#xB808;&#xC774;&#xAC00; &#xC704;&#xCE58;&#xD55C; &#xC9C0;&#xC810;&#xC744; &#xC77C;&#xCE58;&#xC2DC;&#xD0AC; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xC575;&#xCEE4;&#xB294; &#xC544;&#xC774;&#xCF58; &#xC774;&#xBBF8;&#xC9C0;&#xC5D0;&#xC11C; &#xAE30;&#xC900;&#xC774; &#xB418;&#xB294; &#xC9C0;&#xC810;&#xC744; &#xC758;&#xBBF8;&#xD558;&#xB294; &#xAC12;&#xC73C;&#xB85C;, &#xC544;&#xC774;&#xCF58;&#xC5D0;&#xC11C; &#xC575;&#xCEE4;&#xB85C; &#xC9C0;&#xC815;&#xB41C; &#xC9C0;&#xC810;&#xC774; &#xC704;&#xCE58; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC758; &#xC88C;&#xD45C;&#xC5D0; &#xC704;&#xCE58;&#xD558;&#xAC8C; &#xB429;&#xB2C8;&#xB2E4;. &#xC67C;&#xCABD; &#xC704;&#xAC00; <code>(0, 0)</code>, &#xC624;&#xB978;&#xCABD; &#xC544;&#xB798;&#xAC00; <code>(1, 1)</code>&#xC778; &#xBE44;&#xC728;&#xAC12;&#xC73C;&#xB85C; &#xD45C;&#xD604;&#xD569;&#xB2C8;&#xB2E4;.</p>
-<p>&#xC575;&#xCEE4; &#xC18D;&#xC131;&#xC740; &#xAE30;&#xBCF8; &#xC704;&#xCE58; &#xC624;&#xBC84;&#xB808;&#xC774; &#xC774;&#xBBF8;&#xC9C0;&#xB97C; &#xC0AC;&#xC6A9;&#xD558;&#xC9C0; &#xC54A;&#xC744; &#xB54C; &#xC720;&#xC6A9;&#xD569;&#xB2C8;&#xB2E4;. &#xC608;&#xB97C; &#xB4E4;&#xC5B4; &#xB2E4;&#xC74C; &#xADF8;&#xB9BC;&#xACFC; &#xAC19;&#xC774; &#xC911;&#xC559; &#xC544;&#xB798;&#xC5D0; &#xAF2C;&#xB9AC;&#xAC00; &#xB2EC;&#xB824; &#xC788;&#xB294; &#xC774;&#xBBF8;&#xC9C0;&#xB97C; &#xC704;&#xCE58; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC758; &#xC544;&#xC774;&#xCF58;&#xC73C;&#xB85C; &#xC9C0;&#xC815;&#xD558;&#xBA74;, &#xC774;&#xBBF8;&#xC9C0;&#xC5D0;&#xC11C; &#xAC00;&#xB9AC;&#xD0A4;&#xB294; &#xC9C0;&#xC810;&#xC740; &#xC911;&#xC559; &#xC544;&#xB798;&#xC774;&#xC9C0;&#xB9CC; &#xC704;&#xCE58; &#xC624;&#xBC84;&#xB808;&#xC774;&#xB294; &#xC815;&#xC911;&#xC559;&#xC744; &#xAE30;&#xC900;&#xC73C;&#xB85C; &#xC9C0;&#xB3C4;&#xC5D0; &#xD45C;&#xC2DC;&#xB418;&#xBBC0;&#xB85C; &#xC774;&#xBBF8;&#xC9C0;&#xC640; &#xC704;&#xCE58; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC758; &#xC88C;&#xD45C; &#xAC04;&#xC5D0; &#xC774;&#xACA9;&#xC774; &#xBC1C;&#xC0DD;&#xD569;&#xB2C8;&#xB2E4;.</p>
-<p><img src="../assets/5-5-no-anchor.png" alt="&#xC774;&#xBBF8;&#xC9C0;&#xC640; &#xC704;&#xCE58; &#xC624;&#xBC84;&#xB808;&#xC774; &#xC88C;&#xD45C;&#xAC04;&#xC5D0; &#xC774;&#xACA9;&#xC774; &#xBC1C;&#xC0DD;&#xD55C; &#xBAA8;&#xC2B5;"></p>
-<p>&#xC774; &#xACBD;&#xC6B0; &#xC575;&#xCEE4;&#xB97C; &#xC911;&#xC559; &#xC544;&#xB798;&#xB97C; &#xC758;&#xBBF8;&#xD558;&#xB294; <code>(0.5, 1)</code>&#xB85C; &#xC9C0;&#xC815;&#xD558;&#xBA74; &#xC774;&#xBBF8;&#xC9C0;&#xC640; &#xB9C8;&#xCEE4;&#xC758; &#xC88C;&#xD45C; &#xAC04; &#xC774;&#xACA9;&#xC744; &#xD574;&#xC18C;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xC704;&#xCE58; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC758; &#xC575;&#xCEE4;&#xB97C; &#xC544;&#xC774;&#xCF58;&#xC758; &#xC911;&#xC559; &#xC544;&#xB798;&#xB85C; &#xC9C0;&#xC815;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="701f6f9d1ef072d1a1bc31e55b5c5ca5" class="gbcg gbcg-codegroup">
+</div><p></p>
+<h3 id="앵커">앵커</h3>
+<p><a href="ref://../reference/com/naver/maps/map/overlay/LocationOverlay.html#setAnchor%28android.graphics.PointF%29" target="_blank"><code>anchor</code></a> 속성을 지정하면 이미지가 가리키는 지점과 위치 오버레이가 위치한 지점을 일치시킬 수 있습니다. 앵커는 아이콘 이미지에서 기준이 되는 지점을 의미하는 값으로, 아이콘에서 앵커로 지정된 지점이 위치 오버레이의 좌표에 위치하게 됩니다. 왼쪽 위가 <code>(0, 0)</code>, 오른쪽 아래가 <code>(1, 1)</code>인 비율값으로 표현합니다.</p>
+<p>앵커 속성은 기본 위치 오버레이 이미지를 사용하지 않을 때 유용합니다. 예를 들어 다음 그림과 같이 중앙 아래에 꼬리가 달려 있는 이미지를 위치 오버레이의 아이콘으로 지정하면, 이미지에서 가리키는 지점은 중앙 아래이지만 위치 오버레이는 정중앙을 기준으로 지도에 표시되므로 이미지와 위치 오버레이의 좌표 간에 이격이 발생합니다.</p>
+<p><img src="../assets/5-5-no-anchor.png" alt="이미지와 위치 오버레이 좌표간에 이격이 발생한 모습"></img></p>
+<p>이 경우 앵커를 중앙 아래를 의미하는 <code>(0.5, 1)</code>로 지정하면 이미지와 마커의 좌표 간 이격을 해소할 수 있습니다.</p>
+<p>다음은 위치 오버레이의 앵커를 아이콘의 중앙 아래로 지정하는 예제입니다.</p>
+<p></p><div id="701f6f9d1ef072d1a1bc31e55b5c5ca5" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-740fd96346935bd23807bf08e739db61" class="gbcg-selector gbcg-active" data-tab="0-740fd96346935bd23807bf08e739db61" data-tab-category="undefined">Java</a>
     <a id="select-1-f7bb6f6b0241e955e1bc3da775cb455e" class="gbcg-selector" data-tab="1-f7bb6f6b0241e955e1bc3da775cb455e" data-tab-category="undefined">Kotlin</a>
@@ -792,7 +791,7 @@ locationOverlay.iconHeight = LocationOverlay.SIZE_AUTO
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-740fd96346935bd23807bf08e739db61" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">locationOverlay.setAnchor(<span class="hljs-keyword">new</span> PointF(<span class="hljs-number">0.5f</span>, <span class="hljs-number">1</span>));
+        <pre><code class="lang-Java">locationOverlay.setAnchor(<span class="hljs-keyword">new</span> <span class="hljs-title class_">PointF</span>(<span class="hljs-number">0.5f</span>, <span class="hljs-number">1</span>));
 </code></pre>
       </div>
     </div>
@@ -800,26 +799,26 @@ locationOverlay.iconHeight = LocationOverlay.SIZE_AUTO
       <div>
         <h3 class="gbcg-tabname 0-740fd96346935bd23807bf08e739db61" id="java">Java</h3>
         <div id="0-740fd96346935bd23807bf08e739db61" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">locationOverlay.setAnchor(<span class="hljs-keyword">new</span> PointF(<span class="hljs-number">0.5f</span>, <span class="hljs-number">1</span>));
+          <pre><code class="lang-Java">locationOverlay.setAnchor(<span class="hljs-keyword">new</span> <span class="hljs-title class_">PointF</span>(<span class="hljs-number">0.5f</span>, <span class="hljs-number">1</span>));
 </code></pre>
         </div>
       </div>
       <div>
         <h3 class="gbcg-tabname 1-f7bb6f6b0241e955e1bc3da775cb455e" id="kotlin">Kotlin</h3>
         <div id="1-f7bb6f6b0241e955e1bc3da775cb455e" class="gbcg-tab-item gbcb-Kotlin">
-          <pre><code class="lang-Kotlin">locationOverlay.anchor = PointF(<span class="hljs-number">0.5</span>f, <span class="hljs-number">1</span>f)
+          <pre><code class="lang-Kotlin">locationOverlay.anchor = PointF(<span class="hljs-number">0.5f</span>, <span class="hljs-number">1f</span>)
 </code></pre>
         </div>
       </div>
     </div>
   </div>
-</div></p>
-<p><img src="../assets/5-5-set-anchor.png" alt="&#xC575;&#xCEE4; &#xC18D;&#xC131;&#xC744; &#xC9C0;&#xC815;&#xD55C; &#xBAA8;&#xC2B5;"></p>
-<h3 id="&#xBCF4;&#xC870;-&#xC544;&#xC774;&#xCF58;">&#xBCF4;&#xC870; &#xC544;&#xC774;&#xCF58;</h3>
-<p>&#xBCF4;&#xC870; &#xC544;&#xC774;&#xCF58;&#xC740; &#xC8FC; &#xC544;&#xC774;&#xCF58;&#xC758; &#xB4A4;&#xC5D0; &#xC704;&#xCE58;&#xD558;&#xB294; &#xCD94;&#xAC00;&#xC801;&#xC778; &#xC544;&#xC774;&#xCF58;&#xC785;&#xB2C8;&#xB2E4;. &#xC8FC; &#xC544;&#xC774;&#xCF58;&#xACFC; &#xBCC4;&#xAC1C;&#xB85C; &#xC774;&#xBBF8;&#xC9C0;, &#xD06C;&#xAE30;, &#xC575;&#xCEE4;&#xB97C; &#xC9C0;&#xC815;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xBCF4;&#xC870; &#xC544;&#xC774;&#xCF58;&#xC740; &#xC774;&#xBCA4;&#xD2B8;&#xB97C; &#xBC1B;&#xC9C0; &#xBABB;&#xD558;&#xBBC0;&#xB85C; &#xBD80;&#xAC00;&#xC801;&#xC778; &#xC815;&#xBCF4;&#xB97C; &#xD45C;&#xD604;&#xD558;&#xB294; &#xB370; &#xC801;&#xD569;&#xD569;&#xB2C8;&#xB2E4;.</p>
-<p>&#xBCF4;&#xC870; &#xC544;&#xC774;&#xCF58;&#xC758; &#xC18D;&#xC131;&#xBA85;&#xC740; &#xC8FC; &#xC544;&#xC774;&#xCF58;&#xACFC; &#xB300;&#xBD80;&#xBD84; &#xB3D9;&#xC77C;&#xD558;&#xB098; <a href="ref://../reference/com/naver/maps/map/overlay/LocationOverlay.html#setSubIcon%28com.naver.maps.map.overlay.OverlayImage%29" target="_blank"><code>subIcon</code></a>, <a href="ref://../reference/com/naver/maps/map/overlay/LocationOverlay.html#setSubIconWidth%28int%29" target="_blank"><code>subIconWidth</code></a>, <a href="ref://../reference/com/naver/maps/map/overlay/LocationOverlay.html#setSubIconHeight%28int%29" target="_blank"><code>subIconHeight</code></a>, <a href="ref://../reference/com/naver/maps/map/overlay/LocationOverlay.html#setSubAnchor%28android.graphics.PointF%29" target="_blank"><code>subAnchor</code></a>&#xC640; &#xAC19;&#xC774; sub&#xB85C; &#xC2DC;&#xC791;&#xD569;&#xB2C8;&#xB2E4;. <code>subIcon</code>&#xC744; <code>null</code>&#xB85C; &#xC9C0;&#xC815;&#xD558;&#xBA74; &#xBCF4;&#xC870; &#xC544;&#xC774;&#xCF58;&#xC774; &#xB098;&#xD0C0;&#xB098;&#xC9C0; &#xC54A;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xC704;&#xCE58; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC5D0; &#xBCF4;&#xC870; &#xC544;&#xC774;&#xCF58;&#xC744; &#xC9C0;&#xC815;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="8a40d30ae8d7dd4aefe3c66972977e1c" class="gbcg gbcg-codegroup">
+</div><p></p>
+<p><img src="../assets/5-5-set-anchor.png" alt="앵커 속성을 지정한 모습"></img></p>
+<h3 id="보조-아이콘">보조 아이콘</h3>
+<p>보조 아이콘은 주 아이콘의 뒤에 위치하는 추가적인 아이콘입니다. 주 아이콘과 별개로 이미지, 크기, 앵커를 지정할 수 있습니다. 보조 아이콘은 이벤트를 받지 못하므로 부가적인 정보를 표현하는 데 적합합니다.</p>
+<p>보조 아이콘의 속성명은 주 아이콘과 대부분 동일하나 <a href="ref://../reference/com/naver/maps/map/overlay/LocationOverlay.html#setSubIcon%28com.naver.maps.map.overlay.OverlayImage%29" target="_blank"><code>subIcon</code></a>, <a href="ref://../reference/com/naver/maps/map/overlay/LocationOverlay.html#setSubIconWidth%28int%29" target="_blank"><code>subIconWidth</code></a>, <a href="ref://../reference/com/naver/maps/map/overlay/LocationOverlay.html#setSubIconHeight%28int%29" target="_blank"><code>subIconHeight</code></a>, <a href="ref://../reference/com/naver/maps/map/overlay/LocationOverlay.html#setSubAnchor%28android.graphics.PointF%29" target="_blank"><code>subAnchor</code></a>와 같이 sub로 시작합니다. <code>subIcon</code>을 <code>null</code>로 지정하면 보조 아이콘이 나타나지 않습니다.</p>
+<p>다음은 위치 오버레이에 보조 아이콘을 지정하는 예제입니다.</p>
+<p></p><div id="8a40d30ae8d7dd4aefe3c66972977e1c" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-6a974df5d5eb69bb5c3dd8441b61c49f" class="gbcg-selector gbcg-active" data-tab="0-6a974df5d5eb69bb5c3dd8441b61c49f" data-tab-category="undefined">Java</a>
     <a id="select-1-1d81218da13f417cdc80a42c09dc8d66" class="gbcg-selector" data-tab="1-1d81218da13f417cdc80a42c09dc8d66" data-tab-category="undefined">Kotlin</a>
@@ -831,7 +830,7 @@ locationOverlay.iconHeight = LocationOverlay.SIZE_AUTO
     OverlayImage.fromResource(R.drawable.location_overlay_sub_icon));
 locationOverlay.setSubIconWidth(<span class="hljs-number">80</span>);
 locationOverlay.setSubIconHeight(<span class="hljs-number">40</span>);
-locationOverlay.setSubAnchor(<span class="hljs-keyword">new</span> PointF(<span class="hljs-number">0.5f</span>, <span class="hljs-number">1</span>));
+locationOverlay.setSubAnchor(<span class="hljs-keyword">new</span> <span class="hljs-title class_">PointF</span>(<span class="hljs-number">0.5f</span>, <span class="hljs-number">1</span>));
 </code></pre>
       </div>
     </div>
@@ -843,7 +842,7 @@ locationOverlay.setSubAnchor(<span class="hljs-keyword">new</span> PointF(<span 
     OverlayImage.fromResource(R.drawable.location_overlay_sub_icon));
 locationOverlay.setSubIconWidth(<span class="hljs-number">80</span>);
 locationOverlay.setSubIconHeight(<span class="hljs-number">40</span>);
-locationOverlay.setSubAnchor(<span class="hljs-keyword">new</span> PointF(<span class="hljs-number">0.5f</span>, <span class="hljs-number">1</span>));
+locationOverlay.setSubAnchor(<span class="hljs-keyword">new</span> <span class="hljs-title class_">PointF</span>(<span class="hljs-number">0.5f</span>, <span class="hljs-number">1</span>));
 </code></pre>
         </div>
       </div>
@@ -854,20 +853,20 @@ locationOverlay.setSubAnchor(<span class="hljs-keyword">new</span> PointF(<span 
     OverlayImage.fromResource(R.drawable.location_overlay_sub_icon)
 locationOverlay.subIconWidth = <span class="hljs-number">80</span>
 locationOverlay.subIconHeight = <span class="hljs-number">40</span>
-locationOverlay.subAnchor = PointF(<span class="hljs-number">0.5</span>f, <span class="hljs-number">1</span>f)
+locationOverlay.subAnchor = PointF(<span class="hljs-number">0.5f</span>, <span class="hljs-number">1f</span>)
 </code></pre>
         </div>
       </div>
     </div>
   </div>
-</div></p>
-<p><img src="../assets/5-5-sub-icon.png" alt="&#xBCF4;&#xC870; &#xC544;&#xC774;&#xCF58;&#xC744; &#xC9C0;&#xC815;&#xD55C; &#xBAA8;&#xC2B5;"></p>
-<h2 id="&#xC6D0;">&#xC6D0;</h2>
-<p>&#xC704;&#xCE58; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC5D0;&#xB294; &#xAC15;&#xC870; &#xD6A8;&#xACFC;&#xB97C; &#xC704;&#xD55C; &#xC6D0;&#xC744; &#xCD94;&#xAC00;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xC6D0;&#xC740; &#xBCF4;&#xC870; &#xC544;&#xC774;&#xCF58;&#xC758; &#xB4A4;&#xC5D0; &#xADF8;&#xB824;&#xC9C0;&#xBA70;, &#xD06C;&#xAE30;&#xC640; &#xC0C9;&#xC0C1;, &#xD14C;&#xB450;&#xB9AC;&#xB97C; &#xC9C0;&#xC815;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<h3 id="&#xD06C;&#xAE30;">&#xD06C;&#xAE30;</h3>
-<p><a href="ref://../reference/com/naver/maps/map/overlay/LocationOverlay.html#setCircleRadius%28int%29" target="_blank"><code>circleRadius</code></a> &#xC18D;&#xC131;&#xC744; &#xC0AC;&#xC6A9;&#xD558;&#xBA74; &#xC6D0;&#xC758; &#xBC18;&#xACBD;&#xC744; &#xC9C0;&#xC815;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xBC18;&#xACBD;&#xC744; <code>0</code>&#xC73C;&#xB85C; &#xC9C0;&#xC815;&#xD558;&#xBA74; &#xC6D0;&#xC774; &#xB098;&#xD0C0;&#xB098;&#xC9C0; &#xC54A;&#xC2B5;&#xB2C8;&#xB2E4;. &#xBC18;&#xACBD;&#xC758; &#xB2E8;&#xC704;&#xB294; &#xD53D;&#xC140;&#xC774;&#xBBC0;&#xB85C;, &#xC704;&#xCE58; &#xC815;&#xD655;&#xB3C4;&#xC640; &#xAC19;&#xC740; &#xC815;&#xBCF4;&#xB97C; &#xD45C;&#xD604;&#xD558;&#xACE0;&#xC790; &#xD560; &#xB54C;&#xB294; &#xC9C0;&#xB9AC;&#xC801;&#xC778; &#xD06C;&#xAE30;&#xB97C; &#xB098;&#xD0C0;&#xB0B4;&#xB294; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC778; <a href="ref://../reference/com/naver/maps/map/overlay/CircleOverlay.html" target="_blank"><code>CircleOverlay</code></a>&#xB97C; &#xC0AC;&#xC6A9;&#xD574;&#xC57C; &#xD569;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xC704;&#xCE58; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC758; &#xC6D0; &#xBC18;&#xC9C0;&#xB984;&#xC744; 100&#xD53D;&#xC140;&#xB85C; &#xC9C0;&#xC815;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="092d0f197e4068d0df1896819c45522e" class="gbcg gbcg-codegroup">
+</div><p></p>
+<p><img src="../assets/5-5-sub-icon.png" alt="보조 아이콘을 지정한 모습"></img></p>
+<h2 id="원">원</h2>
+<p>위치 오버레이에는 강조 효과를 위한 원을 추가할 수 있습니다. 원은 보조 아이콘의 뒤에 그려지며, 크기와 색상, 테두리를 지정할 수 있습니다.</p>
+<h3 id="크기">크기</h3>
+<p><a href="ref://../reference/com/naver/maps/map/overlay/LocationOverlay.html#setCircleRadius%28int%29" target="_blank"><code>circleRadius</code></a> 속성을 사용하면 원의 반경을 지정할 수 있습니다. 반경을 <code>0</code>으로 지정하면 원이 나타나지 않습니다. 반경의 단위는 픽셀이므로, 위치 정확도와 같은 정보를 표현하고자 할 때는 지리적인 크기를 나타내는 오버레이인 <a href="ref://../reference/com/naver/maps/map/overlay/CircleOverlay.html" target="_blank"><code>CircleOverlay</code></a>를 사용해야 합니다.</p>
+<p>다음은 위치 오버레이의 원 반지름을 100픽셀로 지정하는 예제입니다.</p>
+<p></p><div id="092d0f197e4068d0df1896819c45522e" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-81ddf3dec9609f6e71be563736337301" class="gbcg-selector gbcg-active" data-tab="0-81ddf3dec9609f6e71be563736337301" data-tab-category="undefined">Java</a>
     <a id="select-1-7e1d55b095c881c804c6211d9ff1da66" class="gbcg-selector" data-tab="1-7e1d55b095c881c804c6211d9ff1da66" data-tab-category="undefined">Kotlin</a>
@@ -896,12 +895,12 @@ locationOverlay.subAnchor = PointF(<span class="hljs-number">0.5</span>f, <span 
       </div>
     </div>
   </div>
-</div></p>
-<p><img src="../assets/5-5-circle.png" alt="&#xC6D0;&#xC758; &#xBC18;&#xACBD;&#xC744; &#xC9C0;&#xC815;&#xD55C; &#xBAA8;&#xC2B5;"></p>
-<h3 id="&#xC0C9;&#xC0C1;">&#xC0C9;&#xC0C1;</h3>
-<p><a href="ref://../reference/com/naver/maps/map/overlay/LocationOverlay.html#setCircleColor%28int%29" target="_blank"><code>circleColor</code></a> &#xC18D;&#xC131;&#xC744; &#xC9C0;&#xC815;&#xD558;&#xBA74; &#xC6D0;&#xC758; &#xC0C9;&#xC0C1;&#xC744; &#xBCC0;&#xACBD;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xC704;&#xCE58; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC758; &#xC6D0; &#xC0C9;&#xC0C1;&#xC744; &#xD30C;&#xB780;&#xC0C9;&#xC73C;&#xB85C; &#xC9C0;&#xC815;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="6d99e869152c780f03a199fe9a61da16" class="gbcg gbcg-codegroup">
+</div><p></p>
+<p><img src="../assets/5-5-circle.png" alt="원의 반경을 지정한 모습"></img></p>
+<h3 id="색상">색상</h3>
+<p><a href="ref://../reference/com/naver/maps/map/overlay/LocationOverlay.html#setCircleColor%28int%29" target="_blank"><code>circleColor</code></a> 속성을 지정하면 원의 색상을 변경할 수 있습니다.</p>
+<p>다음은 위치 오버레이의 원 색상을 파란색으로 지정하는 예제입니다.</p>
+<p></p><div id="6d99e869152c780f03a199fe9a61da16" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-34aded01a6ca841a60be16c68e4e3a1a" class="gbcg-selector gbcg-active" data-tab="0-34aded01a6ca841a60be16c68e4e3a1a" data-tab-category="undefined">Java</a>
     <a id="select-1-32f6ca4beafc1fbf8dfd9f68ec766c3a" class="gbcg-selector" data-tab="1-32f6ca4beafc1fbf8dfd9f68ec766c3a" data-tab-category="undefined">Kotlin</a>
@@ -930,12 +929,12 @@ locationOverlay.subAnchor = PointF(<span class="hljs-number">0.5</span>f, <span 
       </div>
     </div>
   </div>
-</div></p>
-<p><img src="../assets/5-5-circle-color.png" alt="&#xC6D0;&#xC758; &#xC0C9;&#xC0C1;&#xC744; &#xC9C0;&#xC815;&#xD55C; &#xBAA8;&#xC2B5;"></p>
-<h3 id="&#xD14C;&#xB450;&#xB9AC;">&#xD14C;&#xB450;&#xB9AC;</h3>
-<p><a href="ref://../reference/com/naver/maps/map/overlay/LocationOverlay.html#setCircleOutlineWidth%28int%29" target="_blank"><code>circleOutlineWidth</code></a> &#xC18D;&#xC131;&#xC744; &#xC0AC;&#xC6A9;&#xD558;&#xBA74; &#xC6D0;&#xC758; &#xD14C;&#xB450;&#xB9AC; &#xB450;&#xAED8;&#xB97C; &#xC9C0;&#xC815;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xB450;&#xAED8;&#xB97C; <code>0</code>&#xC73C;&#xB85C; &#xC9C0;&#xC815;&#xD558;&#xBA74; &#xD14C;&#xB450;&#xB9AC;&#xAC00; &#xB098;&#xD0C0;&#xB098;&#xC9C0; &#xC54A;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xC704;&#xCE58; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC758; &#xC6D0; &#xD14C;&#xB450;&#xB9AC; &#xB450;&#xAED8;&#xB97C; 10&#xD53D;&#xC140;&#xB85C; &#xC9C0;&#xC815;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="7c26927c22ddd3f563efa19a05b653ab" class="gbcg gbcg-codegroup">
+</div><p></p>
+<p><img src="../assets/5-5-circle-color.png" alt="원의 색상을 지정한 모습"></img></p>
+<h3 id="테두리">테두리</h3>
+<p><a href="ref://../reference/com/naver/maps/map/overlay/LocationOverlay.html#setCircleOutlineWidth%28int%29" target="_blank"><code>circleOutlineWidth</code></a> 속성을 사용하면 원의 테두리 두께를 지정할 수 있습니다. 두께를 <code>0</code>으로 지정하면 테두리가 나타나지 않습니다.</p>
+<p>다음은 위치 오버레이의 원 테두리 두께를 10픽셀로 지정하는 예제입니다.</p>
+<p></p><div id="7c26927c22ddd3f563efa19a05b653ab" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-686b5809cdd72030356012b629b9c3d2" class="gbcg-selector gbcg-active" data-tab="0-686b5809cdd72030356012b629b9c3d2" data-tab-category="undefined">Java</a>
     <a id="select-1-3266d9c321ba369fe685a4ef0eba949c" class="gbcg-selector" data-tab="1-3266d9c321ba369fe685a4ef0eba949c" data-tab-category="undefined">Kotlin</a>
@@ -964,12 +963,12 @@ locationOverlay.subAnchor = PointF(<span class="hljs-number">0.5</span>f, <span 
       </div>
     </div>
   </div>
-</div></p>
-<p><img src="../assets/5-5-circle-outline.png" alt="&#xC6D0;&#xC758; &#xD14C;&#xB450;&#xB9AC; &#xB450;&#xAED8;&#xB97C; &#xC9C0;&#xC815;&#xD55C; &#xBAA8;&#xC2B5;"></p>
-<h3 id="&#xD14C;&#xB450;&#xB9AC;-&#xC0C9;&#xC0C1;">&#xD14C;&#xB450;&#xB9AC; &#xC0C9;&#xC0C1;</h3>
-<p><a href="ref://../reference/com/naver/maps/map/overlay/LocationOverlay.html#setCircleOutlineColor%28int%29" target="_blank"><code>circleOutlineColor</code></a> &#xC18D;&#xC131;&#xC744; &#xC0AC;&#xC6A9;&#xD558;&#xBA74; &#xC6D0;&#xC758; &#xD14C;&#xB450;&#xB9AC; &#xC0C9;&#xC0C1;&#xC744; &#xC9C0;&#xC815;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xC704;&#xCE58; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC758; &#xC6D0; &#xD14C;&#xB450;&#xB9AC; &#xC0C9;&#xC0C1;&#xC744; &#xB179;&#xC0C9;&#xC73C;&#xB85C; &#xC9C0;&#xC815;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="11ecd0b71bbcc6a670a8dce03de9e8fb" class="gbcg gbcg-codegroup">
+</div><p></p>
+<p><img src="../assets/5-5-circle-outline.png" alt="원의 테두리 두께를 지정한 모습"></img></p>
+<h3 id="테두리-색상">테두리 색상</h3>
+<p><a href="ref://../reference/com/naver/maps/map/overlay/LocationOverlay.html#setCircleOutlineColor%28int%29" target="_blank"><code>circleOutlineColor</code></a> 속성을 사용하면 원의 테두리 색상을 지정할 수 있습니다.</p>
+<p>다음은 위치 오버레이의 원 테두리 색상을 녹색으로 지정하는 예제입니다.</p>
+<p></p><div id="11ecd0b71bbcc6a670a8dce03de9e8fb" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-438488e06c113bb28cb3698daa72e453" class="gbcg-selector gbcg-active" data-tab="0-438488e06c113bb28cb3698daa72e453" data-tab-category="undefined">Java</a>
     <a id="select-1-3e50ded005670916f440f447f31de942" class="gbcg-selector" data-tab="1-3e50ded005670916f440f447f31de942" data-tab-category="undefined">Kotlin</a>
@@ -998,8 +997,8 @@ locationOverlay.subAnchor = PointF(<span class="hljs-number">0.5</span>f, <span 
       </div>
     </div>
   </div>
-</div></p>
-<p><img src="../assets/5-5-circle-outline-color.png" alt="&#xC6D0;&#xC758; &#xD14C;&#xB450;&#xB9AC; &#xC0C9;&#xC0C1;&#xC744; &#xC9C0;&#xC815;&#xD55C; &#xBAA8;&#xC2B5;"></p>
+</div><p></p>
+<p><img src="../assets/5-5-circle-outline-color.png" alt="원의 테두리 색상을 지정한 모습"></img></p>
 
                                 
                                 </section>
@@ -1043,12 +1042,56 @@ locationOverlay.subAnchor = PointF(<span class="hljs-number">0.5</span>f, <span 
     <script>
         var gitbook = gitbook || [];
         gitbook.push(function() {
-            gitbook.page.hasChanged({"page":{"title":"위치 오버레이","level":"1.7.5","depth":2,"next":{"title":"지상 오버레이","level":"1.7.6","depth":2,"path":"5-6.md","ref":"5-6.md","articles":[]},"previous":{"title":"셰이프","level":"1.7.4","depth":2,"path":"5-4.md","ref":"5-4.md","articles":[]},"dir":"ltr"},"config":{"plugins":["otherlink","codegroup"],"styles":{"pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css","website":"styles/website.css"},"pluginsConfig":{"otherlink":{},"codegroup":{"defaultTabName":"Code","rememberTabs":"false","tabNameSeperator":"::"},"highlight":{},"search":{},"lunr":{"maxIndexSize":1000000,"ignoreSpecialCharacters":false},"sharing":{"facebook":true,"twitter":true,"google":false,"weibo":false,"instapaper":false,"vk":false,"all":["facebook","google","twitter","weibo","instapaper"]},"fontsettings":{"theme":"white","family":"sans","size":2},"theme-default":{"styles":{"pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css","website":"styles/website.css"},"showLevel":false}},"theme":"default","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56}},"structure":{"langs":"LANGS.md","readme":"home.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"네이버 지도 안드로이드 SDK","gitbook":"*"},"file":{"path":"5-5.md","mtime":"2026-11-09T00:10:36.912Z","type":"markdown"},"gitbook":{"version":"3.2.3","time":"2026-11-09T00:10:38.942Z"},"basePath":".","book":{"language":""}});
+            gitbook.page.hasChanged({"page":{"title":"위치 오버레이","level":"1.7.5","depth":2,"next":{"title":"지상 오버레이","level":"1.7.6","depth":2,"path":"5-6.md","ref":"5-6.md","articles":[]},"previous":{"title":"셰이프","level":"1.7.4","depth":2,"path":"5-4.md","ref":"5-4.md","articles":[]},"dir":"ltr"},"config":{"plugins":["otherlink","codegroup","sharing","br-end-tag"],"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"pluginsConfig":{"search":{},"otherlink":{},"br-end-tag":{},"lunr":{"maxIndexSize":1000000,"ignoreSpecialCharacters":false},"codegroup":{"defaultTabName":"Code","rememberTabs":"false","tabNameSeperator":"::"},"fontsettings":{"theme":"white","family":"sans","size":2},"highlight":{},"sharing":{"facebook":true,"twitter":true,"google":false,"weibo":false,"instapaper":false,"vk":false,"all":["facebook","google","twitter","weibo","instapaper"]},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"home.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"네이버 지도 안드로이드 SDK","gitbook":"*"},"file":{"path":"5-5.md","mtime":"2026-12-24T02:44:23.026Z","type":"markdown"},"gitbook":{"version":"6.2.2","time":"2026-12-24T02:44:25.512Z"},"basePath":".","book":{"language":""}});
         });
     </script>
 </div>
 
         
+    <noscript>
+        <style>
+            .honkit-cloak {
+                display: block !important;
+            }
+        </style>
+    </noscript>
+    <script>
+        // Restore sidebar state as critical path for prevent layout shift
+        function __init__getSidebarState(defaultValue){
+            var baseKey = "";
+            var key = baseKey + ":sidebar";
+            try {
+                var value = localStorage[key];
+                if (value === undefined) {
+                    return defaultValue;
+                }
+                var parsed = JSON.parse(value);
+                return parsed == null ? defaultValue : parsed;
+            } catch (e) {
+                return defaultValue;
+            }
+        }
+        function __init__restoreLastSidebarState() {
+            var isMobile = window.matchMedia("(max-width: 600px)").matches;
+            if (isMobile) {
+                // Init last state if not mobile
+                return;
+            }
+            var sidebarState = __init__getSidebarState(true);
+            var book = document.querySelector(".book");
+            // Show sidebar if it enabled
+            if (sidebarState && book) {
+                book.classList.add("without-animation", "with-summary");
+            }
+        }
+
+        try {
+            __init__restoreLastSidebarState();
+        } finally {
+            var book = document.querySelector(".book");
+            book.classList.remove("honkit-cloak");
+        }
+    </script>
     <script src="gitbook/gitbook.js"></script>
     <script src="gitbook/theme.js"></script>
     
@@ -1058,6 +1101,10 @@ locationOverlay.subAnchor = PointF(<span class="hljs-number">0.5</span>f, <span 
     
         
         <script src="gitbook/gitbook-plugin-codegroup/code.group.js"></script>
+        
+    
+        
+        <script src="gitbook/gitbook-plugin-sharing/buttons.js"></script>
         
     
         
@@ -1077,11 +1124,7 @@ locationOverlay.subAnchor = PointF(<span class="hljs-number">0.5</span>f, <span 
         
     
         
-        <script src="gitbook/gitbook-plugin-sharing/buttons.js"></script>
-        
-    
-        
-        <script src="gitbook/gitbook-plugin-fontsettings/fontsettings.js"></script>
+        <script src="gitbook/@honkit/honkit-plugin-fontsettings/fontsettings.js"></script>
         
     
 

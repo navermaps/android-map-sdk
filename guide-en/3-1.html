@@ -3,11 +3,10 @@
 <html lang="" >
     <head>
         <meta charset="UTF-8">
-        <meta content="text/html; charset=utf-8" http-equiv="Content-Type">
         <title>Camera and Projection · NAVER Map Android SDK</title>
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />
         <meta name="description" content="">
-        <meta name="generator" content="GitBook 3.2.3">
+        <meta name="generator" content="HonKit 6.2.2">
         
         
         
@@ -21,7 +20,7 @@
                 
             
                 
-                <link rel="stylesheet" href="gitbook/gitbook-plugin-highlight/website.css">
+                <link rel="stylesheet" href="gitbook/@honkit/honkit-plugin-highlight/website.css">
                 
             
                 
@@ -29,7 +28,7 @@
                 
             
                 
-                <link rel="stylesheet" href="gitbook/gitbook-plugin-fontsettings/website.css">
+                <link rel="stylesheet" href="gitbook/@honkit/honkit-plugin-fontsettings/website.css">
                 
             
         
@@ -68,7 +67,7 @@
     </head>
     <body>
         
-<div class="book">
+<div class="book honkit-cloak">
     <div class="book-summary">
         
             
@@ -506,8 +505,8 @@
     <li class="divider"></li>
 
     <li>
-        <a href="https://www.gitbook.com" target="blank" class="gitbook-link">
-            Published with GitBook
+        <a href="https://github.com/honkit/honkit" target="blank" class="gitbook-link">
+            Published with HonKit
         </a>
     </li>
 </ul>
@@ -551,19 +550,19 @@
 <p>The position of a camera is represented with coordinates of the target position where the camera is located, zoom level, tilt, and bearing of the camera.</p>
 <h3 id="target-position">Target position</h3>
 <p><a href="ref://../reference/com/naver/maps/map/CameraPosition.html#target" target="_blank"><code>target</code></a> is a property that represents coordinates of the target position where the camera is located. If the target position changes, the map moves in the four cardinal directions.</p>
-<p><img src="../assets/3-1-target-en.png" alt="Target position"></p>
+<p><img src="../assets/3-1-target-en.png" alt="Target position"></img></p>
 <h3 id="zoom-level">Zoom level</h3>
 <p><a href="ref://../reference/com/naver/maps/map/CameraPosition.html#zoom" target="_blank"><code>zoom</code></a> is a property that represents the zoom level of the camera. The zoom level represents the scale of the map. The smaller the zoom level is, the smaller the scale of the map is, and vice versa. At larger zoom levels, more detailed information is displayed on the map.</p>
 <h3 id="tilt">Tilt</h3>
 <p><a href="ref://../reference/com/naver/maps/map/CameraPosition.html#tilt" target="_blank"><code>tilt</code></a> is a property that represents the viewing angle of the camera. The camera looks down the ground slantingly by the tilt angle. If the tilt angle is 0, the camera vertically looks down the ground; as the tilt angle increases, the camera view is gradually tilted towards the ground. Therefore, the bigger the tilt angle is, the farther the camera can view. If the camera is tilted, the map is shown in perspective mode. That is, based on the center of the map, distant locations become smaller while closer locations become larger.</p>
-<p><img src="../assets/3-1-tilt-en.png" alt="Tilt angle"></p>
+<p><img src="../assets/3-1-tilt-en.png" alt="Tilt angle"></img></p>
 <h3 id="bearing">Bearing</h3>
 <p><a href="ref://../reference/com/naver/maps/map/CameraPosition.html#bearing" target="_blank"><code>bearing</code></a> is a property that represents the bearing angle of the camera. Bearing is the direction in which the camera looks. The bearing angle is 0 when the camera faces the north, being measured in degrees clockwise from north. Accordingly, the bearing angle is 90 when the camera faces the east, and 180 when the west.</p>
-<p><img src="../assets/3-1-bearing-en.png" alt="Bearing angle"></p>
+<p><img src="../assets/3-1-bearing-en.png" alt="Bearing angle"></img></p>
 <h3 id="cameraposition-object">CameraPosition object</h3>
 <p><a href="ref://../reference/com/naver/maps/map/CameraPosition.html" target="_blank"><code>CameraPosition</code></a> is a class that represents the position of a camera. All properties of the <code>CameraPosition</code> class are <code>final</code>, so each of them can be specified by a constructor, and properties of the object once created cannot be modified.</p>
 <p>The following code example creates a <code>CameraPosition</code> object and displays its properties as a toast message.</p>
-<p><div id="15a3f7600d545b24ff4ce3d8daa75595" class="gbcg gbcg-codegroup">
+<p></p><div id="15a3f7600d545b24ff4ce3d8daa75595" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-ef1a07a9952ce3fe094247fe35269c6d" class="gbcg-selector gbcg-active" data-tab="0-ef1a07a9952ce3fe094247fe35269c6d" data-tab-category="undefined">Java</a>
     <a id="select-1-002aa9d9094c1ea3b37ab702793601a8" class="gbcg-selector" data-tab="1-002aa9d9094c1ea3b37ab702793601a8" data-tab-category="undefined">Kotlin</a>
@@ -571,19 +570,19 @@
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-ef1a07a9952ce3fe094247fe35269c6d" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">CameraPosition cameraPosition = <span class="hljs-keyword">new</span> CameraPosition(
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>), <span class="hljs-comment">// Target position</span>
+        <pre><code class="lang-Java"><span class="hljs-type">CameraPosition</span> <span class="hljs-variable">cameraPosition</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">CameraPosition</span>(
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>), <span class="hljs-comment">// Target position</span>
     <span class="hljs-number">16</span>, <span class="hljs-comment">// Zoom level</span>
     <span class="hljs-number">20</span>, <span class="hljs-comment">// Tilt angle</span>
     <span class="hljs-number">180</span> <span class="hljs-comment">// Bearing angle</span>
 );
 
 Toast.makeText(context,
-    <span class="hljs-string">&quot;Target position latitude: &quot;</span> + cameraPosition.target.latitude + <span class="hljs-string">&quot;, &quot;</span> +
-    <span class="hljs-string">&quot;Target position longitude: &quot;</span> + cameraPosition.target.longitude + <span class="hljs-string">&quot;, &quot;</span> +
-    <span class="hljs-string">&quot;Zoom level: &quot;</span> + cameraPosition.zoom + <span class="hljs-string">&quot;, &quot;</span> +
-    <span class="hljs-string">&quot;Tilt angle: &quot;</span> + cameraPosition.tilt + <span class="hljs-string">&quot;, &quot;</span> +
-    <span class="hljs-string">&quot;Bearing angle: &quot;</span> + cameraPosition.bearing,
+    <span class="hljs-string">"Target position latitude: "</span> + cameraPosition.target.latitude + <span class="hljs-string">", "</span> +
+    <span class="hljs-string">"Target position longitude: "</span> + cameraPosition.target.longitude + <span class="hljs-string">", "</span> +
+    <span class="hljs-string">"Zoom level: "</span> + cameraPosition.zoom + <span class="hljs-string">", "</span> +
+    <span class="hljs-string">"Tilt angle: "</span> + cameraPosition.tilt + <span class="hljs-string">", "</span> +
+    <span class="hljs-string">"Bearing angle: "</span> + cameraPosition.bearing,
     Toast.LENGTH_SHORT).show();
 </code></pre>
       </div>
@@ -592,19 +591,19 @@ Toast.makeText(context,
       <div>
         <h3 class="gbcg-tabname 0-ef1a07a9952ce3fe094247fe35269c6d" id="java">Java</h3>
         <div id="0-ef1a07a9952ce3fe094247fe35269c6d" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">CameraPosition cameraPosition = <span class="hljs-keyword">new</span> CameraPosition(
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>), <span class="hljs-comment">// Target position</span>
+          <pre><code class="lang-Java"><span class="hljs-type">CameraPosition</span> <span class="hljs-variable">cameraPosition</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">CameraPosition</span>(
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>), <span class="hljs-comment">// Target position</span>
     <span class="hljs-number">16</span>, <span class="hljs-comment">// Zoom level</span>
     <span class="hljs-number">20</span>, <span class="hljs-comment">// Tilt angle</span>
     <span class="hljs-number">180</span> <span class="hljs-comment">// Bearing angle</span>
 );
 
 Toast.makeText(context,
-    <span class="hljs-string">&quot;Target position latitude: &quot;</span> + cameraPosition.target.latitude + <span class="hljs-string">&quot;, &quot;</span> +
-    <span class="hljs-string">&quot;Target position longitude: &quot;</span> + cameraPosition.target.longitude + <span class="hljs-string">&quot;, &quot;</span> +
-    <span class="hljs-string">&quot;Zoom level: &quot;</span> + cameraPosition.zoom + <span class="hljs-string">&quot;, &quot;</span> +
-    <span class="hljs-string">&quot;Tilt angle: &quot;</span> + cameraPosition.tilt + <span class="hljs-string">&quot;, &quot;</span> +
-    <span class="hljs-string">&quot;Bearing angle: &quot;</span> + cameraPosition.bearing,
+    <span class="hljs-string">"Target position latitude: "</span> + cameraPosition.target.latitude + <span class="hljs-string">", "</span> +
+    <span class="hljs-string">"Target position longitude: "</span> + cameraPosition.target.longitude + <span class="hljs-string">", "</span> +
+    <span class="hljs-string">"Zoom level: "</span> + cameraPosition.zoom + <span class="hljs-string">", "</span> +
+    <span class="hljs-string">"Tilt angle: "</span> + cameraPosition.tilt + <span class="hljs-string">", "</span> +
+    <span class="hljs-string">"Bearing angle: "</span> + cameraPosition.bearing,
     Toast.LENGTH_SHORT).show();
 </code></pre>
         </div>
@@ -612,29 +611,29 @@ Toast.makeText(context,
       <div>
         <h3 class="gbcg-tabname 1-002aa9d9094c1ea3b37ab702793601a8" id="kotlin">Kotlin</h3>
         <div id="1-002aa9d9094c1ea3b37ab702793601a8" class="gbcg-tab-item gbcb-Kotlin">
-          <pre><code class="lang-Kotlin"><span class="hljs-variable"><span class="hljs-keyword">val</span> cameraPosition</span> = CameraPosition(
+          <pre><code class="lang-Kotlin"><span class="hljs-keyword">val</span> cameraPosition = CameraPosition(
     LatLng(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>), <span class="hljs-comment">// Target position</span>
     <span class="hljs-number">16.0</span>, <span class="hljs-comment">// Zoom level</span>
     <span class="hljs-number">20.0</span>, <span class="hljs-comment">// Tilt angle</span>
     <span class="hljs-number">180.0</span> <span class="hljs-comment">// Bearing angle</span>
 )
 
-Toast.makeText(this,
-    <span class="hljs-string">&quot;Target position latitude: ${cameraPosition.target.latitude}, &quot;</span> +
-    <span class="hljs-string">&quot;Target position longitude: ${cameraPosition.target.longitude}, &quot;</span> +
-    <span class="hljs-string">&quot;Zoom level: ${cameraPosition.zoom}, &quot;</span> +
-    <span class="hljs-string">&quot;Tilt angle: ${cameraPosition.tilt}, &quot;</span> +
-    <span class="hljs-string">&quot;Bearing angle: ${cameraPosition.bearing}&quot;</span>,
+Toast.makeText(<span class="hljs-keyword">this</span>,
+    <span class="hljs-string">"Target position latitude: <span class="hljs-subst">${cameraPosition.target.latitude}</span>, "</span> +
+    <span class="hljs-string">"Target position longitude: <span class="hljs-subst">${cameraPosition.target.longitude}</span>, "</span> +
+    <span class="hljs-string">"Zoom level: <span class="hljs-subst">${cameraPosition.zoom}</span>, "</span> +
+    <span class="hljs-string">"Tilt angle: <span class="hljs-subst">${cameraPosition.tilt}</span>, "</span> +
+    <span class="hljs-string">"Bearing angle: <span class="hljs-subst">${cameraPosition.bearing}</span>"</span>,
     Toast.LENGTH_SHORT).show()
 </code></pre>
         </div>
       </div>
     </div>
   </div>
-</div></p>
+</div><p></p>
 <p>When creating a <code>CameraPosition</code> object, you can omit the tilt and bearing. These properties are set to <code>0</code> when omitted.</p>
 <p>The following code example creates a <code>CameraPosition</code> object by specifying the target position and zoom level.</p>
-<p><div id="963cf205a6891784c7b5b2f8003aaa46" class="gbcg gbcg-codegroup">
+<p></p><div id="963cf205a6891784c7b5b2f8003aaa46" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-d67de989558100a5b53ec0c721f180b9" class="gbcg-selector gbcg-active" data-tab="0-d67de989558100a5b53ec0c721f180b9" data-tab-category="undefined">Java</a>
     <a id="select-1-60a91f3e43b7d2ac06916f16a35e9ed4" class="gbcg-selector" data-tab="1-60a91f3e43b7d2ac06916f16a35e9ed4" data-tab-category="undefined">Kotlin</a>
@@ -642,8 +641,8 @@ Toast.makeText(this,
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-d67de989558100a5b53ec0c721f180b9" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">CameraPosition cameraPosition =
-    <span class="hljs-keyword">new</span> CameraPosition(<span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>), <span class="hljs-number">16</span>);
+        <pre><code class="lang-Java"><span class="hljs-type">CameraPosition</span> <span class="hljs-variable">cameraPosition</span> <span class="hljs-operator">=</span>
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">CameraPosition</span>(<span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>), <span class="hljs-number">16</span>);
 </code></pre>
       </div>
     </div>
@@ -651,27 +650,27 @@ Toast.makeText(this,
       <div>
         <h3 class="gbcg-tabname 0-d67de989558100a5b53ec0c721f180b9" id="java">Java</h3>
         <div id="0-d67de989558100a5b53ec0c721f180b9" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">CameraPosition cameraPosition =
-    <span class="hljs-keyword">new</span> CameraPosition(<span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>), <span class="hljs-number">16</span>);
+          <pre><code class="lang-Java"><span class="hljs-type">CameraPosition</span> <span class="hljs-variable">cameraPosition</span> <span class="hljs-operator">=</span>
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">CameraPosition</span>(<span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>), <span class="hljs-number">16</span>);
 </code></pre>
         </div>
       </div>
       <div>
         <h3 class="gbcg-tabname 1-60a91f3e43b7d2ac06916f16a35e9ed4" id="kotlin">Kotlin</h3>
         <div id="1-60a91f3e43b7d2ac06916f16a35e9ed4" class="gbcg-tab-item gbcb-Kotlin">
-          <pre><code class="lang-Kotlin"><span class="hljs-variable"><span class="hljs-keyword">val</span> cameraPosition</span> = CameraPosition(LatLng(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>), <span class="hljs-number">16.0</span>)
+          <pre><code class="lang-Kotlin"><span class="hljs-keyword">val</span> cameraPosition = CameraPosition(LatLng(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>), <span class="hljs-number">16.0</span>)
 </code></pre>
         </div>
       </div>
     </div>
   </div>
-</div></p>
+</div><p></p>
 <h2 id="view-and-camera">View and camera</h2>
 <p>The camera is basically located at the center of the map view. However, content padding affects the position of the camera.</p>
 <h3 id="current-camera-position">Current camera position</h3>
 <p>You can call the <a href="ref://../reference/com/naver/maps/map/NaverMap.html#getCameraPosition%28%29" target="_blank"><code>NaverMap.getCameraPosition()</code></a> method to get the current position of the camera.</p>
-<p>The following code example gets the camera&#x2019;s current position.</p>
-<p><div id="76961de12085cbd54701e52a5d457a3f" class="gbcg gbcg-codegroup">
+<p>The following code example gets the camera’s current position.</p>
+<p></p><div id="76961de12085cbd54701e52a5d457a3f" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-040c6b0d1941f51156ea548aeb6f7cff" class="gbcg-selector gbcg-active" data-tab="0-040c6b0d1941f51156ea548aeb6f7cff" data-tab-category="undefined">Java</a>
     <a id="select-1-8681b208e35e127efcd045482e767f34" class="gbcg-selector" data-tab="1-8681b208e35e127efcd045482e767f34" data-tab-category="undefined">Kotlin</a>
@@ -679,7 +678,7 @@ Toast.makeText(this,
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-040c6b0d1941f51156ea548aeb6f7cff" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">CameraPosition cameraPosition = naverMap.getCameraPosition();
+        <pre><code class="lang-Java"><span class="hljs-type">CameraPosition</span> <span class="hljs-variable">cameraPosition</span> <span class="hljs-operator">=</span> naverMap.getCameraPosition();
 </code></pre>
       </div>
     </div>
@@ -687,27 +686,27 @@ Toast.makeText(this,
       <div>
         <h3 class="gbcg-tabname 0-040c6b0d1941f51156ea548aeb6f7cff" id="java">Java</h3>
         <div id="0-040c6b0d1941f51156ea548aeb6f7cff" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">CameraPosition cameraPosition = naverMap.getCameraPosition();
+          <pre><code class="lang-Java"><span class="hljs-type">CameraPosition</span> <span class="hljs-variable">cameraPosition</span> <span class="hljs-operator">=</span> naverMap.getCameraPosition();
 </code></pre>
         </div>
       </div>
       <div>
         <h3 class="gbcg-tabname 1-8681b208e35e127efcd045482e767f34" id="kotlin">Kotlin</h3>
         <div id="1-8681b208e35e127efcd045482e767f34" class="gbcg-tab-item gbcb-Kotlin">
-          <pre><code class="lang-Kotlin"><span class="hljs-variable"><span class="hljs-keyword">val</span> cameraPosition</span> = naverMap.cameraPosition
+          <pre><code class="lang-Kotlin"><span class="hljs-keyword">val</span> cameraPosition = naverMap.cameraPosition
 </code></pre>
         </div>
       </div>
     </div>
   </div>
-</div></p>
+</div><p></p>
 <h3 id="content-padding">Content padding</h3>
 <p>You can call the <a href="ref://../reference/com/naver/maps/map/NaverMap.html#setContentPadding%28int%2Cint%2Cint%2Cint%29" target="_blank"><code>NaverMap.setContentPadding()</code></a> method to specify content padding. When user interfaces are displayed on the map as shown in the figure below, the position of the camera located at the center of the map view does not match the center of the map users actually view.</p>
-<p><img src="../assets/3-1-contentspadding1-en.png" alt="Map center mismatch"></p>
+<p><img src="../assets/3-1-contentspadding1-en.png" alt="Map center mismatch"></img></p>
 <p>In this case, you can specify content padding to exclude the area covered by the UI elements. Then, the camera position is located at the center of the remaining area.</p>
-<p><img src="../assets/3-1-contentspadding2-en.png" alt="Content padding specified"></p>
+<p><img src="../assets/3-1-contentspadding2-en.png" alt="Content padding specified"></img></p>
 <p>The following code example sets 200 px of content padding at the bottom.</p>
-<p><div id="6f6af74df488c01d9dd7866bf3cd6711" class="gbcg gbcg-codegroup">
+<p></p><div id="6f6af74df488c01d9dd7866bf3cd6711" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-971277ee8d8aec2b9c391112fea54498" class="gbcg-selector gbcg-active" data-tab="0-971277ee8d8aec2b9c391112fea54498" data-tab-category="undefined">Java</a>
     <a id="select-1-2fb0c6686d4ff4e36f1ed294eaec25ce" class="gbcg-selector" data-tab="1-2fb0c6686d4ff4e36f1ed294eaec25ce" data-tab-category="undefined">Kotlin</a>
@@ -736,12 +735,12 @@ Toast.makeText(this,
       </div>
     </div>
   </div>
-</div></p>
+</div><p></p>
 <p>Content padding does not change what users actually see. It does, however, change the center of the map where the camera is located, and thus, the position of the camera is changed. </p>
 <h2 id="projection">Projection</h2>
 <p>The screen uses a coordinate system in pixels based on the upper left point, while the map uses a geographical latitude/longitude coordinate system. Using methods of the <a href="ref://../reference/com/naver/maps/map/Projection.html" target="_blank"><code>Projection</code></a> class, you can convert between screen pixel coordinates and latitude/longitude coordinates. You cannot directly create an instance of the <code>Projection</code> class, so you should call  <a href="ref://../reference/com/naver/maps/map/NaverMap.html#getProjection%28%29" target="_blank"><code>NaverMap.getProjection()</code></a> to get an instance.</p>
 <p>The following code example gets an instance of the <code>Projection</code> class.</p>
-<p><div id="d0ba72089acb7aacdc44e401bc120a1f" class="gbcg gbcg-codegroup">
+<p></p><div id="d0ba72089acb7aacdc44e401bc120a1f" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-8cedce612c241e4278c3f61b2396d739" class="gbcg-selector gbcg-active" data-tab="0-8cedce612c241e4278c3f61b2396d739" data-tab-category="undefined">Java</a>
     <a id="select-1-b70e083526279f26fd2461f6ab1856fc" class="gbcg-selector" data-tab="1-b70e083526279f26fd2461f6ab1856fc" data-tab-category="undefined">Kotlin</a>
@@ -749,7 +748,7 @@ Toast.makeText(this,
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-8cedce612c241e4278c3f61b2396d739" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">Projection projection = naverMap.getProjection();
+        <pre><code class="lang-Java"><span class="hljs-type">Projection</span> <span class="hljs-variable">projection</span> <span class="hljs-operator">=</span> naverMap.getProjection();
 </code></pre>
       </div>
     </div>
@@ -757,24 +756,24 @@ Toast.makeText(this,
       <div>
         <h3 class="gbcg-tabname 0-8cedce612c241e4278c3f61b2396d739" id="java">Java</h3>
         <div id="0-8cedce612c241e4278c3f61b2396d739" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">Projection projection = naverMap.getProjection();
+          <pre><code class="lang-Java"><span class="hljs-type">Projection</span> <span class="hljs-variable">projection</span> <span class="hljs-operator">=</span> naverMap.getProjection();
 </code></pre>
         </div>
       </div>
       <div>
         <h3 class="gbcg-tabname 1-b70e083526279f26fd2461f6ab1856fc" id="kotlin">Kotlin</h3>
         <div id="1-b70e083526279f26fd2461f6ab1856fc" class="gbcg-tab-item gbcb-Kotlin">
-          <pre><code class="lang-Kotlin"><span class="hljs-variable"><span class="hljs-keyword">val</span> projection</span> = naverMap.projection
+          <pre><code class="lang-Kotlin"><span class="hljs-keyword">val</span> projection = naverMap.projection
 </code></pre>
         </div>
       </div>
     </div>
   </div>
-</div></p>
+</div><p></p>
 <h3 id="conversion-between-screen-coordinates-and-map-coordinates">Conversion between screen coordinates and map coordinates</h3>
 <p>You can use <a href="ref://../reference/com/naver/maps/map/Projection.html#fromScreenLocation%28android.graphics.PointF%29" target="_blank"><code>fromScreenLocation()</code></a> to convert screen coordinates into latitude/longitude coordinates, and <a href="ref://../reference/com/naver/maps/map/Projection.html#toScreenLocation%28com.naver.maps.geometry.LatLng%29" target="_blank"><code>toScreenLocation()</code></a> to convert latitude/longitude coordinates into screen coordinates.</p>
 <p>The following code example converts the screen coordinates, <code>(100, 100)</code>  into latitude/longitude coordinates.</p>
-<p><div id="5c5239853800bfd3d607fb61dc532798" class="gbcg gbcg-codegroup">
+<p></p><div id="5c5239853800bfd3d607fb61dc532798" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-2c6cb00639cbc39e9f4372f71ccedd1b" class="gbcg-selector gbcg-active" data-tab="0-2c6cb00639cbc39e9f4372f71ccedd1b" data-tab-category="undefined">Java</a>
     <a id="select-1-4e50853a91d708fb08c3451e2bc8c2b9" class="gbcg-selector" data-tab="1-4e50853a91d708fb08c3451e2bc8c2b9" data-tab-category="undefined">Kotlin</a>
@@ -782,7 +781,7 @@ Toast.makeText(this,
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-2c6cb00639cbc39e9f4372f71ccedd1b" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">LatLng coord = projection.fromScreenLocation(<span class="hljs-keyword">new</span> PointF(<span class="hljs-number">100</span>, <span class="hljs-number">100</span>));
+        <pre><code class="lang-Java"><span class="hljs-type">LatLng</span> <span class="hljs-variable">coord</span> <span class="hljs-operator">=</span> projection.fromScreenLocation(<span class="hljs-keyword">new</span> <span class="hljs-title class_">PointF</span>(<span class="hljs-number">100</span>, <span class="hljs-number">100</span>));
 </code></pre>
       </div>
     </div>
@@ -790,22 +789,22 @@ Toast.makeText(this,
       <div>
         <h3 class="gbcg-tabname 0-2c6cb00639cbc39e9f4372f71ccedd1b" id="java">Java</h3>
         <div id="0-2c6cb00639cbc39e9f4372f71ccedd1b" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">LatLng coord = projection.fromScreenLocation(<span class="hljs-keyword">new</span> PointF(<span class="hljs-number">100</span>, <span class="hljs-number">100</span>));
+          <pre><code class="lang-Java"><span class="hljs-type">LatLng</span> <span class="hljs-variable">coord</span> <span class="hljs-operator">=</span> projection.fromScreenLocation(<span class="hljs-keyword">new</span> <span class="hljs-title class_">PointF</span>(<span class="hljs-number">100</span>, <span class="hljs-number">100</span>));
 </code></pre>
         </div>
       </div>
       <div>
         <h3 class="gbcg-tabname 1-4e50853a91d708fb08c3451e2bc8c2b9" id="kotlin">Kotlin</h3>
         <div id="1-4e50853a91d708fb08c3451e2bc8c2b9" class="gbcg-tab-item gbcb-Kotlin">
-          <pre><code class="lang-Kotlin"><span class="hljs-variable"><span class="hljs-keyword">val</span> coord</span> = projection.fromScreenLocation(PointF(<span class="hljs-number">100</span>f, <span class="hljs-number">100</span>f))
+          <pre><code class="lang-Kotlin"><span class="hljs-keyword">val</span> coord = projection.fromScreenLocation(PointF(<span class="hljs-number">100f</span>, <span class="hljs-number">100f</span>))
 </code></pre>
         </div>
       </div>
     </div>
   </div>
-</div></p>
+</div><p></p>
 <p>The following code example converts the latitude/longitude coordinates on the map, <code>(37.5666102, 126.9783881)</code> into the screen coordinates.</p>
-<p><div id="5261a3ac79dc6ce9998d655296c6a7fd" class="gbcg gbcg-codegroup">
+<p></p><div id="5261a3ac79dc6ce9998d655296c6a7fd" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-f8fc5e34f61037b852941be97e480f46" class="gbcg-selector gbcg-active" data-tab="0-f8fc5e34f61037b852941be97e480f46" data-tab-category="undefined">Java</a>
     <a id="select-1-04071759caaf3e5cc74a0d6c239807a9" class="gbcg-selector" data-tab="1-04071759caaf3e5cc74a0d6c239807a9" data-tab-category="undefined">Kotlin</a>
@@ -813,7 +812,7 @@ Toast.makeText(this,
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-f8fc5e34f61037b852941be97e480f46" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">PointF point = projection.toScreenLocation(<span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>));
+        <pre><code class="lang-Java"><span class="hljs-type">PointF</span> <span class="hljs-variable">point</span> <span class="hljs-operator">=</span> projection.toScreenLocation(<span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>));
 </code></pre>
       </div>
     </div>
@@ -821,24 +820,24 @@ Toast.makeText(this,
       <div>
         <h3 class="gbcg-tabname 0-f8fc5e34f61037b852941be97e480f46" id="java">Java</h3>
         <div id="0-f8fc5e34f61037b852941be97e480f46" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">PointF point = projection.toScreenLocation(<span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>));
+          <pre><code class="lang-Java"><span class="hljs-type">PointF</span> <span class="hljs-variable">point</span> <span class="hljs-operator">=</span> projection.toScreenLocation(<span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>));
 </code></pre>
         </div>
       </div>
       <div>
         <h3 class="gbcg-tabname 1-04071759caaf3e5cc74a0d6c239807a9" id="kotlin">Kotlin</h3>
         <div id="1-04071759caaf3e5cc74a0d6c239807a9" class="gbcg-tab-item gbcb-Kotlin">
-          <pre><code class="lang-Kotlin"><span class="hljs-variable"><span class="hljs-keyword">val</span> point</span> = projection.toScreenLocation(LatLng(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>))
+          <pre><code class="lang-Kotlin"><span class="hljs-keyword">val</span> point = projection.toScreenLocation(LatLng(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>))
 </code></pre>
         </div>
       </div>
     </div>
   </div>
-</div></p>
+</div><p></p>
 <h3 id="scale">Scale</h3>
-<p>Since the earth is the shape of a sphere in three dimensions, the earth&#x2019;s surface cannot be represented in two dimensions without distortion. The NAVER Maps SDK uses <a href="https://en.wikipedia.org/wiki/Web_Mercator_projection" target="_blank">Web Mercator projection</a> to render a three dimensional ellipsoid of the earth to a two dimensional map surface, causing the scale of the map to change depending on a zoom level as well as latitude. With <a href="ref://../reference/com/naver/maps/map/Projection.html#getMetersPerPixel%28%29" target="_blank"><code>getMetersPerPixel()</code></a> or <a href="ref://../reference/com/naver/maps/map/Projection.html#getMetersPerDp%28%29" target="_blank"><code>getMetersPerDp()</code></a>, you can get the scale of the position where the camera is currently located, in meters/pixel and merters/DP, respectively.</p>
+<p>Since the earth is the shape of a sphere in three dimensions, the earth’s surface cannot be represented in two dimensions without distortion. The NAVER Maps SDK uses <a href="https://en.wikipedia.org/wiki/Web_Mercator_projection" target="_blank">Web Mercator projection</a> to render a three dimensional ellipsoid of the earth to a two dimensional map surface, causing the scale of the map to change depending on a zoom level as well as latitude. With <a href="ref://../reference/com/naver/maps/map/Projection.html#getMetersPerPixel%28%29" target="_blank"><code>getMetersPerPixel()</code></a> or <a href="ref://../reference/com/naver/maps/map/Projection.html#getMetersPerDp%28%29" target="_blank"><code>getMetersPerDp()</code></a>, you can get the scale of the position where the camera is currently located, in meters/pixel and merters/DP, respectively.</p>
 <p>The following code example gets the scale of the current camera position.</p>
-<p><div id="3b036d489951c8671deb4b23bec45911" class="gbcg gbcg-codegroup">
+<p></p><div id="3b036d489951c8671deb4b23bec45911" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-551cb2f3ce613cc5f54628f0bf674dec" class="gbcg-selector gbcg-active" data-tab="0-551cb2f3ce613cc5f54628f0bf674dec" data-tab-category="undefined">Java</a>
     <a id="select-1-d8cefdefb327cfcb8051e524c1ba266f" class="gbcg-selector" data-tab="1-d8cefdefb327cfcb8051e524c1ba266f" data-tab-category="undefined">Kotlin</a>
@@ -846,8 +845,8 @@ Toast.makeText(this,
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-551cb2f3ce613cc5f54628f0bf674dec" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java"><span class="hljs-keyword">double</span> metersPerPixel = projection.getMetersPerPixel(); <span class="hljs-comment">// in meters/px</span>
-<span class="hljs-keyword">double</span> metersPerDp = projection.getMetersPerDp();       <span class="hljs-comment">// in meters/DP</span>
+        <pre><code class="lang-Java"><span class="hljs-type">double</span> <span class="hljs-variable">metersPerPixel</span> <span class="hljs-operator">=</span> projection.getMetersPerPixel(); <span class="hljs-comment">// in meters/px</span>
+<span class="hljs-type">double</span> <span class="hljs-variable">metersPerDp</span> <span class="hljs-operator">=</span> projection.getMetersPerDp();       <span class="hljs-comment">// in meters/DP</span>
 </code></pre>
       </div>
     </div>
@@ -855,25 +854,25 @@ Toast.makeText(this,
       <div>
         <h3 class="gbcg-tabname 0-551cb2f3ce613cc5f54628f0bf674dec" id="java">Java</h3>
         <div id="0-551cb2f3ce613cc5f54628f0bf674dec" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java"><span class="hljs-keyword">double</span> metersPerPixel = projection.getMetersPerPixel(); <span class="hljs-comment">// in meters/px</span>
-<span class="hljs-keyword">double</span> metersPerDp = projection.getMetersPerDp();       <span class="hljs-comment">// in meters/DP</span>
+          <pre><code class="lang-Java"><span class="hljs-type">double</span> <span class="hljs-variable">metersPerPixel</span> <span class="hljs-operator">=</span> projection.getMetersPerPixel(); <span class="hljs-comment">// in meters/px</span>
+<span class="hljs-type">double</span> <span class="hljs-variable">metersPerDp</span> <span class="hljs-operator">=</span> projection.getMetersPerDp();       <span class="hljs-comment">// in meters/DP</span>
 </code></pre>
         </div>
       </div>
       <div>
         <h3 class="gbcg-tabname 1-d8cefdefb327cfcb8051e524c1ba266f" id="kotlin">Kotlin</h3>
         <div id="1-d8cefdefb327cfcb8051e524c1ba266f" class="gbcg-tab-item gbcb-Kotlin">
-          <pre><code class="lang-Kotlin"><span class="hljs-variable"><span class="hljs-keyword">val</span> metersPerPixel</span> = projection.metersPerPixel <span class="hljs-comment">// in meters/px</span>
-<span class="hljs-variable"><span class="hljs-keyword">val</span> metersPerDp</span> = projection.metersPerDp       <span class="hljs-comment">// in meters/DP</span>
+          <pre><code class="lang-Kotlin"><span class="hljs-keyword">val</span> metersPerPixel = projection.metersPerPixel <span class="hljs-comment">// in meters/px</span>
+<span class="hljs-keyword">val</span> metersPerDp = projection.metersPerDp       <span class="hljs-comment">// in meters/DP</span>
 </code></pre>
         </div>
       </div>
     </div>
   </div>
-</div></p>
+</div><p></p>
 <p>With <a href="ref://../reference/com/naver/maps/map/Projection.html#getMetersPerPixel%28double%2Cdouble%29" target="_blank"><code>getMetersPerPixel(latitude, zoom)</code></a> or <a href="ref://../reference/com/naver/maps/map/Projection.html#getMetersPerDp%28double%2Cdouble%29" target="_blank"><code>getMetersPerDp(latitude, zoom)</code></a>, you can get the scale at the specified latitude and zoom level, regardless of the current camera position. Since <code>getMetersPerDp</code> is a static method, you can use it without creating a map object.</p>
 <p>The following code example gets the scale based on various latitudes and zoom levels.</p>
-<p><div id="858fa4f30443bb1fe20daaf71ed48196" class="gbcg gbcg-codegroup">
+<p></p><div id="858fa4f30443bb1fe20daaf71ed48196" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-c73009963c232c92354866c492559c67" class="gbcg-selector gbcg-active" data-tab="0-c73009963c232c92354866c492559c67" data-tab-category="undefined">Java</a>
     <a id="select-1-8509d5f96153ead8901c535b20a63a61" class="gbcg-selector" data-tab="1-8509d5f96153ead8901c535b20a63a61" data-tab-category="undefined">Kotlin</a>
@@ -882,17 +881,17 @@ Toast.makeText(this,
     <div id="gbcg-tab-container">
       <div id="0-c73009963c232c92354866c492559c67" class="gbcg-tab-item gbcb-Java">
         <pre><code class="lang-Java"><span class="hljs-comment">// Equator, zoom level 10</span>
-<span class="hljs-keyword">double</span> metersPerPixel1 = projection.getMetersPerPixel(<span class="hljs-number">0</span>, <span class="hljs-number">10</span>);
+<span class="hljs-type">double</span> <span class="hljs-variable">metersPerPixel1</span> <span class="hljs-operator">=</span> projection.getMetersPerPixel(<span class="hljs-number">0</span>, <span class="hljs-number">10</span>);
 
 <span class="hljs-comment">// Latitude 35 degrees, zoom level 10: Bigger scale than the equator</span>
-<span class="hljs-keyword">double</span> metersPerPixel2 = projection.getMetersPerPixel(<span class="hljs-number">35</span>, <span class="hljs-number">10</span>);
+<span class="hljs-type">double</span> <span class="hljs-variable">metersPerPixel2</span> <span class="hljs-operator">=</span> projection.getMetersPerPixel(<span class="hljs-number">35</span>, <span class="hljs-number">10</span>);
 
 <span class="hljs-comment">// Latitude 35 degrees, zoom level 14: Bigger scale than the zoom level 10.</span>
-<span class="hljs-keyword">double</span> metersPerPixel3 = projection.getMetersPerPixel(<span class="hljs-number">35</span>, <span class="hljs-number">14</span>);
+<span class="hljs-type">double</span> <span class="hljs-variable">metersPerPixel3</span> <span class="hljs-operator">=</span> projection.getMetersPerPixel(<span class="hljs-number">35</span>, <span class="hljs-number">14</span>);
 
 <span class="hljs-comment">// Equator, zoom level 10, in m/DP</span>
 <span class="hljs-comment">// No instance is needed because it is a static method.</span>
-<span class="hljs-keyword">double</span> metersPerDp1 = Projection.getMetersPerDp(<span class="hljs-number">0</span>, <span class="hljs-number">10</span>);
+<span class="hljs-type">double</span> <span class="hljs-variable">metersPerDp1</span> <span class="hljs-operator">=</span> Projection.getMetersPerDp(<span class="hljs-number">0</span>, <span class="hljs-number">10</span>);
 </code></pre>
       </div>
     </div>
@@ -901,17 +900,17 @@ Toast.makeText(this,
         <h3 class="gbcg-tabname 0-c73009963c232c92354866c492559c67" id="java">Java</h3>
         <div id="0-c73009963c232c92354866c492559c67" class="gbcg-tab-item gbcb-Java">
           <pre><code class="lang-Java"><span class="hljs-comment">// Equator, zoom level 10</span>
-<span class="hljs-keyword">double</span> metersPerPixel1 = projection.getMetersPerPixel(<span class="hljs-number">0</span>, <span class="hljs-number">10</span>);
+<span class="hljs-type">double</span> <span class="hljs-variable">metersPerPixel1</span> <span class="hljs-operator">=</span> projection.getMetersPerPixel(<span class="hljs-number">0</span>, <span class="hljs-number">10</span>);
 
 <span class="hljs-comment">// Latitude 35 degrees, zoom level 10: Bigger scale than the equator</span>
-<span class="hljs-keyword">double</span> metersPerPixel2 = projection.getMetersPerPixel(<span class="hljs-number">35</span>, <span class="hljs-number">10</span>);
+<span class="hljs-type">double</span> <span class="hljs-variable">metersPerPixel2</span> <span class="hljs-operator">=</span> projection.getMetersPerPixel(<span class="hljs-number">35</span>, <span class="hljs-number">10</span>);
 
 <span class="hljs-comment">// Latitude 35 degrees, zoom level 14: Bigger scale than the zoom level 10.</span>
-<span class="hljs-keyword">double</span> metersPerPixel3 = projection.getMetersPerPixel(<span class="hljs-number">35</span>, <span class="hljs-number">14</span>);
+<span class="hljs-type">double</span> <span class="hljs-variable">metersPerPixel3</span> <span class="hljs-operator">=</span> projection.getMetersPerPixel(<span class="hljs-number">35</span>, <span class="hljs-number">14</span>);
 
 <span class="hljs-comment">// Equator, zoom level 10, in m/DP</span>
 <span class="hljs-comment">// No instance is needed because it is a static method.</span>
-<span class="hljs-keyword">double</span> metersPerDp1 = Projection.getMetersPerDp(<span class="hljs-number">0</span>, <span class="hljs-number">10</span>);
+<span class="hljs-type">double</span> <span class="hljs-variable">metersPerDp1</span> <span class="hljs-operator">=</span> Projection.getMetersPerDp(<span class="hljs-number">0</span>, <span class="hljs-number">10</span>);
 </code></pre>
         </div>
       </div>
@@ -919,23 +918,23 @@ Toast.makeText(this,
         <h3 class="gbcg-tabname 1-8509d5f96153ead8901c535b20a63a61" id="kotlin">Kotlin</h3>
         <div id="1-8509d5f96153ead8901c535b20a63a61" class="gbcg-tab-item gbcb-Kotlin">
           <pre><code class="lang-Kotlin"><span class="hljs-comment">// Equator, zoom level 10</span>
-<span class="hljs-variable"><span class="hljs-keyword">val</span> metersPerPixel1</span> = projection.getMetersPerPixel(<span class="hljs-number">0.0</span>, <span class="hljs-number">10.0</span>)
+<span class="hljs-keyword">val</span> metersPerPixel1 = projection.getMetersPerPixel(<span class="hljs-number">0.0</span>, <span class="hljs-number">10.0</span>)
 
 <span class="hljs-comment">// Latitude 35 degrees, zoom level 10: Bigger scale than the equator.</span>
-<span class="hljs-variable"><span class="hljs-keyword">val</span> metersPerPixel2</span> = projection.getMetersPerPixel(<span class="hljs-number">35.0</span>, <span class="hljs-number">10.0</span>)
+<span class="hljs-keyword">val</span> metersPerPixel2 = projection.getMetersPerPixel(<span class="hljs-number">35.0</span>, <span class="hljs-number">10.0</span>)
 
 <span class="hljs-comment">// Latitude 35 degrees, zoom level 14: Bigger scale than the zoom level 10.</span>
-<span class="hljs-variable"><span class="hljs-keyword">val</span> metersPerPixel3</span> = projection.getMetersPerPixel(<span class="hljs-number">35.0</span>, <span class="hljs-number">14.0</span>)
+<span class="hljs-keyword">val</span> metersPerPixel3 = projection.getMetersPerPixel(<span class="hljs-number">35.0</span>, <span class="hljs-number">14.0</span>)
 
 <span class="hljs-comment">// Equator, zoom level 10, in meters/DP</span>
 <span class="hljs-comment">// No instance is needed because it is a static method.</span>
-<span class="hljs-variable"><span class="hljs-keyword">val</span> metersPerDp1</span> = Projection.getMetersPerDp(<span class="hljs-number">0</span>, <span class="hljs-number">10</span>)
+<span class="hljs-keyword">val</span> metersPerDp1 = Projection.getMetersPerDp(<span class="hljs-number">0</span>, <span class="hljs-number">10</span>)
 </code></pre>
         </div>
       </div>
     </div>
   </div>
-</div></p>
+</div><p></p>
 
                                 
                                 </section>
@@ -975,12 +974,56 @@ Toast.makeText(this,
     <script>
         var gitbook = gitbook || [];
         gitbook.push(function() {
-            gitbook.page.hasChanged({"page":{"title":"Camera and Projection","level":"2.3.1","depth":2,"next":{"title":"Camera Movement","level":"2.3.2","depth":2,"path":"3-2.md","ref":"3-2.md","articles":[]},"previous":{"title":"Camera","level":"2.3","depth":1,"ref":"","articles":[{"title":"Camera and Projection","level":"2.3.1","depth":2,"path":"3-1.md","ref":"3-1.md","articles":[]},{"title":"Camera Movement","level":"2.3.2","depth":2,"path":"3-2.md","ref":"3-2.md","articles":[]}]},"dir":"ltr"},"config":{"plugins":["otherlink","codegroup"],"styles":{"pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css","website":"styles/website.css"},"pluginsConfig":{"otherlink":{},"codegroup":{"defaultTabName":"Code","rememberTabs":"false","tabNameSeperator":"::"},"highlight":{},"search":{},"lunr":{"maxIndexSize":1000000,"ignoreSpecialCharacters":false},"sharing":{"facebook":true,"twitter":true,"google":false,"weibo":false,"instapaper":false,"vk":false,"all":["facebook","google","twitter","weibo","instapaper"]},"fontsettings":{"theme":"white","family":"sans","size":2},"theme-default":{"styles":{"pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css","website":"styles/website.css"},"showLevel":false}},"theme":"default","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56}},"structure":{"langs":"LANGS.md","readme":"home.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"NAVER Map Android SDK","gitbook":"*"},"file":{"path":"3-1.md","mtime":"2026-11-09T00:10:25.404Z","type":"markdown"},"gitbook":{"version":"3.2.3","time":"2026-11-09T00:10:32.318Z"},"basePath":".","book":{"language":""}});
+            gitbook.page.hasChanged({"page":{"title":"Camera and Projection","level":"2.3.1","depth":2,"next":{"title":"Camera Movement","level":"2.3.2","depth":2,"path":"3-2.md","ref":"3-2.md","articles":[]},"previous":{"title":"Camera","level":"2.3","depth":1,"ref":"","articles":[{"title":"Camera and Projection","level":"2.3.1","depth":2,"path":"3-1.md","ref":"3-1.md","articles":[]},{"title":"Camera Movement","level":"2.3.2","depth":2,"path":"3-2.md","ref":"3-2.md","articles":[]}]},"dir":"ltr"},"config":{"plugins":["otherlink","codegroup","sharing","br-end-tag"],"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"pluginsConfig":{"search":{},"otherlink":{},"br-end-tag":{},"lunr":{"maxIndexSize":1000000,"ignoreSpecialCharacters":false},"codegroup":{"defaultTabName":"Code","rememberTabs":"false","tabNameSeperator":"::"},"fontsettings":{"theme":"white","family":"sans","size":2},"highlight":{},"sharing":{"facebook":true,"twitter":true,"google":false,"weibo":false,"instapaper":false,"vk":false,"all":["facebook","google","twitter","weibo","instapaper"]},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"home.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"NAVER Map Android SDK","gitbook":"*"},"file":{"path":"3-1.md","mtime":"2026-12-24T02:44:00.015Z","type":"markdown"},"gitbook":{"version":"6.2.2","time":"2026-12-24T02:44:19.090Z"},"basePath":".","book":{"language":""}});
         });
     </script>
 </div>
 
         
+    <noscript>
+        <style>
+            .honkit-cloak {
+                display: block !important;
+            }
+        </style>
+    </noscript>
+    <script>
+        // Restore sidebar state as critical path for prevent layout shift
+        function __init__getSidebarState(defaultValue){
+            var baseKey = "";
+            var key = baseKey + ":sidebar";
+            try {
+                var value = localStorage[key];
+                if (value === undefined) {
+                    return defaultValue;
+                }
+                var parsed = JSON.parse(value);
+                return parsed == null ? defaultValue : parsed;
+            } catch (e) {
+                return defaultValue;
+            }
+        }
+        function __init__restoreLastSidebarState() {
+            var isMobile = window.matchMedia("(max-width: 600px)").matches;
+            if (isMobile) {
+                // Init last state if not mobile
+                return;
+            }
+            var sidebarState = __init__getSidebarState(true);
+            var book = document.querySelector(".book");
+            // Show sidebar if it enabled
+            if (sidebarState && book) {
+                book.classList.add("without-animation", "with-summary");
+            }
+        }
+
+        try {
+            __init__restoreLastSidebarState();
+        } finally {
+            var book = document.querySelector(".book");
+            book.classList.remove("honkit-cloak");
+        }
+    </script>
     <script src="gitbook/gitbook.js"></script>
     <script src="gitbook/theme.js"></script>
     
@@ -990,6 +1033,10 @@ Toast.makeText(this,
     
         
         <script src="gitbook/gitbook-plugin-codegroup/code.group.js"></script>
+        
+    
+        
+        <script src="gitbook/gitbook-plugin-sharing/buttons.js"></script>
         
     
         
@@ -1009,11 +1056,7 @@ Toast.makeText(this,
         
     
         
-        <script src="gitbook/gitbook-plugin-sharing/buttons.js"></script>
-        
-    
-        
-        <script src="gitbook/gitbook-plugin-fontsettings/fontsettings.js"></script>
+        <script src="gitbook/@honkit/honkit-plugin-fontsettings/fontsettings.js"></script>
         
     
 

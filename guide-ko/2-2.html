@@ -3,11 +3,10 @@
 <html lang="" >
     <head>
         <meta charset="UTF-8">
-        <meta content="text/html; charset=utf-8" http-equiv="Content-Type">
         <title>좌표 객체 · 네이버 지도 안드로이드 SDK</title>
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />
         <meta name="description" content="">
-        <meta name="generator" content="GitBook 3.2.3">
+        <meta name="generator" content="HonKit 6.2.2">
         
         
         
@@ -21,7 +20,7 @@
                 
             
                 
-                <link rel="stylesheet" href="gitbook/gitbook-plugin-highlight/website.css">
+                <link rel="stylesheet" href="gitbook/@honkit/honkit-plugin-highlight/website.css">
                 
             
                 
@@ -29,7 +28,7 @@
                 
             
                 
-                <link rel="stylesheet" href="gitbook/gitbook-plugin-fontsettings/website.css">
+                <link rel="stylesheet" href="gitbook/@honkit/honkit-plugin-fontsettings/website.css">
                 
             
         
@@ -70,7 +69,7 @@
     </head>
     <body>
         
-<div class="book">
+<div class="book honkit-cloak">
     <div class="book-summary">
         
             
@@ -527,8 +526,8 @@
     <li class="divider"></li>
 
     <li>
-        <a href="https://www.gitbook.com" target="blank" class="gitbook-link">
-            Published with GitBook
+        <a href="https://github.com/honkit/honkit" target="blank" class="gitbook-link">
+            Published with HonKit
         </a>
     </li>
 </ul>
@@ -566,14 +565,14 @@
     
                                 <section class="normal markdown-section">
                                 
-                                <h1 id="&#xC88C;&#xD45C;-&#xAC1D;&#xCCB4;">&#xC88C;&#xD45C; &#xAC1D;&#xCCB4;</h1>
-<p>&#xC88C;&#xD45C;&#xB294; &#xCE74;&#xBA54;&#xB77C;&#xB098; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC758; &#xC704;&#xCE58;&#xAC19;&#xC740; &#xC9C0;&#xB9AC;&#xC801; &#xC815;&#xBCF4;&#xB97C; &#xD45C;&#xD604;&#xD558;&#xAE30; &#xC704;&#xD55C; &#xCD5C;&#xC18C; &#xB2E8;&#xC704;&#xB85C;, &#xC9C0;&#xB3C4;&#xB97C; &#xAD6C;&#xC131;&#xD558;&#xB294; &#xAC00;&#xC7A5; &#xAE30;&#xBCF8;&#xC801;&#xC778; &#xC694;&#xC18C;&#xC785;&#xB2C8;&#xB2E4;. &#xC9C0;&#xB3C4;&#xC640; &#xAD00;&#xB828;&#xB41C; &#xB9CE;&#xC740; API&#xB294; &#xC88C;&#xD45C; &#xB610;&#xB294; &#xC601;&#xC5ED;&#xC744; &#xD30C;&#xB77C;&#xBBF8;&#xD130;&#xB85C; &#xBC1B;&#xAC70;&#xB098; &#xBC18;&#xD658;&#xD569;&#xB2C8;&#xB2E4;.</p>
-<h2 id="&#xC88C;&#xD45C;">&#xC88C;&#xD45C;</h2>
-<p>&#xB124;&#xC774;&#xBC84; &#xC9C0;&#xB3C4; SDK&#xB294; &#xC9C0;&#xAD6C; &#xD45C;&#xBA74;&#xC758; &#xD55C; &#xC9C0;&#xC810;&#xC744; &#xC704;&#xB3C4;&#xC640; &#xACBD;&#xB3C4;&#xB85C; &#xD45C;&#xD604;&#xD558;&#xB294; <a href="https://ko.wikipedia.org/wiki/%EC%A7%80%EB%A6%AC_%EC%A2%8C%ED%91%9C%EA%B3%84" target="_blank">&#xC9C0;&#xB9AC; &#xC88C;&#xD45C;&#xACC4;</a>&#xB97C; &#xAE30;&#xBCF8; &#xC88C;&#xD45C;&#xACC4;&#xB85C; &#xC0AC;&#xC6A9;&#xD558;&#xBA70;, &#xC774;&#xC640; &#xAD00;&#xB828;&#xB41C; &#xAE30;&#xB2A5;&#xC744; &#xC81C;&#xACF5;&#xD569;&#xB2C8;&#xB2E4;. &#xB610;&#xD55C; &#xAE30;&#xBCF8; &#xC88C;&#xD45C;&#xACC4;&#xB85C; &#xBCC0;&#xD658;&#xD560; &#xC218; &#xC788;&#xB294; &#xBA87; &#xAC00;&#xC9C0; &#xB2E4;&#xB978; &#xC88C;&#xD45C;&#xACC4;&#xB3C4; &#xC81C;&#xACF5;&#xD569;&#xB2C8;&#xB2E4;.</p>
+                                <h1 id="좌표-객체">좌표 객체</h1>
+<p>좌표는 카메라나 오버레이의 위치같은 지리적 정보를 표현하기 위한 최소 단위로, 지도를 구성하는 가장 기본적인 요소입니다. 지도와 관련된 많은 API는 좌표 또는 영역을 파라미터로 받거나 반환합니다.</p>
+<h2 id="좌표">좌표</h2>
+<p>네이버 지도 SDK는 지구 표면의 한 지점을 위도와 경도로 표현하는 <a href="https://ko.wikipedia.org/wiki/%EC%A7%80%EB%A6%AC_%EC%A2%8C%ED%91%9C%EA%B3%84" target="_blank">지리 좌표계</a>를 기본 좌표계로 사용하며, 이와 관련된 기능을 제공합니다. 또한 기본 좌표계로 변환할 수 있는 몇 가지 다른 좌표계도 제공합니다.</p>
 <h3 id="latlng">LatLng</h3>
-<p><a href="ref://../reference/com/naver/maps/geometry/LatLng.html" target="_blank"><code>LatLng</code></a>&#xB294; &#xD558;&#xB098;&#xC758; &#xC704;&#xACBD;&#xB3C4; &#xC88C;&#xD45C;&#xB97C; &#xB098;&#xD0C0;&#xB0B4;&#xB294; &#xD074;&#xB798;&#xC2A4;&#xC785;&#xB2C8;&#xB2E4;. <a href="ref://../reference/com/naver/maps/geometry/LatLng.html#latitude" target="_blank"><code>latitude</code></a> &#xC18D;&#xC131;&#xC774; &#xC704;&#xB3C4;&#xB97C;, <a href="ref://../reference/com/naver/maps/geometry/LatLng.html#longitude" target="_blank"><code>longitude</code></a> &#xC18D;&#xC131;&#xC774; &#xACBD;&#xB3C4;&#xB97C; &#xB098;&#xD0C0;&#xB0C5;&#xB2C8;&#xB2E4;. <code>LatLng</code>&#xC758; &#xBAA8;&#xB4E0; &#xC18D;&#xC131;&#xC740; <code>final</code>&#xC774;&#xBBC0;&#xB85C; &#xAC01; &#xC18D;&#xC131;&#xC740; &#xC0DD;&#xC131;&#xC790;&#xB85C;&#xB9CC; &#xC9C0;&#xC815;&#xD560; &#xC218; &#xC788;&#xACE0;, &#xD55C; &#xBC88; &#xC0DD;&#xC131;&#xB41C; &#xAC1D;&#xCCB4;&#xC758; &#xC18D;&#xC131;&#xC740; &#xBCC0;&#xACBD;&#xD560; &#xC218; &#xC5C6;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; <code>LatLng</code> &#xAC1D;&#xCCB4;&#xB97C; &#xC0DD;&#xC131;&#xD558;&#xACE0; &#xD1A0;&#xC2A4;&#xD2B8;&#xB85C; &#xC704;&#xB3C4;&#xC640; &#xACBD;&#xB3C4;&#xB97C; &#xCD9C;&#xB825;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="5b62f42f66641801379d64a8ce650f2d" class="gbcg gbcg-codegroup">
+<p><a href="ref://../reference/com/naver/maps/geometry/LatLng.html" target="_blank"><code>LatLng</code></a>는 하나의 위경도 좌표를 나타내는 클래스입니다. <a href="ref://../reference/com/naver/maps/geometry/LatLng.html#latitude" target="_blank"><code>latitude</code></a> 속성이 위도를, <a href="ref://../reference/com/naver/maps/geometry/LatLng.html#longitude" target="_blank"><code>longitude</code></a> 속성이 경도를 나타냅니다. <code>LatLng</code>의 모든 속성은 <code>final</code>이므로 각 속성은 생성자로만 지정할 수 있고, 한 번 생성된 객체의 속성은 변경할 수 없습니다.</p>
+<p>다음은 <code>LatLng</code> 객체를 생성하고 토스트로 위도와 경도를 출력하는 예제입니다.</p>
+<p></p><div id="5b62f42f66641801379d64a8ce650f2d" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-4d8021c6e454e759cf9ce2903880033a" class="gbcg-selector gbcg-active" data-tab="0-4d8021c6e454e759cf9ce2903880033a" data-tab-category="undefined">Java</a>
     <a id="select-1-959da3b12ae7380015b1196e954a4a74" class="gbcg-selector" data-tab="1-959da3b12ae7380015b1196e954a4a74" data-tab-category="undefined">Kotlin</a>
@@ -581,10 +580,10 @@
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-4d8021c6e454e759cf9ce2903880033a" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">LatLng coord = <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5670135</span>, <span class="hljs-number">126.9783740</span>);
+        <pre><code class="lang-Java"><span class="hljs-type">LatLng</span> <span class="hljs-variable">coord</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5670135</span>, <span class="hljs-number">126.9783740</span>);
 
 Toast.makeText(context,
-    <span class="hljs-string">&quot;&#xC704;&#xB3C4;: &quot;</span> + coord.latitude + <span class="hljs-string">&quot;, &#xACBD;&#xB3C4;: &quot;</span> + coord.longitude,
+    <span class="hljs-string">"위도: "</span> + coord.latitude + <span class="hljs-string">", 경도: "</span> + coord.longitude,
     Toast.LENGTH_SHORT).show();
 </code></pre>
       </div>
@@ -593,10 +592,10 @@ Toast.makeText(context,
       <div>
         <h3 class="gbcg-tabname 0-4d8021c6e454e759cf9ce2903880033a" id="java">Java</h3>
         <div id="0-4d8021c6e454e759cf9ce2903880033a" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">LatLng coord = <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5670135</span>, <span class="hljs-number">126.9783740</span>);
+          <pre><code class="lang-Java"><span class="hljs-type">LatLng</span> <span class="hljs-variable">coord</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5670135</span>, <span class="hljs-number">126.9783740</span>);
 
 Toast.makeText(context,
-    <span class="hljs-string">&quot;&#xC704;&#xB3C4;: &quot;</span> + coord.latitude + <span class="hljs-string">&quot;, &#xACBD;&#xB3C4;: &quot;</span> + coord.longitude,
+    <span class="hljs-string">"위도: "</span> + coord.latitude + <span class="hljs-string">", 경도: "</span> + coord.longitude,
     Toast.LENGTH_SHORT).show();
 </code></pre>
         </div>
@@ -604,27 +603,27 @@ Toast.makeText(context,
       <div>
         <h3 class="gbcg-tabname 1-959da3b12ae7380015b1196e954a4a74" id="kotlin">Kotlin</h3>
         <div id="1-959da3b12ae7380015b1196e954a4a74" class="gbcg-tab-item gbcb-Kotlin">
-          <pre><code class="lang-Kotlin"><span class="hljs-variable"><span class="hljs-keyword">val</span> coord</span> = LatLng(<span class="hljs-number">37.5670135</span>, <span class="hljs-number">126.9783740</span>)
+          <pre><code class="lang-Kotlin"><span class="hljs-keyword">val</span> coord = LatLng(<span class="hljs-number">37.5670135</span>, <span class="hljs-number">126.9783740</span>)
 
 Toast.makeText(context,
-        <span class="hljs-string">&quot;&#xC704;&#xB3C4;: ${coord.latitude}, &#xACBD;&#xB3C4;: ${coord.longitude}&quot;</span>,
+        <span class="hljs-string">"위도: <span class="hljs-subst">${coord.latitude}</span>, 경도: <span class="hljs-subst">${coord.longitude}</span>"</span>,
         Toast.LENGTH_SHORT).show()
 </code></pre>
         </div>
       </div>
     </div>
   </div>
-</div></p>
-<h3 id="&#xB2E4;&#xB978;-&#xC88C;&#xD45C;&#xACC4;">&#xB2E4;&#xB978; &#xC88C;&#xD45C;&#xACC4;</h3>
-<p>&#xB124;&#xC774;&#xBC84; &#xC9C0;&#xB3C4; SDK&#xB294; <code>LatLng</code>&#xC678;&#xC5D0;&#xB3C4; &#xBA87; &#xAC00;&#xC9C0; &#xC790;&#xC8FC; &#xC0AC;&#xC6A9;&#xB418;&#xB294; &#xC88C;&#xD45C;&#xACC4;&#xB97C; &#xC81C;&#xACF5;&#xD569;&#xB2C8;&#xB2E4;. &#xC9C0;&#xC6D0;&#xD558;&#xB294; &#xC88C;&#xD45C;&#xACC4;&#xB294; &#xB2E4;&#xC74C;&#xACFC; &#xAC19;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
+</div><p></p>
+<h3 id="다른-좌표계">다른 좌표계</h3>
+<p>네이버 지도 SDK는 <code>LatLng</code>외에도 몇 가지 자주 사용되는 좌표계를 제공합니다. 지원하는 좌표계는 다음과 같습니다.</p>
 <ul>
-<li><a href="ref://../reference/com/naver/maps/geometry/WebMercatorCoord.html" target="_blank"><code>WebMercatorCoord</code></a>: <a href="https://en.wikipedia.org/wiki/Web_Mercator" target="_blank">&#xC6F9; &#xBA54;&#xB974;&#xCE74;&#xD1A0;&#xB974;</a> &#xC88C;&#xD45C;&#xACC4;&#xC758; &#xC88C;&#xD45C;&#xB97C; &#xC758;&#xBBF8;&#xD569;&#xB2C8;&#xB2E4;.</li>
-<li><a href="ref://../reference/com/naver/maps/geometry/Utmk.html" target="_blank"><code>Utmk</code></a>: <a href="https://epsg.io/5179" target="_blank">UTM-K</a> &#xC88C;&#xD45C;&#xACC4;&#xC758; &#xC88C;&#xD45C;&#xB97C; &#xC758;&#xBBF8;&#xD569;&#xB2C8;&#xB2E4;.</li>
-<li><a href="ref://../reference/com/naver/maps/geometry/Tm128.html" target="_blank"><code>Tm128</code></a>: TM-128 &#xC88C;&#xD45C;&#xACC4;&#xC758; &#xC88C;&#xD45C;&#xB97C; &#xC758;&#xBBF8;&#xD569;&#xB2C8;&#xB2E4;.</li>
+<li><a href="ref://../reference/com/naver/maps/geometry/WebMercatorCoord.html" target="_blank"><code>WebMercatorCoord</code></a>: <a href="https://en.wikipedia.org/wiki/Web_Mercator" target="_blank">웹 메르카토르</a> 좌표계의 좌표를 의미합니다.</li>
+<li><a href="ref://../reference/com/naver/maps/geometry/Utmk.html" target="_blank"><code>Utmk</code></a>: <a href="https://epsg.io/5179" target="_blank">UTM-K</a> 좌표계의 좌표를 의미합니다.</li>
+<li><a href="ref://../reference/com/naver/maps/geometry/Tm128.html" target="_blank"><code>Tm128</code></a>: TM-128 좌표계의 좌표를 의미합니다.</li>
 </ul>
-<p>&#xAC01; &#xD074;&#xB798;&#xC2A4;&#xC758; <a href="ref://../reference/com/naver/maps/geometry/Coord.html#toLatLng%28%29" target="_blank"><code>toLatLng()</code></a> &#xBA54;&#xC11C;&#xB4DC;&#xB97C; &#xC0AC;&#xC6A9;&#xD574; &#xB2E4;&#xB978; &#xC88C;&#xD45C;&#xB97C; &#xC704;&#xACBD;&#xB3C4; &#xC88C;&#xD45C;&#xB85C; &#xBCC0;&#xD658;&#xD558;&#xAC70;&#xB098;, <code>valueOf()</code> &#xC2A4;&#xD0DC;&#xD2F1; &#xBA54;&#xC11C;&#xB4DC;&#xB97C; &#xC0AC;&#xC6A9;&#xD574; &#xC704;&#xACBD;&#xB3C4; &#xC88C;&#xD45C;&#xB97C; &#xD574;&#xB2F9;&#xD558;&#xB294; &#xC88C;&#xD45C;&#xB85C; &#xBCC0;&#xD658;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; <code>Utmk</code>&#xB97C; <code>LatLng</code>&#xB85C; &#xBCC0;&#xD658;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="f5103a7b4e5099509f522c962ba95ae8" class="gbcg gbcg-codegroup">
+<p>각 클래스의 <a href="ref://../reference/com/naver/maps/geometry/Coord.html#toLatLng%28%29" target="_blank"><code>toLatLng()</code></a> 메서드를 사용해 다른 좌표를 위경도 좌표로 변환하거나, <code>valueOf()</code> 스태틱 메서드를 사용해 위경도 좌표를 해당하는 좌표로 변환할 수 있습니다.</p>
+<p>다음은 <code>Utmk</code>를 <code>LatLng</code>로 변환하는 예제입니다.</p>
+<p></p><div id="f5103a7b4e5099509f522c962ba95ae8" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-392fe3c8b4b7019c7c08e044954fe865" class="gbcg-selector gbcg-active" data-tab="0-392fe3c8b4b7019c7c08e044954fe865" data-tab-category="undefined">Java</a>
     <a id="select-1-ef8ae296759db45dbef88972abde9ba4" class="gbcg-selector" data-tab="1-ef8ae296759db45dbef88972abde9ba4" data-tab-category="undefined">Kotlin</a>
@@ -632,8 +631,8 @@ Toast.makeText(context,
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-392fe3c8b4b7019c7c08e044954fe865" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">Utmk utmk = <span class="hljs-keyword">new</span> Utmk(<span class="hljs-number">953935.5</span>, <span class="hljs-number">1952044.1</span>);
-LatLng latLng = utmk.toLatLng();
+        <pre><code class="lang-Java"><span class="hljs-type">Utmk</span> <span class="hljs-variable">utmk</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">Utmk</span>(<span class="hljs-number">953935.5</span>, <span class="hljs-number">1952044.1</span>);
+<span class="hljs-type">LatLng</span> <span class="hljs-variable">latLng</span> <span class="hljs-operator">=</span> utmk.toLatLng();
 </code></pre>
       </div>
     </div>
@@ -641,24 +640,24 @@ LatLng latLng = utmk.toLatLng();
       <div>
         <h3 class="gbcg-tabname 0-392fe3c8b4b7019c7c08e044954fe865" id="java">Java</h3>
         <div id="0-392fe3c8b4b7019c7c08e044954fe865" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">Utmk utmk = <span class="hljs-keyword">new</span> Utmk(<span class="hljs-number">953935.5</span>, <span class="hljs-number">1952044.1</span>);
-LatLng latLng = utmk.toLatLng();
+          <pre><code class="lang-Java"><span class="hljs-type">Utmk</span> <span class="hljs-variable">utmk</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">Utmk</span>(<span class="hljs-number">953935.5</span>, <span class="hljs-number">1952044.1</span>);
+<span class="hljs-type">LatLng</span> <span class="hljs-variable">latLng</span> <span class="hljs-operator">=</span> utmk.toLatLng();
 </code></pre>
         </div>
       </div>
       <div>
         <h3 class="gbcg-tabname 1-ef8ae296759db45dbef88972abde9ba4" id="kotlin">Kotlin</h3>
         <div id="1-ef8ae296759db45dbef88972abde9ba4" class="gbcg-tab-item gbcb-Kotlin">
-          <pre><code class="lang-Kotlin"><span class="hljs-variable"><span class="hljs-keyword">val</span> utmk</span> = Utmk(<span class="hljs-number">953935.5</span>, <span class="hljs-number">1952044.1</span>)
-<span class="hljs-variable"><span class="hljs-keyword">val</span> latLng</span> = utmk.toLatLng()
+          <pre><code class="lang-Kotlin"><span class="hljs-keyword">val</span> utmk = Utmk(<span class="hljs-number">953935.5</span>, <span class="hljs-number">1952044.1</span>)
+<span class="hljs-keyword">val</span> latLng = utmk.toLatLng()
 </code></pre>
         </div>
       </div>
     </div>
   </div>
-</div></p>
-<p>&#xB2E4;&#xC74C;&#xC740; <code>LatLng</code>&#xB97C; <code>Utmk</code>&#xB85C; &#xBCC0;&#xD658;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="f831fa1f4f3d0a8d3d6f2365cccc6fc7" class="gbcg gbcg-codegroup">
+</div><p></p>
+<p>다음은 <code>LatLng</code>를 <code>Utmk</code>로 변환하는 예제입니다.</p>
+<p></p><div id="f831fa1f4f3d0a8d3d6f2365cccc6fc7" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-c73d109d1fc45aecd516b1ae73c0c836" class="gbcg-selector gbcg-active" data-tab="0-c73d109d1fc45aecd516b1ae73c0c836" data-tab-category="undefined">Java</a>
     <a id="select-1-e683ad87280a66796e0f22e8c11887a4" class="gbcg-selector" data-tab="1-e683ad87280a66796e0f22e8c11887a4" data-tab-category="undefined">Kotlin</a>
@@ -666,8 +665,8 @@ LatLng latLng = utmk.toLatLng();
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-c73d109d1fc45aecd516b1ae73c0c836" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">LatLng latLng = <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5666103</span>, <span class="hljs-number">126.9783882</span>);
-Utmk utmk = Utmk.valueOf(latLng);
+        <pre><code class="lang-Java"><span class="hljs-type">LatLng</span> <span class="hljs-variable">latLng</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5666103</span>, <span class="hljs-number">126.9783882</span>);
+<span class="hljs-type">Utmk</span> <span class="hljs-variable">utmk</span> <span class="hljs-operator">=</span> Utmk.valueOf(latLng);
 </code></pre>
       </div>
     </div>
@@ -675,28 +674,28 @@ Utmk utmk = Utmk.valueOf(latLng);
       <div>
         <h3 class="gbcg-tabname 0-c73d109d1fc45aecd516b1ae73c0c836" id="java">Java</h3>
         <div id="0-c73d109d1fc45aecd516b1ae73c0c836" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">LatLng latLng = <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5666103</span>, <span class="hljs-number">126.9783882</span>);
-Utmk utmk = Utmk.valueOf(latLng);
+          <pre><code class="lang-Java"><span class="hljs-type">LatLng</span> <span class="hljs-variable">latLng</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5666103</span>, <span class="hljs-number">126.9783882</span>);
+<span class="hljs-type">Utmk</span> <span class="hljs-variable">utmk</span> <span class="hljs-operator">=</span> Utmk.valueOf(latLng);
 </code></pre>
         </div>
       </div>
       <div>
         <h3 class="gbcg-tabname 1-e683ad87280a66796e0f22e8c11887a4" id="kotlin">Kotlin</h3>
         <div id="1-e683ad87280a66796e0f22e8c11887a4" class="gbcg-tab-item gbcb-Kotlin">
-          <pre><code class="lang-Kotlin"><span class="hljs-variable"><span class="hljs-keyword">val</span> latLng</span> = LatLng(<span class="hljs-number">37.5666103</span>, <span class="hljs-number">126.9783882</span>)
-<span class="hljs-variable"><span class="hljs-keyword">val</span> utmk</span> = Utmk.valueOf(latLng)
+          <pre><code class="lang-Kotlin"><span class="hljs-keyword">val</span> latLng = LatLng(<span class="hljs-number">37.5666103</span>, <span class="hljs-number">126.9783882</span>)
+<span class="hljs-keyword">val</span> utmk = Utmk.valueOf(latLng)
 </code></pre>
         </div>
       </div>
     </div>
   </div>
-</div></p>
+</div><p></p>
 <h2 id="mbr">MBR</h2>
-<p>&#xAC01;&#xAC01; &#xB0A8;&#xC11C;&#xCABD;&#xACFC; &#xBD81;&#xB3D9;&#xCABD; &#xAF2D;&#xC9C0;&#xC810;&#xC744; &#xC758;&#xBBF8;&#xD558;&#xB294; &#xB450; &#xAC1C;&#xC758; &#xC88C;&#xD45C;&#xAC00; &#xC8FC;&#xC5B4;&#xC9C4;&#xB2E4;&#xBA74; &#xC9C1;&#xC0AC;&#xAC01;&#xD615; &#xD615;&#xD0DC;&#xC758; &#xC601;&#xC5ED;&#xC744; &#xB9CC;&#xB4E4; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xC774;&#xB97C; <a href="https://terms.naver.com/entry.nhn?docId=3479529&amp;cid=58439&amp;categoryId=58439" target="_blank">&#xCD5C;&#xC18C; &#xACBD;&#xACC4; &#xC0AC;&#xAC01;&#xD615;</a> &#xB610;&#xB294; MBR(Minimum Bounding Rectangle)&#xC774;&#xB77C;&#xACE0; &#xBD80;&#xB985;&#xB2C8;&#xB2E4;. MBR&#xC740; &#xD558;&#xB098;&#xC758; &#xC601;&#xC5ED;&#xC744; &#xB098;&#xD0C0;&#xB0B4;&#xB294; &#xAC00;&#xC7A5; &#xAC04;&#xB2E8;&#xD55C; &#xBC29;&#xBC95;&#xC774;&#xBBC0;&#xB85C; &#xC601;&#xC5ED;&#xC744; &#xB2E4;&#xB8E8;&#xB294; API&#xC5D0;&#xC11C; &#xC790;&#xC8FC; &#xC0AC;&#xC6A9;&#xB429;&#xB2C8;&#xB2E4;.</p>
+<p>각각 남서쪽과 북동쪽 꼭지점을 의미하는 두 개의 좌표가 주어진다면 직사각형 형태의 영역을 만들 수 있습니다. 이를 <a href="https://terms.naver.com/entry.nhn?docId=3479529&amp;cid=58439&amp;categoryId=58439" target="_blank">최소 경계 사각형</a> 또는 MBR(Minimum Bounding Rectangle)이라고 부릅니다. MBR은 하나의 영역을 나타내는 가장 간단한 방법이므로 영역을 다루는 API에서 자주 사용됩니다.</p>
 <h3 id="latlngbounds">LatLngBounds</h3>
-<p><a href="ref://../reference/com/naver/maps/geometry/LatLngBounds.html" target="_blank"><code>LatLngBounds</code></a>&#xB294; &#xC704;&#xACBD;&#xB3C4; &#xC88C;&#xD45C;&#xB85C; &#xC774;&#xB8E8;&#xC5B4;&#xC9C4; &#xD558;&#xB098;&#xC758; MBR&#xC744; &#xB098;&#xD0C0;&#xB0B4;&#xB294; &#xD074;&#xB798;&#xC2A4;&#xC785;&#xB2C8;&#xB2E4;. <a href="ref://../reference/com/naver/maps/geometry/LatLngBounds.html#getSouthWest%28%29" target="_blank"><code>southWest</code></a> &#xC18D;&#xC131;&#xC774; &#xB0A8;&#xC11C;&#xCABD; &#xC88C;&#xD45C;&#xB97C;, <a href="ref://../reference/com/naver/maps/geometry/LatLngBounds.html#getNorthEast%28%29" target="_blank"><code>northEast</code></a> &#xC18D;&#xC131;&#xC774; &#xBD81;&#xB3D9;&#xCABD; &#xC88C;&#xD45C;&#xB97C; &#xB098;&#xD0C0;&#xB0C5;&#xB2C8;&#xB2E4;. <code>LatLngBounds</code>&#xC758; &#xBAA8;&#xB4E0; &#xC18D;&#xC131;&#xC740; <code>final</code>&#xC774;&#xBBC0;&#xB85C; &#xAC01; &#xC18D;&#xC131;&#xC740; &#xC0DD;&#xC131;&#xC790;&#xB85C;&#xB9CC; &#xC9C0;&#xC815;&#xD560; &#xC218; &#xC788;&#xACE0;, &#xD55C; &#xBC88; &#xC0DD;&#xC131;&#xB41C; &#xAC1D;&#xCCB4;&#xC758; &#xC18D;&#xC131;&#xC740; &#xBCC0;&#xACBD;&#xD560; &#xC218; &#xC5C6;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; <code>LatLngBounds</code> &#xAC1D;&#xCCB4;&#xB97C; &#xC0DD;&#xC131;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="22ab1682514120273b863575f71564bd" class="gbcg gbcg-codegroup">
+<p><a href="ref://../reference/com/naver/maps/geometry/LatLngBounds.html" target="_blank"><code>LatLngBounds</code></a>는 위경도 좌표로 이루어진 하나의 MBR을 나타내는 클래스입니다. <a href="ref://../reference/com/naver/maps/geometry/LatLngBounds.html#getSouthWest%28%29" target="_blank"><code>southWest</code></a> 속성이 남서쪽 좌표를, <a href="ref://../reference/com/naver/maps/geometry/LatLngBounds.html#getNorthEast%28%29" target="_blank"><code>northEast</code></a> 속성이 북동쪽 좌표를 나타냅니다. <code>LatLngBounds</code>의 모든 속성은 <code>final</code>이므로 각 속성은 생성자로만 지정할 수 있고, 한 번 생성된 객체의 속성은 변경할 수 없습니다.</p>
+<p>다음은 <code>LatLngBounds</code> 객체를 생성하는 예제입니다.</p>
+<p></p><div id="22ab1682514120273b863575f71564bd" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-394ef5230bf12560eb94a4b6279e83a2" class="gbcg-selector gbcg-active" data-tab="0-394ef5230bf12560eb94a4b6279e83a2" data-tab-category="undefined">Java</a>
     <a id="select-1-e227fbf95295c748ed9ca5e197775448" class="gbcg-selector" data-tab="1-e227fbf95295c748ed9ca5e197775448" data-tab-category="undefined">Kotlin</a>
@@ -704,9 +703,9 @@ Utmk utmk = Utmk.valueOf(latLng);
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-394ef5230bf12560eb94a4b6279e83a2" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">LatLng southWest = <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">31.43</span>, <span class="hljs-number">122.37</span>);
-LatLng northEast = <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">44.35</span>, <span class="hljs-number">132</span>);
-LatLngBounds bounds = <span class="hljs-keyword">new</span> LatLngBounds(southWest, northEast);
+        <pre><code class="lang-Java"><span class="hljs-type">LatLng</span> <span class="hljs-variable">southWest</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">31.43</span>, <span class="hljs-number">122.37</span>);
+<span class="hljs-type">LatLng</span> <span class="hljs-variable">northEast</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">44.35</span>, <span class="hljs-number">132</span>);
+<span class="hljs-type">LatLngBounds</span> <span class="hljs-variable">bounds</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLngBounds</span>(southWest, northEast);
 </code></pre>
       </div>
     </div>
@@ -714,28 +713,28 @@ LatLngBounds bounds = <span class="hljs-keyword">new</span> LatLngBounds(southWe
       <div>
         <h3 class="gbcg-tabname 0-394ef5230bf12560eb94a4b6279e83a2" id="java">Java</h3>
         <div id="0-394ef5230bf12560eb94a4b6279e83a2" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">LatLng southWest = <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">31.43</span>, <span class="hljs-number">122.37</span>);
-LatLng northEast = <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">44.35</span>, <span class="hljs-number">132</span>);
-LatLngBounds bounds = <span class="hljs-keyword">new</span> LatLngBounds(southWest, northEast);
+          <pre><code class="lang-Java"><span class="hljs-type">LatLng</span> <span class="hljs-variable">southWest</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">31.43</span>, <span class="hljs-number">122.37</span>);
+<span class="hljs-type">LatLng</span> <span class="hljs-variable">northEast</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">44.35</span>, <span class="hljs-number">132</span>);
+<span class="hljs-type">LatLngBounds</span> <span class="hljs-variable">bounds</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLngBounds</span>(southWest, northEast);
 </code></pre>
         </div>
       </div>
       <div>
         <h3 class="gbcg-tabname 1-e227fbf95295c748ed9ca5e197775448" id="kotlin">Kotlin</h3>
         <div id="1-e227fbf95295c748ed9ca5e197775448" class="gbcg-tab-item gbcb-Kotlin">
-          <pre><code class="lang-Kotlin"><span class="hljs-variable"><span class="hljs-keyword">val</span> southWest</span> = LatLng(<span class="hljs-number">31.43</span>, <span class="hljs-number">122.37</span>)
-<span class="hljs-variable"><span class="hljs-keyword">val</span> northEast</span> = LatLng(<span class="hljs-number">44.35</span>, <span class="hljs-number">132.0</span>)
-<span class="hljs-variable"><span class="hljs-keyword">val</span> bounds</span> = LatLngBounds(southWest, northEast)
+          <pre><code class="lang-Kotlin"><span class="hljs-keyword">val</span> southWest = LatLng(<span class="hljs-number">31.43</span>, <span class="hljs-number">122.37</span>)
+<span class="hljs-keyword">val</span> northEast = LatLng(<span class="hljs-number">44.35</span>, <span class="hljs-number">132.0</span>)
+<span class="hljs-keyword">val</span> bounds = LatLngBounds(southWest, northEast)
 </code></pre>
         </div>
       </div>
     </div>
   </div>
-</div></p>
-<h3 id="&#xBE4C;&#xB354;">&#xBE4C;&#xB354;</h3>
-<p><a href="ref://../reference/com/naver/maps/geometry/LatLngBounds.Builder.html" target="_blank"><code>LatLngBounds.Builder</code></a>&#xB97C; &#xC0AC;&#xC6A9;&#xD558;&#xBA74; &#xC5EC;&#xB7EC; &#xC88C;&#xD45C;&#xB97C; &#xD3EC;&#xD568;&#xD558;&#xB294; MBR&#xC744; &#xB9CC;&#xB4E4; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xBE4C;&#xB354; &#xAC1D;&#xCCB4;&#xB97C; &#xC0DD;&#xC131;&#xD558;&#xACE0; <a href="ref://../reference/com/naver/maps/geometry/LatLngBounds.Builder.html#include%28com.naver.maps.geometry.LatLng%29" target="_blank"><code>include()</code></a> &#xBA54;&#xC11C;&#xB4DC;&#xB97C; &#xD638;&#xCD9C;&#xD574; &#xC601;&#xC5ED;&#xC5D0; &#xD3EC;&#xD568;&#xC2DC;&#xD0AC; &#xC88C;&#xD45C;&#xB97C; &#xC9C0;&#xC815;&#xD55C; &#xD6C4; <a href="ref://../reference/com/naver/maps/geometry/LatLngBounds.Builder.html#build%28%29" target="_blank"><code>build()</code></a> &#xBA54;&#xC11C;&#xB4DC;&#xB97C; &#xD638;&#xCD9C;&#xD558;&#xBA74; <code>include()</code>&#xB85C; &#xC9C0;&#xC815;&#xB41C; &#xC88C;&#xD45C;&#xB4E4;&#xC744; &#xBAA8;&#xB450; &#xD3EC;&#xD568;&#xD558;&#xB294; &#xC601;&#xC5ED;&#xC5D0; &#xB300;&#xD55C; <code>LatLngBounds</code> &#xAC1D;&#xCCB4;&#xAC00; &#xB9CC;&#xB4E4;&#xC5B4;&#xC9D1;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; <code>LatLngBounds.Builder</code>&#xB97C; &#xC774;&#xC6A9;&#xD574; <code>LatLngBounds</code> &#xAC1D;&#xCCB4;&#xB97C; &#xC0DD;&#xC131;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="67ae0291da3a81c1454be2621697c8ee" class="gbcg gbcg-codegroup">
+</div><p></p>
+<h3 id="빌더">빌더</h3>
+<p><a href="ref://../reference/com/naver/maps/geometry/LatLngBounds.Builder.html" target="_blank"><code>LatLngBounds.Builder</code></a>를 사용하면 여러 좌표를 포함하는 MBR을 만들 수 있습니다. 빌더 객체를 생성하고 <a href="ref://../reference/com/naver/maps/geometry/LatLngBounds.Builder.html#include%28com.naver.maps.geometry.LatLng%29" target="_blank"><code>include()</code></a> 메서드를 호출해 영역에 포함시킬 좌표를 지정한 후 <a href="ref://../reference/com/naver/maps/geometry/LatLngBounds.Builder.html#build%28%29" target="_blank"><code>build()</code></a> 메서드를 호출하면 <code>include()</code>로 지정된 좌표들을 모두 포함하는 영역에 대한 <code>LatLngBounds</code> 객체가 만들어집니다.</p>
+<p>다음은 <code>LatLngBounds.Builder</code>를 이용해 <code>LatLngBounds</code> 객체를 생성하는 예제입니다.</p>
+<p></p><div id="67ae0291da3a81c1454be2621697c8ee" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-cb6de30470a4f0486b27f6c5683d6881" class="gbcg-selector gbcg-active" data-tab="0-cb6de30470a4f0486b27f6c5683d6881" data-tab-category="undefined">Java</a>
     <a id="select-1-3813b382401b8726a03fae6ee75ae9f2" class="gbcg-selector" data-tab="1-3813b382401b8726a03fae6ee75ae9f2" data-tab-category="undefined">Kotlin</a>
@@ -743,12 +742,12 @@ LatLngBounds bounds = <span class="hljs-keyword">new</span> LatLngBounds(southWe
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-cb6de30470a4f0486b27f6c5683d6881" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">LatLngBounds bounds = <span class="hljs-keyword">new</span> LatLngBounds.Builder()
-    .include(<span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5640984</span>, <span class="hljs-number">126.9712268</span>))
-    .include(<span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5651279</span>, <span class="hljs-number">126.9767904</span>))
-    .include(<span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5625365</span>, <span class="hljs-number">126.9832241</span>))
-    .include(<span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5585305</span>, <span class="hljs-number">126.9809297</span>))
-    .include(<span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5590777</span>, <span class="hljs-number">126.974617</span>))
+        <pre><code class="lang-Java"><span class="hljs-type">LatLngBounds</span> <span class="hljs-variable">bounds</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLngBounds</span>.Builder()
+    .include(<span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5640984</span>, <span class="hljs-number">126.9712268</span>))
+    .include(<span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5651279</span>, <span class="hljs-number">126.9767904</span>))
+    .include(<span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5625365</span>, <span class="hljs-number">126.9832241</span>))
+    .include(<span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5585305</span>, <span class="hljs-number">126.9809297</span>))
+    .include(<span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5590777</span>, <span class="hljs-number">126.974617</span>))
     .build();
 </code></pre>
       </div>
@@ -757,12 +756,12 @@ LatLngBounds bounds = <span class="hljs-keyword">new</span> LatLngBounds(southWe
       <div>
         <h3 class="gbcg-tabname 0-cb6de30470a4f0486b27f6c5683d6881" id="java">Java</h3>
         <div id="0-cb6de30470a4f0486b27f6c5683d6881" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">LatLngBounds bounds = <span class="hljs-keyword">new</span> LatLngBounds.Builder()
-    .include(<span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5640984</span>, <span class="hljs-number">126.9712268</span>))
-    .include(<span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5651279</span>, <span class="hljs-number">126.9767904</span>))
-    .include(<span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5625365</span>, <span class="hljs-number">126.9832241</span>))
-    .include(<span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5585305</span>, <span class="hljs-number">126.9809297</span>))
-    .include(<span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5590777</span>, <span class="hljs-number">126.974617</span>))
+          <pre><code class="lang-Java"><span class="hljs-type">LatLngBounds</span> <span class="hljs-variable">bounds</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLngBounds</span>.Builder()
+    .include(<span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5640984</span>, <span class="hljs-number">126.9712268</span>))
+    .include(<span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5651279</span>, <span class="hljs-number">126.9767904</span>))
+    .include(<span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5625365</span>, <span class="hljs-number">126.9832241</span>))
+    .include(<span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5585305</span>, <span class="hljs-number">126.9809297</span>))
+    .include(<span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5590777</span>, <span class="hljs-number">126.974617</span>))
     .build();
 </code></pre>
         </div>
@@ -770,7 +769,7 @@ LatLngBounds bounds = <span class="hljs-keyword">new</span> LatLngBounds(southWe
       <div>
         <h3 class="gbcg-tabname 1-3813b382401b8726a03fae6ee75ae9f2" id="kotlin">Kotlin</h3>
         <div id="1-3813b382401b8726a03fae6ee75ae9f2" class="gbcg-tab-item gbcb-Kotlin">
-          <pre><code class="lang-Kotlin"><span class="hljs-variable"><span class="hljs-keyword">val</span> bounds</span> = LatLngBounds.Builder()
+          <pre><code class="lang-Kotlin"><span class="hljs-keyword">val</span> bounds = LatLngBounds.Builder()
     .include(LatLng(<span class="hljs-number">37.5640984</span>, <span class="hljs-number">126.9712268</span>))
     .include(LatLng(<span class="hljs-number">37.5651279</span>, <span class="hljs-number">126.9767904</span>))
     .include(LatLng(<span class="hljs-number">37.5625365</span>, <span class="hljs-number">126.9832241</span>))
@@ -782,7 +781,7 @@ LatLngBounds bounds = <span class="hljs-keyword">new</span> LatLngBounds(southWe
       </div>
     </div>
   </div>
-</div></p>
+</div><p></p>
 
                                 
                                 </section>
@@ -826,12 +825,56 @@ LatLngBounds bounds = <span class="hljs-keyword">new</span> LatLngBounds(southWe
     <script>
         var gitbook = gitbook || [];
         gitbook.push(function() {
-            gitbook.page.hasChanged({"page":{"title":"좌표 객체","level":"1.4.2","depth":2,"next":{"title":"지도 옵션","level":"1.4.3","depth":2,"path":"2-3.md","ref":"2-3.md","articles":[]},"previous":{"title":"지도 객체","level":"1.4.1","depth":2,"path":"2-1.md","ref":"2-1.md","articles":[]},"dir":"ltr"},"config":{"plugins":["otherlink","codegroup"],"styles":{"pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css","website":"styles/website.css"},"pluginsConfig":{"otherlink":{},"codegroup":{"defaultTabName":"Code","rememberTabs":"false","tabNameSeperator":"::"},"highlight":{},"search":{},"lunr":{"maxIndexSize":1000000,"ignoreSpecialCharacters":false},"sharing":{"facebook":true,"twitter":true,"google":false,"weibo":false,"instapaper":false,"vk":false,"all":["facebook","google","twitter","weibo","instapaper"]},"fontsettings":{"theme":"white","family":"sans","size":2},"theme-default":{"styles":{"pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css","website":"styles/website.css"},"showLevel":false}},"theme":"default","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56}},"structure":{"langs":"LANGS.md","readme":"home.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"네이버 지도 안드로이드 SDK","gitbook":"*"},"file":{"path":"2-2.md","mtime":"2026-11-09T00:10:36.915Z","type":"markdown"},"gitbook":{"version":"3.2.3","time":"2026-11-09T00:10:38.942Z"},"basePath":".","book":{"language":""}});
+            gitbook.page.hasChanged({"page":{"title":"좌표 객체","level":"1.4.2","depth":2,"next":{"title":"지도 옵션","level":"1.4.3","depth":2,"path":"2-3.md","ref":"2-3.md","articles":[]},"previous":{"title":"지도 객체","level":"1.4.1","depth":2,"path":"2-1.md","ref":"2-1.md","articles":[]},"dir":"ltr"},"config":{"plugins":["otherlink","codegroup","sharing","br-end-tag"],"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"pluginsConfig":{"search":{},"otherlink":{},"br-end-tag":{},"lunr":{"maxIndexSize":1000000,"ignoreSpecialCharacters":false},"codegroup":{"defaultTabName":"Code","rememberTabs":"false","tabNameSeperator":"::"},"fontsettings":{"theme":"white","family":"sans","size":2},"highlight":{},"sharing":{"facebook":true,"twitter":true,"google":false,"weibo":false,"instapaper":false,"vk":false,"all":["facebook","google","twitter","weibo","instapaper"]},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"home.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"네이버 지도 안드로이드 SDK","gitbook":"*"},"file":{"path":"2-2.md","mtime":"2026-12-24T02:44:23.082Z","type":"markdown"},"gitbook":{"version":"6.2.2","time":"2026-12-24T02:44:25.512Z"},"basePath":".","book":{"language":""}});
         });
     </script>
 </div>
 
         
+    <noscript>
+        <style>
+            .honkit-cloak {
+                display: block !important;
+            }
+        </style>
+    </noscript>
+    <script>
+        // Restore sidebar state as critical path for prevent layout shift
+        function __init__getSidebarState(defaultValue){
+            var baseKey = "";
+            var key = baseKey + ":sidebar";
+            try {
+                var value = localStorage[key];
+                if (value === undefined) {
+                    return defaultValue;
+                }
+                var parsed = JSON.parse(value);
+                return parsed == null ? defaultValue : parsed;
+            } catch (e) {
+                return defaultValue;
+            }
+        }
+        function __init__restoreLastSidebarState() {
+            var isMobile = window.matchMedia("(max-width: 600px)").matches;
+            if (isMobile) {
+                // Init last state if not mobile
+                return;
+            }
+            var sidebarState = __init__getSidebarState(true);
+            var book = document.querySelector(".book");
+            // Show sidebar if it enabled
+            if (sidebarState && book) {
+                book.classList.add("without-animation", "with-summary");
+            }
+        }
+
+        try {
+            __init__restoreLastSidebarState();
+        } finally {
+            var book = document.querySelector(".book");
+            book.classList.remove("honkit-cloak");
+        }
+    </script>
     <script src="gitbook/gitbook.js"></script>
     <script src="gitbook/theme.js"></script>
     
@@ -841,6 +884,10 @@ LatLngBounds bounds = <span class="hljs-keyword">new</span> LatLngBounds(southWe
     
         
         <script src="gitbook/gitbook-plugin-codegroup/code.group.js"></script>
+        
+    
+        
+        <script src="gitbook/gitbook-plugin-sharing/buttons.js"></script>
         
     
         
@@ -860,11 +907,7 @@ LatLngBounds bounds = <span class="hljs-keyword">new</span> LatLngBounds(southWe
         
     
         
-        <script src="gitbook/gitbook-plugin-sharing/buttons.js"></script>
-        
-    
-        
-        <script src="gitbook/gitbook-plugin-fontsettings/fontsettings.js"></script>
+        <script src="gitbook/@honkit/honkit-plugin-fontsettings/fontsettings.js"></script>
         
     
 

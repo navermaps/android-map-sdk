@@ -3,11 +3,10 @@
 <html lang="" >
     <head>
         <meta charset="UTF-8">
-        <meta content="text/html; charset=utf-8" http-equiv="Content-Type">
         <title>Get Started · NAVER Map Android SDK</title>
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />
         <meta name="description" content="">
-        <meta name="generator" content="GitBook 3.2.3">
+        <meta name="generator" content="HonKit 6.2.2">
         
         
         
@@ -21,7 +20,7 @@
                 
             
                 
-                <link rel="stylesheet" href="gitbook/gitbook-plugin-highlight/website.css">
+                <link rel="stylesheet" href="gitbook/@honkit/honkit-plugin-highlight/website.css">
                 
             
                 
@@ -29,7 +28,7 @@
                 
             
                 
-                <link rel="stylesheet" href="gitbook/gitbook-plugin-fontsettings/website.css">
+                <link rel="stylesheet" href="gitbook/@honkit/honkit-plugin-fontsettings/website.css">
                 
             
         
@@ -68,7 +67,7 @@
     </head>
     <body>
         
-<div class="book">
+<div class="book honkit-cloak">
     <div class="book-summary">
         
             
@@ -506,8 +505,8 @@
     <li class="divider"></li>
 
     <li>
-        <a href="https://www.gitbook.com" target="blank" class="gitbook-link">
-            Published with GitBook
+        <a href="https://github.com/honkit/honkit" target="blank" class="gitbook-link">
+            Published with HonKit
         </a>
     </li>
 </ul>
@@ -558,7 +557,7 @@
 <h2 id="add-dependencies">Add dependencies</h2>
 <p>You can get the NAVER Maps SDK from Maven repository of <code>https://repository.map.naver.com/archive/maven</code>. Add repository settings to <code>build.gradle</code> of your root project.</p>
 <p>The following code example shows how to add repository settings.</p>
-<p><div id="47c908f629ea44726e0b06c167bccf49" class="gbcg gbcg-codegroup">
+<p></p><div id="47c908f629ea44726e0b06c167bccf49" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-b4a666224b2614b47eacf61d6af92dcd" class="gbcg-selector gbcg-active" data-tab="0-b4a666224b2614b47eacf61d6af92dcd" data-tab-category="gradle">Groovy</a>
     <a id="select-1-b6b32160aec1c3a415ff91cc164cfe64" class="gbcg-selector" data-tab="1-b6b32160aec1c3a415ff91cc164cfe64" data-tab-category="gradle">Kotlin</a>
@@ -571,7 +570,7 @@
         google()
         mavenCentral()
         maven {
-            url <span class="hljs-string">&apos;https://repository.map.naver.com/archive/maven&apos;</span>
+            url <span class="hljs-string">'https://repository.map.naver.com/archive/maven'</span>
         }
     }
 }
@@ -587,7 +586,7 @@
         google()
         mavenCentral()
         maven {
-            url <span class="hljs-string">&apos;https://repository.map.naver.com/archive/maven&apos;</span>
+            url <span class="hljs-string">'https://repository.map.naver.com/archive/maven'</span>
         }
     }
 }
@@ -601,7 +600,7 @@
     repositories {
         google()
         mavenCentral()
-        maven(<span class="hljs-string">&quot;https://repository.map.naver.com/archive/maven&quot;</span>)
+        maven(<span class="hljs-string">"https://repository.map.naver.com/archive/maven"</span>)
     }
 }
 </code></pre>
@@ -609,48 +608,48 @@
       </div>
     </div>
   </div>
-</div></p>
+</div><p></p>
 <p>Declare dependencies for the NAVER Maps SDK in <code>build.gradle</code> of your app module.</p>
 <p>The following code example shows how to declare dependencies for the SDK.</p>
-<p><div id="9cec8fed4e11e91bfc329f0c588d80a7" class="gbcg gbcg-codegroup">
+<p></p><div id="be68ab9cf866572b2adc7d4c1bf7f239" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
-    <a id="select-0-a4fc4021db1f4d17458d907827f910d9" class="gbcg-selector gbcg-active" data-tab="0-a4fc4021db1f4d17458d907827f910d9" data-tab-category="gradle">Groovy</a>
-    <a id="select-1-3a8b9a552cfd421f606f471aed54816a" class="gbcg-selector" data-tab="1-3a8b9a552cfd421f606f471aed54816a" data-tab-category="gradle">Kotlin</a>
+    <a id="select-0-bb00147b7fafc7bd3319bb85ceeaa79c" class="gbcg-selector gbcg-active" data-tab="0-bb00147b7fafc7bd3319bb85ceeaa79c" data-tab-category="gradle">Groovy</a>
+    <a id="select-1-672db8685f9e7decd17f5783d5183cb2" class="gbcg-selector" data-tab="1-672db8685f9e7decd17f5783d5183cb2" data-tab-category="gradle">Kotlin</a>
   </div>
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
-      <div id="0-a4fc4021db1f4d17458d907827f910d9" class="gbcg-tab-item gbcb-Groovy">
+      <div id="0-bb00147b7fafc7bd3319bb85ceeaa79c" class="gbcg-tab-item gbcb-Groovy">
         <pre><code class="lang-Gradle"><span class="hljs-keyword">dependencies</span> {
     <span class="hljs-comment">// NAVER Map SDK</span>
-    implementation <span class="hljs-string">&apos;com.naver.maps:map-sdk:3.24.1&apos;</span>
+    implementation <span class="hljs-string">'com.naver.maps:map-sdk:3.24.3'</span>
 }
 </code></pre>
       </div>
     </div>
     <div class="gbcg-tab-item-cntr">
       <div>
-        <h3 class="gbcg-tabname 0-a4fc4021db1f4d17458d907827f910d9" id="groovy">Groovy</h3>
-        <div id="0-a4fc4021db1f4d17458d907827f910d9" class="gbcg-tab-item gbcb-Groovy">
+        <h3 class="gbcg-tabname 0-bb00147b7fafc7bd3319bb85ceeaa79c" id="groovy">Groovy</h3>
+        <div id="0-bb00147b7fafc7bd3319bb85ceeaa79c" class="gbcg-tab-item gbcb-Groovy">
           <pre><code class="lang-Gradle"><span class="hljs-keyword">dependencies</span> {
     <span class="hljs-comment">// NAVER Map SDK</span>
-    implementation <span class="hljs-string">&apos;com.naver.maps:map-sdk:3.24.1&apos;</span>
+    implementation <span class="hljs-string">'com.naver.maps:map-sdk:3.24.3'</span>
 }
 </code></pre>
         </div>
       </div>
       <div>
-        <h3 class="gbcg-tabname 1-3a8b9a552cfd421f606f471aed54816a" id="kotlin">Kotlin</h3>
-        <div id="1-3a8b9a552cfd421f606f471aed54816a" class="gbcg-tab-item gbcb-Kotlin">
+        <h3 class="gbcg-tabname 1-672db8685f9e7decd17f5783d5183cb2" id="kotlin">Kotlin</h3>
+        <div id="1-672db8685f9e7decd17f5783d5183cb2" class="gbcg-tab-item gbcb-Kotlin">
           <pre><code class="lang-Kotlin">dependencies {
     <span class="hljs-comment">// NAVER Map SDK</span>
-    implementation(<span class="hljs-string">&quot;com.naver.maps:map-sdk:3.24.1&quot;</span>)
+    implementation(<span class="hljs-string">"com.naver.maps:map-sdk:3.24.3"</span>)
 }
 </code></pre>
         </div>
       </div>
     </div>
   </div>
-</div></p>
+</div><p></p>
 <h2 id="set-client-id">Set Client ID</h2>
 <p>Set your Client ID in the SDK to use the Maps API. You can set your Client ID in the following two different ways.</p>
 <h3 id="set-your-client-id-in-androidmanifestxml">Set your Client ID in AndroidManifest.xml</h3>
@@ -659,8 +658,8 @@
 <pre><code class="lang-XML"><span class="hljs-tag">&lt;<span class="hljs-name">manifest</span>&gt;</span>
     <span class="hljs-tag">&lt;<span class="hljs-name">application</span>&gt;</span>
         <span class="hljs-tag">&lt;<span class="hljs-name">meta-data</span>
-            <span class="hljs-attr">android:name</span>=<span class="hljs-string">&quot;com.naver.maps.map.NCP_KEY_ID&quot;</span>
-            <span class="hljs-attr">android:value</span>=<span class="hljs-string">&quot;YOUR_NCP_KEY_ID_HERE&quot;</span> /&gt;</span>
+            <span class="hljs-attr">android:name</span>=<span class="hljs-string">"com.naver.maps.map.NCP_KEY_ID"</span>
+            <span class="hljs-attr">android:value</span>=<span class="hljs-string">"YOUR_NCP_KEY_ID_HERE"</span> /&gt;</span>
     <span class="hljs-tag">&lt;/<span class="hljs-name">application</span>&gt;</span>
 <span class="hljs-tag">&lt;/<span class="hljs-name">manifest</span>&gt;</span>
 </code></pre>
@@ -669,18 +668,18 @@
 <pre><code class="lang-XML"><span class="hljs-tag">&lt;<span class="hljs-name">manifest</span>&gt;</span>
     <span class="hljs-tag">&lt;<span class="hljs-name">application</span>&gt;</span>
         <span class="hljs-tag">&lt;<span class="hljs-name">meta-data</span>
-            <span class="hljs-attr">android:name</span>=<span class="hljs-string">&quot;com.naver.maps.map.NCP_KEY_ID&quot;</span>
-            <span class="hljs-attr">android:value</span>=<span class="hljs-string">&quot;YOUR_NCP_KEY_ID_HERE&quot;</span> /&gt;</span>
+            <span class="hljs-attr">android:name</span>=<span class="hljs-string">"com.naver.maps.map.NCP_KEY_ID"</span>
+            <span class="hljs-attr">android:value</span>=<span class="hljs-string">"YOUR_NCP_KEY_ID_HERE"</span> /&gt;</span>
         <span class="hljs-tag">&lt;<span class="hljs-name">meta-data</span>
-            <span class="hljs-attr">android:name</span>=<span class="hljs-string">&quot;com.naver.maps.map.CLIENT_TYPE&quot;</span>
-            <span class="hljs-attr">android:value</span>=<span class="hljs-string">&quot;gov&quot;</span> /&gt;</span>
+            <span class="hljs-attr">android:name</span>=<span class="hljs-string">"com.naver.maps.map.CLIENT_TYPE"</span>
+            <span class="hljs-attr">android:value</span>=<span class="hljs-string">"gov"</span> /&gt;</span>
     <span class="hljs-tag">&lt;/<span class="hljs-name">application</span>&gt;</span>
 <span class="hljs-tag">&lt;/<span class="hljs-name">manifest</span>&gt;</span>
 </code></pre>
 <h3 id="set-your-client-id-by-making-an-api-call">Set your Client ID by making an API call</h3>
 <p>Instead of editing <code>AndroidManifest.xml</code>, you can set your Client ID by making an API call. Call <a href="ref://../reference/com/naver/maps/map/NaverMapSdk.html#getInstance%28android.content.Context%29" target="_blank"><code>NaverMapSdk.setClient()</code></a> in <a href="https://developer.android.com/reference/android/app/Application#onCreate%28%29" target="_blank"><code>onCreate()</code></a> of <a href="https://developer.android.com/reference/android/app/Application" target="_blank"><code>Application</code></a> to set <a href="ref://../reference/com/naver/maps/map/NaverMapSdk.NcpKeyClient.html" target="_blank"><code>NcpKeyClient</code></a>. As <code>NaverMapSdk</code> is a singleton class, you should call <a href="ref://../reference/com/naver/maps/map/NaverMapSdk.html#getInstance%28android.content.Context%29" target="_blank"><code>getInstance()</code></a> to get an instance.</p>
 <p>The following code example shows how to set a Client ID by calling the API.</p>
-<p><div id="9a38df813d7b4b6f7c918639ba0e8ec0" class="gbcg gbcg-codegroup">
+<p></p><div id="9a38df813d7b4b6f7c918639ba0e8ec0" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-a4e3d0bc5d3eff5ef1023a9429aba6e8" class="gbcg-selector gbcg-active" data-tab="0-a4e3d0bc5d3eff5ef1023a9429aba6e8" data-tab-category="undefined">Java</a>
     <a id="select-1-f4ab1de3723d6ae8a7a315d830dd7ac3" class="gbcg-selector" data-tab="1-f4ab1de3723d6ae8a7a315d830dd7ac3" data-tab-category="undefined">Kotlin</a>
@@ -688,12 +687,12 @@
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-a4e3d0bc5d3eff5ef1023a9429aba6e8" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java"><span class="hljs-keyword">public</span> <span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">YourApplication</span> <span class="hljs-keyword">extends</span> <span class="hljs-title">Application</span> </span>{
+        <pre><code class="lang-Java"><span class="hljs-keyword">public</span> <span class="hljs-keyword">class</span> <span class="hljs-title class_">YourApplication</span> <span class="hljs-keyword">extends</span> <span class="hljs-title class_">Application</span> {
     <span class="hljs-meta">@Override</span>
-    <span class="hljs-function"><span class="hljs-keyword">public</span> <span class="hljs-keyword">void</span> <span class="hljs-title">onCreate</span><span class="hljs-params">()</span> </span>{
-        <span class="hljs-keyword">super</span>.onCreate();
-        NaverMapSdk.getInstance(<span class="hljs-keyword">this</span>).setClient(
-           <span class="hljs-keyword">new</span> NaverMapSdk.NcpKeyClient(<span class="hljs-string">&quot;YOUR_NCP_KEY_ID_HERE&quot;</span>));
+    <span class="hljs-keyword">public</span> <span class="hljs-type">void</span> <span class="hljs-title function_">onCreate</span><span class="hljs-params">()</span> {
+        <span class="hljs-built_in">super</span>.onCreate();
+        NaverMapSdk.getInstance(<span class="hljs-built_in">this</span>).setClient(
+           <span class="hljs-keyword">new</span> <span class="hljs-title class_">NaverMapSdk</span>.NcpKeyClient(<span class="hljs-string">"YOUR_NCP_KEY_ID_HERE"</span>));
     }
 }
 </code></pre>
@@ -703,12 +702,12 @@
       <div>
         <h3 class="gbcg-tabname 0-a4e3d0bc5d3eff5ef1023a9429aba6e8" id="java">Java</h3>
         <div id="0-a4e3d0bc5d3eff5ef1023a9429aba6e8" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java"><span class="hljs-keyword">public</span> <span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">YourApplication</span> <span class="hljs-keyword">extends</span> <span class="hljs-title">Application</span> </span>{
+          <pre><code class="lang-Java"><span class="hljs-keyword">public</span> <span class="hljs-keyword">class</span> <span class="hljs-title class_">YourApplication</span> <span class="hljs-keyword">extends</span> <span class="hljs-title class_">Application</span> {
     <span class="hljs-meta">@Override</span>
-    <span class="hljs-function"><span class="hljs-keyword">public</span> <span class="hljs-keyword">void</span> <span class="hljs-title">onCreate</span><span class="hljs-params">()</span> </span>{
-        <span class="hljs-keyword">super</span>.onCreate();
-        NaverMapSdk.getInstance(<span class="hljs-keyword">this</span>).setClient(
-           <span class="hljs-keyword">new</span> NaverMapSdk.NcpKeyClient(<span class="hljs-string">&quot;YOUR_NCP_KEY_ID_HERE&quot;</span>));
+    <span class="hljs-keyword">public</span> <span class="hljs-type">void</span> <span class="hljs-title function_">onCreate</span><span class="hljs-params">()</span> {
+        <span class="hljs-built_in">super</span>.onCreate();
+        NaverMapSdk.getInstance(<span class="hljs-built_in">this</span>).setClient(
+           <span class="hljs-keyword">new</span> <span class="hljs-title class_">NaverMapSdk</span>.NcpKeyClient(<span class="hljs-string">"YOUR_NCP_KEY_ID_HERE"</span>));
     }
 }
 </code></pre>
@@ -717,11 +716,11 @@
       <div>
         <h3 class="gbcg-tabname 1-f4ab1de3723d6ae8a7a315d830dd7ac3" id="kotlin">Kotlin</h3>
         <div id="1-f4ab1de3723d6ae8a7a315d830dd7ac3" class="gbcg-tab-item gbcb-Kotlin">
-          <pre><code class="lang-Kotlin"><span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">YourApplication</span> : <span class="hljs-type">Application</span></span>() {
-    <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">onCreate</span><span class="hljs-params">()</span> {</span>
-        super.onCreate()
-        NaverMapSdk.getInstance(this).client =
-                NaverMapSdk.NcpKeyClient(<span class="hljs-string">&quot;YOUR_NCP_KEY_ID_HERE&quot;</span>)
+          <pre><code class="lang-Kotlin"><span class="hljs-keyword">class</span> <span class="hljs-title class_">YourApplication</span> : <span class="hljs-type">Application</span>() {
+    <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">onCreate</span><span class="hljs-params">()</span></span> {
+        <span class="hljs-keyword">super</span>.onCreate()
+        NaverMapSdk.getInstance(<span class="hljs-keyword">this</span>).client =
+                NaverMapSdk.NcpKeyClient(<span class="hljs-string">"YOUR_NCP_KEY_ID_HERE"</span>)
     }
 }
 </code></pre>
@@ -729,15 +728,15 @@
       </div>
     </div>
   </div>
-</div></p>
+</div><p></p>
 <h2 id="display-maps">Display maps</h2>
-<p>Set your Client ID and add a <code>MapFragment</code> to your app&#x2019;s layout, and a map is displayed on your app screen.</p>
+<p>Set your Client ID and add a <code>MapFragment</code> to your app’s layout, and a map is displayed on your app screen.</p>
 <p>The following code example adds a <code>MapFragment</code> in the <code>&lt;FragmentContainerView&gt;</code> element to the XML layout to display a map.</p>
 <pre><code class="lang-XML"><span class="hljs-tag">&lt;<span class="hljs-name">androidx.fragment.app.FragmentContainerView</span>
-    <span class="hljs-attr">android:id</span>=<span class="hljs-string">&quot;@+id/map_fragment&quot;</span>
-    <span class="hljs-attr">android:layout_width</span>=<span class="hljs-string">&quot;match_parent&quot;</span>
-    <span class="hljs-attr">android:layout_height</span>=<span class="hljs-string">&quot;match_parent&quot;</span>
-    <span class="hljs-attr">android:name</span>=<span class="hljs-string">&quot;com.naver.maps.map.MapFragment&quot;</span> /&gt;</span>
+    <span class="hljs-attr">android:id</span>=<span class="hljs-string">"@+id/map_fragment"</span>
+    <span class="hljs-attr">android:layout_width</span>=<span class="hljs-string">"match_parent"</span>
+    <span class="hljs-attr">android:layout_height</span>=<span class="hljs-string">"match_parent"</span>
+    <span class="hljs-attr">android:name</span>=<span class="hljs-string">"com.naver.maps.map.MapFragment"</span> /&gt;</span>
 </code></pre>
 <h2 id="authentication-failure-handling">Authentication failure handling</h2>
 <p>If the Client ID or type you set is invalid or your quota limit is exceeded, a map is not displayed, and an authentication error message is displayed as a toast and in Logcat. You can get the authentication failure event by adding <a href="ref://../reference/com/naver/maps/map/NaverMapSdk.OnAuthFailedListener.html" target="_blank"><code>OnAuthFailedListener</code></a> to the <a href="ref://../reference/com/naver/maps/map/NaverMapSdk.html#setOnAuthFailedListener%28com.naver.maps.map.NaverMapSdk.OnAuthFailedListener%29" target="_blank"><code>NaverMapSdk.onAuthFailedListener</code></a> property. Once the listener is added, the <a href="ref://../reference/com/naver/maps/map/NaverMapSdk.OnAuthFailedListener.html#onAuthFailed%28com.naver.maps.map.NaverMapSdk.AuthFailedException%29" target="_blank"><code>onAuthFailed()</code></a> callback method is called, instead of displaying a toast message, when authentication fails.</p>
@@ -809,12 +808,56 @@
     <script>
         var gitbook = gitbook || [];
         gitbook.push(function() {
-            gitbook.page.hasChanged({"page":{"title":"Get Started","level":"2.1","depth":1,"next":{"title":"Map and Coordinates","level":"2.2","depth":1,"ref":"","articles":[{"title":"Map Object","level":"2.2.1","depth":2,"path":"2-1.md","ref":"2-1.md","articles":[]},{"title":"Coordinates Object","level":"2.2.2","depth":2,"path":"2-2.md","ref":"2-2.md","articles":[]},{"title":"Map Options","level":"2.2.3","depth":2,"path":"2-3.md","ref":"2-3.md","articles":[]}]},"previous":{"title":"Introduction","level":"1.2","depth":1,"path":"0.md","ref":"0.md","articles":[]},"dir":"ltr"},"config":{"plugins":["otherlink","codegroup"],"styles":{"pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css","website":"styles/website.css"},"pluginsConfig":{"otherlink":{},"codegroup":{"defaultTabName":"Code","rememberTabs":"false","tabNameSeperator":"::"},"highlight":{},"search":{},"lunr":{"maxIndexSize":1000000,"ignoreSpecialCharacters":false},"sharing":{"facebook":true,"twitter":true,"google":false,"weibo":false,"instapaper":false,"vk":false,"all":["facebook","google","twitter","weibo","instapaper"]},"fontsettings":{"theme":"white","family":"sans","size":2},"theme-default":{"styles":{"pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css","website":"styles/website.css"},"showLevel":false}},"theme":"default","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56}},"structure":{"langs":"LANGS.md","readme":"home.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"NAVER Map Android SDK","gitbook":"*"},"file":{"path":"1.md","mtime":"2026-11-09T00:10:25.404Z","type":"markdown"},"gitbook":{"version":"3.2.3","time":"2026-11-09T00:10:32.318Z"},"basePath":".","book":{"language":""}});
+            gitbook.page.hasChanged({"page":{"title":"Get Started","level":"2.1","depth":1,"next":{"title":"Map and Coordinates","level":"2.2","depth":1,"ref":"","articles":[{"title":"Map Object","level":"2.2.1","depth":2,"path":"2-1.md","ref":"2-1.md","articles":[]},{"title":"Coordinates Object","level":"2.2.2","depth":2,"path":"2-2.md","ref":"2-2.md","articles":[]},{"title":"Map Options","level":"2.2.3","depth":2,"path":"2-3.md","ref":"2-3.md","articles":[]}]},"previous":{"title":"Introduction","level":"1.2","depth":1,"path":"0.md","ref":"0.md","articles":[]},"dir":"ltr"},"config":{"plugins":["otherlink","codegroup","sharing","br-end-tag"],"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"pluginsConfig":{"search":{},"otherlink":{},"br-end-tag":{},"lunr":{"maxIndexSize":1000000,"ignoreSpecialCharacters":false},"codegroup":{"defaultTabName":"Code","rememberTabs":"false","tabNameSeperator":"::"},"fontsettings":{"theme":"white","family":"sans","size":2},"highlight":{},"sharing":{"facebook":true,"twitter":true,"google":false,"weibo":false,"instapaper":false,"vk":false,"all":["facebook","google","twitter","weibo","instapaper"]},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"home.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"NAVER Map Android SDK","gitbook":"*"},"file":{"path":"1.md","mtime":"2026-12-24T02:44:00.012Z","type":"markdown"},"gitbook":{"version":"6.2.2","time":"2026-12-24T02:44:19.090Z"},"basePath":".","book":{"language":""}});
         });
     </script>
 </div>
 
         
+    <noscript>
+        <style>
+            .honkit-cloak {
+                display: block !important;
+            }
+        </style>
+    </noscript>
+    <script>
+        // Restore sidebar state as critical path for prevent layout shift
+        function __init__getSidebarState(defaultValue){
+            var baseKey = "";
+            var key = baseKey + ":sidebar";
+            try {
+                var value = localStorage[key];
+                if (value === undefined) {
+                    return defaultValue;
+                }
+                var parsed = JSON.parse(value);
+                return parsed == null ? defaultValue : parsed;
+            } catch (e) {
+                return defaultValue;
+            }
+        }
+        function __init__restoreLastSidebarState() {
+            var isMobile = window.matchMedia("(max-width: 600px)").matches;
+            if (isMobile) {
+                // Init last state if not mobile
+                return;
+            }
+            var sidebarState = __init__getSidebarState(true);
+            var book = document.querySelector(".book");
+            // Show sidebar if it enabled
+            if (sidebarState && book) {
+                book.classList.add("without-animation", "with-summary");
+            }
+        }
+
+        try {
+            __init__restoreLastSidebarState();
+        } finally {
+            var book = document.querySelector(".book");
+            book.classList.remove("honkit-cloak");
+        }
+    </script>
     <script src="gitbook/gitbook.js"></script>
     <script src="gitbook/theme.js"></script>
     
@@ -824,6 +867,10 @@
     
         
         <script src="gitbook/gitbook-plugin-codegroup/code.group.js"></script>
+        
+    
+        
+        <script src="gitbook/gitbook-plugin-sharing/buttons.js"></script>
         
     
         
@@ -843,11 +890,7 @@
         
     
         
-        <script src="gitbook/gitbook-plugin-sharing/buttons.js"></script>
-        
-    
-        
-        <script src="gitbook/gitbook-plugin-fontsettings/fontsettings.js"></script>
+        <script src="gitbook/@honkit/honkit-plugin-fontsettings/fontsettings.js"></script>
         
     
 

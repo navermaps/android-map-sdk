@@ -3,11 +3,10 @@
 <html lang="" >
     <head>
         <meta charset="UTF-8">
-        <meta content="text/html; charset=utf-8" http-equiv="Content-Type">
         <title>시작하기 · 네이버 지도 안드로이드 SDK</title>
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />
         <meta name="description" content="">
-        <meta name="generator" content="GitBook 3.2.3">
+        <meta name="generator" content="HonKit 6.2.2">
         
         
         
@@ -21,7 +20,7 @@
                 
             
                 
-                <link rel="stylesheet" href="gitbook/gitbook-plugin-highlight/website.css">
+                <link rel="stylesheet" href="gitbook/@honkit/honkit-plugin-highlight/website.css">
                 
             
                 
@@ -29,7 +28,7 @@
                 
             
                 
-                <link rel="stylesheet" href="gitbook/gitbook-plugin-fontsettings/website.css">
+                <link rel="stylesheet" href="gitbook/@honkit/honkit-plugin-fontsettings/website.css">
                 
             
         
@@ -68,7 +67,7 @@
     </head>
     <body>
         
-<div class="book">
+<div class="book honkit-cloak">
     <div class="book-summary">
         
             
@@ -525,8 +524,8 @@
     <li class="divider"></li>
 
     <li>
-        <a href="https://www.gitbook.com" target="blank" class="gitbook-link">
-            Published with GitBook
+        <a href="https://github.com/honkit/honkit" target="blank" class="gitbook-link">
+            Published with HonKit
         </a>
     </li>
 </ul>
@@ -564,30 +563,30 @@
     
                                 <section class="normal markdown-section">
                                 
-                                <h1 id="&#xC2DC;&#xC791;&#xD558;&#xAE30;">&#xC2DC;&#xC791;&#xD558;&#xAE30;</h1>
-<p>&#xB124;&#xC774;&#xBC84; &#xC9C0;&#xB3C4; SDK&#xB97C; &#xC0AC;&#xC6A9;&#xD558;&#xAE30; &#xC704;&#xD574;&#xC11C;&#xB294; &#xB124;&#xC774;&#xBC84; &#xD074;&#xB77C;&#xC6B0;&#xB4DC; &#xD50C;&#xB7AB;&#xD3FC;&#xC5D0;&#xC11C; &#xD074;&#xB77C;&#xC774;&#xC5B8;&#xD2B8; ID&#xB97C; &#xBC1C;&#xAE09;&#xBC1B;&#xACE0;, &#xBC1C;&#xAE09;&#xBC1B;&#xC740; ID&#xB97C; SDK&#xC5D0; &#xC9C0;&#xC815;&#xD574;&#xC57C; &#xD569;&#xB2C8;&#xB2E4;.</p>
-<h2 id="&#xC9C0;&#xC6D0;-os-&#xBC84;&#xC804;">&#xC9C0;&#xC6D0; OS &#xBC84;&#xC804;</h2>
-<p>&#xB124;&#xC774;&#xBC84; &#xC9C0;&#xB3C4; SDK&#xB294; &#xC548;&#xB4DC;&#xB85C;&#xC774;&#xB4DC; OS &#xBC84;&#xC804; 5.0(API &#xB808;&#xBCA8; 21) &#xC774;&#xC0C1;&#xC5D0;&#xC11C; &#xC0AC;&#xC6A9;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<h2 id="&#xD074;&#xB77C;&#xC774;&#xC5B8;&#xD2B8;-id-&#xBC1C;&#xAE09;">&#xD074;&#xB77C;&#xC774;&#xC5B8;&#xD2B8; ID &#xBC1C;&#xAE09;</h2>
-<p>&#xB124;&#xC774;&#xBC84; &#xC9C0;&#xB3C4; SDK&#xB97C; &#xC0AC;&#xC6A9;&#xD558;&#xB824;&#xBA74; &#xB2E4;&#xC74C;&#xACFC; &#xAC19;&#xC774; &#xC560;&#xD50C;&#xB9AC;&#xCF00;&#xC774;&#xC158;&#xC744; &#xB4F1;&#xB85D;&#xD558;&#xACE0; &#xD074;&#xB77C;&#xC774;&#xC5B8;&#xD2B8; ID&#xB97C; &#xBC1C;&#xAE09;&#xBC1B;&#xC544;&#xC57C; &#xD569;&#xB2C8;&#xB2E4;.</p>
+                                <h1 id="시작하기">시작하기</h1>
+<p>네이버 지도 SDK를 사용하기 위해서는 네이버 클라우드 플랫폼에서 클라이언트 ID를 발급받고, 발급받은 ID를 SDK에 지정해야 합니다.</p>
+<h2 id="지원-os-버전">지원 OS 버전</h2>
+<p>네이버 지도 SDK는 안드로이드 OS 버전 5.0(API 레벨 21) 이상에서 사용할 수 있습니다.</p>
+<h2 id="클라이언트-id-발급">클라이언트 ID 발급</h2>
+<p>네이버 지도 SDK를 사용하려면 다음과 같이 애플리케이션을 등록하고 클라이언트 ID를 발급받아야 합니다.</p>
 <ol>
-<li><a href="https://www.ncloud.com" target="_blank">&#xB124;&#xC774;&#xBC84; &#xD074;&#xB77C;&#xC6B0;&#xB4DC; &#xD50C;&#xB7AB;&#xD3FC;</a>&#xC5D0; &#xB85C;&#xADF8;&#xC778;&#xD55C; &#xD6C4; <a href="https://console.ncloud.com" target="_blank">&#xCF58;&#xC194;</a>&#xC5D0; &#xB4E4;&#xC5B4;&#xAC11;&#xB2C8;&#xB2E4;.</li>
-<li><strong>Services</strong>&#xC5D0;&#xC11C; <strong>Application Services</strong> &#xD558;&#xC704;&#xC758; <strong>Maps</strong>&#xB97C; &#xC120;&#xD0DD;&#xD569;&#xB2C8;&#xB2E4;.</li>
-<li><strong>Application &#xB4F1;&#xB85D;</strong>&#xC744; &#xC120;&#xD0DD;&#xD558;&#xACE0; <strong>API &#xC120;&#xD0DD;</strong> &#xD558;&#xC704;&#xC758; <strong>Dynamic Map</strong>&#xC744; &#xCCB4;&#xD06C;&#xD569;&#xB2C8;&#xB2E4;.<ul>
-<li>&#xC120;&#xD0DD;&#xD558;&#xC9C0; &#xC54A;&#xC73C;&#xBA74; &#xC778;&#xC99D; &#xC2E4;&#xD328; &#xC624;&#xB958;(429)&#xAC00; &#xBC1C;&#xC0DD;&#xD569;&#xB2C8;&#xB2E4;.</li>
+<li><a href="https://www.ncloud.com" target="_blank">네이버 클라우드 플랫폼</a>에 로그인한 후 <a href="https://console.ncloud.com" target="_blank">콘솔</a>에 들어갑니다.</li>
+<li><strong>Services</strong>에서 <strong>Application Services</strong> 하위의 <strong>Maps</strong>를 선택합니다.</li>
+<li><strong>Application 등록</strong>을 선택하고 <strong>API 선택</strong> 하위의 <strong>Dynamic Map</strong>을 체크합니다.<ul>
+<li>선택하지 않으면 인증 실패 오류(429)가 발생합니다.</li>
 </ul>
 </li>
-<li>Android &#xC571; &#xD328;&#xD0A4;&#xC9C0; &#xC774;&#xB984;&#xC5D0; &#xB124;&#xC774;&#xBC84; &#xC9C0;&#xB3C4; SDK&#xB97C; &#xC0AC;&#xC6A9;&#xD558;&#xACE0;&#xC790; &#xD558;&#xB294; &#xC571;&#xC758; &#xD328;&#xD0A4;&#xC9C0;&#xBA85;&#xC744; &#xCD94;&#xAC00;&#xD558;&#xACE0; &#xB4F1;&#xB85D;&#xD569;&#xB2C8;&#xB2E4;.<ul>
-<li>&#xC62C;&#xBC14;&#xB974;&#xAC8C; &#xC785;&#xB825;&#xD558;&#xC9C0; &#xC54A;&#xC73C;&#xBA74; &#xC778;&#xC99D; &#xC2E4;&#xD328; &#xC624;&#xB958;(401)&#xAC00; &#xBC1C;&#xC0DD;&#xD569;&#xB2C8;&#xB2E4;.</li>
+<li>Android 앱 패키지 이름에 네이버 지도 SDK를 사용하고자 하는 앱의 패키지명을 추가하고 등록합니다.<ul>
+<li>올바르게 입력하지 않으면 인증 실패 오류(401)가 발생합니다.</li>
 </ul>
 </li>
-<li>&#xB4F1;&#xB85D;&#xD55C; &#xC560;&#xD50C;&#xB9AC;&#xCF00;&#xC774;&#xC158;&#xC758; &#xC778;&#xC99D; &#xC815;&#xBCF4;&#xB97C; &#xC120;&#xD0DD;&#xD574; &#xD0A4; ID&#xB97C; &#xD655;&#xC778;&#xD569;&#xB2C8;&#xB2E4;.</li>
+<li>등록한 애플리케이션의 인증 정보를 선택해 키 ID를 확인합니다.</li>
 </ol>
-<p>&#xC790;&#xC138;&#xD55C; &#xBC29;&#xBC95;&#xC740; <a href="https://guide.ncloud-docs.com/docs/ko/application-maps-app-vpc" target="_blank">Application &#xC0AC;&#xC6A9; &#xAC00;&#xC774;&#xB4DC;</a>&#xB97C; &#xCC38;&#xC870;&#xD558;&#xC138;&#xC694;.</p>
-<h2 id="&#xC758;&#xC874;&#xC131;-&#xCD94;&#xAC00;">&#xC758;&#xC874;&#xC131; &#xCD94;&#xAC00;</h2>
-<p>&#xB124;&#xC774;&#xBC84; &#xC9C0;&#xB3C4; SDK&#xB294; <code>https://repository.map.naver.com/archive/maven</code> Maven &#xC800;&#xC7A5;&#xC18C;&#xC5D0;&#xC11C; &#xBC30;&#xD3EC;&#xB429;&#xB2C8;&#xB2E4;. &#xB8E8;&#xD2B8; &#xD504;&#xB85C;&#xC81D;&#xD2B8;&#xC758; <code>build.gradle</code>&#xC5D0; &#xC800;&#xC7A5;&#xC18C; &#xC124;&#xC815;&#xC744; &#xCD94;&#xAC00;&#xD569;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xC800;&#xC7A5;&#xC18C; &#xC124;&#xC815;&#xC744; &#xCD94;&#xAC00;&#xD55C; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="47c908f629ea44726e0b06c167bccf49" class="gbcg gbcg-codegroup">
+<p>자세한 방법은 <a href="https://guide.ncloud-docs.com/docs/ko/application-maps-app-vpc" target="_blank">Application 사용 가이드</a>를 참조하세요.</p>
+<h2 id="의존성-추가">의존성 추가</h2>
+<p>네이버 지도 SDK는 <code>https://repository.map.naver.com/archive/maven</code> Maven 저장소에서 배포됩니다. 루트 프로젝트의 <code>build.gradle</code>에 저장소 설정을 추가합니다.</p>
+<p>다음은 저장소 설정을 추가한 예제입니다.</p>
+<p></p><div id="47c908f629ea44726e0b06c167bccf49" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-b4a666224b2614b47eacf61d6af92dcd" class="gbcg-selector gbcg-active" data-tab="0-b4a666224b2614b47eacf61d6af92dcd" data-tab-category="gradle">Groovy</a>
     <a id="select-1-b6b32160aec1c3a415ff91cc164cfe64" class="gbcg-selector" data-tab="1-b6b32160aec1c3a415ff91cc164cfe64" data-tab-category="gradle">Kotlin</a>
@@ -600,7 +599,7 @@
         google()
         mavenCentral()
         maven {
-            url <span class="hljs-string">&apos;https://repository.map.naver.com/archive/maven&apos;</span>
+            url <span class="hljs-string">'https://repository.map.naver.com/archive/maven'</span>
         }
     }
 }
@@ -616,7 +615,7 @@
         google()
         mavenCentral()
         maven {
-            url <span class="hljs-string">&apos;https://repository.map.naver.com/archive/maven&apos;</span>
+            url <span class="hljs-string">'https://repository.map.naver.com/archive/maven'</span>
         }
     }
 }
@@ -630,7 +629,7 @@
     repositories {
         google()
         mavenCentral()
-        maven(<span class="hljs-string">&quot;https://repository.map.naver.com/archive/maven&quot;</span>)
+        maven(<span class="hljs-string">"https://repository.map.naver.com/archive/maven"</span>)
     }
 }
 </code></pre>
@@ -638,65 +637,65 @@
       </div>
     </div>
   </div>
-</div></p>
-<p>&#xADF8;&#xB9AC;&#xACE0; &#xC571; &#xBAA8;&#xB4C8;&#xC758; <code>build.gradle</code>&#xC5D0; &#xB124;&#xC774;&#xBC84; &#xC9C0;&#xB3C4; SDK&#xC5D0; &#xB300;&#xD55C; &#xC758;&#xC874;&#xC131;&#xC744; &#xC120;&#xC5B8;&#xD569;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xB124;&#xC774;&#xBC84; &#xC9C0;&#xB3C4; SDK&#xC5D0; &#xB300;&#xD55C; &#xC758;&#xC874;&#xC131;&#xC744; &#xC120;&#xC5B8;&#xD55C; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="f9329cd4f68f79a86bbafc55dbee653e" class="gbcg gbcg-codegroup">
+</div><p></p>
+<p>그리고 앱 모듈의 <code>build.gradle</code>에 네이버 지도 SDK에 대한 의존성을 선언합니다.</p>
+<p>다음은 네이버 지도 SDK에 대한 의존성을 선언한 예제입니다.</p>
+<p></p><div id="ab0597faee57bab6d50933c5e4160e98" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
-    <a id="select-0-5e8af1c5375f79d0816ee956b71e3323" class="gbcg-selector gbcg-active" data-tab="0-5e8af1c5375f79d0816ee956b71e3323" data-tab-category="gradle">Groovy</a>
-    <a id="select-1-48fbe3a4e215601c99170b925b59045f" class="gbcg-selector" data-tab="1-48fbe3a4e215601c99170b925b59045f" data-tab-category="gradle">Kotlin</a>
+    <a id="select-0-c22f98b4631c553d137283068e5398e2" class="gbcg-selector gbcg-active" data-tab="0-c22f98b4631c553d137283068e5398e2" data-tab-category="gradle">Groovy</a>
+    <a id="select-1-7bad3ecabadd4f0cdf00a838e33ac567" class="gbcg-selector" data-tab="1-7bad3ecabadd4f0cdf00a838e33ac567" data-tab-category="gradle">Kotlin</a>
   </div>
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
-      <div id="0-5e8af1c5375f79d0816ee956b71e3323" class="gbcg-tab-item gbcb-Groovy">
+      <div id="0-c22f98b4631c553d137283068e5398e2" class="gbcg-tab-item gbcb-Groovy">
         <pre><code class="lang-Gradle"><span class="hljs-keyword">dependencies</span> {
-    <span class="hljs-comment">// &#xB124;&#xC774;&#xBC84; &#xC9C0;&#xB3C4; SDK</span>
-    implementation <span class="hljs-string">&apos;com.naver.maps:map-sdk:3.24.1&apos;</span>
+    <span class="hljs-comment">// 네이버 지도 SDK</span>
+    implementation <span class="hljs-string">'com.naver.maps:map-sdk:3.24.3'</span>
 }
 </code></pre>
       </div>
     </div>
     <div class="gbcg-tab-item-cntr">
       <div>
-        <h3 class="gbcg-tabname 0-5e8af1c5375f79d0816ee956b71e3323" id="groovy">Groovy</h3>
-        <div id="0-5e8af1c5375f79d0816ee956b71e3323" class="gbcg-tab-item gbcb-Groovy">
+        <h3 class="gbcg-tabname 0-c22f98b4631c553d137283068e5398e2" id="groovy">Groovy</h3>
+        <div id="0-c22f98b4631c553d137283068e5398e2" class="gbcg-tab-item gbcb-Groovy">
           <pre><code class="lang-Gradle"><span class="hljs-keyword">dependencies</span> {
-    <span class="hljs-comment">// &#xB124;&#xC774;&#xBC84; &#xC9C0;&#xB3C4; SDK</span>
-    implementation <span class="hljs-string">&apos;com.naver.maps:map-sdk:3.24.1&apos;</span>
+    <span class="hljs-comment">// 네이버 지도 SDK</span>
+    implementation <span class="hljs-string">'com.naver.maps:map-sdk:3.24.3'</span>
 }
 </code></pre>
         </div>
       </div>
       <div>
-        <h3 class="gbcg-tabname 1-48fbe3a4e215601c99170b925b59045f" id="kotlin">Kotlin</h3>
-        <div id="1-48fbe3a4e215601c99170b925b59045f" class="gbcg-tab-item gbcb-Kotlin">
+        <h3 class="gbcg-tabname 1-7bad3ecabadd4f0cdf00a838e33ac567" id="kotlin">Kotlin</h3>
+        <div id="1-7bad3ecabadd4f0cdf00a838e33ac567" class="gbcg-tab-item gbcb-Kotlin">
           <pre><code class="lang-Kotlin">dependencies {
-    <span class="hljs-comment">// &#xB124;&#xC774;&#xBC84; &#xC9C0;&#xB3C4; SDK</span>
-    implementation(<span class="hljs-string">&quot;com.naver.maps:map-sdk:3.24.1&quot;</span>)
+    <span class="hljs-comment">// 네이버 지도 SDK</span>
+    implementation(<span class="hljs-string">"com.naver.maps:map-sdk:3.24.3"</span>)
 }
 </code></pre>
         </div>
       </div>
     </div>
   </div>
-</div></p>
-<h2 id="&#xD074;&#xB77C;&#xC774;&#xC5B8;&#xD2B8;-id-&#xC9C0;&#xC815;">&#xD074;&#xB77C;&#xC774;&#xC5B8;&#xD2B8; ID &#xC9C0;&#xC815;</h2>
-<p>&#xBC1C;&#xAE09;&#xBC1B;&#xC740; &#xD074;&#xB77C;&#xC774;&#xC5B8;&#xD2B8; ID&#xB97C; SDK&#xC5D0; &#xC9C0;&#xC815;&#xD558;&#xBA74; &#xC9C0;&#xB3C4; API&#xB97C; &#xC0AC;&#xC6A9;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xD074;&#xB77C;&#xC774;&#xC5B8;&#xD2B8; ID&#xB294; &#xB450; &#xAC00;&#xC9C0; &#xBC29;&#xC2DD;&#xC73C;&#xB85C; &#xC9C0;&#xC815;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<h3 id="androidmanifestxml&#xC5D0;-&#xC9C0;&#xC815;">AndroidManifest.xml&#xC5D0; &#xC9C0;&#xC815;</h3>
-<p><a href="https://developer.android.com/guide/topics/manifest/manifest-intro" target="_blank"><code>AndroidManifest.xml</code></a>&#xC758; <a href="https://developer.android.com/guide/topics/manifest/meta-data-element" target="_blank"><code>&lt;meta-data&gt;</code></a>&#xB85C; &#xD074;&#xB77C;&#xC774;&#xC5B8;&#xD2B8; ID&#xB97C; &#xC9C0;&#xC815;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. <a href="https://developer.android.com/guide/topics/manifest/application-element" target="_blank"><code>&lt;application&gt;</code></a> &#xC544;&#xB798;&#xC5D0; <code>&lt;meta-data&gt;</code> &#xC694;&#xC18C;&#xB97C; &#xCD94;&#xAC00;&#xD558;&#xACE0;, <code>name</code>&#xC73C;&#xB85C; <code>com.naver.maps.map.NCP_KEY_ID</code>&#xB97C;, <code>value</code>&#xB85C; &#xBC1C;&#xAE09;&#xBC1B;&#xC740; &#xD074;&#xB77C;&#xC774;&#xC5B8;&#xD2B8; ID&#xB97C; &#xC9C0;&#xC815;&#xD569;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; <code>AndroidManifext.xml</code>&#xC5D0; &#xD074;&#xB77C;&#xC774;&#xC5B8;&#xD2B8; ID&#xB97C; &#xC9C0;&#xC815;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
+</div><p></p>
+<h2 id="클라이언트-id-지정">클라이언트 ID 지정</h2>
+<p>발급받은 클라이언트 ID를 SDK에 지정하면 지도 API를 사용할 수 있습니다. 클라이언트 ID는 두 가지 방식으로 지정할 수 있습니다.</p>
+<h3 id="androidmanifestxml에-지정">AndroidManifest.xml에 지정</h3>
+<p><a href="https://developer.android.com/guide/topics/manifest/manifest-intro" target="_blank"><code>AndroidManifest.xml</code></a>의 <a href="https://developer.android.com/guide/topics/manifest/meta-data-element" target="_blank"><code>&lt;meta-data&gt;</code></a>로 클라이언트 ID를 지정할 수 있습니다. <a href="https://developer.android.com/guide/topics/manifest/application-element" target="_blank"><code>&lt;application&gt;</code></a> 아래에 <code>&lt;meta-data&gt;</code> 요소를 추가하고, <code>name</code>으로 <code>com.naver.maps.map.NCP_KEY_ID</code>를, <code>value</code>로 발급받은 클라이언트 ID를 지정합니다.</p>
+<p>다음은 <code>AndroidManifext.xml</code>에 클라이언트 ID를 지정하는 예제입니다.</p>
 <pre><code class="lang-XML"><span class="hljs-tag">&lt;<span class="hljs-name">manifest</span>&gt;</span>
     <span class="hljs-tag">&lt;<span class="hljs-name">application</span>&gt;</span>
         <span class="hljs-tag">&lt;<span class="hljs-name">meta-data</span>
-            <span class="hljs-attr">android:name</span>=<span class="hljs-string">&quot;com.naver.maps.map.NCP_KEY_ID&quot;</span>
-            <span class="hljs-attr">android:value</span>=<span class="hljs-string">&quot;YOUR_NCP_KEY_ID_HERE&quot;</span> /&gt;</span>
+            <span class="hljs-attr">android:name</span>=<span class="hljs-string">"com.naver.maps.map.NCP_KEY_ID"</span>
+            <span class="hljs-attr">android:value</span>=<span class="hljs-string">"YOUR_NCP_KEY_ID_HERE"</span> /&gt;</span>
     <span class="hljs-tag">&lt;/<span class="hljs-name">application</span>&gt;</span>
 <span class="hljs-tag">&lt;/<span class="hljs-name">manifest</span>&gt;</span>
 </code></pre>
-<h3 id="api&#xB97C;-&#xD638;&#xCD9C;&#xD574;-&#xC9C0;&#xC815;">API&#xB97C; &#xD638;&#xCD9C;&#xD574; &#xC9C0;&#xC815;</h3>
-<p><code>AndroidManifest.xml</code>&#xC744; &#xC218;&#xC815;&#xD558;&#xC9C0; &#xC54A;&#xACE0; API&#xB97C; &#xD638;&#xCD9C;&#xD574; &#xD074;&#xB77C;&#xC774;&#xC5B8;&#xD2B8; ID&#xB97C; &#xC9C0;&#xC815;&#xD560; &#xC218;&#xB3C4; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. <a href="https://developer.android.com/reference/android/app/Application" target="_blank"><code>Application</code></a>&#xC758; <a href="https://developer.android.com/reference/android/app/Application#onCreate%28%29" target="_blank"><code>onCreate()</code></a> &#xB0B4;&#xC5D0;&#xC11C; <a href="ref://../reference/com/naver/maps/map/NaverMapSdk.html#setClient%28com.naver.maps.map.NaverMapSdk.Client%29" target="_blank"><code>NaverMapSdk.setClient()</code></a>&#xB97C; &#xD638;&#xCD9C;&#xD574; <a href="ref://../reference/com/naver/maps/map/NaverMapSdk.NcpKeyClient.html" target="_blank"><code>NcpKeyClient</code></a>&#xB97C; &#xC9C0;&#xC815;&#xD569;&#xB2C8;&#xB2E4;. <code>NaverMapSdk</code>&#xB294; &#xC2F1;&#xAE00;&#xD1A4; &#xD074;&#xB798;&#xC2A4;&#xC774;&#xBBC0;&#xB85C; <a href="ref://../reference/com/naver/maps/map/NaverMapSdk.html#getInstance%28android.content.Context%29" target="_blank"><code>getInstance()</code></a>&#xB97C; &#xC0AC;&#xC6A9;&#xD574; &#xC778;&#xC2A4;&#xD134;&#xC2A4;&#xB97C; &#xC5BB;&#xC5B4;&#xC640;&#xC57C; &#xD569;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; API&#xB97C; &#xD638;&#xCD9C;&#xD574; &#xD074;&#xB77C;&#xC774;&#xC5B8;&#xD2B8; ID&#xB97C; &#xC9C0;&#xC815;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="9a38df813d7b4b6f7c918639ba0e8ec0" class="gbcg gbcg-codegroup">
+<h3 id="api를-호출해-지정">API를 호출해 지정</h3>
+<p><code>AndroidManifest.xml</code>을 수정하지 않고 API를 호출해 클라이언트 ID를 지정할 수도 있습니다. <a href="https://developer.android.com/reference/android/app/Application" target="_blank"><code>Application</code></a>의 <a href="https://developer.android.com/reference/android/app/Application#onCreate%28%29" target="_blank"><code>onCreate()</code></a> 내에서 <a href="ref://../reference/com/naver/maps/map/NaverMapSdk.html#setClient%28com.naver.maps.map.NaverMapSdk.Client%29" target="_blank"><code>NaverMapSdk.setClient()</code></a>를 호출해 <a href="ref://../reference/com/naver/maps/map/NaverMapSdk.NcpKeyClient.html" target="_blank"><code>NcpKeyClient</code></a>를 지정합니다. <code>NaverMapSdk</code>는 싱글톤 클래스이므로 <a href="ref://../reference/com/naver/maps/map/NaverMapSdk.html#getInstance%28android.content.Context%29" target="_blank"><code>getInstance()</code></a>를 사용해 인스턴스를 얻어와야 합니다.</p>
+<p>다음은 API를 호출해 클라이언트 ID를 지정하는 예제입니다.</p>
+<p></p><div id="9a38df813d7b4b6f7c918639ba0e8ec0" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-a4e3d0bc5d3eff5ef1023a9429aba6e8" class="gbcg-selector gbcg-active" data-tab="0-a4e3d0bc5d3eff5ef1023a9429aba6e8" data-tab-category="undefined">Java</a>
     <a id="select-1-f4ab1de3723d6ae8a7a315d830dd7ac3" class="gbcg-selector" data-tab="1-f4ab1de3723d6ae8a7a315d830dd7ac3" data-tab-category="undefined">Kotlin</a>
@@ -704,12 +703,12 @@
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-a4e3d0bc5d3eff5ef1023a9429aba6e8" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java"><span class="hljs-keyword">public</span> <span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">YourApplication</span> <span class="hljs-keyword">extends</span> <span class="hljs-title">Application</span> </span>{
+        <pre><code class="lang-Java"><span class="hljs-keyword">public</span> <span class="hljs-keyword">class</span> <span class="hljs-title class_">YourApplication</span> <span class="hljs-keyword">extends</span> <span class="hljs-title class_">Application</span> {
     <span class="hljs-meta">@Override</span>
-    <span class="hljs-function"><span class="hljs-keyword">public</span> <span class="hljs-keyword">void</span> <span class="hljs-title">onCreate</span><span class="hljs-params">()</span> </span>{
-        <span class="hljs-keyword">super</span>.onCreate();
-        NaverMapSdk.getInstance(<span class="hljs-keyword">this</span>).setClient(
-           <span class="hljs-keyword">new</span> NaverMapSdk.NcpKeyClient(<span class="hljs-string">&quot;YOUR_NCP_KEY_ID_HERE&quot;</span>));
+    <span class="hljs-keyword">public</span> <span class="hljs-type">void</span> <span class="hljs-title function_">onCreate</span><span class="hljs-params">()</span> {
+        <span class="hljs-built_in">super</span>.onCreate();
+        NaverMapSdk.getInstance(<span class="hljs-built_in">this</span>).setClient(
+           <span class="hljs-keyword">new</span> <span class="hljs-title class_">NaverMapSdk</span>.NcpKeyClient(<span class="hljs-string">"YOUR_NCP_KEY_ID_HERE"</span>));
     }
 }
 </code></pre>
@@ -719,12 +718,12 @@
       <div>
         <h3 class="gbcg-tabname 0-a4e3d0bc5d3eff5ef1023a9429aba6e8" id="java">Java</h3>
         <div id="0-a4e3d0bc5d3eff5ef1023a9429aba6e8" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java"><span class="hljs-keyword">public</span> <span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">YourApplication</span> <span class="hljs-keyword">extends</span> <span class="hljs-title">Application</span> </span>{
+          <pre><code class="lang-Java"><span class="hljs-keyword">public</span> <span class="hljs-keyword">class</span> <span class="hljs-title class_">YourApplication</span> <span class="hljs-keyword">extends</span> <span class="hljs-title class_">Application</span> {
     <span class="hljs-meta">@Override</span>
-    <span class="hljs-function"><span class="hljs-keyword">public</span> <span class="hljs-keyword">void</span> <span class="hljs-title">onCreate</span><span class="hljs-params">()</span> </span>{
-        <span class="hljs-keyword">super</span>.onCreate();
-        NaverMapSdk.getInstance(<span class="hljs-keyword">this</span>).setClient(
-           <span class="hljs-keyword">new</span> NaverMapSdk.NcpKeyClient(<span class="hljs-string">&quot;YOUR_NCP_KEY_ID_HERE&quot;</span>));
+    <span class="hljs-keyword">public</span> <span class="hljs-type">void</span> <span class="hljs-title function_">onCreate</span><span class="hljs-params">()</span> {
+        <span class="hljs-built_in">super</span>.onCreate();
+        NaverMapSdk.getInstance(<span class="hljs-built_in">this</span>).setClient(
+           <span class="hljs-keyword">new</span> <span class="hljs-title class_">NaverMapSdk</span>.NcpKeyClient(<span class="hljs-string">"YOUR_NCP_KEY_ID_HERE"</span>));
     }
 }
 </code></pre>
@@ -733,11 +732,11 @@
       <div>
         <h3 class="gbcg-tabname 1-f4ab1de3723d6ae8a7a315d830dd7ac3" id="kotlin">Kotlin</h3>
         <div id="1-f4ab1de3723d6ae8a7a315d830dd7ac3" class="gbcg-tab-item gbcb-Kotlin">
-          <pre><code class="lang-Kotlin"><span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">YourApplication</span> : <span class="hljs-type">Application</span></span>() {
-    <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">onCreate</span><span class="hljs-params">()</span> {</span>
-        super.onCreate()
-        NaverMapSdk.getInstance(this).client =
-                NaverMapSdk.NcpKeyClient(<span class="hljs-string">&quot;YOUR_NCP_KEY_ID_HERE&quot;</span>)
+          <pre><code class="lang-Kotlin"><span class="hljs-keyword">class</span> <span class="hljs-title class_">YourApplication</span> : <span class="hljs-type">Application</span>() {
+    <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">onCreate</span><span class="hljs-params">()</span></span> {
+        <span class="hljs-keyword">super</span>.onCreate()
+        NaverMapSdk.getInstance(<span class="hljs-keyword">this</span>).client =
+                NaverMapSdk.NcpKeyClient(<span class="hljs-string">"YOUR_NCP_KEY_ID_HERE"</span>)
     }
 }
 </code></pre>
@@ -745,47 +744,47 @@
       </div>
     </div>
   </div>
-</div></p>
-<h2 id="&#xC9C0;&#xB3C4;-&#xD45C;&#xC2DC;">&#xC9C0;&#xB3C4; &#xD45C;&#xC2DC;</h2>
-<p>&#xD074;&#xB77C;&#xC774;&#xC5B8;&#xD2B8; ID&#xB97C; &#xC9C0;&#xC815;&#xD558;&#xACE0; <code>MapFragment</code>&#xB97C; &#xC571;&#xC758; &#xB808;&#xC774;&#xC544;&#xC6C3;&#xC5D0; &#xCD94;&#xAC00;&#xD558;&#xBA74; &#xC9C0;&#xB3C4;&#xAC00; &#xD654;&#xBA74;&#xC5D0; &#xB098;&#xD0C0;&#xB0A9;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; <code>&lt;FragmentContainerView&gt;</code> &#xC694;&#xC18C;&#xB85C; XML &#xB808;&#xC774;&#xC544;&#xC6C3;&#xC5D0; <code>MapFragment</code>&#xB97C; &#xCD94;&#xAC00;&#xD574; &#xC9C0;&#xB3C4;&#xB97C; &#xD654;&#xBA74;&#xC5D0; &#xB098;&#xD0C0;&#xB0B4;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
+</div><p></p>
+<h2 id="지도-표시">지도 표시</h2>
+<p>클라이언트 ID를 지정하고 <code>MapFragment</code>를 앱의 레이아웃에 추가하면 지도가 화면에 나타납니다.</p>
+<p>다음은 <code>&lt;FragmentContainerView&gt;</code> 요소로 XML 레이아웃에 <code>MapFragment</code>를 추가해 지도를 화면에 나타내는 예제입니다.</p>
 <pre><code class="lang-XML"><span class="hljs-tag">&lt;<span class="hljs-name">androidx.fragment.app.FragmentContainerView</span>
-    <span class="hljs-attr">android:id</span>=<span class="hljs-string">&quot;@+id/map_fragment&quot;</span>
-    <span class="hljs-attr">android:layout_width</span>=<span class="hljs-string">&quot;match_parent&quot;</span>
-    <span class="hljs-attr">android:layout_height</span>=<span class="hljs-string">&quot;match_parent&quot;</span>
-    <span class="hljs-attr">android:name</span>=<span class="hljs-string">&quot;com.naver.maps.map.MapFragment&quot;</span> /&gt;</span>
+    <span class="hljs-attr">android:id</span>=<span class="hljs-string">"@+id/map_fragment"</span>
+    <span class="hljs-attr">android:layout_width</span>=<span class="hljs-string">"match_parent"</span>
+    <span class="hljs-attr">android:layout_height</span>=<span class="hljs-string">"match_parent"</span>
+    <span class="hljs-attr">android:name</span>=<span class="hljs-string">"com.naver.maps.map.MapFragment"</span> /&gt;</span>
 </code></pre>
-<h2 id="&#xC778;&#xC99D;-&#xC2E4;&#xD328;-&#xCC98;&#xB9AC;">&#xC778;&#xC99D; &#xC2E4;&#xD328; &#xCC98;&#xB9AC;</h2>
-<p>&#xD074;&#xB77C;&#xC774;&#xC5B8;&#xD2B8; ID &#xB610;&#xB294; &#xC720;&#xD615;&#xC744; &#xC798;&#xBABB; &#xC9C0;&#xC815;&#xD588;&#xAC70;&#xB098; &#xC0AC;&#xC6A9;&#xB7C9;&#xC774; &#xCFFC;&#xD130;&#xB97C; &#xCD08;&#xACFC;&#xD558;&#xBA74; &#xC9C0;&#xB3C4;&#xAC00; &#xD654;&#xBA74;&#xC5D0; &#xB098;&#xD0C0;&#xB098;&#xC9C0; &#xC54A;&#xC73C;&#xBA70;, Logcat&#xACFC; &#xD1A0;&#xC2A4;&#xD2B8;&#xB85C; &#xC778;&#xC99D; &#xC624;&#xB958; &#xBA54;&#xC2DC;&#xC9C0;&#xAC00; &#xCD9C;&#xB825;&#xB429;&#xB2C8;&#xB2E4;. <a href="ref://../reference/com/naver/maps/map/NaverMapSdk.html#setOnAuthFailedListener%28com.naver.maps.map.NaverMapSdk.OnAuthFailedListener%29" target="_blank"><code>NaverMapSdk.onAuthFailedListener</code></a> &#xC18D;&#xC131;&#xC5D0; <a href="ref://../reference/com/naver/maps/map/NaverMapSdk.OnAuthFailedListener.html" target="_blank"><code>OnAuthFailedListener</code></a>&#xB97C; &#xB4F1;&#xB85D;&#xD558;&#xBA74; &#xC778;&#xC99D; &#xC2E4;&#xD328; &#xC774;&#xBCA4;&#xD2B8;&#xB97C; &#xBC1B;&#xC744; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xB9AC;&#xC2A4;&#xB108;&#xB97C; &#xB4F1;&#xB85D;&#xD558;&#xBA74; &#xC778;&#xC99D; &#xC2E4;&#xD328; &#xC2DC; <a href="ref://../reference/com/naver/maps/map/NaverMapSdk.OnAuthFailedListener.html#onAuthFailed%28com.naver.maps.map.NaverMapSdk.AuthFailedException%29" target="_blank"><code>onAuthFailed()</code></a> &#xCF5C;&#xBC31; &#xBA54;&#xC11C;&#xB4DC;&#xAC00; &#xD638;&#xCD9C;&#xB418;&#xACE0; &#xD1A0;&#xC2A4;&#xD2B8;&#xB294; &#xB178;&#xCD9C;&#xB418;&#xC9C0; &#xC54A;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<p>&#xC778;&#xC99D; &#xC2E4;&#xD328; &#xC774;&#xBCA4;&#xD2B8;&#xB294; &#xBA85;&#xBC31;&#xD558;&#xAC8C; &#xC778;&#xC99D;&#xC5D0; &#xC2E4;&#xD328;&#xD588;&#xC74C;&#xC774; &#xD655;&#xC778;&#xB41C; &#xACBD;&#xC6B0;&#xC5D0;&#xB9CC; &#xBC1C;&#xC0DD;&#xD569;&#xB2C8;&#xB2E4;. &#xB530;&#xB77C;&#xC11C; &#xC778;&#xD130;&#xB137; &#xC5F0;&#xACB0;&#xC774; &#xBD88;&#xAC00;&#xB2A5;&#xD560; &#xACBD;&#xC6B0; &#xC774;&#xBCA4;&#xD2B8;&#xAC00; &#xBC1C;&#xC0DD;&#xD558;&#xC9C0; &#xC54A;&#xC2B5;&#xB2C8;&#xB2E4;. &#xCE90;&#xC2DC;&#xB41C; &#xB370;&#xC774;&#xD130;&#xB85C; &#xC9C0;&#xB3C4;&#xB97C; &#xB85C;&#xB529;&#xD55C; &#xD6C4; &#xC778;&#xD130;&#xB137; &#xC5F0;&#xACB0;&#xC774; &#xC7AC;&#xAC1C;&#xB418;&#xBA74; &#xB2E4;&#xC2DC; &#xC778;&#xC99D;&#xC744; &#xC2DC;&#xB3C4;&#xD558;&#xACE0;, &#xC774; &#xB54C; &#xC778;&#xC99D;&#xC5D0; &#xC2E4;&#xD328;&#xD558;&#xBA74; &#xC774;&#xBCA4;&#xD2B8;&#xAC00; &#xBC1C;&#xC0DD;&#xD569;&#xB2C8;&#xB2E4;.</p>
-<p><code>onAuthFailed()</code>&#xC5D0;&#xB294; &#xC778;&#xC99D; &#xC2E4;&#xD328;&#xC758; &#xC6D0;&#xC778;&#xC744; &#xB098;&#xD0C0;&#xB0B4;&#xB294; <code>exception</code> &#xD30C;&#xB77C;&#xBBF8;&#xD130;&#xAC00; &#xC804;&#xB2EC;&#xB429;&#xB2C8;&#xB2E4;. <code>exception</code>&#xC758; &#xD0C0;&#xC785;&#xACFC; <a href="ref://../reference/com/naver/maps/map/NaverMapSdk.AuthFailedException.html#getErrorCode%28%29" target="_blank"><code>errorCode</code></a> &#xC18D;&#xC131;&#xC73C;&#xB85C; &#xC6D0;&#xC778;&#xC744; &#xD30C;&#xC545;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xC8FC;&#xB85C; &#xBC1C;&#xC0DD;&#xD558;&#xB294; &#xC5D0;&#xB7EC; &#xCF54;&#xB4DC;&#xB294; &#xB2E4;&#xC74C;&#xACFC; &#xAC19;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
+<h2 id="인증-실패-처리">인증 실패 처리</h2>
+<p>클라이언트 ID 또는 유형을 잘못 지정했거나 사용량이 쿼터를 초과하면 지도가 화면에 나타나지 않으며, Logcat과 토스트로 인증 오류 메시지가 출력됩니다. <a href="ref://../reference/com/naver/maps/map/NaverMapSdk.html#setOnAuthFailedListener%28com.naver.maps.map.NaverMapSdk.OnAuthFailedListener%29" target="_blank"><code>NaverMapSdk.onAuthFailedListener</code></a> 속성에 <a href="ref://../reference/com/naver/maps/map/NaverMapSdk.OnAuthFailedListener.html" target="_blank"><code>OnAuthFailedListener</code></a>를 등록하면 인증 실패 이벤트를 받을 수 있습니다. 리스너를 등록하면 인증 실패 시 <a href="ref://../reference/com/naver/maps/map/NaverMapSdk.OnAuthFailedListener.html#onAuthFailed%28com.naver.maps.map.NaverMapSdk.AuthFailedException%29" target="_blank"><code>onAuthFailed()</code></a> 콜백 메서드가 호출되고 토스트는 노출되지 않습니다.</p>
+<p>인증 실패 이벤트는 명백하게 인증에 실패했음이 확인된 경우에만 발생합니다. 따라서 인터넷 연결이 불가능할 경우 이벤트가 발생하지 않습니다. 캐시된 데이터로 지도를 로딩한 후 인터넷 연결이 재개되면 다시 인증을 시도하고, 이 때 인증에 실패하면 이벤트가 발생합니다.</p>
+<p><code>onAuthFailed()</code>에는 인증 실패의 원인을 나타내는 <code>exception</code> 파라미터가 전달됩니다. <code>exception</code>의 타입과 <a href="ref://../reference/com/naver/maps/map/NaverMapSdk.AuthFailedException.html#getErrorCode%28%29" target="_blank"><code>errorCode</code></a> 속성으로 원인을 파악할 수 있습니다. 주로 발생하는 에러 코드는 다음과 같습니다.</p>
 <table>
 <thead>
 <tr>
 <th><code>errorCode</code></th>
-<th>&#xC608;&#xC678; &#xD0C0;&#xC785;</th>
-<th>&#xC124;&#xBA85;</th>
+<th>예외 타입</th>
+<th>설명</th>
 </tr>
 </thead>
 <tbody>
 <tr>
 <td>401</td>
 <td><a href="ref://../reference/com/naver/maps/map/NaverMapSdk.UnauthorizedClientException.html" target="_blank"><code>UnauthorizedClientException</code></a></td>
-<td>- &#xC798;&#xBABB;&#xB41C; &#xD074;&#xB77C;&#xC774;&#xC5B8;&#xD2B8; ID&#xB97C; &#xC9C0;&#xC815;&#xD568;<br>- &#xC798;&#xBABB;&#xB41C; &#xD074;&#xB77C;&#xC774;&#xC5B8;&#xD2B8; &#xC720;&#xD615;&#xC744; &#xC0AC;&#xC6A9;&#xD568;<br>- &#xCF58;&#xC194;&#xC5D0;&#xC11C; &#xC571; &#xD328;&#xD0A4;&#xC9C0; &#xC774;&#xB984;&#xC744; &#xC798;&#xBABB; &#xB4F1;&#xB85D;&#xD568;</td>
+<td>- 잘못된 클라이언트 ID를 지정함<br>- 잘못된 클라이언트 유형을 사용함<br>- 콘솔에서 앱 패키지 이름을 잘못 등록함</td>
 </tr>
 <tr>
 <td>429</td>
 <td><a href="ref://../reference/com/naver/maps/map/NaverMapSdk.QuotaExceededException.html" target="_blank"><code>QuotaExceededException</code></a></td>
-<td>- &#xCF58;&#xC194;&#xC5D0;&#xC11C; Maps &#xC11C;&#xBE44;&#xC2A4;&#xB97C; &#xC120;&#xD0DD;&#xD558;&#xC9C0; &#xC54A;&#xC74C;<br>- &#xC0AC;&#xC6A9; &#xD55C;&#xB3C4;&#xAC00; &#xCD08;&#xACFC;&#xB428;</td>
+<td>- 콘솔에서 Maps 서비스를 선택하지 않음<br>- 사용 한도가 초과됨</td>
 </tr>
 <tr>
 <td>800</td>
 <td><a href="ref://../reference/com/naver/maps/map/NaverMapSdk.ClientUnspecifiedException.html" target="_blank"><code>ClientUnspecifiedException</code></a></td>
-<td>&#xD074;&#xB77C;&#xC774;&#xC5B8;&#xD2B8; ID&#xB97C; &#xC9C0;&#xC815;&#xD558;&#xC9C0; &#xC54A;&#xC74C;</td>
+<td>클라이언트 ID를 지정하지 않음</td>
 </tr>
 </tbody>
 </table>
-<p>&#xADF8; &#xC678;&#xC758; &#xC6D0;&#xC778;&#xC73C;&#xB85C; &#xC778;&#xC99D;&#xC5D0; &#xC2E4;&#xD328;&#xD558;&#xBA74; <code>AuthFailedException</code>&#xC774; &#xBC1C;&#xC0DD;&#xD569;&#xB2C8;&#xB2E4;.</p>
+<p>그 외의 원인으로 인증에 실패하면 <code>AuthFailedException</code>이 발생합니다.</p>
 
                                 
                                 </section>
@@ -825,12 +824,56 @@
     <script>
         var gitbook = gitbook || [];
         gitbook.push(function() {
-            gitbook.page.hasChanged({"page":{"title":"시작하기","level":"1.3","depth":1,"next":{"title":"지도와 좌표","level":"1.4","depth":1,"ref":"","articles":[{"title":"지도 객체","level":"1.4.1","depth":2,"path":"2-1.md","ref":"2-1.md","articles":[]},{"title":"좌표 객체","level":"1.4.2","depth":2,"path":"2-2.md","ref":"2-2.md","articles":[]},{"title":"지도 옵션","level":"1.4.3","depth":2,"path":"2-3.md","ref":"2-3.md","articles":[]},{"title":"커스텀 스타일링","level":"1.4.4","depth":2,"path":"2-4.md","ref":"2-4.md","articles":[]}]},"previous":{"title":"소개","level":"1.2","depth":1,"path":"0.md","ref":"0.md","articles":[]},"dir":"ltr"},"config":{"plugins":["otherlink","codegroup"],"styles":{"pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css","website":"styles/website.css"},"pluginsConfig":{"otherlink":{},"codegroup":{"defaultTabName":"Code","rememberTabs":"false","tabNameSeperator":"::"},"highlight":{},"search":{},"lunr":{"maxIndexSize":1000000,"ignoreSpecialCharacters":false},"sharing":{"facebook":true,"twitter":true,"google":false,"weibo":false,"instapaper":false,"vk":false,"all":["facebook","google","twitter","weibo","instapaper"]},"fontsettings":{"theme":"white","family":"sans","size":2},"theme-default":{"styles":{"pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css","website":"styles/website.css"},"showLevel":false}},"theme":"default","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56}},"structure":{"langs":"LANGS.md","readme":"home.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"네이버 지도 안드로이드 SDK","gitbook":"*"},"file":{"path":"1.md","mtime":"2026-11-09T00:10:36.648Z","type":"markdown"},"gitbook":{"version":"3.2.3","time":"2026-11-09T00:10:38.942Z"},"basePath":".","book":{"language":""}});
+            gitbook.page.hasChanged({"page":{"title":"시작하기","level":"1.3","depth":1,"next":{"title":"지도와 좌표","level":"1.4","depth":1,"ref":"","articles":[{"title":"지도 객체","level":"1.4.1","depth":2,"path":"2-1.md","ref":"2-1.md","articles":[]},{"title":"좌표 객체","level":"1.4.2","depth":2,"path":"2-2.md","ref":"2-2.md","articles":[]},{"title":"지도 옵션","level":"1.4.3","depth":2,"path":"2-3.md","ref":"2-3.md","articles":[]},{"title":"커스텀 스타일링","level":"1.4.4","depth":2,"path":"2-4.md","ref":"2-4.md","articles":[]}]},"previous":{"title":"소개","level":"1.2","depth":1,"path":"0.md","ref":"0.md","articles":[]},"dir":"ltr"},"config":{"plugins":["otherlink","codegroup","sharing","br-end-tag"],"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"pluginsConfig":{"search":{},"otherlink":{},"br-end-tag":{},"lunr":{"maxIndexSize":1000000,"ignoreSpecialCharacters":false},"codegroup":{"defaultTabName":"Code","rememberTabs":"false","tabNameSeperator":"::"},"fontsettings":{"theme":"white","family":"sans","size":2},"highlight":{},"sharing":{"facebook":true,"twitter":true,"google":false,"weibo":false,"instapaper":false,"vk":false,"all":["facebook","google","twitter","weibo","instapaper"]},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"home.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"네이버 지도 안드로이드 SDK","gitbook":"*"},"file":{"path":"1.md","mtime":"2026-12-24T02:44:22.988Z","type":"markdown"},"gitbook":{"version":"6.2.2","time":"2026-12-24T02:44:25.512Z"},"basePath":".","book":{"language":""}});
         });
     </script>
 </div>
 
         
+    <noscript>
+        <style>
+            .honkit-cloak {
+                display: block !important;
+            }
+        </style>
+    </noscript>
+    <script>
+        // Restore sidebar state as critical path for prevent layout shift
+        function __init__getSidebarState(defaultValue){
+            var baseKey = "";
+            var key = baseKey + ":sidebar";
+            try {
+                var value = localStorage[key];
+                if (value === undefined) {
+                    return defaultValue;
+                }
+                var parsed = JSON.parse(value);
+                return parsed == null ? defaultValue : parsed;
+            } catch (e) {
+                return defaultValue;
+            }
+        }
+        function __init__restoreLastSidebarState() {
+            var isMobile = window.matchMedia("(max-width: 600px)").matches;
+            if (isMobile) {
+                // Init last state if not mobile
+                return;
+            }
+            var sidebarState = __init__getSidebarState(true);
+            var book = document.querySelector(".book");
+            // Show sidebar if it enabled
+            if (sidebarState && book) {
+                book.classList.add("without-animation", "with-summary");
+            }
+        }
+
+        try {
+            __init__restoreLastSidebarState();
+        } finally {
+            var book = document.querySelector(".book");
+            book.classList.remove("honkit-cloak");
+        }
+    </script>
     <script src="gitbook/gitbook.js"></script>
     <script src="gitbook/theme.js"></script>
     
@@ -840,6 +883,10 @@
     
         
         <script src="gitbook/gitbook-plugin-codegroup/code.group.js"></script>
+        
+    
+        
+        <script src="gitbook/gitbook-plugin-sharing/buttons.js"></script>
         
     
         
@@ -859,11 +906,7 @@
         
     
         
-        <script src="gitbook/gitbook-plugin-sharing/buttons.js"></script>
-        
-    
-        
-        <script src="gitbook/gitbook-plugin-fontsettings/fontsettings.js"></script>
+        <script src="gitbook/@honkit/honkit-plugin-fontsettings/fontsettings.js"></script>
         
     
 

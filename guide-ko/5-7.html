@@ -3,11 +3,10 @@
 <html lang="" >
     <head>
         <meta charset="UTF-8">
-        <meta content="text/html; charset=utf-8" http-equiv="Content-Type">
         <title>경로선과 화살표 · 네이버 지도 안드로이드 SDK</title>
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />
         <meta name="description" content="">
-        <meta name="generator" content="GitBook 3.2.3">
+        <meta name="generator" content="HonKit 6.2.2">
         
         
         
@@ -21,7 +20,7 @@
                 
             
                 
-                <link rel="stylesheet" href="gitbook/gitbook-plugin-highlight/website.css">
+                <link rel="stylesheet" href="gitbook/@honkit/honkit-plugin-highlight/website.css">
                 
             
                 
@@ -29,7 +28,7 @@
                 
             
                 
-                <link rel="stylesheet" href="gitbook/gitbook-plugin-fontsettings/website.css">
+                <link rel="stylesheet" href="gitbook/@honkit/honkit-plugin-fontsettings/website.css">
                 
             
         
@@ -70,7 +69,7 @@
     </head>
     <body>
         
-<div class="book">
+<div class="book honkit-cloak">
     <div class="book-summary">
         
             
@@ -527,8 +526,8 @@
     <li class="divider"></li>
 
     <li>
-        <a href="https://www.gitbook.com" target="blank" class="gitbook-link">
-            Published with GitBook
+        <a href="https://github.com/honkit/honkit" target="blank" class="gitbook-link">
+            Published with HonKit
         </a>
     </li>
 </ul>
@@ -566,14 +565,14 @@
     
                                 <section class="normal markdown-section">
                                 
-                                <h1 id="&#xACBD;&#xB85C;&#xC120;&#xACFC;-&#xD654;&#xC0B4;&#xD45C;">&#xACBD;&#xB85C;&#xC120;&#xACFC; &#xD654;&#xC0B4;&#xD45C;</h1>
-<p>&#xB124;&#xC774;&#xBC84; &#xC9C0;&#xB3C4; SDK&#xB294; &#xACBD;&#xB85C;&#xC120;, &#xD654;&#xC0B4;&#xD45C; &#xB4F1; &#xB0B4;&#xBE44;&#xAC8C;&#xC774;&#xC158; &#xC11C;&#xBE44;&#xC2A4;&#xC5D0; &#xD2B9;&#xD654;&#xB41C; &#xC624;&#xBC84;&#xB808;&#xC774;&#xB97C; &#xC81C;&#xACF5;&#xD569;&#xB2C8;&#xB2E4;.</p>
-<h2 id="&#xACBD;&#xB85C;&#xC120;-&#xC624;&#xBC84;&#xB808;&#xC774;">&#xACBD;&#xB85C;&#xC120; &#xC624;&#xBC84;&#xB808;&#xC774;</h2>
-<p><a href="ref://../reference/com/naver/maps/map/overlay/PathOverlay.html" target="_blank"><code>PathOverlay</code></a>&#xB294; &#xACBD;&#xB85C;&#xC120;&#xC744; &#xB098;&#xD0C0;&#xB0B4;&#xB294; &#xB370; &#xD2B9;&#xD654;&#xB41C; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC785;&#xB2C8;&#xB2E4;. &#xD558;&#xB098;&#xC758; &#xC120;&#xC744; &#xB098;&#xD0C0;&#xB0B8;&#xB2E4;&#xB294; &#xCE21;&#xBA74;&#xC5D0;&#xC11C;&#xB294; <a href="ref://../reference/com/naver/maps/map/overlay/PolylineOverlay.html" target="_blank"><code>PolylineOverlay</code></a>&#xC640; &#xC720;&#xC0AC;&#xD558;&#xB098;, &#xACBD;&#xB85C;&#xC120;&#xC5D0; &#xD2B9;&#xD654;&#xB41C; &#xAE30;&#xB2A5;&#xC744; &#xAC16;&#xACE0; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xD14C;&#xB450;&#xB9AC;&#xC640; &#xD328;&#xD134; &#xC774;&#xBBF8;&#xC9C0;&#xB97C; &#xC801;&#xC6A9;&#xD560; &#xC218; &#xC788;&#xC73C;&#xBA70; &#xC9C0;&#xB3C4;&#xB97C; &#xAE30;&#xC6B8;&#xC774;&#xB354;&#xB77C;&#xB3C4; &#xB450;&#xAED8;&#xAC00; &#xC77C;&#xC815;&#xD558;&#xAC8C; &#xC720;&#xC9C0;&#xB429;&#xB2C8;&#xB2E4;. &#xD14C;&#xB450;&#xB9AC;&#xC640; &#xD328;&#xD134;&#xC740; &#xC790;&#xAE30;&#xAD50;&#xCC28;(self-intersection)&#xAC00; &#xC77C;&#xC5B4;&#xB098;&#xB354;&#xB77C;&#xB3C4; &#xC790;&#xC5F0;&#xC2A4;&#xB7FD;&#xAC8C; &#xB098;&#xD0C0;&#xB0A9;&#xB2C8;&#xB2E4;. &#xB610;&#xD55C; &#xC9C4;&#xCC99;&#xB960;&#xC744; &#xC9C0;&#xC815;&#xD560; &#xC218; &#xC788;&#xC73C;&#xBA70;, &#xC9C0;&#xB098;&#xC624;&#xAC70;&#xB098; &#xC9C0;&#xB098;&#xAC08; &#xACBD;&#xB85C;&#xC5D0; &#xAC01;&#xAC01; &#xB2E4;&#xB978; &#xC0C9;&#xC0C1;&#xACFC; &#xD14C;&#xB450;&#xB9AC;&#xB97C; &#xC9C0;&#xC815;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xACBD;&#xB85C;&#xC120;&#xACFC; &#xACB9;&#xCE58;&#xB294; &#xB9C8;&#xCEE4; &#xBC0F; &#xC2EC;&#xBC8C;&#xC744; &#xC228;&#xAE38; &#xC218;&#xB3C4; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<h3 id="&#xCD94;&#xAC00;-&#xBC0F;-&#xC0AD;&#xC81C;">&#xCD94;&#xAC00; &#xBC0F; &#xC0AD;&#xC81C;</h3>
-<p>&#xACBD;&#xB85C;&#xC120; &#xC624;&#xBC84;&#xB808;&#xC774;&#xB294; &#xC77C;&#xBC18;&#xC801;&#xC778; &#xC790;&#xBC14; &#xAC1D;&#xCCB4;&#xCC98;&#xB7FC; &#xC0DD;&#xC131;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xAC1D;&#xCCB4;&#xB97C; &#xC0DD;&#xC131;&#xD558;&#xACE0; <a href="ref://../reference/com/naver/maps/map/overlay/PathOverlay.html#setCoords%28java.util.List%29" target="_blank"><code>coords</code></a> &#xC18D;&#xC131;&#xC5D0; &#xC88C;&#xD45C;&#xC5F4;&#xC744; &#xC9C0;&#xC815;&#xD55C; &#xD6C4; <a href="ref://../reference/com/naver/maps/map/overlay/PathOverlay.html#setMap%28com.naver.maps.map.NaverMap%29" target="_blank"><code>map</code></a> &#xC18D;&#xC131;&#xC5D0; &#xC9C0;&#xB3C4; &#xAC1D;&#xCCB4;&#xB97C; &#xC9C0;&#xC815;&#xD558;&#xBA74; &#xACBD;&#xB85C;&#xC120; &#xC624;&#xBC84;&#xB808;&#xC774;&#xAC00; &#xB098;&#xD0C0;&#xB0A9;&#xB2C8;&#xB2E4;. &#xB2E8;, <code>map</code>&#xC744; &#xC9C0;&#xC815;&#xD558;&#xAE30; &#xC804;&#xC5D0;&#xB294; &#xBC18;&#xB4DC;&#xC2DC; <code>coords</code>&#xB97C; &#xC9C0;&#xC815;&#xD574;&#xC57C; &#xD558;&#xBA70;, &#xADF8;&#xB807;&#xC9C0; &#xC54A;&#xC73C;&#xBA74; &#xC608;&#xC678;&#xAC00; &#xBC1C;&#xC0DD;&#xD569;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xACBD;&#xB85C;&#xC120; &#xC624;&#xBC84;&#xB808;&#xC774; &#xAC1D;&#xCCB4;&#xB97C; &#xC0DD;&#xC131;&#xD558;&#xACE0; &#xC9C0;&#xB3C4;&#xC5D0; &#xCD94;&#xAC00;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="d65dfb364ea7eca33bdd3da39515c44e" class="gbcg gbcg-codegroup">
+                                <h1 id="경로선과-화살표">경로선과 화살표</h1>
+<p>네이버 지도 SDK는 경로선, 화살표 등 내비게이션 서비스에 특화된 오버레이를 제공합니다.</p>
+<h2 id="경로선-오버레이">경로선 오버레이</h2>
+<p><a href="ref://../reference/com/naver/maps/map/overlay/PathOverlay.html" target="_blank"><code>PathOverlay</code></a>는 경로선을 나타내는 데 특화된 오버레이입니다. 하나의 선을 나타낸다는 측면에서는 <a href="ref://../reference/com/naver/maps/map/overlay/PolylineOverlay.html" target="_blank"><code>PolylineOverlay</code></a>와 유사하나, 경로선에 특화된 기능을 갖고 있습니다. 테두리와 패턴 이미지를 적용할 수 있으며 지도를 기울이더라도 두께가 일정하게 유지됩니다. 테두리와 패턴은 자기교차(self-intersection)가 일어나더라도 자연스럽게 나타납니다. 또한 진척률을 지정할 수 있으며, 지나오거나 지나갈 경로에 각각 다른 색상과 테두리를 지정할 수 있습니다. 경로선과 겹치는 마커 및 심벌을 숨길 수도 있습니다.</p>
+<h3 id="추가-및-삭제">추가 및 삭제</h3>
+<p>경로선 오버레이는 일반적인 자바 객체처럼 생성할 수 있습니다. 객체를 생성하고 <a href="ref://../reference/com/naver/maps/map/overlay/PathOverlay.html#setCoords%28java.util.List%29" target="_blank"><code>coords</code></a> 속성에 좌표열을 지정한 후 <a href="ref://../reference/com/naver/maps/map/overlay/PathOverlay.html#setMap%28com.naver.maps.map.NaverMap%29" target="_blank"><code>map</code></a> 속성에 지도 객체를 지정하면 경로선 오버레이가 나타납니다. 단, <code>map</code>을 지정하기 전에는 반드시 <code>coords</code>를 지정해야 하며, 그렇지 않으면 예외가 발생합니다.</p>
+<p>다음은 경로선 오버레이 객체를 생성하고 지도에 추가하는 예제입니다.</p>
+<p></p><div id="d65dfb364ea7eca33bdd3da39515c44e" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-3abad952d1f6c2a7c46db052365634a5" class="gbcg-selector gbcg-active" data-tab="0-3abad952d1f6c2a7c46db052365634a5" data-tab-category="undefined">Java</a>
     <a id="select-1-751e4dfb97815af120c6418249911bdd" class="gbcg-selector" data-tab="1-751e4dfb97815af120c6418249911bdd" data-tab-category="undefined">Kotlin</a>
@@ -581,12 +580,12 @@
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-3abad952d1f6c2a7c46db052365634a5" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">PathOverlay path = <span class="hljs-keyword">new</span> PathOverlay();
+        <pre><code class="lang-Java"><span class="hljs-type">PathOverlay</span> <span class="hljs-variable">path</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">PathOverlay</span>();
 path.setCoords(Arrays.asList(
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.57152</span>, <span class="hljs-number">126.97714</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.56607</span>, <span class="hljs-number">126.98268</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.56445</span>, <span class="hljs-number">126.97707</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.55855</span>, <span class="hljs-number">126.97822</span>)
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.57152</span>, <span class="hljs-number">126.97714</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.56607</span>, <span class="hljs-number">126.98268</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.56445</span>, <span class="hljs-number">126.97707</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.55855</span>, <span class="hljs-number">126.97822</span>)
 ));
 path.setMap(naverMap);
 </code></pre>
@@ -596,12 +595,12 @@ path.setMap(naverMap);
       <div>
         <h3 class="gbcg-tabname 0-3abad952d1f6c2a7c46db052365634a5" id="java">Java</h3>
         <div id="0-3abad952d1f6c2a7c46db052365634a5" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">PathOverlay path = <span class="hljs-keyword">new</span> PathOverlay();
+          <pre><code class="lang-Java"><span class="hljs-type">PathOverlay</span> <span class="hljs-variable">path</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">PathOverlay</span>();
 path.setCoords(Arrays.asList(
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.57152</span>, <span class="hljs-number">126.97714</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.56607</span>, <span class="hljs-number">126.98268</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.56445</span>, <span class="hljs-number">126.97707</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.55855</span>, <span class="hljs-number">126.97822</span>)
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.57152</span>, <span class="hljs-number">126.97714</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.56607</span>, <span class="hljs-number">126.98268</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.56445</span>, <span class="hljs-number">126.97707</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.55855</span>, <span class="hljs-number">126.97822</span>)
 ));
 path.setMap(naverMap);
 </code></pre>
@@ -610,7 +609,7 @@ path.setMap(naverMap);
       <div>
         <h3 class="gbcg-tabname 1-751e4dfb97815af120c6418249911bdd" id="kotlin">Kotlin</h3>
         <div id="1-751e4dfb97815af120c6418249911bdd" class="gbcg-tab-item gbcb-Kotlin">
-          <pre><code class="lang-Kotlin"><span class="hljs-variable"><span class="hljs-keyword">val</span> path</span> = PathOverlay()
+          <pre><code class="lang-Kotlin"><span class="hljs-keyword">val</span> path = PathOverlay()
 path.coords = listOf(
     LatLng(<span class="hljs-number">37.57152</span>, <span class="hljs-number">126.97714</span>),
     LatLng(<span class="hljs-number">37.56607</span>, <span class="hljs-number">126.98268</span>),
@@ -623,11 +622,11 @@ path.map = naverMap
       </div>
     </div>
   </div>
-</div></p>
-<p><img src="../assets/5-7-path.png" alt="&#xC9C0;&#xB3C4;&#xC5D0; &#xACBD;&#xB85C;&#xC120; &#xC624;&#xBC84;&#xB808;&#xC774;&#xB97C; &#xCD94;&#xAC00;&#xD55C; &#xBAA8;&#xC2B5;"></p>
-<p><code>map</code>&#xC5D0; <code>null</code>&#xC744; &#xC9C0;&#xC815;&#xD558;&#xBA74; &#xC9C0;&#xB3C4;&#xC5D0;&#xC11C; &#xACBD;&#xB85C;&#xC120; &#xC624;&#xBC84;&#xB808;&#xC774;&#xAC00; &#xC0AC;&#xB77C;&#xC9D1;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xACBD;&#xB85C;&#xC120; &#xC624;&#xBC84;&#xB808;&#xC774;&#xB97C; &#xC9C0;&#xB3C4;&#xC5D0;&#xC11C; &#xC81C;&#xAC70;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="dec33e606b33be3464a5f400ee994bcf" class="gbcg gbcg-codegroup">
+</div><p></p>
+<p><img src="../assets/5-7-path.png" alt="지도에 경로선 오버레이를 추가한 모습"></img></p>
+<p><code>map</code>에 <code>null</code>을 지정하면 지도에서 경로선 오버레이가 사라집니다.</p>
+<p>다음은 경로선 오버레이를 지도에서 제거하는 예제입니다.</p>
+<p></p><div id="dec33e606b33be3464a5f400ee994bcf" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-e0a2ddf17c97e35bda72ef3e487cdca2" class="gbcg-selector gbcg-active" data-tab="0-e0a2ddf17c97e35bda72ef3e487cdca2" data-tab-category="undefined">Java</a>
     <a id="select-1-6b7f7b5caba4480643ba687f0ed367ca" class="gbcg-selector" data-tab="1-6b7f7b5caba4480643ba687f0ed367ca" data-tab-category="undefined">Kotlin</a>
@@ -635,7 +634,7 @@ path.map = naverMap
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-e0a2ddf17c97e35bda72ef3e487cdca2" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">path.setMap(<span class="hljs-keyword">null</span>);
+        <pre><code class="lang-Java">path.setMap(<span class="hljs-literal">null</span>);
 </code></pre>
       </div>
     </div>
@@ -643,7 +642,7 @@ path.map = naverMap
       <div>
         <h3 class="gbcg-tabname 0-e0a2ddf17c97e35bda72ef3e487cdca2" id="java">Java</h3>
         <div id="0-e0a2ddf17c97e35bda72ef3e487cdca2" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">path.setMap(<span class="hljs-keyword">null</span>);
+          <pre><code class="lang-Java">path.setMap(<span class="hljs-literal">null</span>);
 </code></pre>
         </div>
       </div>
@@ -656,11 +655,11 @@ path.map = naverMap
       </div>
     </div>
   </div>
-</div></p>
-<h3 id="&#xC88C;&#xD45C;&#xC5F4;">&#xC88C;&#xD45C;&#xC5F4;</h3>
-<p><a href="ref://../reference/com/naver/maps/map/overlay/PathOverlay.html#setCoords%28java.util.List%29" target="_blank"><code>coords</code></a> &#xC18D;&#xC131;&#xC744; &#xC0AC;&#xC6A9;&#xD574; &#xC88C;&#xD45C;&#xC5F4;&#xC744; &#xC9C0;&#xC815;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xC88C;&#xD45C;&#xC5F4;&#xC740; &#xD544;&#xC218;&#xC801;&#xC778; &#xC18D;&#xC131;&#xC73C;&#xB85C;, &#xC88C;&#xD45C;&#xC5F4;&#xC744; &#xC9C0;&#xC815;&#xD558;&#xC9C0; &#xC54A;&#xC740; &#xACBD;&#xB85C;&#xC120; &#xC624;&#xBC84;&#xB808;&#xC774;&#xB97C; &#xC9C0;&#xB3C4;&#xC5D0; &#xCD94;&#xAC00;&#xD558;&#xBA74; &#xC608;&#xC678;&#xAC00; &#xBC1C;&#xC0DD;&#xD569;&#xB2C8;&#xB2E4;. &#xB610;&#xD55C; &#xC88C;&#xD45C;&#xC5F4;&#xC758; &#xD06C;&#xAE30;&#xAC00; <code>2</code> &#xBBF8;&#xB9CC;&#xC774;&#xAC70;&#xB098; <code>null</code>&#xC778; &#xC6D0;&#xC18C;&#xAC00; &#xC788;&#xC744; &#xACBD;&#xC6B0;&#xC5D0;&#xB3C4; &#xC608;&#xC678;&#xAC00; &#xBC1C;&#xC0DD;&#xD569;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xACBD;&#xB85C;&#xC120; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC758; &#xC88C;&#xD45C;&#xC5F4;&#xC744; &#xC9C0;&#xC815;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="baee30a4878386a11615424a708cd55f" class="gbcg gbcg-codegroup">
+</div><p></p>
+<h3 id="좌표열">좌표열</h3>
+<p><a href="ref://../reference/com/naver/maps/map/overlay/PathOverlay.html#setCoords%28java.util.List%29" target="_blank"><code>coords</code></a> 속성을 사용해 좌표열을 지정할 수 있습니다. 좌표열은 필수적인 속성으로, 좌표열을 지정하지 않은 경로선 오버레이를 지도에 추가하면 예외가 발생합니다. 또한 좌표열의 크기가 <code>2</code> 미만이거나 <code>null</code>인 원소가 있을 경우에도 예외가 발생합니다.</p>
+<p>다음은 경로선 오버레이의 좌표열을 지정하는 예제입니다.</p>
+<p></p><div id="baee30a4878386a11615424a708cd55f" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-cac009e93746646d783d67d9dcbb3a83" class="gbcg-selector gbcg-active" data-tab="0-cac009e93746646d783d67d9dcbb3a83" data-tab-category="undefined">Java</a>
     <a id="select-1-03a55e589d6c9b8386f3c50068e0f1c9" class="gbcg-selector" data-tab="1-03a55e589d6c9b8386f3c50068e0f1c9" data-tab-category="undefined">Kotlin</a>
@@ -669,10 +668,10 @@ path.map = naverMap
     <div id="gbcg-tab-container">
       <div id="0-cac009e93746646d783d67d9dcbb3a83" class="gbcg-tab-item gbcb-Java">
         <pre><code class="lang-Java">path.setCoords(Arrays.asList(
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.57152</span>, <span class="hljs-number">126.97714</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.56607</span>, <span class="hljs-number">126.98268</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.56445</span>, <span class="hljs-number">126.97707</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.55855</span>, <span class="hljs-number">126.97822</span>)
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.57152</span>, <span class="hljs-number">126.97714</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.56607</span>, <span class="hljs-number">126.98268</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.56445</span>, <span class="hljs-number">126.97707</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.55855</span>, <span class="hljs-number">126.97822</span>)
 ));
 </code></pre>
       </div>
@@ -682,10 +681,10 @@ path.map = naverMap
         <h3 class="gbcg-tabname 0-cac009e93746646d783d67d9dcbb3a83" id="java">Java</h3>
         <div id="0-cac009e93746646d783d67d9dcbb3a83" class="gbcg-tab-item gbcb-Java">
           <pre><code class="lang-Java">path.setCoords(Arrays.asList(
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.57152</span>, <span class="hljs-number">126.97714</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.56607</span>, <span class="hljs-number">126.98268</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.56445</span>, <span class="hljs-number">126.97707</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.55855</span>, <span class="hljs-number">126.97822</span>)
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.57152</span>, <span class="hljs-number">126.97714</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.56607</span>, <span class="hljs-number">126.98268</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.56445</span>, <span class="hljs-number">126.97707</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.55855</span>, <span class="hljs-number">126.97822</span>)
 ));
 </code></pre>
         </div>
@@ -704,10 +703,10 @@ path.map = naverMap
       </div>
     </div>
   </div>
-</div></p>
-<p><code>coords</code> &#xC18D;&#xC131;&#xC5D0; &#xC9C0;&#xC815;&#xD55C; &#xC88C;&#xD45C;&#xC5F4; &#xAC1D;&#xCCB4; &#xB610;&#xB294; <code>coords</code> &#xC18D;&#xC131;&#xC73C;&#xB85C; &#xC5BB;&#xC5B4;&#xC628; &#xC88C;&#xD45C;&#xC5F4; &#xAC1D;&#xCCB4;&#xB97C; &#xBCC0;&#xACBD;&#xD558;&#xB354;&#xB77C;&#xB3C4; &#xBCC0;&#xACBD; &#xC0AC;&#xD56D;&#xC774; &#xBC18;&#xC601;&#xB418;&#xC9C0;&#xB294; &#xC54A;&#xC2B5;&#xB2C8;&#xB2E4;. &#xBC18;&#xC601;&#xD558;&#xB824;&#xBA74; &#xC88C;&#xD45C;&#xC5F4; &#xAC1D;&#xCCB4;&#xB97C; &#xB2E4;&#xC2DC; <code>coords</code> &#xC18D;&#xC131;&#xC5D0; &#xC9C0;&#xC815;&#xD574;&#xC57C; &#xD569;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xACBD;&#xB85C;&#xC120; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC758; &#xC88C;&#xD45C;&#xC5F4; &#xC911; &#xC77C;&#xBD80;&#xB97C; &#xBCC0;&#xACBD;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="bcda7f02ffa9efe62f01366c32617892" class="gbcg gbcg-codegroup">
+</div><p></p>
+<p><code>coords</code> 속성에 지정한 좌표열 객체 또는 <code>coords</code> 속성으로 얻어온 좌표열 객체를 변경하더라도 변경 사항이 반영되지는 않습니다. 반영하려면 좌표열 객체를 다시 <code>coords</code> 속성에 지정해야 합니다.</p>
+<p>다음은 경로선 오버레이의 좌표열 중 일부를 변경하는 예제입니다.</p>
+<p></p><div id="bcda7f02ffa9efe62f01366c32617892" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-eb52d3b56cbae643ada5db903360028a" class="gbcg-selector gbcg-active" data-tab="0-eb52d3b56cbae643ada5db903360028a" data-tab-category="undefined">Java</a>
     <a id="select-1-535034341dd547790d5f1d8deec448d7" class="gbcg-selector" data-tab="1-535034341dd547790d5f1d8deec448d7" data-tab-category="undefined">Kotlin</a>
@@ -715,19 +714,19 @@ path.map = naverMap
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-eb52d3b56cbae643ada5db903360028a" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">List&lt;LatLng&gt; coords = <span class="hljs-keyword">new</span> ArrayList&lt;&gt;();
+        <pre><code class="lang-Java"><span class="hljs-type">List</span>&lt;LatLng&gt; <span class="hljs-variable">coords</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">ArrayList</span>&lt;&gt;();
 Collections.addAll(coords,
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.57152</span>, <span class="hljs-number">126.97714</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.56607</span>, <span class="hljs-number">126.98268</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.56445</span>, <span class="hljs-number">126.97707</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.55855</span>, <span class="hljs-number">126.97822</span>)
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.57152</span>, <span class="hljs-number">126.97714</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.56607</span>, <span class="hljs-number">126.98268</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.56445</span>, <span class="hljs-number">126.97707</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.55855</span>, <span class="hljs-number">126.97822</span>)
 );
 path.setCoords(coords);
 
-coords.set(<span class="hljs-number">0</span>, <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5734571</span>, <span class="hljs-number">126.975335</span>));
-<span class="hljs-comment">// &#xC544;&#xC9C1; &#xBC18;&#xC601;&#xB418;&#xC9C0; &#xC54A;&#xC74C;</span>
+coords.set(<span class="hljs-number">0</span>, <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5734571</span>, <span class="hljs-number">126.975335</span>));
+<span class="hljs-comment">// 아직 반영되지 않음</span>
 path.setCoords(coords);
-<span class="hljs-comment">// &#xBC18;&#xC601;&#xB428;</span>
+<span class="hljs-comment">// 반영됨</span>
 </code></pre>
       </div>
     </div>
@@ -735,26 +734,26 @@ path.setCoords(coords);
       <div>
         <h3 class="gbcg-tabname 0-eb52d3b56cbae643ada5db903360028a" id="java">Java</h3>
         <div id="0-eb52d3b56cbae643ada5db903360028a" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">List&lt;LatLng&gt; coords = <span class="hljs-keyword">new</span> ArrayList&lt;&gt;();
+          <pre><code class="lang-Java"><span class="hljs-type">List</span>&lt;LatLng&gt; <span class="hljs-variable">coords</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">ArrayList</span>&lt;&gt;();
 Collections.addAll(coords,
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.57152</span>, <span class="hljs-number">126.97714</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.56607</span>, <span class="hljs-number">126.98268</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.56445</span>, <span class="hljs-number">126.97707</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.55855</span>, <span class="hljs-number">126.97822</span>)
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.57152</span>, <span class="hljs-number">126.97714</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.56607</span>, <span class="hljs-number">126.98268</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.56445</span>, <span class="hljs-number">126.97707</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.55855</span>, <span class="hljs-number">126.97822</span>)
 );
 path.setCoords(coords);
 
-coords.set(<span class="hljs-number">0</span>, <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5734571</span>, <span class="hljs-number">126.975335</span>));
-<span class="hljs-comment">// &#xC544;&#xC9C1; &#xBC18;&#xC601;&#xB418;&#xC9C0; &#xC54A;&#xC74C;</span>
+coords.set(<span class="hljs-number">0</span>, <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5734571</span>, <span class="hljs-number">126.975335</span>));
+<span class="hljs-comment">// 아직 반영되지 않음</span>
 path.setCoords(coords);
-<span class="hljs-comment">// &#xBC18;&#xC601;&#xB428;</span>
+<span class="hljs-comment">// 반영됨</span>
 </code></pre>
         </div>
       </div>
       <div>
         <h3 class="gbcg-tabname 1-535034341dd547790d5f1d8deec448d7" id="kotlin">Kotlin</h3>
         <div id="1-535034341dd547790d5f1d8deec448d7" class="gbcg-tab-item gbcb-Kotlin">
-          <pre><code class="lang-Kotlin"><span class="hljs-variable"><span class="hljs-keyword">val</span> coords</span> = mutableListOf(
+          <pre><code class="lang-Kotlin"><span class="hljs-keyword">val</span> coords = mutableListOf(
     LatLng(<span class="hljs-number">37.57152</span>, <span class="hljs-number">126.97714</span>),
     LatLng(<span class="hljs-number">37.56607</span>, <span class="hljs-number">126.98268</span>),
     LatLng(<span class="hljs-number">37.56445</span>, <span class="hljs-number">126.97707</span>),
@@ -763,19 +762,19 @@ path.setCoords(coords);
 path.coords = coords
 
 coords[<span class="hljs-number">0</span>] = LatLng(<span class="hljs-number">37.5734571</span>, <span class="hljs-number">126.975335</span>)
-<span class="hljs-comment">// &#xC544;&#xC9C1; &#xBC18;&#xC601;&#xB418;&#xC9C0; &#xC54A;&#xC74C;</span>
+<span class="hljs-comment">// 아직 반영되지 않음</span>
 path.coords = coords
-<span class="hljs-comment">// &#xBC18;&#xC601;&#xB428;</span>
+<span class="hljs-comment">// 반영됨</span>
 </code></pre>
         </div>
       </div>
     </div>
   </div>
-</div></p>
-<h3 id="&#xB450;&#xAED8;">&#xB450;&#xAED8;</h3>
-<p><a href="ref://../reference/com/naver/maps/map/overlay/PathOverlay.html#setWidth%28int%29" target="_blank"><code>width</code></a> &#xC18D;&#xC131;&#xC744; &#xC0AC;&#xC6A9;&#xD574; &#xB450;&#xAED8;&#xB97C; &#xC9C0;&#xC815;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xACBD;&#xB85C;&#xC120; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC758; &#xB450;&#xAED8;&#xB97C; 30&#xD53D;&#xC140;&#xB85C; &#xC9C0;&#xC815;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="ce2d78afcfd66b2c866788b4c1e7312a" class="gbcg gbcg-codegroup">
+</div><p></p>
+<h3 id="두께">두께</h3>
+<p><a href="ref://../reference/com/naver/maps/map/overlay/PathOverlay.html#setWidth%28int%29" target="_blank"><code>width</code></a> 속성을 사용해 두께를 지정할 수 있습니다.</p>
+<p>다음은 경로선 오버레이의 두께를 30픽셀로 지정하는 예제입니다.</p>
+<p></p><div id="ce2d78afcfd66b2c866788b4c1e7312a" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-56e8b5c361a4b389b112f2c34f8e79c8" class="gbcg-selector gbcg-active" data-tab="0-56e8b5c361a4b389b112f2c34f8e79c8" data-tab-category="undefined">Java</a>
     <a id="select-1-a1a40222d10d5e86020dad7bc28dacb5" class="gbcg-selector" data-tab="1-a1a40222d10d5e86020dad7bc28dacb5" data-tab-category="undefined">Kotlin</a>
@@ -804,12 +803,12 @@ path.coords = coords
       </div>
     </div>
   </div>
-</div></p>
-<p><img src="../assets/5-7-path-width.png" alt="&#xB450;&#xAED8;&#xB97C; &#xC9C0;&#xC815;&#xD55C; &#xBAA8;&#xC2B5;"></p>
-<h3 id="&#xD14C;&#xB450;&#xB9AC;-&#xB450;&#xAED8;">&#xD14C;&#xB450;&#xB9AC; &#xB450;&#xAED8;</h3>
-<p><a href="ref://../reference/com/naver/maps/map/overlay/PathOverlay.html#setOutlineWidth%28int%29" target="_blank"><code>outlineWidth</code></a> &#xC18D;&#xC131;&#xC744; &#xC0AC;&#xC6A9;&#xD574; &#xD14C;&#xB450;&#xB9AC;&#xC758; &#xB450;&#xAED8;&#xB97C; &#xC9C0;&#xC815;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. <code>0</code>&#xC73C;&#xB85C; &#xC9C0;&#xC815;&#xD558;&#xBA74; &#xD14C;&#xB450;&#xB9AC;&#xAC00; &#xADF8;&#xB824;&#xC9C0;&#xC9C0; &#xC54A;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xACBD;&#xB85C;&#xC120; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC758; &#xD14C;&#xB450;&#xB9AC; &#xB450;&#xAED8;&#xB97C; 5&#xD53D;&#xC140;&#xB85C; &#xC9C0;&#xC815;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="99a150b6d37e0c785c754a29eeeb9515" class="gbcg gbcg-codegroup">
+</div><p></p>
+<p><img src="../assets/5-7-path-width.png" alt="두께를 지정한 모습"></img></p>
+<h3 id="테두리-두께">테두리 두께</h3>
+<p><a href="ref://../reference/com/naver/maps/map/overlay/PathOverlay.html#setOutlineWidth%28int%29" target="_blank"><code>outlineWidth</code></a> 속성을 사용해 테두리의 두께를 지정할 수 있습니다. <code>0</code>으로 지정하면 테두리가 그려지지 않습니다.</p>
+<p>다음은 경로선 오버레이의 테두리 두께를 5픽셀로 지정하는 예제입니다.</p>
+<p></p><div id="99a150b6d37e0c785c754a29eeeb9515" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-aa03555f56cf5ca57af1fae01d5f1ad8" class="gbcg-selector gbcg-active" data-tab="0-aa03555f56cf5ca57af1fae01d5f1ad8" data-tab-category="undefined">Java</a>
     <a id="select-1-04b300ae21dc3e15df94035daca42857" class="gbcg-selector" data-tab="1-04b300ae21dc3e15df94035daca42857" data-tab-category="undefined">Kotlin</a>
@@ -838,13 +837,13 @@ path.coords = coords
       </div>
     </div>
   </div>
-</div></p>
-<h3 id="&#xD328;&#xD134;">&#xD328;&#xD134;</h3>
-<p>&#xD328;&#xD134;&#xC740; &#xACBD;&#xB85C;&#xC120;&#xC5D0; &#xC77C;&#xC815; &#xAC04;&#xACA9;&#xC73C;&#xB85C; &#xB418;&#xD480;&#xC774;&#xB418;&#xC5B4; &#xB098;&#xD0C0;&#xB098;&#xB294; &#xC774;&#xBBF8;&#xC9C0;&#xB97C; &#xC758;&#xBBF8;&#xD569;&#xB2C8;&#xB2E4;. &#xACBD;&#xB85C;&#xC758; &#xC9C4;&#xD589; &#xBC29;&#xD5A5; &#xB4F1;&#xC744; &#xD45C;&#xD604;&#xD558;&#xB294; &#xC6A9;&#xB3C4;&#xB85C; &#xC720;&#xC6A9;&#xD569;&#xB2C8;&#xB2E4;.</p>
-<p><a href="ref://../reference/com/naver/maps/map/overlay/PathOverlay.html#setPatternImage%28com.naver.maps.map.overlay.OverlayImage%29" target="_blank"><code>patternImage</code></a> &#xC18D;&#xC131;&#xC744; &#xC0AC;&#xC6A9;&#xD574; &#xD328;&#xD134; &#xC774;&#xBBF8;&#xC9C0;&#xB97C; &#xC9C0;&#xC815;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. <code>null</code>&#xC77C; &#xACBD;&#xC6B0; &#xD328;&#xD134;&#xC774; &#xADF8;&#xB824;&#xC9C0;&#xC9C0; &#xC54A;&#xC2B5;&#xB2C8;&#xB2E4;. &#xD328;&#xD134; &#xC774;&#xBBF8;&#xC9C0;&#xB97C; &#xC9C0;&#xC815;&#xD558;&#xB824;&#xBA74; &#xBA3C;&#xC800; <a href="ref://../reference/com/naver/maps/map/overlay/OverlayImage.html" target="_blank"><code>OverlayImage</code></a> &#xAC1D;&#xCCB4;&#xB97C; &#xB9CC;&#xB4E4;&#xC5B4;&#xC57C; &#xD569;&#xB2C8;&#xB2E4;. <code>OverlayImage</code>&#xB294; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC5D0;&#xC11C; &#xC0AC;&#xC6A9;&#xD560; &#xC218; &#xC788;&#xB294; &#xBE44;&#xD2B8;&#xB9F5; &#xC774;&#xBBF8;&#xC9C0;&#xB97C; &#xB098;&#xD0C0;&#xB0B4;&#xB294; &#xD074;&#xB798;&#xC2A4;&#xB85C;, &#xD329;&#xD1A0;&#xB9AC; &#xBA54;&#xC11C;&#xB4DC;&#xB97C; &#xC774;&#xC6A9;&#xD574; &#xB9AC;&#xC18C;&#xC2A4;, &#xC5D0;&#xC14B;, &#xBE44;&#xD2B8;&#xB9F5;, &#xBDF0; &#xB4F1;&#xC73C;&#xB85C;&#xBD80;&#xD130; &#xC778;&#xC2A4;&#xD134;&#xC2A4;&#xB97C; &#xC0DD;&#xC131;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xD328;&#xD134;&#xC73C;&#xB85C; &#xC0AC;&#xC6A9;&#xD560; &#xC774;&#xBBF8;&#xC9C0;&#xB294; &#xC0AC;&#xC6A9;&#xC790; &#xB2E8;&#xB9D0;&#xC758; DPI(Dots Per Inch)&#xBCC4;&#xB85C; &#xB300;&#xC751;&#xD574;&#xC57C; &#xD558;&#xBBC0;&#xB85C; <a href="https://developer.android.com/guide/topics/resources/drawable-resource" target="_blank">&#xB4DC;&#xB85C;&#xC5B4;&#xBE14; &#xB9AC;&#xC18C;&#xC2A4;</a>&#xB97C; &#xC0AC;&#xC6A9;&#xD574; &#xB9CC;&#xB4DC;&#xB294; &#xAC83;&#xC774; &#xC88B;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<p><a href="ref://../reference/com/naver/maps/map/overlay/PathOverlay.html#setPatternInterval%28int%29" target="_blank"><code>patternInterval</code></a> &#xC18D;&#xC131;&#xC744; &#xC0AC;&#xC6A9;&#xD558;&#xBA74; &#xD328;&#xD134; &#xC774;&#xBBF8;&#xC9C0; &#xAC04; &#xAC04;&#xACA9;&#xC744; &#xC9C0;&#xC815;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. <code>0</code>&#xC77C; &#xACBD;&#xC6B0; &#xD328;&#xD134;&#xC774; &#xADF8;&#xB824;&#xC9C0;&#xC9C0; &#xC54A;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xACBD;&#xB85C;&#xC120; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC5D0; &#xD328;&#xD134; &#xC774;&#xBBF8;&#xC9C0;&#xB97C; &#xC9C0;&#xC815;&#xD558;&#xACE0;, &#xADF8; &#xAC04;&#xACA9;&#xC744; 10&#xD53D;&#xC140;&#xB85C; &#xC9C0;&#xC815;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="9526451f9ed2cfc05847ca7c4aae2c82" class="gbcg gbcg-codegroup">
+</div><p></p>
+<h3 id="패턴">패턴</h3>
+<p>패턴은 경로선에 일정 간격으로 되풀이되어 나타나는 이미지를 의미합니다. 경로의 진행 방향 등을 표현하는 용도로 유용합니다.</p>
+<p><a href="ref://../reference/com/naver/maps/map/overlay/PathOverlay.html#setPatternImage%28com.naver.maps.map.overlay.OverlayImage%29" target="_blank"><code>patternImage</code></a> 속성을 사용해 패턴 이미지를 지정할 수 있습니다. <code>null</code>일 경우 패턴이 그려지지 않습니다. 패턴 이미지를 지정하려면 먼저 <a href="ref://../reference/com/naver/maps/map/overlay/OverlayImage.html" target="_blank"><code>OverlayImage</code></a> 객체를 만들어야 합니다. <code>OverlayImage</code>는 오버레이에서 사용할 수 있는 비트맵 이미지를 나타내는 클래스로, 팩토리 메서드를 이용해 리소스, 에셋, 비트맵, 뷰 등으로부터 인스턴스를 생성할 수 있습니다. 패턴으로 사용할 이미지는 사용자 단말의 DPI(Dots Per Inch)별로 대응해야 하므로 <a href="https://developer.android.com/guide/topics/resources/drawable-resource" target="_blank">드로어블 리소스</a>를 사용해 만드는 것이 좋습니다.</p>
+<p><a href="ref://../reference/com/naver/maps/map/overlay/PathOverlay.html#setPatternInterval%28int%29" target="_blank"><code>patternInterval</code></a> 속성을 사용하면 패턴 이미지 간 간격을 지정할 수 있습니다. <code>0</code>일 경우 패턴이 그려지지 않습니다.</p>
+<p>다음은 경로선 오버레이에 패턴 이미지를 지정하고, 그 간격을 10픽셀로 지정하는 예제입니다.</p>
+<p></p><div id="9526451f9ed2cfc05847ca7c4aae2c82" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-0a1a631e311fee3c00d167eb1ea478dd" class="gbcg-selector gbcg-active" data-tab="0-0a1a631e311fee3c00d167eb1ea478dd" data-tab-category="undefined">Java</a>
     <a id="select-1-788ebb94a9d248bdf412ad2a020ffd01" class="gbcg-selector" data-tab="1-788ebb94a9d248bdf412ad2a020ffd01" data-tab-category="undefined">Kotlin</a>
@@ -876,17 +875,17 @@ path.patternInterval = <span class="hljs-number">10</span>
       </div>
     </div>
   </div>
-</div></p>
-<p><img src="../assets/5-7-path-pattern.png" alt="&#xD328;&#xD134;&#xC744; &#xC9C0;&#xC815;&#xD55C; &#xBAA8;&#xC2B5;"></p>
-<h3 id="&#xC9C4;&#xCC99;&#xB960;">&#xC9C4;&#xCC99;&#xB960;</h3>
-<p><a href="ref://../reference/com/naver/maps/map/overlay/PathOverlay.html#setProgress%28double%29" target="_blank"><code>progress</code></a> &#xC18D;&#xC131;&#xC744; &#xC0AC;&#xC6A9;&#xD574; &#xC9C4;&#xCC99;&#xB960;&#xC744; &#xC9C0;&#xC815;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xACBD;&#xB85C;&#xB294; &#xC9C4;&#xCC99;&#xB960;&#xC744; &#xAE30;&#xC900;&#xC73C;&#xB85C; &#xC9C0;&#xB098;&#xC628; &#xACBD;&#xB85C;&#xC640; &#xC9C0;&#xB098;&#xAC08; &#xACBD;&#xB85C;&#xB85C; &#xAD6C;&#xBD84;&#xB429;&#xB2C8;&#xB2E4;. &#xC9C0;&#xB098;&#xC628; &#xAD6C;&#xAC04;&#xACFC; &#xC9C0;&#xB098;&#xAC08; &#xAD6C;&#xAC04;&#xC5D0; &#xB300;&#xD55C; &#xC0C9;&#xC0C1;&#xC744; &#xB2EC;&#xB9AC; &#xC9C0;&#xC815;&#xD560; &#xC218; &#xC788;&#xC73C;&#xBBC0;&#xB85C; &#xC9C4;&#xCC99;&#xB960;&#xC5D0; &#xB530;&#xB77C; &#xC88C;&#xD45C;&#xC5F4;&#xC744; &#xBCC0;&#xACBD;&#xD560; &#xD544;&#xC694;&#xAC00; &#xC5C6;&#xC2B5;&#xB2C8;&#xB2E4;. &#xAC12;&#xC758; &#xBC94;&#xC704;&#xB294; <code>-1</code>~<code>1</code>&#xC774;&#xBA70; &#xAC01;&#xAC01; &#xB2E4;&#xC74C;&#xACFC; &#xAC19;&#xC740; &#xC758;&#xBBF8;&#xB97C; &#xAC16;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
+</div><p></p>
+<p><img src="../assets/5-7-path-pattern.png" alt="패턴을 지정한 모습"></img></p>
+<h3 id="진척률">진척률</h3>
+<p><a href="ref://../reference/com/naver/maps/map/overlay/PathOverlay.html#setProgress%28double%29" target="_blank"><code>progress</code></a> 속성을 사용해 진척률을 지정할 수 있습니다. 경로는 진척률을 기준으로 지나온 경로와 지나갈 경로로 구분됩니다. 지나온 구간과 지나갈 구간에 대한 색상을 달리 지정할 수 있으므로 진척률에 따라 좌표열을 변경할 필요가 없습니다. 값의 범위는 <code>-1</code>~<code>1</code>이며 각각 다음과 같은 의미를 갖습니다.</p>
 <ul>
-<li>&#xC591;&#xC218;&#xB85C; &#xC9C0;&#xC815;&#xD558;&#xBA74; &#xCCAB; &#xC88C;&#xD45C;&#xBD80;&#xD130; &#xC9C4;&#xCC99;&#xB960;&#xB9CC;&#xD07C; &#xB5A8;&#xC5B4;&#xC9C4; &#xC9C0;&#xC810;&#xAE4C;&#xC9C0;&#xC758; &#xC120;&#xD615;&#xC740; &#xC9C0;&#xB098;&#xC628; &#xACBD;&#xB85C;&#xB85C;, &#xB098;&#xBA38;&#xC9C0;&#xB294; &#xC9C0;&#xB098;&#xAC08; &#xACBD;&#xB85C;&#xB85C; &#xAC04;&#xC8FC;&#xB429;&#xB2C8;&#xB2E4;.</li>
-<li>&#xC74C;&#xC218;&#xB85C; &#xC9C0;&#xC815;&#xD558;&#xBA74; &#xB9C8;&#xC9C0;&#xB9C9; &#xC88C;&#xD45C;&#xBD80;&#xD130; -&#xC9C4;&#xCC99;&#xB960;&#xB9CC;&#xD07C; &#xB5A8;&#xC5B4;&#xC9C4; &#xC9C0;&#xC810;&#xAE4C;&#xC9C0;&#xC758; &#xC120;&#xD615;&#xC740; &#xC9C0;&#xB098;&#xC628; &#xACBD;&#xB85C;&#xB85C;, &#xB098;&#xBA38;&#xC9C0;&#xB294; &#xC9C0;&#xB098;&#xAC08; &#xACBD;&#xB85C;&#xB85C; &#xAC04;&#xC8FC;&#xB429;&#xB2C8;&#xB2E4;.</li>
-<li><code>0</code>&#xC73C;&#xB85C; &#xC9C0;&#xC815;&#xD558;&#xBA74; &#xBAA8;&#xB4E0; &#xC120;&#xD615;&#xC774; &#xC9C0;&#xB098;&#xAC08; &#xACBD;&#xB85C;&#xB85C; &#xAC04;&#xC8FC;&#xB429;&#xB2C8;&#xB2E4;.</li>
+<li>양수로 지정하면 첫 좌표부터 진척률만큼 떨어진 지점까지의 선형은 지나온 경로로, 나머지는 지나갈 경로로 간주됩니다.</li>
+<li>음수로 지정하면 마지막 좌표부터 -진척률만큼 떨어진 지점까지의 선형은 지나온 경로로, 나머지는 지나갈 경로로 간주됩니다.</li>
+<li><code>0</code>으로 지정하면 모든 선형이 지나갈 경로로 간주됩니다.</li>
 </ul>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xACBD;&#xB85C;&#xC120; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC758; &#xC9C4;&#xCC99;&#xB960;&#xC744; 50%&#xB85C; &#xC9C0;&#xC815;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="d44b264b5d727befba8a2303b0bea96f" class="gbcg gbcg-codegroup">
+<p>다음은 경로선 오버레이의 진척률을 50%로 지정하는 예제입니다.</p>
+<p></p><div id="d44b264b5d727befba8a2303b0bea96f" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-d8cfa4cacfb07a1cd80c66599bfd0607" class="gbcg-selector gbcg-active" data-tab="0-d8cfa4cacfb07a1cd80c66599bfd0607" data-tab-category="undefined">Java</a>
     <a id="select-1-0c8d813767965fba2971e61d480a1cca" class="gbcg-selector" data-tab="1-0c8d813767965fba2971e61d480a1cca" data-tab-category="undefined">Kotlin</a>
@@ -915,11 +914,11 @@ path.patternInterval = <span class="hljs-number">10</span>
       </div>
     </div>
   </div>
-</div></p>
-<h3 id="&#xC0C9;&#xC0C1;">&#xC0C9;&#xC0C1;</h3>
-<p><a href="ref://../reference/com/naver/maps/map/overlay/PathOverlay.html#setColor%28int%29" target="_blank"><code>color</code></a>&#xC640; <a href="ref://../reference/com/naver/maps/map/overlay/PathOverlay.html#setPassedColor%28int%29" target="_blank"><code>passedColor</code></a> &#xC18D;&#xC131;&#xC744; &#xC0AC;&#xC6A9;&#xD574; &#xAC01;&#xAC01; &#xC9C0;&#xB098;&#xAC08;, &#xC9C0;&#xB098;&#xC628; &#xACBD;&#xB85C;&#xC120;&#xC758; &#xC0C9;&#xC0C1;&#xC744; &#xC9C0;&#xC815;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xACBD;&#xB85C;&#xC120; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC758; &#xC9C0;&#xB098;&#xAC08; &#xACBD;&#xB85C;&#xC120; &#xC0C9;&#xC0C1;&#xC744; &#xB179;&#xC0C9;&#xC73C;&#xB85C;, &#xC9C0;&#xB098;&#xC628; &#xACBD;&#xB85C;&#xC120; &#xC0C9;&#xC0C1;&#xC744; &#xD68C;&#xC0C9;&#xC73C;&#xB85C; &#xC9C0;&#xC815;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="ab67e486f991d29fe2bd845c2f1d4ed3" class="gbcg gbcg-codegroup">
+</div><p></p>
+<h3 id="색상">색상</h3>
+<p><a href="ref://../reference/com/naver/maps/map/overlay/PathOverlay.html#setColor%28int%29" target="_blank"><code>color</code></a>와 <a href="ref://../reference/com/naver/maps/map/overlay/PathOverlay.html#setPassedColor%28int%29" target="_blank"><code>passedColor</code></a> 속성을 사용해 각각 지나갈, 지나온 경로선의 색상을 지정할 수 있습니다.</p>
+<p>다음은 경로선 오버레이의 지나갈 경로선 색상을 녹색으로, 지나온 경로선 색상을 회색으로 지정하는 예제입니다.</p>
+<p></p><div id="ab67e486f991d29fe2bd845c2f1d4ed3" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-9e87aab3cb8df233f1f9b93832619561" class="gbcg-selector gbcg-active" data-tab="0-9e87aab3cb8df233f1f9b93832619561" data-tab-category="undefined">Java</a>
     <a id="select-1-46b24db3f6bbe6c6c95655ae7549e770" class="gbcg-selector" data-tab="1-46b24db3f6bbe6c6c95655ae7549e770" data-tab-category="undefined">Kotlin</a>
@@ -951,12 +950,12 @@ path.passedColor = Color.GRAY
       </div>
     </div>
   </div>
-</div></p>
-<p><img src="../assets/5-7-path-color.png" alt="&#xACBD;&#xB85C;&#xC120;&#xC758; &#xC0C9;&#xC0C1;&#xC744; &#xC9C0;&#xC815;&#xD55C; &#xBAA8;&#xC2B5;"></p>
-<h3 id="&#xD14C;&#xB450;&#xB9AC;-&#xC0C9;&#xC0C1;">&#xD14C;&#xB450;&#xB9AC; &#xC0C9;&#xC0C1;</h3>
-<p><a href="ref://../reference/com/naver/maps/map/overlay/PathOverlay.html#setOutlineColor%28int%29" target="_blank"><code>outlineColor</code></a>&#xC640; <a href="ref://../reference/com/naver/maps/map/overlay/PathOverlay.html#setPassedOutlineColor%28int%29" target="_blank"><code>passedOutlineColor</code></a> &#xC18D;&#xC131;&#xC744; &#xC0AC;&#xC6A9;&#xD574; &#xAC01;&#xAC01; &#xC9C0;&#xB098;&#xAC08;, &#xC9C0;&#xB098;&#xC628; &#xACBD;&#xB85C;&#xC120;&#xC758; &#xD14C;&#xB450;&#xB9AC; &#xC0C9;&#xC0C1;&#xC744; &#xC9C0;&#xC815;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xACBD;&#xB85C;&#xC120; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC758; &#xC9C0;&#xB098;&#xAC08; &#xACBD;&#xB85C;&#xC120; &#xD14C;&#xB450;&#xB9AC; &#xC0C9;&#xC0C1;&#xC744; &#xD770;&#xC0C9;&#xC73C;&#xB85C;, &#xC9C0;&#xB098;&#xC628; &#xACBD;&#xB85C;&#xC120; &#xD14C;&#xB450;&#xB9AC; &#xC0C9;&#xC0C1;&#xC744; &#xB179;&#xC0C9;&#xC73C;&#xB85C; &#xC9C0;&#xC815;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="7cf6b067a2c22083dd8d1a3ad2f21e38" class="gbcg gbcg-codegroup">
+</div><p></p>
+<p><img src="../assets/5-7-path-color.png" alt="경로선의 색상을 지정한 모습"></img></p>
+<h3 id="테두리-색상">테두리 색상</h3>
+<p><a href="ref://../reference/com/naver/maps/map/overlay/PathOverlay.html#setOutlineColor%28int%29" target="_blank"><code>outlineColor</code></a>와 <a href="ref://../reference/com/naver/maps/map/overlay/PathOverlay.html#setPassedOutlineColor%28int%29" target="_blank"><code>passedOutlineColor</code></a> 속성을 사용해 각각 지나갈, 지나온 경로선의 테두리 색상을 지정할 수 있습니다.</p>
+<p>다음은 경로선 오버레이의 지나갈 경로선 테두리 색상을 흰색으로, 지나온 경로선 테두리 색상을 녹색으로 지정하는 예제입니다.</p>
+<p></p><div id="7cf6b067a2c22083dd8d1a3ad2f21e38" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-9a545d03abe80409364931b0d7cbcc99" class="gbcg-selector gbcg-active" data-tab="0-9a545d03abe80409364931b0d7cbcc99" data-tab-category="undefined">Java</a>
     <a id="select-1-74ebd0db8b8e0da2b46bcae6deee0df2" class="gbcg-selector" data-tab="1-74ebd0db8b8e0da2b46bcae6deee0df2" data-tab-category="undefined">Kotlin</a>
@@ -988,12 +987,12 @@ path.passedOutlineColor = Color.GREEN
       </div>
     </div>
   </div>
-</div></p>
-<p><img src="../assets/5-7-path-linecolor.png" alt="&#xACBD;&#xB85C;&#xC120;&#xC758; &#xD14C;&#xB450;&#xB9AC; &#xC0C9;&#xC0C1;&#xC744; &#xC9C0;&#xC815;&#xD55C; &#xBAA8;&#xC2B5;"></p>
-<h3 id="&#xACBD;&#xB85C;&#xC120;&#xACFC;-&#xC9C0;&#xB3C4;-&#xC2EC;&#xBC8C;-&#xBC0F;-&#xB9C8;&#xCEE4;-&#xAC04;-&#xACB9;&#xCE68;">&#xACBD;&#xB85C;&#xC120;&#xACFC; &#xC9C0;&#xB3C4; &#xC2EC;&#xBC8C; &#xBC0F; &#xB9C8;&#xCEE4; &#xAC04; &#xACB9;&#xCE68;</h3>
-<p><a href="ref://../reference/com/naver/maps/map/overlay/PathOverlay.html#setHideCollidedSymbols%28boolean%29" target="_blank"><code>isHideCollidedSymbols</code></a> &#xC18D;&#xC131;&#xC744; <code>true</code>&#xB85C; &#xC9C0;&#xC815;&#xD558;&#xBA74; &#xACBD;&#xB85C;&#xC120;&#xACFC; &#xACB9;&#xCE58;&#xB294; &#xC9C0;&#xB3C4; &#xC2EC;&#xBC8C;&#xC774; &#xC228;&#xACA8;&#xC9D1;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xACBD;&#xB85C;&#xC120;&#xACFC; &#xACB9;&#xCE58;&#xB294; &#xC9C0;&#xB3C4; &#xC2EC;&#xBC8C;&#xC744; &#xC790;&#xB3D9;&#xC73C;&#xB85C; &#xC228;&#xAE30;&#xB3C4;&#xB85D; &#xC9C0;&#xC815;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="90904046f720993baaa4a4119fd9669f" class="gbcg gbcg-codegroup">
+</div><p></p>
+<p><img src="../assets/5-7-path-linecolor.png" alt="경로선의 테두리 색상을 지정한 모습"></img></p>
+<h3 id="경로선과-지도-심벌-및-마커-간-겹침">경로선과 지도 심벌 및 마커 간 겹침</h3>
+<p><a href="ref://../reference/com/naver/maps/map/overlay/PathOverlay.html#setHideCollidedSymbols%28boolean%29" target="_blank"><code>isHideCollidedSymbols</code></a> 속성을 <code>true</code>로 지정하면 경로선과 겹치는 지도 심벌이 숨겨집니다.</p>
+<p>다음은 경로선과 겹치는 지도 심벌을 자동으로 숨기도록 지정하는 예제입니다.</p>
+<p></p><div id="90904046f720993baaa4a4119fd9669f" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-6610ca97b3cfffb8c8cb3db82226b87c" class="gbcg-selector gbcg-active" data-tab="0-6610ca97b3cfffb8c8cb3db82226b87c" data-tab-category="undefined">Java</a>
     <a id="select-1-8b4c982b7b762aa268818228dca6a6e6" class="gbcg-selector" data-tab="1-8b4c982b7b762aa268818228dca6a6e6" data-tab-category="undefined">Kotlin</a>
@@ -1001,7 +1000,7 @@ path.passedOutlineColor = Color.GREEN
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-6610ca97b3cfffb8c8cb3db82226b87c" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">path.setHideCollidedSymbols(<span class="hljs-keyword">true</span>);
+        <pre><code class="lang-Java">path.setHideCollidedSymbols(<span class="hljs-literal">true</span>);
 </code></pre>
       </div>
     </div>
@@ -1009,7 +1008,7 @@ path.passedOutlineColor = Color.GREEN
       <div>
         <h3 class="gbcg-tabname 0-6610ca97b3cfffb8c8cb3db82226b87c" id="java">Java</h3>
         <div id="0-6610ca97b3cfffb8c8cb3db82226b87c" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">path.setHideCollidedSymbols(<span class="hljs-keyword">true</span>);
+          <pre><code class="lang-Java">path.setHideCollidedSymbols(<span class="hljs-literal">true</span>);
 </code></pre>
         </div>
       </div>
@@ -1022,11 +1021,11 @@ path.passedOutlineColor = Color.GREEN
       </div>
     </div>
   </div>
-</div></p>
-<p><img src="../assets/5-7-hide-symbol.png" alt="&#xACBD;&#xB85C;&#xC120;&#xACFC; &#xACB9;&#xCE58;&#xB294; &#xC9C0;&#xB3C4; &#xC2EC;&#xBC8C;&#xC744; &#xC228;&#xAE30;&#xB3C4;&#xB85D; &#xC9C0;&#xC815;&#xD55C; &#xBAA8;&#xC2B5;"></p>
-<p><a href="ref://../reference/com/naver/maps/map/overlay/PathOverlay.html#setHideCollidedMarkers%28boolean%29" target="_blank"><code>isHideCollidedMarkers</code></a> &#xC18D;&#xC131;&#xC744; <code>true</code>&#xB85C; &#xC9C0;&#xC815;&#xD558;&#xBA74; &#xACBD;&#xB85C;&#xC120;&#xACFC; &#xACB9;&#xCE58;&#xB294; &#xB9C8;&#xCEE4;&#xAC00; &#xC228;&#xACA8;&#xC9D1;&#xB2C8;&#xB2E4;. &#xB9C8;&#xCEE4;&#xC758; Z &#xC778;&#xB371;&#xC2A4;&#xAC00; &#xACBD;&#xB85C;&#xC120;&#xC758; Z &#xC778;&#xB371;&#xC2A4;&#xBCF4;&#xB2E4; &#xD06C;&#xB354;&#xB77C;&#xB3C4; &#xACBD;&#xB85C;&#xC120;&#xC774; &#xC6B0;&#xC120;&#xD569;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xACBD;&#xB85C;&#xC120;&#xACFC; &#xACB9;&#xCE58;&#xB294; &#xB9C8;&#xCEE4;&#xB97C; &#xC790;&#xB3D9;&#xC73C;&#xB85C; &#xC228;&#xAE30;&#xB3C4;&#xB85D; &#xC9C0;&#xC815;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="a567655a0b13591f0310bf15420b5ac6" class="gbcg gbcg-codegroup">
+</div><p></p>
+<p><img src="../assets/5-7-hide-symbol.png" alt="경로선과 겹치는 지도 심벌을 숨기도록 지정한 모습"></img></p>
+<p><a href="ref://../reference/com/naver/maps/map/overlay/PathOverlay.html#setHideCollidedMarkers%28boolean%29" target="_blank"><code>isHideCollidedMarkers</code></a> 속성을 <code>true</code>로 지정하면 경로선과 겹치는 마커가 숨겨집니다. 마커의 Z 인덱스가 경로선의 Z 인덱스보다 크더라도 경로선이 우선합니다.</p>
+<p>다음은 경로선과 겹치는 마커를 자동으로 숨기도록 지정하는 예제입니다.</p>
+<p></p><div id="a567655a0b13591f0310bf15420b5ac6" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-d32d3ec802156df0442388579a1acaf4" class="gbcg-selector gbcg-active" data-tab="0-d32d3ec802156df0442388579a1acaf4" data-tab-category="undefined">Java</a>
     <a id="select-1-cb0a7f3375e35f93dda2d93416a78e18" class="gbcg-selector" data-tab="1-cb0a7f3375e35f93dda2d93416a78e18" data-tab-category="undefined">Kotlin</a>
@@ -1034,7 +1033,7 @@ path.passedOutlineColor = Color.GREEN
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-d32d3ec802156df0442388579a1acaf4" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">path.setHideCollidedMarkers(<span class="hljs-keyword">true</span>);
+        <pre><code class="lang-Java">path.setHideCollidedMarkers(<span class="hljs-literal">true</span>);
 </code></pre>
       </div>
     </div>
@@ -1042,7 +1041,7 @@ path.passedOutlineColor = Color.GREEN
       <div>
         <h3 class="gbcg-tabname 0-d32d3ec802156df0442388579a1acaf4" id="java">Java</h3>
         <div id="0-d32d3ec802156df0442388579a1acaf4" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">path.setHideCollidedMarkers(<span class="hljs-keyword">true</span>);
+          <pre><code class="lang-Java">path.setHideCollidedMarkers(<span class="hljs-literal">true</span>);
 </code></pre>
         </div>
       </div>
@@ -1055,11 +1054,11 @@ path.passedOutlineColor = Color.GREEN
       </div>
     </div>
   </div>
-</div></p>
-<p><img src="../assets/5-7-hide-marker.png" alt="&#xACBD;&#xB85C;&#xC120;&#xACFC; &#xACB9;&#xCE58;&#xB294; &#xB9C8;&#xCEE4;&#xB97C; &#xC228;&#xAE30;&#xB3C4;&#xB85D; &#xC9C0;&#xC815;&#xD55C; &#xBAA8;&#xC2B5;"></p>
-<p><a href="ref://../reference/com/naver/maps/map/overlay/PathOverlay.html#setHideCollidedCaptions%28boolean%29" target="_blank"><code>isHideCollidedCaptions</code></a> &#xC18D;&#xC131;&#xC744; <code>true</code>&#xB85C; &#xC9C0;&#xC815;&#xD558;&#xBA74; &#xACBD;&#xB85C;&#xC120;&#xACFC; &#xACB9;&#xCE58;&#xB294; &#xB9C8;&#xCEE4; &#xCEA1;&#xC158;&#xC774; &#xC228;&#xACA8;&#xC9D1;&#xB2C8;&#xB2E4;. &#xACB9;&#xCE58;&#xB294; &#xB9C8;&#xCEE4;&#xC758; <code>captionAligns</code>&#xC5D0; &#xB458; &#xC774;&#xC0C1;&#xC758; &#xBC29;&#xD5A5;&#xC744; &#xC9C0;&#xC815;&#xD588;&#xB2E4;&#xBA74; &#xACB9;&#xCE58;&#xC9C0; &#xC54A;&#xB294; &#xCCAB; &#xBC88;&#xC9F8; &#xBC29;&#xD5A5;&#xC5D0; &#xCEA1;&#xC158;&#xC774; &#xB098;&#xD0C0;&#xB098;&#xBA70;, &#xC5B4;&#xB290; &#xBC29;&#xD5A5;&#xC73C;&#xB85C; &#xC704;&#xCE58;&#xC2DC;&#xCF1C;&#xB3C4; &#xACB9;&#xCE60; &#xACBD;&#xC6B0;&#xC5D0;&#xB9CC; &#xCEA1;&#xC158;&#xC774; &#xC228;&#xACA8;&#xC9D1;&#xB2C8;&#xB2E4;. &#xB2E8;, <code>hideCollidedMarkers</code>&#xAC00; <code>true</code>&#xB85C; &#xC9C0;&#xC815;&#xB41C; &#xACBD;&#xC6B0; <code>hideCollidedCaptions</code>&#xB294; &#xBB34;&#xC2DC;&#xB429;&#xB2C8;&#xB2E4;. &#xB9C8;&#xCEE4;&#xC758; Z &#xC778;&#xB371;&#xC2A4;&#xAC00; &#xACBD;&#xB85C;&#xC120;&#xC758; Z &#xC778;&#xB371;&#xC2A4;&#xBCF4;&#xB2E4; &#xD06C;&#xB354;&#xB77C;&#xB3C4; &#xACBD;&#xB85C;&#xC120;&#xC774; &#xC6B0;&#xC120;&#xD569;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xACBD;&#xB85C;&#xC120;&#xACFC; &#xACB9;&#xCE58;&#xB294; &#xB9C8;&#xCEE4; &#xCEA1;&#xC158;&#xC744; &#xC790;&#xB3D9;&#xC73C;&#xB85C; &#xC228;&#xAE30;&#xB3C4;&#xB85D; &#xC9C0;&#xC815;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="51b18ca5d09d2da11d2048ca59a9a8b2" class="gbcg gbcg-codegroup">
+</div><p></p>
+<p><img src="../assets/5-7-hide-marker.png" alt="경로선과 겹치는 마커를 숨기도록 지정한 모습"></img></p>
+<p><a href="ref://../reference/com/naver/maps/map/overlay/PathOverlay.html#setHideCollidedCaptions%28boolean%29" target="_blank"><code>isHideCollidedCaptions</code></a> 속성을 <code>true</code>로 지정하면 경로선과 겹치는 마커 캡션이 숨겨집니다. 겹치는 마커의 <code>captionAligns</code>에 둘 이상의 방향을 지정했다면 겹치지 않는 첫 번째 방향에 캡션이 나타나며, 어느 방향으로 위치시켜도 겹칠 경우에만 캡션이 숨겨집니다. 단, <code>hideCollidedMarkers</code>가 <code>true</code>로 지정된 경우 <code>hideCollidedCaptions</code>는 무시됩니다. 마커의 Z 인덱스가 경로선의 Z 인덱스보다 크더라도 경로선이 우선합니다.</p>
+<p>다음은 경로선과 겹치는 마커 캡션을 자동으로 숨기도록 지정하는 예제입니다.</p>
+<p></p><div id="51b18ca5d09d2da11d2048ca59a9a8b2" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-dcfff119590990cbe4314a16d0fb2495" class="gbcg-selector gbcg-active" data-tab="0-dcfff119590990cbe4314a16d0fb2495" data-tab-category="undefined">Java</a>
     <a id="select-1-08b04a79745acc42a5a30b744de52276" class="gbcg-selector" data-tab="1-08b04a79745acc42a5a30b744de52276" data-tab-category="undefined">Kotlin</a>
@@ -1067,7 +1066,7 @@ path.passedOutlineColor = Color.GREEN
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-dcfff119590990cbe4314a16d0fb2495" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">path.setHideCollidedCaptions(<span class="hljs-keyword">true</span>);
+        <pre><code class="lang-Java">path.setHideCollidedCaptions(<span class="hljs-literal">true</span>);
 </code></pre>
       </div>
     </div>
@@ -1075,7 +1074,7 @@ path.passedOutlineColor = Color.GREEN
       <div>
         <h3 class="gbcg-tabname 0-dcfff119590990cbe4314a16d0fb2495" id="java">Java</h3>
         <div id="0-dcfff119590990cbe4314a16d0fb2495" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">path.setHideCollidedCaptions(<span class="hljs-keyword">true</span>);
+          <pre><code class="lang-Java">path.setHideCollidedCaptions(<span class="hljs-literal">true</span>);
 </code></pre>
         </div>
       </div>
@@ -1088,14 +1087,14 @@ path.passedOutlineColor = Color.GREEN
       </div>
     </div>
   </div>
-</div></p>
-<p><img src="../assets/5-7-hide-caption.png" alt="&#xACBD;&#xB85C;&#xC120;&#xACFC; &#xACB9;&#xCE58;&#xB294; &#xCEA1;&#xC158;&#xC744; &#xC228;&#xAE30;&#xB3C4;&#xB85D; &#xC9C0;&#xC815;&#xD55C; &#xBAA8;&#xC2B5;"></p>
-<h2 id="&#xBA40;&#xD2F0;&#xD30C;&#xD2B8;-&#xACBD;&#xB85C;&#xC120;-&#xC624;&#xBC84;&#xB808;&#xC774;">&#xBA40;&#xD2F0;&#xD30C;&#xD2B8; &#xACBD;&#xB85C;&#xC120; &#xC624;&#xBC84;&#xB808;&#xC774;</h2>
-<p><a href="ref://../reference/com/naver/maps/map/overlay/MultipartPathOverlay.html" target="_blank"><code>MultipartPathOverlay</code></a>&#xB294; &#xACBD;&#xB85C;&#xC120;&#xC744; &#xC5EC;&#xB7EC; &#xD30C;&#xD2B8;&#xB85C; &#xB098;&#xB204;&#xC5B4; &#xAC01;&#xAE30; &#xB2E4;&#xB978; &#xC0C9;&#xC0C1;&#xC744; &#xBD80;&#xC5EC;&#xD560; &#xC218; &#xC788;&#xB294; &#xD2B9;&#xC218;&#xD55C; &#xACBD;&#xB85C;&#xC120; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC785;&#xB2C8;&#xB2E4;. &#xB2E4;&#xC591;&#xD55C; &#xC0C9;&#xC0C1;&#xC73C;&#xB85C; &#xAD6C;&#xC131;&#xB41C; &#xACBD;&#xB85C;&#xC120;&#xC744; &#xB098;&#xD0C0;&#xB0B4;&#xACE0;&#xC790; &#xD560; &#xACBD;&#xC6B0; &#xC5EC;&#xB7EC; &#xAC1C;&#xC758; &#xACBD;&#xB85C;&#xC120; &#xC624;&#xBC84;&#xB808;&#xC774;&#xB97C; &#xC0AC;&#xC6A9;&#xD558;&#xB294; &#xAC83;&#xBCF4;&#xB2E4; &#xBA40;&#xD2F0;&#xD30C;&#xD2B8; &#xACBD;&#xB85C;&#xC120; &#xC624;&#xBC84;&#xB808;&#xC774;&#xB97C; &#xC0AC;&#xC6A9;&#xD558;&#xB294; &#xAC83;&#xC774; &#xC27D;&#xACE0; &#xD6A8;&#xC728;&#xC801;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<h3 id="&#xCD94;&#xAC00;-&#xBC0F;-&#xC0AD;&#xC81C;">&#xCD94;&#xAC00; &#xBC0F; &#xC0AD;&#xC81C;</h3>
-<p>&#xBA40;&#xD2F0;&#xD30C;&#xD2B8; &#xACBD;&#xB85C;&#xC120; &#xC624;&#xBC84;&#xB808;&#xC774;&#xB294; &#xC77C;&#xBC18;&#xC801;&#xC778; &#xC790;&#xBC14; &#xAC1D;&#xCCB4;&#xCC98;&#xB7FC; &#xC0DD;&#xC131;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xAC1D;&#xCCB4;&#xB97C; &#xC0DD;&#xC131;&#xD558;&#xACE0; <a href="ref://../reference/com/naver/maps/map/overlay/MultipartPathOverlay.html#setCoordParts%28java.util.List%29" target="_blank"><code>coordParts</code></a> &#xC18D;&#xC131;&#xC5D0; &#xC88C;&#xD45C;&#xC5F4; &#xD30C;&#xD2B8;&#xC758; &#xBAA9;&#xB85D;&#xC744;, <a href="ref://../reference/com/naver/maps/map/overlay/MultipartPathOverlay.html#setColorParts%28java.util.List%29" target="_blank"><code>colorParts</code></a> &#xC18D;&#xC131;&#xC5D0; &#xC0C9;&#xC0C1; &#xD30C;&#xD2B8;&#xC758; &#xBAA9;&#xB85D;&#xC744; &#xC9C0;&#xC815;&#xD55C; &#xD6C4; <a href="ref://../reference/com/naver/maps/map/overlay/MultipartPathOverlay.html#setMap%28com.naver.maps.map.NaverMap%29" target="_blank"><code>map</code></a> &#xC18D;&#xC131;&#xC5D0; &#xC9C0;&#xB3C4; &#xAC1D;&#xCCB4;&#xB97C; &#xC9C0;&#xC815;&#xD558;&#xBA74; &#xBA40;&#xD2F0;&#xD30C;&#xD2B8; &#xACBD;&#xB85C;&#xC120; &#xC624;&#xBC84;&#xB808;&#xC774;&#xAC00; &#xB098;&#xD0C0;&#xB0A9;&#xB2C8;&#xB2E4;. &#xB2E8;, <code>map</code>&#xC744; &#xC9C0;&#xC815;&#xD558;&#xAE30; &#xC804;&#xC5D0;&#xB294; &#xBC18;&#xB4DC;&#xC2DC; <code>coordParts</code>&#xC640; <code>colorParts</code>&#xB97C; &#xC9C0;&#xC815;&#xD574;&#xC57C; &#xD558;&#xBA70;, &#xADF8;&#xB807;&#xC9C0; &#xC54A;&#xAC70;&#xB098; &#xB450; &#xD30C;&#xD2B8;&#xC758; &#xD06C;&#xAE30;&#xAC00; &#xB2E4;&#xB97C; &#xACBD;&#xC6B0; &#xC608;&#xC678;&#xAC00; &#xBC1C;&#xC0DD;&#xD569;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xBA40;&#xD2F0;&#xD30C;&#xD2B8; &#xACBD;&#xB85C;&#xC120; &#xC624;&#xBC84;&#xB808;&#xC774; &#xAC1D;&#xCCB4;&#xB97C; &#xC0DD;&#xC131;&#xD558;&#xACE0; &#xC9C0;&#xB3C4;&#xC5D0; &#xCD94;&#xAC00;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="ff1ba29ad6fb87957c9eb2fc3a78895f" class="gbcg gbcg-codegroup">
+</div><p></p>
+<p><img src="../assets/5-7-hide-caption.png" alt="경로선과 겹치는 캡션을 숨기도록 지정한 모습"></img></p>
+<h2 id="멀티파트-경로선-오버레이">멀티파트 경로선 오버레이</h2>
+<p><a href="ref://../reference/com/naver/maps/map/overlay/MultipartPathOverlay.html" target="_blank"><code>MultipartPathOverlay</code></a>는 경로선을 여러 파트로 나누어 각기 다른 색상을 부여할 수 있는 특수한 경로선 오버레이입니다. 다양한 색상으로 구성된 경로선을 나타내고자 할 경우 여러 개의 경로선 오버레이를 사용하는 것보다 멀티파트 경로선 오버레이를 사용하는 것이 쉽고 효율적입니다.</p>
+<h3 id="추가-및-삭제">추가 및 삭제</h3>
+<p>멀티파트 경로선 오버레이는 일반적인 자바 객체처럼 생성할 수 있습니다. 객체를 생성하고 <a href="ref://../reference/com/naver/maps/map/overlay/MultipartPathOverlay.html#setCoordParts%28java.util.List%29" target="_blank"><code>coordParts</code></a> 속성에 좌표열 파트의 목록을, <a href="ref://../reference/com/naver/maps/map/overlay/MultipartPathOverlay.html#setColorParts%28java.util.List%29" target="_blank"><code>colorParts</code></a> 속성에 색상 파트의 목록을 지정한 후 <a href="ref://../reference/com/naver/maps/map/overlay/MultipartPathOverlay.html#setMap%28com.naver.maps.map.NaverMap%29" target="_blank"><code>map</code></a> 속성에 지도 객체를 지정하면 멀티파트 경로선 오버레이가 나타납니다. 단, <code>map</code>을 지정하기 전에는 반드시 <code>coordParts</code>와 <code>colorParts</code>를 지정해야 하며, 그렇지 않거나 두 파트의 크기가 다를 경우 예외가 발생합니다.</p>
+<p>다음은 멀티파트 경로선 오버레이 객체를 생성하고 지도에 추가하는 예제입니다.</p>
+<p></p><div id="ff1ba29ad6fb87957c9eb2fc3a78895f" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-200b530daa22c42662a3be40d344d701" class="gbcg-selector gbcg-active" data-tab="0-200b530daa22c42662a3be40d344d701" data-tab-category="undefined">Java</a>
     <a id="select-1-653619f81655bb5be7f2542fffa7b36e" class="gbcg-selector" data-tab="1-653619f81655bb5be7f2542fffa7b36e" data-tab-category="undefined">Kotlin</a>
@@ -1103,25 +1102,25 @@ path.passedOutlineColor = Color.GREEN
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-200b530daa22c42662a3be40d344d701" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">MultipartPathOverlay multipartPath = <span class="hljs-keyword">new</span> MultipartPathOverlay();
+        <pre><code class="lang-Java"><span class="hljs-type">MultipartPathOverlay</span> <span class="hljs-variable">multipartPath</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">MultipartPathOverlay</span>();
 
 multipartPath.setCoordParts(Arrays.asList(
     Arrays.asList(
-        <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5744287</span>, <span class="hljs-number">126.982625</span>),
-        <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.57152</span>, <span class="hljs-number">126.97714</span>),
-        <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.56607</span>, <span class="hljs-number">126.98268</span>)
+        <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5744287</span>, <span class="hljs-number">126.982625</span>),
+        <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.57152</span>, <span class="hljs-number">126.97714</span>),
+        <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.56607</span>, <span class="hljs-number">126.98268</span>)
     ),
     Arrays.asList(
-        <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.56607</span>, <span class="hljs-number">126.98268</span>),
-        <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.56445</span>, <span class="hljs-number">126.97707</span>),
-        <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.55855</span>, <span class="hljs-number">126.97822</span>)
+        <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.56607</span>, <span class="hljs-number">126.98268</span>),
+        <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.56445</span>, <span class="hljs-number">126.97707</span>),
+        <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.55855</span>, <span class="hljs-number">126.97822</span>)
     )
 ));
 
 multipartPath.setColorParts(Arrays.asList(
-    <span class="hljs-keyword">new</span> MultipartPathOverlay.ColorPart(
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">MultipartPathOverlay</span>.ColorPart(
         Color.RED, Color.WHITE, Color.GRAY, Color.LTGRAY),
-    <span class="hljs-keyword">new</span> MultipartPathOverlay.ColorPart(
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">MultipartPathOverlay</span>.ColorPart(
         Color.GREEN, Color.WHITE, Color.DKGRAY, Color.LTGRAY)
 ));
 
@@ -1133,25 +1132,25 @@ multipartPath.setMap(naverMap);
       <div>
         <h3 class="gbcg-tabname 0-200b530daa22c42662a3be40d344d701" id="java">Java</h3>
         <div id="0-200b530daa22c42662a3be40d344d701" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">MultipartPathOverlay multipartPath = <span class="hljs-keyword">new</span> MultipartPathOverlay();
+          <pre><code class="lang-Java"><span class="hljs-type">MultipartPathOverlay</span> <span class="hljs-variable">multipartPath</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">MultipartPathOverlay</span>();
 
 multipartPath.setCoordParts(Arrays.asList(
     Arrays.asList(
-        <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5744287</span>, <span class="hljs-number">126.982625</span>),
-        <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.57152</span>, <span class="hljs-number">126.97714</span>),
-        <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.56607</span>, <span class="hljs-number">126.98268</span>)
+        <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5744287</span>, <span class="hljs-number">126.982625</span>),
+        <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.57152</span>, <span class="hljs-number">126.97714</span>),
+        <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.56607</span>, <span class="hljs-number">126.98268</span>)
     ),
     Arrays.asList(
-        <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.56607</span>, <span class="hljs-number">126.98268</span>),
-        <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.56445</span>, <span class="hljs-number">126.97707</span>),
-        <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.55855</span>, <span class="hljs-number">126.97822</span>)
+        <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.56607</span>, <span class="hljs-number">126.98268</span>),
+        <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.56445</span>, <span class="hljs-number">126.97707</span>),
+        <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.55855</span>, <span class="hljs-number">126.97822</span>)
     )
 ));
 
 multipartPath.setColorParts(Arrays.asList(
-    <span class="hljs-keyword">new</span> MultipartPathOverlay.ColorPart(
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">MultipartPathOverlay</span>.ColorPart(
         Color.RED, Color.WHITE, Color.GRAY, Color.LTGRAY),
-    <span class="hljs-keyword">new</span> MultipartPathOverlay.ColorPart(
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">MultipartPathOverlay</span>.ColorPart(
         Color.GREEN, Color.WHITE, Color.DKGRAY, Color.LTGRAY)
 ));
 
@@ -1162,7 +1161,7 @@ multipartPath.setMap(naverMap);
       <div>
         <h3 class="gbcg-tabname 1-653619f81655bb5be7f2542fffa7b36e" id="kotlin">Kotlin</h3>
         <div id="1-653619f81655bb5be7f2542fffa7b36e" class="gbcg-tab-item gbcb-Kotlin">
-          <pre><code class="lang-Kotlin"><span class="hljs-variable"><span class="hljs-keyword">val</span> multipartPath</span> = MultipartPathOverlay()
+          <pre><code class="lang-Kotlin"><span class="hljs-keyword">val</span> multipartPath = MultipartPathOverlay()
 
 multipartPath.coordParts = listOf(
     listOf(
@@ -1198,10 +1197,10 @@ multipartPath.map = naverMap
       </div>
     </div>
   </div>
-</div></p>
-<p><img src="../assets/5-7-multipart.png" alt="&#xBA40;&#xD2F0;&#xD30C;&#xD2B8; &#xACBD;&#xB85C;&#xC120;&#xC744; &#xCD94;&#xAC00;&#xD55C; &#xBAA8;&#xC2B5;"></p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xBA40;&#xD2F0;&#xD30C;&#xD2B8; &#xACBD;&#xB85C;&#xC120; &#xC624;&#xBC84;&#xB808;&#xC774;&#xB97C; &#xC9C0;&#xB3C4;&#xC5D0;&#xC11C; &#xC81C;&#xAC70;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="61df618047b467883c7d129e01177986" class="gbcg gbcg-codegroup">
+</div><p></p>
+<p><img src="../assets/5-7-multipart.png" alt="멀티파트 경로선을 추가한 모습"></img></p>
+<p>다음은 멀티파트 경로선 오버레이를 지도에서 제거하는 예제입니다.</p>
+<p></p><div id="61df618047b467883c7d129e01177986" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-41b3ceae463d88fff46f985bc45c9718" class="gbcg-selector gbcg-active" data-tab="0-41b3ceae463d88fff46f985bc45c9718" data-tab-category="undefined">Java</a>
     <a id="select-1-73bf95df1282bced4caf884925c13217" class="gbcg-selector" data-tab="1-73bf95df1282bced4caf884925c13217" data-tab-category="undefined">Kotlin</a>
@@ -1209,7 +1208,7 @@ multipartPath.map = naverMap
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-41b3ceae463d88fff46f985bc45c9718" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">multipartPath.setMap(<span class="hljs-keyword">null</span>);
+        <pre><code class="lang-Java">multipartPath.setMap(<span class="hljs-literal">null</span>);
 </code></pre>
       </div>
     </div>
@@ -1217,7 +1216,7 @@ multipartPath.map = naverMap
       <div>
         <h3 class="gbcg-tabname 0-41b3ceae463d88fff46f985bc45c9718" id="java">Java</h3>
         <div id="0-41b3ceae463d88fff46f985bc45c9718" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">multipartPath.setMap(<span class="hljs-keyword">null</span>);
+          <pre><code class="lang-Java">multipartPath.setMap(<span class="hljs-literal">null</span>);
 </code></pre>
         </div>
       </div>
@@ -1230,11 +1229,11 @@ multipartPath.map = naverMap
       </div>
     </div>
   </div>
-</div></p>
-<h3 id="&#xC88C;&#xD45C;&#xC5F4;-&#xD30C;&#xD2B8;">&#xC88C;&#xD45C;&#xC5F4; &#xD30C;&#xD2B8;</h3>
-<p><a href="ref://../reference/com/naver/maps/map/overlay/MultipartPathOverlay.html#setCoordParts%28java.util.List%29" target="_blank"><code>coordParts</code></a> &#xC18D;&#xC131;&#xC744; &#xC0AC;&#xC6A9;&#xD574; &#xC88C;&#xD45C;&#xC5F4; &#xD30C;&#xD2B8;&#xC758; &#xBAA9;&#xB85D;&#xC744; &#xC9C0;&#xC815;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xC88C;&#xD45C;&#xC5F4; &#xD30C;&#xD2B8;&#xC758; &#xBAA9;&#xB85D;&#xC740; &#xD544;&#xC218;&#xC801;&#xC778; &#xC18D;&#xC131;&#xC73C;&#xB85C;, &#xC88C;&#xD45C;&#xC5F4; &#xD30C;&#xD2B8;&#xB97C; &#xC9C0;&#xC815;&#xD558;&#xC9C0; &#xC54A;&#xC740; &#xBA40;&#xD2F0;&#xD30C;&#xD2B8; &#xACBD;&#xB85C;&#xC120; &#xC624;&#xBC84;&#xB808;&#xC774;&#xB97C; &#xC9C0;&#xB3C4;&#xC5D0; &#xCD94;&#xAC00;&#xD558;&#xBA74; &#xC608;&#xC678;&#xAC00; &#xBC1C;&#xC0DD;&#xD569;&#xB2C8;&#xB2E4;. &#xC88C;&#xD45C;&#xC5F4; &#xD30C;&#xD2B8;&#xC758; &#xBAA9;&#xB85D;&#xC740; &#xC88C;&#xD45C;&#xC5F4;&#xC5D0; &#xB300;&#xD55C; &#xB9AC;&#xC2A4;&#xD2B8;, &#xC989; &#xC88C;&#xD45C;&#xC5D0; &#xB300;&#xD55C; 2&#xCC28;&#xC6D0; &#xB9AC;&#xC2A4;&#xD2B8;&#xB85C; &#xD45C;&#xD604;&#xB429;&#xB2C8;&#xB2E4;. &#xBAA9;&#xB85D;&#xC5D0;&#xB294; &#xCD5C;&#xC18C;&#xD55C; &#xD558;&#xB098;&#xC758; &#xD30C;&#xD2B8;&#xAC00; &#xC874;&#xC7AC;&#xD574;&#xC57C; &#xD558;&#xBA70; &#xADF8;&#xB807;&#xC9C0; &#xC54A;&#xC73C;&#xBA74; &#xC608;&#xC678;&#xAC00; &#xBC1C;&#xC0DD;&#xD569;&#xB2C8;&#xB2E4;. &#xB610;&#xD55C; &#xAC01; &#xC88C;&#xD45C;&#xC5F4; &#xD30C;&#xD2B8;&#xC758; &#xD06C;&#xAE30;&#xAC00; <code>2</code> &#xBBF8;&#xB9CC;&#xC774;&#xAC70;&#xB098; <code>null</code>&#xC778; &#xC6D0;&#xC18C;&#xAC00; &#xC788;&#xC744; &#xACBD;&#xC6B0;&#xC5D0;&#xB3C4; &#xC608;&#xC678;&#xAC00; &#xBC1C;&#xC0DD;&#xD569;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xBA40;&#xD2F0;&#xD30C;&#xD2B8; &#xACBD;&#xB85C;&#xC120; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC5D0; &#xB450; &#xAC1C;&#xC758; &#xC88C;&#xD45C;&#xC5F4; &#xD30C;&#xD2B8;&#xB97C; &#xC9C0;&#xC815;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="66ca8933c9d21897f07e2f2543f2fe4e" class="gbcg gbcg-codegroup">
+</div><p></p>
+<h3 id="좌표열-파트">좌표열 파트</h3>
+<p><a href="ref://../reference/com/naver/maps/map/overlay/MultipartPathOverlay.html#setCoordParts%28java.util.List%29" target="_blank"><code>coordParts</code></a> 속성을 사용해 좌표열 파트의 목록을 지정할 수 있습니다. 좌표열 파트의 목록은 필수적인 속성으로, 좌표열 파트를 지정하지 않은 멀티파트 경로선 오버레이를 지도에 추가하면 예외가 발생합니다. 좌표열 파트의 목록은 좌표열에 대한 리스트, 즉 좌표에 대한 2차원 리스트로 표현됩니다. 목록에는 최소한 하나의 파트가 존재해야 하며 그렇지 않으면 예외가 발생합니다. 또한 각 좌표열 파트의 크기가 <code>2</code> 미만이거나 <code>null</code>인 원소가 있을 경우에도 예외가 발생합니다.</p>
+<p>다음은 멀티파트 경로선 오버레이에 두 개의 좌표열 파트를 지정하는 예제입니다.</p>
+<p></p><div id="66ca8933c9d21897f07e2f2543f2fe4e" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-66edc442b0a10681f358ee45fe30b10b" class="gbcg-selector gbcg-active" data-tab="0-66edc442b0a10681f358ee45fe30b10b" data-tab-category="undefined">Java</a>
     <a id="select-1-c8b4d9bb40faf16fabd73f7580709c08" class="gbcg-selector" data-tab="1-c8b4d9bb40faf16fabd73f7580709c08" data-tab-category="undefined">Kotlin</a>
@@ -1244,14 +1243,14 @@ multipartPath.map = naverMap
       <div id="0-66edc442b0a10681f358ee45fe30b10b" class="gbcg-tab-item gbcb-Java">
         <pre><code class="lang-Java">multipartPath.setCoordParts(Arrays.asList(
     Arrays.asList(
-        <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5744287</span>, <span class="hljs-number">126.982625</span>),
-        <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.57152</span>, <span class="hljs-number">126.97714</span>),
-        <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.56607</span>, <span class="hljs-number">126.98268</span>)
+        <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5744287</span>, <span class="hljs-number">126.982625</span>),
+        <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.57152</span>, <span class="hljs-number">126.97714</span>),
+        <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.56607</span>, <span class="hljs-number">126.98268</span>)
     ),
     Arrays.asList(
-        <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.56607</span>, <span class="hljs-number">126.98268</span>),
-        <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.56445</span>, <span class="hljs-number">126.97707</span>),
-        <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.55855</span>, <span class="hljs-number">126.97822</span>)
+        <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.56607</span>, <span class="hljs-number">126.98268</span>),
+        <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.56445</span>, <span class="hljs-number">126.97707</span>),
+        <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.55855</span>, <span class="hljs-number">126.97822</span>)
     )
 ));
 </code></pre>
@@ -1263,14 +1262,14 @@ multipartPath.map = naverMap
         <div id="0-66edc442b0a10681f358ee45fe30b10b" class="gbcg-tab-item gbcb-Java">
           <pre><code class="lang-Java">multipartPath.setCoordParts(Arrays.asList(
     Arrays.asList(
-        <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5744287</span>, <span class="hljs-number">126.982625</span>),
-        <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.57152</span>, <span class="hljs-number">126.97714</span>),
-        <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.56607</span>, <span class="hljs-number">126.98268</span>)
+        <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5744287</span>, <span class="hljs-number">126.982625</span>),
+        <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.57152</span>, <span class="hljs-number">126.97714</span>),
+        <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.56607</span>, <span class="hljs-number">126.98268</span>)
     ),
     Arrays.asList(
-        <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.56607</span>, <span class="hljs-number">126.98268</span>),
-        <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.56445</span>, <span class="hljs-number">126.97707</span>),
-        <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.55855</span>, <span class="hljs-number">126.97822</span>)
+        <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.56607</span>, <span class="hljs-number">126.98268</span>),
+        <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.56445</span>, <span class="hljs-number">126.97707</span>),
+        <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.55855</span>, <span class="hljs-number">126.97822</span>)
     )
 ));
 </code></pre>
@@ -1296,10 +1295,10 @@ multipartPath.map = naverMap
       </div>
     </div>
   </div>
-</div></p>
-<p><code>coordParts</code> &#xC18D;&#xC131;&#xC5D0; &#xC9C0;&#xC815;&#xD55C; &#xC88C;&#xD45C;&#xC5F4; &#xAC1D;&#xCCB4; &#xB610;&#xB294; <code>coordParts</code> &#xC18D;&#xC131;&#xC73C;&#xB85C; &#xC5BB;&#xC5B4;&#xC628; &#xAC1D;&#xCCB4;&#xB97C; &#xBCC0;&#xACBD;&#xD558;&#xB354;&#xB77C;&#xB3C4; &#xBCC0;&#xACBD; &#xC0AC;&#xD56D;&#xC774; &#xBC18;&#xC601;&#xB418;&#xC9C0;&#xB294; &#xC54A;&#xC2B5;&#xB2C8;&#xB2E4;. &#xBC18;&#xC601;&#xD558;&#xB824;&#xBA74; &#xAC1D;&#xCCB4;&#xB97C; &#xB2E4;&#xC2DC; <code>coordParts</code> &#xC18D;&#xC131;&#xC5D0; &#xC9C0;&#xC815;&#xD574;&#xC57C; &#xD569;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xBA40;&#xD2F0;&#xD30C;&#xD2B8; &#xACBD;&#xB85C;&#xC120; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC758; &#xC88C;&#xD45C;&#xC5F4; &#xC911; &#xC77C;&#xBD80;&#xB97C; &#xBCC0;&#xACBD;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="7fb8493b3be155f7c83331285ebdc43e" class="gbcg gbcg-codegroup">
+</div><p></p>
+<p><code>coordParts</code> 속성에 지정한 좌표열 객체 또는 <code>coordParts</code> 속성으로 얻어온 객체를 변경하더라도 변경 사항이 반영되지는 않습니다. 반영하려면 객체를 다시 <code>coordParts</code> 속성에 지정해야 합니다.</p>
+<p>다음은 멀티파트 경로선 오버레이의 좌표열 중 일부를 변경하는 예제입니다.</p>
+<p></p><div id="7fb8493b3be155f7c83331285ebdc43e" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-a7346752d8e271af2b3a134acdf3bb5d" class="gbcg-selector gbcg-active" data-tab="0-a7346752d8e271af2b3a134acdf3bb5d" data-tab-category="undefined">Java</a>
     <a id="select-1-e40fdb5ecb92b147d5042e3c17c0ea9b" class="gbcg-selector" data-tab="1-e40fdb5ecb92b147d5042e3c17c0ea9b" data-tab-category="undefined">Kotlin</a>
@@ -1307,27 +1306,27 @@ multipartPath.map = naverMap
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-a7346752d8e271af2b3a134acdf3bb5d" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">List&lt;LatLng&gt; coordPart1 = <span class="hljs-keyword">new</span> ArrayList&lt;&gt;();
+        <pre><code class="lang-Java"><span class="hljs-type">List</span>&lt;LatLng&gt; <span class="hljs-variable">coordPart1</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">ArrayList</span>&lt;&gt;();
 Collections.addAll(coordPart1,
-<span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5744287</span>, <span class="hljs-number">126.982625</span>),
-<span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.57152</span>, <span class="hljs-number">126.97714</span>),
-<span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.56607</span>, <span class="hljs-number">126.98268</span>)
+<span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5744287</span>, <span class="hljs-number">126.982625</span>),
+<span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.57152</span>, <span class="hljs-number">126.97714</span>),
+<span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.56607</span>, <span class="hljs-number">126.98268</span>)
 );
 
-List&lt;LatLng&gt; coordPart2 = <span class="hljs-keyword">new</span> ArrayList&lt;&gt;();
+<span class="hljs-type">List</span>&lt;LatLng&gt; <span class="hljs-variable">coordPart2</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">ArrayList</span>&lt;&gt;();
 Collections.addAll(coordPart2,
-<span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.56607</span>, <span class="hljs-number">126.98268</span>),
-<span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.56445</span>, <span class="hljs-number">126.97707</span>),
-<span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.55855</span>, <span class="hljs-number">126.97822</span>)
+<span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.56607</span>, <span class="hljs-number">126.98268</span>),
+<span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.56445</span>, <span class="hljs-number">126.97707</span>),
+<span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.55855</span>, <span class="hljs-number">126.97822</span>)
 );
 
-List&lt;List&lt;LatLng&gt;&gt; coordParts = Arrays.asList(coordPart1, coordPart2);
+<span class="hljs-type">List</span>&lt;List&lt;LatLng&gt;&gt; <span class="hljs-variable">coordParts</span> <span class="hljs-operator">=</span> Arrays.asList(coordPart1, coordPart2);
 multipartPath.setCoordParts(coordParts);
 
-coordParts.get(<span class="hljs-number">0</span>).set(<span class="hljs-number">0</span>, <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5734571</span>, <span class="hljs-number">126.975335</span>));
-<span class="hljs-comment">// &#xC544;&#xC9C1; &#xBC18;&#xC601;&#xB418;&#xC9C0; &#xC54A;&#xC74C;</span>
+coordParts.get(<span class="hljs-number">0</span>).set(<span class="hljs-number">0</span>, <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5734571</span>, <span class="hljs-number">126.975335</span>));
+<span class="hljs-comment">// 아직 반영되지 않음</span>
 multipartPath.setCoordParts(coordParts);
-<span class="hljs-comment">// &#xBC18;&#xC601;&#xB428;</span>
+<span class="hljs-comment">// 반영됨</span>
 </code></pre>
       </div>
     </div>
@@ -1335,34 +1334,34 @@ multipartPath.setCoordParts(coordParts);
       <div>
         <h3 class="gbcg-tabname 0-a7346752d8e271af2b3a134acdf3bb5d" id="java">Java</h3>
         <div id="0-a7346752d8e271af2b3a134acdf3bb5d" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">List&lt;LatLng&gt; coordPart1 = <span class="hljs-keyword">new</span> ArrayList&lt;&gt;();
+          <pre><code class="lang-Java"><span class="hljs-type">List</span>&lt;LatLng&gt; <span class="hljs-variable">coordPart1</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">ArrayList</span>&lt;&gt;();
 Collections.addAll(coordPart1,
-<span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5744287</span>, <span class="hljs-number">126.982625</span>),
-<span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.57152</span>, <span class="hljs-number">126.97714</span>),
-<span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.56607</span>, <span class="hljs-number">126.98268</span>)
+<span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5744287</span>, <span class="hljs-number">126.982625</span>),
+<span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.57152</span>, <span class="hljs-number">126.97714</span>),
+<span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.56607</span>, <span class="hljs-number">126.98268</span>)
 );
 
-List&lt;LatLng&gt; coordPart2 = <span class="hljs-keyword">new</span> ArrayList&lt;&gt;();
+<span class="hljs-type">List</span>&lt;LatLng&gt; <span class="hljs-variable">coordPart2</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">ArrayList</span>&lt;&gt;();
 Collections.addAll(coordPart2,
-<span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.56607</span>, <span class="hljs-number">126.98268</span>),
-<span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.56445</span>, <span class="hljs-number">126.97707</span>),
-<span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.55855</span>, <span class="hljs-number">126.97822</span>)
+<span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.56607</span>, <span class="hljs-number">126.98268</span>),
+<span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.56445</span>, <span class="hljs-number">126.97707</span>),
+<span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.55855</span>, <span class="hljs-number">126.97822</span>)
 );
 
-List&lt;List&lt;LatLng&gt;&gt; coordParts = Arrays.asList(coordPart1, coordPart2);
+<span class="hljs-type">List</span>&lt;List&lt;LatLng&gt;&gt; <span class="hljs-variable">coordParts</span> <span class="hljs-operator">=</span> Arrays.asList(coordPart1, coordPart2);
 multipartPath.setCoordParts(coordParts);
 
-coordParts.get(<span class="hljs-number">0</span>).set(<span class="hljs-number">0</span>, <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5734571</span>, <span class="hljs-number">126.975335</span>));
-<span class="hljs-comment">// &#xC544;&#xC9C1; &#xBC18;&#xC601;&#xB418;&#xC9C0; &#xC54A;&#xC74C;</span>
+coordParts.get(<span class="hljs-number">0</span>).set(<span class="hljs-number">0</span>, <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5734571</span>, <span class="hljs-number">126.975335</span>));
+<span class="hljs-comment">// 아직 반영되지 않음</span>
 multipartPath.setCoordParts(coordParts);
-<span class="hljs-comment">// &#xBC18;&#xC601;&#xB428;</span>
+<span class="hljs-comment">// 반영됨</span>
 </code></pre>
         </div>
       </div>
       <div>
         <h3 class="gbcg-tabname 1-e40fdb5ecb92b147d5042e3c17c0ea9b" id="kotlin">Kotlin</h3>
         <div id="1-e40fdb5ecb92b147d5042e3c17c0ea9b" class="gbcg-tab-item gbcb-Kotlin">
-          <pre><code class="lang-Kotlin"><span class="hljs-variable"><span class="hljs-keyword">val</span> coordParts</span> = mutableListOf(
+          <pre><code class="lang-Kotlin"><span class="hljs-keyword">val</span> coordParts = mutableListOf(
     mutableListOf(
         LatLng(<span class="hljs-number">37.5744287</span>, <span class="hljs-number">126.982625</span>),
         LatLng(<span class="hljs-number">37.57152</span>, <span class="hljs-number">126.97714</span>),
@@ -1377,19 +1376,19 @@ multipartPath.setCoordParts(coordParts);
 multipartPath.coordParts = coordParts
 
 coordParts[<span class="hljs-number">0</span>][<span class="hljs-number">0</span>] = LatLng(<span class="hljs-number">37.5734571</span>, <span class="hljs-number">126.975335</span>)
-<span class="hljs-comment">// &#xC544;&#xC9C1; &#xBC18;&#xC601;&#xB418;&#xC9C0; &#xC54A;&#xC74C;</span>
+<span class="hljs-comment">// 아직 반영되지 않음</span>
 multipartPath.coordParts = coordParts
-<span class="hljs-comment">// &#xBC18;&#xC601;&#xB428;</span>
+<span class="hljs-comment">// 반영됨</span>
 </code></pre>
         </div>
       </div>
     </div>
   </div>
-</div></p>
-<h3 id="&#xC0C9;&#xC0C1;-&#xD30C;&#xD2B8;">&#xC0C9;&#xC0C1; &#xD30C;&#xD2B8;</h3>
-<p><a href="ref://../reference/com/naver/maps/map/overlay/MultipartPathOverlay.html#setColorParts%28java.util.List%29" target="_blank"><code>colorParts</code></a> &#xC18D;&#xC131;&#xC744; &#xC0AC;&#xC6A9;&#xD574; &#xC0C9;&#xC0C1; &#xD30C;&#xD2B8;&#xC758; &#xBAA9;&#xB85D;&#xC744; &#xC9C0;&#xC815;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xC0C9;&#xC0C1; &#xD30C;&#xD2B8;&#xB97C; &#xC9C0;&#xC815;&#xD558;&#xB824;&#xBA74; &#xBA3C;&#xC800; <a href="ref://../reference/com/naver/maps/map/overlay/MultipartPathOverlay.ColorPart.html" target="_blank"><code>MultipartPathOverlay.ColorPart</code></a> &#xAC1D;&#xCCB4;&#xB97C; &#xB9CC;&#xB4E4;&#xC5B4;&#xC57C; &#xD569;&#xB2C8;&#xB2E4;. <code>ColorPart</code>&#xB294; &#xD558;&#xB098;&#xC758; &#xC88C;&#xD45C;&#xC5F4; &#xD30C;&#xD2B8;&#xC5D0; &#xC5B4;&#xB5A4; &#xC0C9;&#xC0C1;&#xC744; &#xBD80;&#xC5EC;&#xD574;&#xC57C; &#xD558;&#xB294;&#xC9C0;&#xC5D0; &#xB300;&#xD55C; &#xC815;&#xBCF4;&#xB97C; &#xD45C;&#xD604;&#xD558;&#xB294; &#xD074;&#xB798;&#xC2A4;&#xC785;&#xB2C8;&#xB2E4;. &#xC9C0;&#xB098;&#xAC08; &#xACBD;&#xB85C;&#xC120;&#xACFC; &#xC9C0;&#xB098;&#xC628; &#xACBD;&#xB85C;&#xC120;&#xC5D0; &#xB300;&#xD574;&#xC11C; &#xAC01;&#xAC01; &#xC120;&#xC758; &#xC0C9;&#xC0C1;&#xACFC; &#xD14C;&#xB450;&#xB9AC;&#xC758; &#xC0C9;&#xC0C1;&#xC744; &#xC9C0;&#xC815;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; <code>MultipartPathOverlay.ColorPart</code> &#xAC1D;&#xCCB4;&#xB97C; &#xC0DD;&#xC131;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="6e11b8512aa65035c73f4054ef57314f" class="gbcg gbcg-codegroup">
+</div><p></p>
+<h3 id="색상-파트">색상 파트</h3>
+<p><a href="ref://../reference/com/naver/maps/map/overlay/MultipartPathOverlay.html#setColorParts%28java.util.List%29" target="_blank"><code>colorParts</code></a> 속성을 사용해 색상 파트의 목록을 지정할 수 있습니다. 색상 파트를 지정하려면 먼저 <a href="ref://../reference/com/naver/maps/map/overlay/MultipartPathOverlay.ColorPart.html" target="_blank"><code>MultipartPathOverlay.ColorPart</code></a> 객체를 만들어야 합니다. <code>ColorPart</code>는 하나의 좌표열 파트에 어떤 색상을 부여해야 하는지에 대한 정보를 표현하는 클래스입니다. 지나갈 경로선과 지나온 경로선에 대해서 각각 선의 색상과 테두리의 색상을 지정할 수 있습니다.</p>
+<p>다음은 <code>MultipartPathOverlay.ColorPart</code> 객체를 생성하는 예제입니다.</p>
+<p></p><div id="6e11b8512aa65035c73f4054ef57314f" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-7aa8b155da425669fb3a5ae8c0240f2f" class="gbcg-selector gbcg-active" data-tab="0-7aa8b155da425669fb3a5ae8c0240f2f" data-tab-category="undefined">Java</a>
     <a id="select-1-3ee4a3ab08364f318f3de1af75f11148" class="gbcg-selector" data-tab="1-3ee4a3ab08364f318f3de1af75f11148" data-tab-category="undefined">Kotlin</a>
@@ -1397,11 +1396,11 @@ multipartPath.coordParts = coordParts
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-7aa8b155da425669fb3a5ae8c0240f2f" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">MultipartPathOverlay.ColorPart colorPart = <span class="hljs-keyword">new</span> MultipartPathOverlay.ColorPart(
-    Color.RED,   <span class="hljs-comment">// &#xC9C0;&#xB098;&#xAC08; &#xACBD;&#xB85C;&#xC120;&#xC758; &#xC120; &#xC0C9;&#xC0C1;&#xC744; &#xBE68;&#xAC04;&#xC0C9;&#xC73C;&#xB85C; &#xC9C0;&#xC815;</span>
-    Color.WHITE, <span class="hljs-comment">// &#xC9C0;&#xB098;&#xAC08; &#xACBD;&#xB85C;&#xC120;&#xC758; &#xD14C;&#xB450;&#xB9AC; &#xC0C9;&#xC0C1;&#xC744; &#xD770;&#xC0C9;&#xC73C;&#xB85C; &#xC9C0;&#xC815;</span>
-    Color.GRAY,  <span class="hljs-comment">// &#xC9C0;&#xB098;&#xC628; &#xACBD;&#xB85C;&#xC120;&#xC758; &#xC120; &#xC0C9;&#xC0C1;&#xC744; &#xD68C;&#xC0C9;&#xC73C;&#xB85C; &#xC9C0;&#xC815;</span>
-    Color.LTGRAY <span class="hljs-comment">// &#xC9C0;&#xB098;&#xC628; &#xACBD;&#xB85C;&#xC120;&#xC758; &#xD14C;&#xB450;&#xB9AC; &#xC0C9;&#xC0C1;&#xC744; &#xBC1D;&#xC740; &#xD68C;&#xC0C9;&#xC73C;&#xB85C; &#xC9C0;&#xC815;</span>
+        <pre><code class="lang-Java">MultipartPathOverlay.<span class="hljs-type">ColorPart</span> <span class="hljs-variable">colorPart</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">MultipartPathOverlay</span>.ColorPart(
+    Color.RED,   <span class="hljs-comment">// 지나갈 경로선의 선 색상을 빨간색으로 지정</span>
+    Color.WHITE, <span class="hljs-comment">// 지나갈 경로선의 테두리 색상을 흰색으로 지정</span>
+    Color.GRAY,  <span class="hljs-comment">// 지나온 경로선의 선 색상을 회색으로 지정</span>
+    Color.LTGRAY <span class="hljs-comment">// 지나온 경로선의 테두리 색상을 밝은 회색으로 지정</span>
 );
 </code></pre>
       </div>
@@ -1410,11 +1409,11 @@ multipartPath.coordParts = coordParts
       <div>
         <h3 class="gbcg-tabname 0-7aa8b155da425669fb3a5ae8c0240f2f" id="java">Java</h3>
         <div id="0-7aa8b155da425669fb3a5ae8c0240f2f" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">MultipartPathOverlay.ColorPart colorPart = <span class="hljs-keyword">new</span> MultipartPathOverlay.ColorPart(
-    Color.RED,   <span class="hljs-comment">// &#xC9C0;&#xB098;&#xAC08; &#xACBD;&#xB85C;&#xC120;&#xC758; &#xC120; &#xC0C9;&#xC0C1;&#xC744; &#xBE68;&#xAC04;&#xC0C9;&#xC73C;&#xB85C; &#xC9C0;&#xC815;</span>
-    Color.WHITE, <span class="hljs-comment">// &#xC9C0;&#xB098;&#xAC08; &#xACBD;&#xB85C;&#xC120;&#xC758; &#xD14C;&#xB450;&#xB9AC; &#xC0C9;&#xC0C1;&#xC744; &#xD770;&#xC0C9;&#xC73C;&#xB85C; &#xC9C0;&#xC815;</span>
-    Color.GRAY,  <span class="hljs-comment">// &#xC9C0;&#xB098;&#xC628; &#xACBD;&#xB85C;&#xC120;&#xC758; &#xC120; &#xC0C9;&#xC0C1;&#xC744; &#xD68C;&#xC0C9;&#xC73C;&#xB85C; &#xC9C0;&#xC815;</span>
-    Color.LTGRAY <span class="hljs-comment">// &#xC9C0;&#xB098;&#xC628; &#xACBD;&#xB85C;&#xC120;&#xC758; &#xD14C;&#xB450;&#xB9AC; &#xC0C9;&#xC0C1;&#xC744; &#xBC1D;&#xC740; &#xD68C;&#xC0C9;&#xC73C;&#xB85C; &#xC9C0;&#xC815;</span>
+          <pre><code class="lang-Java">MultipartPathOverlay.<span class="hljs-type">ColorPart</span> <span class="hljs-variable">colorPart</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">MultipartPathOverlay</span>.ColorPart(
+    Color.RED,   <span class="hljs-comment">// 지나갈 경로선의 선 색상을 빨간색으로 지정</span>
+    Color.WHITE, <span class="hljs-comment">// 지나갈 경로선의 테두리 색상을 흰색으로 지정</span>
+    Color.GRAY,  <span class="hljs-comment">// 지나온 경로선의 선 색상을 회색으로 지정</span>
+    Color.LTGRAY <span class="hljs-comment">// 지나온 경로선의 테두리 색상을 밝은 회색으로 지정</span>
 );
 </code></pre>
         </div>
@@ -1422,21 +1421,21 @@ multipartPath.coordParts = coordParts
       <div>
         <h3 class="gbcg-tabname 1-3ee4a3ab08364f318f3de1af75f11148" id="kotlin">Kotlin</h3>
         <div id="1-3ee4a3ab08364f318f3de1af75f11148" class="gbcg-tab-item gbcb-Kotlin">
-          <pre><code class="lang-Kotlin"><span class="hljs-variable"><span class="hljs-keyword">val</span> colorPart</span> = MultipartPathOverlay.ColorPart(
-    Color.RED,   <span class="hljs-comment">// &#xC9C0;&#xB098;&#xAC08; &#xACBD;&#xB85C;&#xC120;&#xC758; &#xC120; &#xC0C9;&#xC0C1;&#xC744; &#xBE68;&#xAC04;&#xC0C9;&#xC73C;&#xB85C; &#xC9C0;&#xC815;</span>
-    Color.WHITE, <span class="hljs-comment">// &#xC9C0;&#xB098;&#xAC08; &#xACBD;&#xB85C;&#xC120;&#xC758; &#xD14C;&#xB450;&#xB9AC; &#xC0C9;&#xC0C1;&#xC744; &#xD770;&#xC0C9;&#xC73C;&#xB85C; &#xC9C0;&#xC815;</span>
-    Color.GRAY,  <span class="hljs-comment">// &#xC9C0;&#xB098;&#xC628; &#xACBD;&#xB85C;&#xC120;&#xC758; &#xC120; &#xC0C9;&#xC0C1;&#xC744; &#xD68C;&#xC0C9;&#xC73C;&#xB85C; &#xC9C0;&#xC815;</span>
-    Color.LTGRAY <span class="hljs-comment">// &#xC9C0;&#xB098;&#xC628; &#xACBD;&#xB85C;&#xC120;&#xC758; &#xD14C;&#xB450;&#xB9AC; &#xC0C9;&#xC0C1;&#xC744; &#xBC1D;&#xC740; &#xD68C;&#xC0C9;&#xC73C;&#xB85C; &#xC9C0;&#xC815;</span>
+          <pre><code class="lang-Kotlin"><span class="hljs-keyword">val</span> colorPart = MultipartPathOverlay.ColorPart(
+    Color.RED,   <span class="hljs-comment">// 지나갈 경로선의 선 색상을 빨간색으로 지정</span>
+    Color.WHITE, <span class="hljs-comment">// 지나갈 경로선의 테두리 색상을 흰색으로 지정</span>
+    Color.GRAY,  <span class="hljs-comment">// 지나온 경로선의 선 색상을 회색으로 지정</span>
+    Color.LTGRAY <span class="hljs-comment">// 지나온 경로선의 테두리 색상을 밝은 회색으로 지정</span>
 )
 </code></pre>
         </div>
       </div>
     </div>
   </div>
-</div></p>
-<p><code>colorParts</code> &#xC18D;&#xC131;&#xC5D0; <code>ColorPart</code>&#xC5D0; &#xB300;&#xD55C; &#xB9AC;&#xC2A4;&#xD2B8;&#xB97C; &#xC9C0;&#xC815;&#xD558;&#xBA74; &#xC0C9;&#xC0C1;&#xC774; &#xBC18;&#xC601;&#xB429;&#xB2C8;&#xB2E4;. <code>colorParts</code>&#xC758; &#xAC01; &#xD30C;&#xD2B8;&#xB294; <code>coordParts</code>&#xC5D0; &#xC788;&#xB294; &#xB3D9;&#xC77C;&#xD55C; &#xC21C;&#xBC88;&#xC758; &#xD30C;&#xD2B8;&#xC5D0; &#xB300;&#xC751;&#xB429;&#xB2C8;&#xB2E4;. &#xC989;, 0&#xBC88;&#xC9F8; &#xC88C;&#xD45C;&#xC5F4; &#xD30C;&#xD2B8;&#xC5D0; &#xB300;&#xD55C; &#xC0C9;&#xC0C1;&#xC740; 0&#xBC88;&#xC9F8; &#xC0C9;&#xC0C1; &#xD30C;&#xD2B8;&#xC758; &#xAC12;&#xC73C;&#xB85C; &#xC9C0;&#xC815;&#xB429;&#xB2C8;&#xB2E4;. &#xB530;&#xB77C;&#xC11C; <code>coordParts</code>&#xB294; &#xD544;&#xC218;&#xC801;&#xC73C;&#xB85C; &#xC9C0;&#xC815;&#xD574;&#xC57C; &#xD558;&#xBA70;, &#xADF8; &#xD06C;&#xAE30; &#xB610;&#xD55C; <code>colorParts</code>&#xC758; &#xD06C;&#xAE30;&#xC640; &#xB3D9;&#xC77C;&#xD574;&#xC57C; &#xD569;&#xB2C8;&#xB2E4;. &#xADF8;&#xB807;&#xC9C0; &#xC54A;&#xC740; &#xBA40;&#xD2F0;&#xD30C;&#xD2B8; &#xACBD;&#xB85C;&#xC120; &#xC624;&#xBC84;&#xB808;&#xC774;&#xB97C; &#xC9C0;&#xB3C4;&#xC5D0; &#xCD94;&#xAC00;&#xD558;&#xBA74; &#xC608;&#xC678;&#xAC00; &#xBC1C;&#xC0DD;&#xD569;&#xB2C8;&#xB2E4;. &#xBAA9;&#xB85D;&#xC5D0; <code>null</code>&#xC778; &#xC6D0;&#xC18C;&#xAC00; &#xC788;&#xC744; &#xACBD;&#xC6B0;&#xC5D0;&#xB3C4; &#xC608;&#xC678;&#xAC00; &#xBC1C;&#xC0DD;&#xD569;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xBA40;&#xD2F0;&#xD30C;&#xD2B8; &#xACBD;&#xB85C;&#xC120; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC5D0; &#xB450; &#xAC1C;&#xC758; &#xC0C9;&#xC0C1; &#xD30C;&#xD2B8;&#xB97C; &#xC9C0;&#xC815;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="fa37def2fe4d85e221d3da57330dadce" class="gbcg gbcg-codegroup">
+</div><p></p>
+<p><code>colorParts</code> 속성에 <code>ColorPart</code>에 대한 리스트를 지정하면 색상이 반영됩니다. <code>colorParts</code>의 각 파트는 <code>coordParts</code>에 있는 동일한 순번의 파트에 대응됩니다. 즉, 0번째 좌표열 파트에 대한 색상은 0번째 색상 파트의 값으로 지정됩니다. 따라서 <code>coordParts</code>는 필수적으로 지정해야 하며, 그 크기 또한 <code>colorParts</code>의 크기와 동일해야 합니다. 그렇지 않은 멀티파트 경로선 오버레이를 지도에 추가하면 예외가 발생합니다. 목록에 <code>null</code>인 원소가 있을 경우에도 예외가 발생합니다.</p>
+<p>다음은 멀티파트 경로선 오버레이에 두 개의 색상 파트를 지정하는 예제입니다.</p>
+<p></p><div id="fa37def2fe4d85e221d3da57330dadce" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-c840b9fa3c1435c3b5da92307b18a519" class="gbcg-selector gbcg-active" data-tab="0-c840b9fa3c1435c3b5da92307b18a519" data-tab-category="undefined">Java</a>
     <a id="select-1-dc9c8360e54c757dc452a20adfb8611f" class="gbcg-selector" data-tab="1-dc9c8360e54c757dc452a20adfb8611f" data-tab-category="undefined">Kotlin</a>
@@ -1445,9 +1444,9 @@ multipartPath.coordParts = coordParts
     <div id="gbcg-tab-container">
       <div id="0-c840b9fa3c1435c3b5da92307b18a519" class="gbcg-tab-item gbcb-Java">
         <pre><code class="lang-Java">multipartPath.setColorParts(Arrays.asList(
-    <span class="hljs-keyword">new</span> MultipartPathOverlay.ColorPart(
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">MultipartPathOverlay</span>.ColorPart(
         Color.RED, Color.WHITE, Color.GRAY, Color.LTGRAY),
-    <span class="hljs-keyword">new</span> MultipartPathOverlay.ColorPart(
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">MultipartPathOverlay</span>.ColorPart(
         Color.GREEN, Color.WHITE, Color.DKGRAY, Color.LTGRAY)
 ));
 </code></pre>
@@ -1458,9 +1457,9 @@ multipartPath.coordParts = coordParts
         <h3 class="gbcg-tabname 0-c840b9fa3c1435c3b5da92307b18a519" id="java">Java</h3>
         <div id="0-c840b9fa3c1435c3b5da92307b18a519" class="gbcg-tab-item gbcb-Java">
           <pre><code class="lang-Java">multipartPath.setColorParts(Arrays.asList(
-    <span class="hljs-keyword">new</span> MultipartPathOverlay.ColorPart(
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">MultipartPathOverlay</span>.ColorPart(
         Color.RED, Color.WHITE, Color.GRAY, Color.LTGRAY),
-    <span class="hljs-keyword">new</span> MultipartPathOverlay.ColorPart(
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">MultipartPathOverlay</span>.ColorPart(
         Color.GREEN, Color.WHITE, Color.DKGRAY, Color.LTGRAY)
 ));
 </code></pre>
@@ -1488,15 +1487,15 @@ multipartPath.coordParts = coordParts
       </div>
     </div>
   </div>
-</div></p>
-<h3 id="&#xACBD;&#xB85C;&#xC120;-&#xC624;&#xBC84;&#xB808;&#xC774;-&#xACF5;&#xD1B5;-&#xC18D;&#xC131;">&#xACBD;&#xB85C;&#xC120; &#xC624;&#xBC84;&#xB808;&#xC774; &#xACF5;&#xD1B5; &#xC18D;&#xC131;</h3>
-<p>&#xBA40;&#xD2F0;&#xD30C;&#xD2B8; &#xACBD;&#xB85C;&#xC120; &#xC624;&#xBC84;&#xB808;&#xC774;&#xB294; &#xACBD;&#xB85C;&#xC120; &#xC624;&#xBC84;&#xB808;&#xC774;&#xAC00; &#xC9C0;&#xC6D0;&#xD558;&#xB294; &#xBAA8;&#xB4E0; &#xAE30;&#xB2A5;&#xC744; &#xC9C0;&#xC6D0;&#xD569;&#xB2C8;&#xB2E4;. &#xB450;&#xAED8;, &#xD14C;&#xB450;&#xB9AC; &#xB450;&#xAED8;, &#xD328;&#xD134;, &#xC9C4;&#xCC99;&#xB960;, &#xB9C8;&#xCEE4;/&#xC2EC;&#xBC8C; &#xCDA9;&#xB3CC; &#xCC98;&#xB9AC; &#xC18D;&#xC131;&#xC744; &#xACBD;&#xB85C;&#xC120; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC640; &#xB3D9;&#xC77C;&#xD558;&#xAC8C; &#xC9C0;&#xC815;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<h2 id="&#xD654;&#xC0B4;&#xD45C;-&#xC624;&#xBC84;&#xB808;&#xC774;">&#xD654;&#xC0B4;&#xD45C; &#xC624;&#xBC84;&#xB808;&#xC774;</h2>
-<p><a href="ref://../reference/com/naver/maps/map/overlay/ArrowheadPathOverlay.html" target="_blank"><code>ArrowheadPathOverlay</code></a>&#xB294; &#xD654;&#xC0B4;&#xD45C; &#xD615;&#xD0DC;&#xB85C; &#xBC29;&#xD5A5; &#xB610;&#xB294; &#xD68C;&#xC804; &#xC9C0;&#xC810;&#xC744; &#xB098;&#xD0C0;&#xB0B4;&#xB294; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC785;&#xB2C8;&#xB2E4;. &#xACBD;&#xB85C;&#xC120; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC640; &#xB9C8;&#xCC2C;&#xAC00;&#xC9C0;&#xB85C; &#xC88C;&#xD45C;&#xC5F4;&#xC744; &#xB098;&#xD0C0;&#xB0B4;&#xC9C0;&#xB9CC; &#xC9C4;&#xCC99;&#xB960;&#xC744; &#xC9C0;&#xC815;&#xD560; &#xC218; &#xC5C6;&#xACE0;, &#xB05D; &#xC9C0;&#xC810;&#xC5D0; &#xC0BC;&#xAC01;&#xD615; &#xBAA8;&#xC591;&#xC758; &#xBA38;&#xB9AC;&#xAC00; &#xCD94;&#xAC00;&#xB429;&#xB2C8;&#xB2E4;.</p>
-<h3 id="&#xCD94;&#xAC00;-&#xBC0F;-&#xC0AD;&#xC81C;">&#xCD94;&#xAC00; &#xBC0F; &#xC0AD;&#xC81C;</h3>
-<p>&#xD654;&#xC0B4;&#xD45C; &#xC624;&#xBC84;&#xB808;&#xC774;&#xB294; &#xC77C;&#xBC18;&#xC801;&#xC778; &#xC790;&#xBC14; &#xAC1D;&#xCCB4;&#xCC98;&#xB7FC; &#xC0DD;&#xC131;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xAC1D;&#xCCB4;&#xB97C; &#xC0DD;&#xC131;&#xD558;&#xACE0; <a href="ref://../reference/com/naver/maps/map/overlay/ArrowheadPathOverlay.html#setCoords%28java.util.List%29" target="_blank"><code>coords</code></a> &#xC18D;&#xC131;&#xC5D0; &#xC88C;&#xD45C;&#xC5F4;&#xC744; &#xC9C0;&#xC815;&#xD55C; &#xD6C4; <a href="ref://../reference/com/naver/maps/map/overlay/ArrowheadPathOverlay.html#setMap%28com.naver.maps.map.NaverMap%29" target="_blank"><code>map</code></a> &#xC18D;&#xC131;&#xC5D0; &#xC9C0;&#xB3C4; &#xAC1D;&#xCCB4;&#xB97C; &#xC9C0;&#xC815;&#xD558;&#xBA74; &#xD654;&#xC0B4;&#xD45C; &#xC624;&#xBC84;&#xB808;&#xC774;&#xAC00; &#xB098;&#xD0C0;&#xB0A9;&#xB2C8;&#xB2E4;. &#xB2E8;, <code>map</code>&#xC744; &#xC9C0;&#xC815;&#xD558;&#xAE30; &#xC804;&#xC5D0;&#xB294; &#xBC18;&#xB4DC;&#xC2DC; <code>coords</code>&#xB97C; &#xC9C0;&#xC815;&#xD574;&#xC57C; &#xD558;&#xBA70;, &#xADF8;&#xB807;&#xC9C0; &#xC54A;&#xC73C;&#xBA74; &#xC608;&#xC678;&#xAC00; &#xBC1C;&#xC0DD;&#xD569;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xD654;&#xC0B4;&#xD45C; &#xC624;&#xBC84;&#xB808;&#xC774; &#xAC1D;&#xCCB4;&#xB97C; &#xC0DD;&#xC131;&#xD558;&#xACE0; &#xC9C0;&#xB3C4;&#xC5D0; &#xCD94;&#xAC00;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="b977b8d9dd15f0d23d892a5e48fb6397" class="gbcg gbcg-codegroup">
+</div><p></p>
+<h3 id="경로선-오버레이-공통-속성">경로선 오버레이 공통 속성</h3>
+<p>멀티파트 경로선 오버레이는 경로선 오버레이가 지원하는 모든 기능을 지원합니다. 두께, 테두리 두께, 패턴, 진척률, 마커/심벌 충돌 처리 속성을 경로선 오버레이와 동일하게 지정할 수 있습니다.</p>
+<h2 id="화살표-오버레이">화살표 오버레이</h2>
+<p><a href="ref://../reference/com/naver/maps/map/overlay/ArrowheadPathOverlay.html" target="_blank"><code>ArrowheadPathOverlay</code></a>는 화살표 형태로 방향 또는 회전 지점을 나타내는 오버레이입니다. 경로선 오버레이와 마찬가지로 좌표열을 나타내지만 진척률을 지정할 수 없고, 끝 지점에 삼각형 모양의 머리가 추가됩니다.</p>
+<h3 id="추가-및-삭제">추가 및 삭제</h3>
+<p>화살표 오버레이는 일반적인 자바 객체처럼 생성할 수 있습니다. 객체를 생성하고 <a href="ref://../reference/com/naver/maps/map/overlay/ArrowheadPathOverlay.html#setCoords%28java.util.List%29" target="_blank"><code>coords</code></a> 속성에 좌표열을 지정한 후 <a href="ref://../reference/com/naver/maps/map/overlay/ArrowheadPathOverlay.html#setMap%28com.naver.maps.map.NaverMap%29" target="_blank"><code>map</code></a> 속성에 지도 객체를 지정하면 화살표 오버레이가 나타납니다. 단, <code>map</code>을 지정하기 전에는 반드시 <code>coords</code>를 지정해야 하며, 그렇지 않으면 예외가 발생합니다.</p>
+<p>다음은 화살표 오버레이 객체를 생성하고 지도에 추가하는 예제입니다.</p>
+<p></p><div id="b977b8d9dd15f0d23d892a5e48fb6397" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-00a902970f3444d9c7371fc061558a7b" class="gbcg-selector gbcg-active" data-tab="0-00a902970f3444d9c7371fc061558a7b" data-tab-category="undefined">Java</a>
     <a id="select-1-04f2fd55971d6118f0bb625c3cc9321e" class="gbcg-selector" data-tab="1-04f2fd55971d6118f0bb625c3cc9321e" data-tab-category="undefined">Kotlin</a>
@@ -1504,11 +1503,11 @@ multipartPath.coordParts = coordParts
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-00a902970f3444d9c7371fc061558a7b" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">ArrowheadPathOverlay arrowheadPath = <span class="hljs-keyword">new</span> ArrowheadPathOverlay();
+        <pre><code class="lang-Java"><span class="hljs-type">ArrowheadPathOverlay</span> <span class="hljs-variable">arrowheadPath</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">ArrowheadPathOverlay</span>();
 arrowheadPath.setCoords(Arrays.asList(
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.568003</span>, <span class="hljs-number">126.9772503</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5701573</span>, <span class="hljs-number">126.9772503</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5701573</span>, <span class="hljs-number">126.9793745</span>)
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.568003</span>, <span class="hljs-number">126.9772503</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5701573</span>, <span class="hljs-number">126.9772503</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5701573</span>, <span class="hljs-number">126.9793745</span>)
 ));
 arrowheadPath.setMap(naverMap);
 </code></pre>
@@ -1518,11 +1517,11 @@ arrowheadPath.setMap(naverMap);
       <div>
         <h3 class="gbcg-tabname 0-00a902970f3444d9c7371fc061558a7b" id="java">Java</h3>
         <div id="0-00a902970f3444d9c7371fc061558a7b" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">ArrowheadPathOverlay arrowheadPath = <span class="hljs-keyword">new</span> ArrowheadPathOverlay();
+          <pre><code class="lang-Java"><span class="hljs-type">ArrowheadPathOverlay</span> <span class="hljs-variable">arrowheadPath</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">ArrowheadPathOverlay</span>();
 arrowheadPath.setCoords(Arrays.asList(
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.568003</span>, <span class="hljs-number">126.9772503</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5701573</span>, <span class="hljs-number">126.9772503</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5701573</span>, <span class="hljs-number">126.9793745</span>)
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.568003</span>, <span class="hljs-number">126.9772503</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5701573</span>, <span class="hljs-number">126.9772503</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5701573</span>, <span class="hljs-number">126.9793745</span>)
 ));
 arrowheadPath.setMap(naverMap);
 </code></pre>
@@ -1531,7 +1530,7 @@ arrowheadPath.setMap(naverMap);
       <div>
         <h3 class="gbcg-tabname 1-04f2fd55971d6118f0bb625c3cc9321e" id="kotlin">Kotlin</h3>
         <div id="1-04f2fd55971d6118f0bb625c3cc9321e" class="gbcg-tab-item gbcb-Kotlin">
-          <pre><code class="lang-Kotlin"><span class="hljs-variable"><span class="hljs-keyword">val</span> arrowheadPath</span> = ArrowheadPathOverlay()
+          <pre><code class="lang-Kotlin"><span class="hljs-keyword">val</span> arrowheadPath = ArrowheadPathOverlay()
 arrowheadPath.coords = listOf(
     LatLng(<span class="hljs-number">37.568003</span>, <span class="hljs-number">126.9772503</span>),
     LatLng(<span class="hljs-number">37.5701573</span>, <span class="hljs-number">126.9772503</span>),
@@ -1543,11 +1542,11 @@ arrowheadPath.map = naverMap
       </div>
     </div>
   </div>
-</div></p>
-<p><img src="../assets/5-7-turnsignal.png" alt="&#xD654;&#xC0B4;&#xD45C; &#xC624;&#xBC84;&#xB808;&#xC774;&#xB97C; &#xCD94;&#xAC00;&#xD55C; &#xBAA8;&#xC2B5;"></p>
-<p><code>map</code>&#xC5D0; <code>null</code>&#xC744; &#xC9C0;&#xC815;&#xD558;&#xBA74; &#xC9C0;&#xB3C4;&#xC5D0;&#xC11C; &#xD654;&#xC0B4;&#xD45C; &#xC624;&#xBC84;&#xB808;&#xC774;&#xAC00; &#xC0AC;&#xB77C;&#xC9D1;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xD654;&#xC0B4;&#xD45C; &#xC624;&#xBC84;&#xB808;&#xC774;&#xB97C; &#xC9C0;&#xB3C4;&#xC5D0;&#xC11C; &#xC81C;&#xAC70;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="cac000e3bdbe9aca50a979f75e8103c8" class="gbcg gbcg-codegroup">
+</div><p></p>
+<p><img src="../assets/5-7-turnsignal.png" alt="화살표 오버레이를 추가한 모습"></img></p>
+<p><code>map</code>에 <code>null</code>을 지정하면 지도에서 화살표 오버레이가 사라집니다.</p>
+<p>다음은 화살표 오버레이를 지도에서 제거하는 예제입니다.</p>
+<p></p><div id="cac000e3bdbe9aca50a979f75e8103c8" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-cffbf91faec7ed70d63c2bc208f04201" class="gbcg-selector gbcg-active" data-tab="0-cffbf91faec7ed70d63c2bc208f04201" data-tab-category="undefined">Java</a>
     <a id="select-1-3f387de65c03ef12da24aa356927cace" class="gbcg-selector" data-tab="1-3f387de65c03ef12da24aa356927cace" data-tab-category="undefined">Kotlin</a>
@@ -1555,7 +1554,7 @@ arrowheadPath.map = naverMap
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-cffbf91faec7ed70d63c2bc208f04201" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">arrowheadPath.setMap(<span class="hljs-keyword">null</span>);
+        <pre><code class="lang-Java">arrowheadPath.setMap(<span class="hljs-literal">null</span>);
 </code></pre>
       </div>
     </div>
@@ -1563,7 +1562,7 @@ arrowheadPath.map = naverMap
       <div>
         <h3 class="gbcg-tabname 0-cffbf91faec7ed70d63c2bc208f04201" id="java">Java</h3>
         <div id="0-cffbf91faec7ed70d63c2bc208f04201" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">arrowheadPath.setMap(<span class="hljs-keyword">null</span>);
+          <pre><code class="lang-Java">arrowheadPath.setMap(<span class="hljs-literal">null</span>);
 </code></pre>
         </div>
       </div>
@@ -1576,11 +1575,11 @@ arrowheadPath.map = naverMap
       </div>
     </div>
   </div>
-</div></p>
-<h3 id="&#xC88C;&#xD45C;&#xC5F4;">&#xC88C;&#xD45C;&#xC5F4;</h3>
-<p><a href="ref://../reference/com/naver/maps/map/overlay/ArrowheadPathOverlay.html#setCoords%28java.util.List%29" target="_blank"><code>coords</code></a> &#xC18D;&#xC131;&#xC744; &#xC0AC;&#xC6A9;&#xD574; &#xC88C;&#xD45C;&#xC5F4;&#xC744; &#xC9C0;&#xC815;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xC88C;&#xD45C;&#xC5F4;&#xC740; &#xD544;&#xC218;&#xC801;&#xC778; &#xC18D;&#xC131;&#xC73C;&#xB85C;, &#xC88C;&#xD45C;&#xC5F4;&#xC744; &#xC9C0;&#xC815;&#xD558;&#xC9C0; &#xC54A;&#xC740; &#xD654;&#xC0B4;&#xD45C; &#xC624;&#xBC84;&#xB808;&#xC774;&#xB97C; &#xC9C0;&#xB3C4;&#xC5D0; &#xCD94;&#xAC00;&#xD558;&#xBA74; &#xC608;&#xC678;&#xAC00; &#xBC1C;&#xC0DD;&#xD569;&#xB2C8;&#xB2E4;. &#xB610;&#xD55C; &#xC88C;&#xD45C;&#xC5F4;&#xC758; &#xD06C;&#xAE30;&#xAC00; <code>2</code> &#xBBF8;&#xB9CC;&#xC774;&#xAC70;&#xB098; <code>null</code>&#xC778; &#xC6D0;&#xC18C;&#xAC00; &#xC788;&#xC744; &#xACBD;&#xC6B0;&#xC5D0;&#xB3C4; &#xC608;&#xC678;&#xAC00; &#xBC1C;&#xC0DD;&#xD569;&#xB2C8;&#xB2E4;. &#xAC00;&#xC7A5; &#xB9C8;&#xC9C0;&#xB9C9; &#xC88C;&#xD45C;&#xC5D0;&#xB294; &#xC0BC;&#xAC01;&#xD615; &#xBAA8;&#xC591;&#xC758; &#xBA38;&#xB9AC;&#xAC00; &#xADF8;&#xB824;&#xC9D1;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xD654;&#xC0B4;&#xD45C; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC758; &#xC88C;&#xD45C;&#xC5F4;&#xC744; &#xC9C0;&#xC815;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="a75c08235330edf581cbc648d33e34ba" class="gbcg gbcg-codegroup">
+</div><p></p>
+<h3 id="좌표열">좌표열</h3>
+<p><a href="ref://../reference/com/naver/maps/map/overlay/ArrowheadPathOverlay.html#setCoords%28java.util.List%29" target="_blank"><code>coords</code></a> 속성을 사용해 좌표열을 지정할 수 있습니다. 좌표열은 필수적인 속성으로, 좌표열을 지정하지 않은 화살표 오버레이를 지도에 추가하면 예외가 발생합니다. 또한 좌표열의 크기가 <code>2</code> 미만이거나 <code>null</code>인 원소가 있을 경우에도 예외가 발생합니다. 가장 마지막 좌표에는 삼각형 모양의 머리가 그려집니다.</p>
+<p>다음은 화살표 오버레이의 좌표열을 지정하는 예제입니다.</p>
+<p></p><div id="a75c08235330edf581cbc648d33e34ba" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-a46e755242c86017a88086f8d17789b9" class="gbcg-selector gbcg-active" data-tab="0-a46e755242c86017a88086f8d17789b9" data-tab-category="undefined">Java</a>
     <a id="select-1-fdbd4d6b05822fc1e5dcb97cdbfe731e" class="gbcg-selector" data-tab="1-fdbd4d6b05822fc1e5dcb97cdbfe731e" data-tab-category="undefined">Kotlin</a>
@@ -1589,9 +1588,9 @@ arrowheadPath.map = naverMap
     <div id="gbcg-tab-container">
       <div id="0-a46e755242c86017a88086f8d17789b9" class="gbcg-tab-item gbcb-Java">
         <pre><code class="lang-Java">arrowheadPath.setCoords(Arrays.asList(
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.568003</span>, <span class="hljs-number">126.9772503</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5701573</span>, <span class="hljs-number">126.9772503</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5701573</span>, <span class="hljs-number">126.9793745</span>)
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.568003</span>, <span class="hljs-number">126.9772503</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5701573</span>, <span class="hljs-number">126.9772503</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5701573</span>, <span class="hljs-number">126.9793745</span>)
 ));
 </code></pre>
       </div>
@@ -1601,9 +1600,9 @@ arrowheadPath.map = naverMap
         <h3 class="gbcg-tabname 0-a46e755242c86017a88086f8d17789b9" id="java">Java</h3>
         <div id="0-a46e755242c86017a88086f8d17789b9" class="gbcg-tab-item gbcb-Java">
           <pre><code class="lang-Java">arrowheadPath.setCoords(Arrays.asList(
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.568003</span>, <span class="hljs-number">126.9772503</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5701573</span>, <span class="hljs-number">126.9772503</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5701573</span>, <span class="hljs-number">126.9793745</span>)
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.568003</span>, <span class="hljs-number">126.9772503</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5701573</span>, <span class="hljs-number">126.9772503</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5701573</span>, <span class="hljs-number">126.9793745</span>)
 ));
 </code></pre>
         </div>
@@ -1621,10 +1620,10 @@ arrowheadPath.map = naverMap
       </div>
     </div>
   </div>
-</div></p>
-<p><code>coords</code> &#xC18D;&#xC131;&#xC5D0; &#xC9C0;&#xC815;&#xD55C; &#xC88C;&#xD45C;&#xC5F4; &#xAC1D;&#xCCB4; &#xB610;&#xB294; <code>coords</code> &#xC18D;&#xC131;&#xC73C;&#xB85C; &#xC5BB;&#xC5B4;&#xC628; &#xC88C;&#xD45C;&#xC5F4; &#xAC1D;&#xCCB4;&#xB97C; &#xBCC0;&#xACBD;&#xD558;&#xB354;&#xB77C;&#xB3C4; &#xBCC0;&#xACBD; &#xC0AC;&#xD56D;&#xC774; &#xBC18;&#xC601;&#xB418;&#xC9C0;&#xB294; &#xC54A;&#xC2B5;&#xB2C8;&#xB2E4;. &#xBC18;&#xC601;&#xD558;&#xB824;&#xBA74; &#xC88C;&#xD45C;&#xC5F4; &#xAC1D;&#xCCB4;&#xB97C; &#xB2E4;&#xC2DC; <code>coords</code> &#xC18D;&#xC131;&#xC5D0; &#xC9C0;&#xC815;&#xD574;&#xC57C; &#xD569;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xD654;&#xC0B4;&#xD45C; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC758; &#xC88C;&#xD45C;&#xC5F4; &#xC911; &#xC77C;&#xBD80;&#xB97C; &#xBCC0;&#xACBD;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="ac8664cd9c21251f74da040513077edc" class="gbcg gbcg-codegroup">
+</div><p></p>
+<p><code>coords</code> 속성에 지정한 좌표열 객체 또는 <code>coords</code> 속성으로 얻어온 좌표열 객체를 변경하더라도 변경 사항이 반영되지는 않습니다. 반영하려면 좌표열 객체를 다시 <code>coords</code> 속성에 지정해야 합니다.</p>
+<p>다음은 화살표 오버레이의 좌표열 중 일부를 변경하는 예제입니다.</p>
+<p></p><div id="ac8664cd9c21251f74da040513077edc" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-5a6ff59abf355414dc0348f71a05189a" class="gbcg-selector gbcg-active" data-tab="0-5a6ff59abf355414dc0348f71a05189a" data-tab-category="undefined">Java</a>
     <a id="select-1-3b448e99c06e2346e71936c98a2a5d6e" class="gbcg-selector" data-tab="1-3b448e99c06e2346e71936c98a2a5d6e" data-tab-category="undefined">Kotlin</a>
@@ -1632,18 +1631,18 @@ arrowheadPath.map = naverMap
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-5a6ff59abf355414dc0348f71a05189a" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">List&lt;LatLng&gt; coords = <span class="hljs-keyword">new</span> ArrayList&lt;&gt;();
+        <pre><code class="lang-Java"><span class="hljs-type">List</span>&lt;LatLng&gt; <span class="hljs-variable">coords</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">ArrayList</span>&lt;&gt;();
 Collections.addAll(coords,
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.568003</span>, <span class="hljs-number">126.9772503</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5701573</span>, <span class="hljs-number">126.9772503</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5701573</span>, <span class="hljs-number">126.9793745</span>)
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.568003</span>, <span class="hljs-number">126.9772503</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5701573</span>, <span class="hljs-number">126.9772503</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5701573</span>, <span class="hljs-number">126.9793745</span>)
 );
 arrowheadPath.setCoords(coords);
 
-coords.set(<span class="hljs-number">0</span>, <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5734571</span>, <span class="hljs-number">126.975335</span>));
-<span class="hljs-comment">// &#xC544;&#xC9C1; &#xBC18;&#xC601;&#xB418;&#xC9C0; &#xC54A;&#xC74C;</span>
+coords.set(<span class="hljs-number">0</span>, <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5734571</span>, <span class="hljs-number">126.975335</span>));
+<span class="hljs-comment">// 아직 반영되지 않음</span>
 arrowheadPath.setCoords(coords);
-<span class="hljs-comment">// &#xBC18;&#xC601;&#xB428;</span>
+<span class="hljs-comment">// 반영됨</span>
 </code></pre>
       </div>
     </div>
@@ -1651,25 +1650,25 @@ arrowheadPath.setCoords(coords);
       <div>
         <h3 class="gbcg-tabname 0-5a6ff59abf355414dc0348f71a05189a" id="java">Java</h3>
         <div id="0-5a6ff59abf355414dc0348f71a05189a" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">List&lt;LatLng&gt; coords = <span class="hljs-keyword">new</span> ArrayList&lt;&gt;();
+          <pre><code class="lang-Java"><span class="hljs-type">List</span>&lt;LatLng&gt; <span class="hljs-variable">coords</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">ArrayList</span>&lt;&gt;();
 Collections.addAll(coords,
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.568003</span>, <span class="hljs-number">126.9772503</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5701573</span>, <span class="hljs-number">126.9772503</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5701573</span>, <span class="hljs-number">126.9793745</span>)
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.568003</span>, <span class="hljs-number">126.9772503</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5701573</span>, <span class="hljs-number">126.9772503</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5701573</span>, <span class="hljs-number">126.9793745</span>)
 );
 arrowheadPath.setCoords(coords);
 
-coords.set(<span class="hljs-number">0</span>, <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5734571</span>, <span class="hljs-number">126.975335</span>));
-<span class="hljs-comment">// &#xC544;&#xC9C1; &#xBC18;&#xC601;&#xB418;&#xC9C0; &#xC54A;&#xC74C;</span>
+coords.set(<span class="hljs-number">0</span>, <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5734571</span>, <span class="hljs-number">126.975335</span>));
+<span class="hljs-comment">// 아직 반영되지 않음</span>
 arrowheadPath.setCoords(coords);
-<span class="hljs-comment">// &#xBC18;&#xC601;&#xB428;</span>
+<span class="hljs-comment">// 반영됨</span>
 </code></pre>
         </div>
       </div>
       <div>
         <h3 class="gbcg-tabname 1-3b448e99c06e2346e71936c98a2a5d6e" id="kotlin">Kotlin</h3>
         <div id="1-3b448e99c06e2346e71936c98a2a5d6e" class="gbcg-tab-item gbcb-Kotlin">
-          <pre><code class="lang-Kotlin"><span class="hljs-variable"><span class="hljs-keyword">val</span> coords</span> = mutableListOf(
+          <pre><code class="lang-Kotlin"><span class="hljs-keyword">val</span> coords = mutableListOf(
     LatLng(<span class="hljs-number">37.568003</span>, <span class="hljs-number">126.9772503</span>),
     LatLng(<span class="hljs-number">37.5701573</span>, <span class="hljs-number">126.9772503</span>),
     LatLng(<span class="hljs-number">37.5701573</span>, <span class="hljs-number">126.9793745</span>)
@@ -1677,19 +1676,19 @@ arrowheadPath.setCoords(coords);
 arrowheadPath.coords = coords
 
 coords[<span class="hljs-number">0</span>] = LatLng(<span class="hljs-number">37.5734571</span>, <span class="hljs-number">126.975335</span>)
-<span class="hljs-comment">// &#xC544;&#xC9C1; &#xBC18;&#xC601;&#xB418;&#xC9C0; &#xC54A;&#xC74C;</span>
+<span class="hljs-comment">// 아직 반영되지 않음</span>
 arrowheadPath.coords = coords
-<span class="hljs-comment">// &#xBC18;&#xC601;&#xB428;</span>
+<span class="hljs-comment">// 반영됨</span>
 </code></pre>
         </div>
       </div>
     </div>
   </div>
-</div></p>
-<h3 id="&#xB450;&#xAED8;">&#xB450;&#xAED8;</h3>
-<p><a href="ref://../reference/com/naver/maps/map/overlay/ArrowheadPathOverlay.html#setWidth%28int%29" target="_blank"><code>width</code></a> &#xC18D;&#xC131;&#xC744; &#xC0AC;&#xC6A9;&#xD574; &#xB450;&#xAED8;&#xB97C; &#xC9C0;&#xC815;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xD654;&#xC0B4;&#xD45C; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC758; &#xB450;&#xAED8;&#xB97C; 20&#xD53D;&#xC140;&#xB85C; &#xC9C0;&#xC815;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="b456b62889502edabf6a01fb3400f6fc" class="gbcg gbcg-codegroup">
+</div><p></p>
+<h3 id="두께">두께</h3>
+<p><a href="ref://../reference/com/naver/maps/map/overlay/ArrowheadPathOverlay.html#setWidth%28int%29" target="_blank"><code>width</code></a> 속성을 사용해 두께를 지정할 수 있습니다.</p>
+<p>다음은 화살표 오버레이의 두께를 20픽셀로 지정하는 예제입니다.</p>
+<p></p><div id="b456b62889502edabf6a01fb3400f6fc" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-b2f4d29b1b1474108557565534fe9ee9" class="gbcg-selector gbcg-active" data-tab="0-b2f4d29b1b1474108557565534fe9ee9" data-tab-category="undefined">Java</a>
     <a id="select-1-27619f3604e091c2e155450fdcf7b753" class="gbcg-selector" data-tab="1-27619f3604e091c2e155450fdcf7b753" data-tab-category="undefined">Kotlin</a>
@@ -1718,12 +1717,12 @@ arrowheadPath.coords = coords
       </div>
     </div>
   </div>
-</div></p>
-<p><img src="../assets/5-7-turnsignal-width.png" alt="&#xB450;&#xAED8;&#xB97C; &#xC9C0;&#xC815;&#xD55C; &#xBAA8;&#xC2B5;"></p>
-<h3 id="&#xBA38;&#xB9AC;-&#xD06C;&#xAE30;">&#xBA38;&#xB9AC; &#xD06C;&#xAE30;</h3>
-<p><a href="ref://../reference/com/naver/maps/map/overlay/ArrowheadPathOverlay.html#setHeadSizeRatio%28float%29" target="_blank"><code>headSizeRatio</code></a> &#xC18D;&#xC131;&#xC744; &#xC0AC;&#xC6A9;&#xD574; &#xBA38;&#xB9AC; &#xD06C;&#xAE30;&#xC758; &#xBC30;&#xC728;&#xC744; &#xC9C0;&#xC815;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xB450;&#xAED8;&#xC5D0; &#xBC30;&#xC728;&#xC744; &#xACF1;&#xD55C; &#xAC12;&#xC774; &#xBA38;&#xB9AC;&#xC758; &#xD06C;&#xAE30;&#xAC00; &#xB429;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xD654;&#xC0B4;&#xD45C; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC758; &#xBA38;&#xB9AC; &#xD06C;&#xAE30;&#xB97C; &#xB450;&#xAED8;&#xC758; 4&#xBC30;&#xB85C; &#xC9C0;&#xC815;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="215304f1aa51fb40bc1a8bf59161550c" class="gbcg gbcg-codegroup">
+</div><p></p>
+<p><img src="../assets/5-7-turnsignal-width.png" alt="두께를 지정한 모습"></img></p>
+<h3 id="머리-크기">머리 크기</h3>
+<p><a href="ref://../reference/com/naver/maps/map/overlay/ArrowheadPathOverlay.html#setHeadSizeRatio%28float%29" target="_blank"><code>headSizeRatio</code></a> 속성을 사용해 머리 크기의 배율을 지정할 수 있습니다. 두께에 배율을 곱한 값이 머리의 크기가 됩니다.</p>
+<p>다음은 화살표 오버레이의 머리 크기를 두께의 4배로 지정하는 예제입니다.</p>
+<p></p><div id="215304f1aa51fb40bc1a8bf59161550c" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-9e553e73171131e78fb9bdbb603ee49e" class="gbcg-selector gbcg-active" data-tab="0-9e553e73171131e78fb9bdbb603ee49e" data-tab-category="undefined">Java</a>
     <a id="select-1-473109243d0ab35e2d65f5b893c33342" class="gbcg-selector" data-tab="1-473109243d0ab35e2d65f5b893c33342" data-tab-category="undefined">Kotlin</a>
@@ -1746,18 +1745,18 @@ arrowheadPath.coords = coords
       <div>
         <h3 class="gbcg-tabname 1-473109243d0ab35e2d65f5b893c33342" id="kotlin">Kotlin</h3>
         <div id="1-473109243d0ab35e2d65f5b893c33342" class="gbcg-tab-item gbcb-Kotlin">
-          <pre><code class="lang-Kotlin">arrowheadPath.headSizeRatio = <span class="hljs-number">4</span>f
+          <pre><code class="lang-Kotlin">arrowheadPath.headSizeRatio = <span class="hljs-number">4f</span>
 </code></pre>
         </div>
       </div>
     </div>
   </div>
-</div></p>
-<p><img src="../assets/5-7-arrowheadPath-head-size.png" alt="&#xBA38;&#xB9AC; &#xD06C;&#xAE30;&#xB97C; &#xC9C0;&#xC815;&#xD55C; &#xBAA8;&#xC2B5;"></p>
-<h3 id="&#xC0C9;&#xC0C1;">&#xC0C9;&#xC0C1;</h3>
-<p><a href="ref://../reference/com/naver/maps/map/overlay/ArrowheadPathOverlay.html#setColor%28int%29" target="_blank"><code>color</code></a> &#xC18D;&#xC131;&#xC744; &#xC0AC;&#xC6A9;&#xD574; &#xC0C9;&#xC0C1;&#xC744; &#xC9C0;&#xC815;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xD654;&#xC0B4;&#xD45C; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC758; &#xC0C9;&#xC0C1;&#xC744; &#xB179;&#xC0C9;&#xC73C;&#xB85C; &#xC9C0;&#xC815;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="4d112e0c7672b8bac467d88be83168be" class="gbcg gbcg-codegroup">
+</div><p></p>
+<p><img src="../assets/5-7-arrowheadPath-head-size.png" alt="머리 크기를 지정한 모습"></img></p>
+<h3 id="색상">색상</h3>
+<p><a href="ref://../reference/com/naver/maps/map/overlay/ArrowheadPathOverlay.html#setColor%28int%29" target="_blank"><code>color</code></a> 속성을 사용해 색상을 지정할 수 있습니다.</p>
+<p>다음은 화살표 오버레이의 색상을 녹색으로 지정하는 예제입니다.</p>
+<p></p><div id="4d112e0c7672b8bac467d88be83168be" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-0340a3bea563d214f391c8af2295b860" class="gbcg-selector gbcg-active" data-tab="0-0340a3bea563d214f391c8af2295b860" data-tab-category="undefined">Java</a>
     <a id="select-1-075050efb54935e8a3159899b9ef4952" class="gbcg-selector" data-tab="1-075050efb54935e8a3159899b9ef4952" data-tab-category="undefined">Kotlin</a>
@@ -1786,12 +1785,12 @@ arrowheadPath.coords = coords
       </div>
     </div>
   </div>
-</div></p>
-<p><img src="../assets/5-7-turnsignal-color.png" alt="&#xC0C9;&#xC0C1;&#xC744; &#xC9C0;&#xC815;&#xD55C; &#xBAA8;&#xC2B5;"></p>
-<h3 id="&#xD14C;&#xB450;&#xB9AC;-&#xC0C9;&#xC0C1;">&#xD14C;&#xB450;&#xB9AC; &#xC0C9;&#xC0C1;</h3>
-<p><a href="ref://../reference/com/naver/maps/map/overlay/ArrowheadPathOverlay.html#setOutlineColor%28int%29" target="_blank"><code>outlineColor</code></a> &#xC18D;&#xC131;&#xC744; &#xC0AC;&#xC6A9;&#xD574; &#xD14C;&#xB450;&#xB9AC;&#xC758; &#xC0C9;&#xC0C1;&#xC744; &#xC9C0;&#xC815;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xD654;&#xC0B4;&#xD45C; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC758; &#xD14C;&#xB450;&#xB9AC; &#xC0C9;&#xC0C1;&#xC744; &#xB179;&#xC0C9;&#xC73C;&#xB85C; &#xC9C0;&#xC815;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="72cbeaaf0772b322773803c7982fbd74" class="gbcg gbcg-codegroup">
+</div><p></p>
+<p><img src="../assets/5-7-turnsignal-color.png" alt="색상을 지정한 모습"></img></p>
+<h3 id="테두리-색상">테두리 색상</h3>
+<p><a href="ref://../reference/com/naver/maps/map/overlay/ArrowheadPathOverlay.html#setOutlineColor%28int%29" target="_blank"><code>outlineColor</code></a> 속성을 사용해 테두리의 색상을 지정할 수 있습니다.</p>
+<p>다음은 화살표 오버레이의 테두리 색상을 녹색으로 지정하는 예제입니다.</p>
+<p></p><div id="72cbeaaf0772b322773803c7982fbd74" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-f9ed240794936ad5c29a5d5ed2eb3bfe" class="gbcg-selector gbcg-active" data-tab="0-f9ed240794936ad5c29a5d5ed2eb3bfe" data-tab-category="undefined">Java</a>
     <a id="select-1-b8845aeb028226c79955fa7852e287a1" class="gbcg-selector" data-tab="1-b8845aeb028226c79955fa7852e287a1" data-tab-category="undefined">Kotlin</a>
@@ -1820,8 +1819,8 @@ arrowheadPath.coords = coords
       </div>
     </div>
   </div>
-</div></p>
-<p><img src="../assets/5-7-turnsignal-linecolor.png" alt="&#xD14C;&#xB450;&#xB9AC; &#xC0C9;&#xC0C1;&#xC744; &#xC9C0;&#xC815;&#xD55C; &#xBAA8;&#xC2B5;"></p>
+</div><p></p>
+<p><img src="../assets/5-7-turnsignal-linecolor.png" alt="테두리 색상을 지정한 모습"></img></p>
 
                                 
                                 </section>
@@ -1865,12 +1864,56 @@ arrowheadPath.coords = coords
     <script>
         var gitbook = gitbook || [];
         gitbook.push(function() {
-            gitbook.page.hasChanged({"page":{"title":"경로선과 화살표","level":"1.7.7","depth":2,"next":{"title":"마커 클러스터링","level":"1.7.8","depth":2,"path":"5-8.md","ref":"5-8.md","articles":[]},"previous":{"title":"지상 오버레이","level":"1.7.6","depth":2,"path":"5-6.md","ref":"5-6.md","articles":[]},"dir":"ltr"},"config":{"plugins":["otherlink","codegroup"],"styles":{"pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css","website":"styles/website.css"},"pluginsConfig":{"otherlink":{},"codegroup":{"defaultTabName":"Code","rememberTabs":"false","tabNameSeperator":"::"},"highlight":{},"search":{},"lunr":{"maxIndexSize":1000000,"ignoreSpecialCharacters":false},"sharing":{"facebook":true,"twitter":true,"google":false,"weibo":false,"instapaper":false,"vk":false,"all":["facebook","google","twitter","weibo","instapaper"]},"fontsettings":{"theme":"white","family":"sans","size":2},"theme-default":{"styles":{"pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css","website":"styles/website.css"},"showLevel":false}},"theme":"default","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56}},"structure":{"langs":"LANGS.md","readme":"home.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"네이버 지도 안드로이드 SDK","gitbook":"*"},"file":{"path":"5-7.md","mtime":"2026-11-09T00:10:36.914Z","type":"markdown"},"gitbook":{"version":"3.2.3","time":"2026-11-09T00:10:38.942Z"},"basePath":".","book":{"language":""}});
+            gitbook.page.hasChanged({"page":{"title":"경로선과 화살표","level":"1.7.7","depth":2,"next":{"title":"마커 클러스터링","level":"1.7.8","depth":2,"path":"5-8.md","ref":"5-8.md","articles":[]},"previous":{"title":"지상 오버레이","level":"1.7.6","depth":2,"path":"5-6.md","ref":"5-6.md","articles":[]},"dir":"ltr"},"config":{"plugins":["otherlink","codegroup","sharing","br-end-tag"],"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"pluginsConfig":{"search":{},"otherlink":{},"br-end-tag":{},"lunr":{"maxIndexSize":1000000,"ignoreSpecialCharacters":false},"codegroup":{"defaultTabName":"Code","rememberTabs":"false","tabNameSeperator":"::"},"fontsettings":{"theme":"white","family":"sans","size":2},"highlight":{},"sharing":{"facebook":true,"twitter":true,"google":false,"weibo":false,"instapaper":false,"vk":false,"all":["facebook","google","twitter","weibo","instapaper"]},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"home.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"네이버 지도 안드로이드 SDK","gitbook":"*"},"file":{"path":"5-7.md","mtime":"2026-12-24T02:44:23.061Z","type":"markdown"},"gitbook":{"version":"6.2.2","time":"2026-12-24T02:44:25.512Z"},"basePath":".","book":{"language":""}});
         });
     </script>
 </div>
 
         
+    <noscript>
+        <style>
+            .honkit-cloak {
+                display: block !important;
+            }
+        </style>
+    </noscript>
+    <script>
+        // Restore sidebar state as critical path for prevent layout shift
+        function __init__getSidebarState(defaultValue){
+            var baseKey = "";
+            var key = baseKey + ":sidebar";
+            try {
+                var value = localStorage[key];
+                if (value === undefined) {
+                    return defaultValue;
+                }
+                var parsed = JSON.parse(value);
+                return parsed == null ? defaultValue : parsed;
+            } catch (e) {
+                return defaultValue;
+            }
+        }
+        function __init__restoreLastSidebarState() {
+            var isMobile = window.matchMedia("(max-width: 600px)").matches;
+            if (isMobile) {
+                // Init last state if not mobile
+                return;
+            }
+            var sidebarState = __init__getSidebarState(true);
+            var book = document.querySelector(".book");
+            // Show sidebar if it enabled
+            if (sidebarState && book) {
+                book.classList.add("without-animation", "with-summary");
+            }
+        }
+
+        try {
+            __init__restoreLastSidebarState();
+        } finally {
+            var book = document.querySelector(".book");
+            book.classList.remove("honkit-cloak");
+        }
+    </script>
     <script src="gitbook/gitbook.js"></script>
     <script src="gitbook/theme.js"></script>
     
@@ -1880,6 +1923,10 @@ arrowheadPath.coords = coords
     
         
         <script src="gitbook/gitbook-plugin-codegroup/code.group.js"></script>
+        
+    
+        
+        <script src="gitbook/gitbook-plugin-sharing/buttons.js"></script>
         
     
         
@@ -1899,11 +1946,7 @@ arrowheadPath.coords = coords
         
     
         
-        <script src="gitbook/gitbook-plugin-sharing/buttons.js"></script>
-        
-    
-        
-        <script src="gitbook/gitbook-plugin-fontsettings/fontsettings.js"></script>
+        <script src="gitbook/@honkit/honkit-plugin-fontsettings/fontsettings.js"></script>
         
     
 

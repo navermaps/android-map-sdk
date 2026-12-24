@@ -3,11 +3,10 @@
 <html lang="" >
     <head>
         <meta charset="UTF-8">
-        <meta content="text/html; charset=utf-8" http-equiv="Content-Type">
         <title>Shapes · NAVER Map Android SDK</title>
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />
         <meta name="description" content="">
-        <meta name="generator" content="GitBook 3.2.3">
+        <meta name="generator" content="HonKit 6.2.2">
         
         
         
@@ -21,7 +20,7 @@
                 
             
                 
-                <link rel="stylesheet" href="gitbook/gitbook-plugin-highlight/website.css">
+                <link rel="stylesheet" href="gitbook/@honkit/honkit-plugin-highlight/website.css">
                 
             
                 
@@ -29,7 +28,7 @@
                 
             
                 
-                <link rel="stylesheet" href="gitbook/gitbook-plugin-fontsettings/website.css">
+                <link rel="stylesheet" href="gitbook/@honkit/honkit-plugin-fontsettings/website.css">
                 
             
         
@@ -70,7 +69,7 @@
     </head>
     <body>
         
-<div class="book">
+<div class="book honkit-cloak">
     <div class="book-summary">
         
             
@@ -508,8 +507,8 @@
     <li class="divider"></li>
 
     <li>
-        <a href="https://www.gitbook.com" target="blank" class="gitbook-link">
-            Published with GitBook
+        <a href="https://github.com/honkit/honkit" target="blank" class="gitbook-link">
+            Published with HonKit
         </a>
     </li>
 </ul>
@@ -554,7 +553,7 @@
 <h2 id="add-and-remove-polyline-overlays">Add and remove polyline overlays</h2>
 <p>A polyline overlay can be created just like a general Java object. Create an object, set a list of coordinates in the <a href="ref://../reference/com/naver/maps/map/overlay/PolylineOverlay.html#setCoords%28java.util.List%29" target="_blank"><code>coords</code></a> property and then set a map object in the <a href="ref://../reference/com/naver/maps/map/overlay/PolylineOverlay.html#setMap%28com.naver.maps.map.NaverMap%29" target="_blank"><code>map</code></a> property to add a polyline overlay. Note that you should specify the <code>coords</code> property before specifying the <code>map</code> property; otherwise an exception occurs.</p>
 <p>The following code example creates a polyline overlay object and adds it to the map.</p>
-<p><div id="98a15960fa80ca990441271df106db9c" class="gbcg gbcg-codegroup">
+<p></p><div id="98a15960fa80ca990441271df106db9c" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-ce91652c8961c8a5f355298f67d1eae1" class="gbcg-selector gbcg-active" data-tab="0-ce91652c8961c8a5f355298f67d1eae1" data-tab-category="undefined">Java</a>
     <a id="select-1-072351638bb76400e345e8ceaf39b511" class="gbcg-selector" data-tab="1-072351638bb76400e345e8ceaf39b511" data-tab-category="undefined">Kotlin</a>
@@ -562,12 +561,12 @@
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-ce91652c8961c8a5f355298f67d1eae1" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">PolylineOverlay polyline = <span class="hljs-keyword">new</span> PolylineOverlay();
+        <pre><code class="lang-Java"><span class="hljs-type">PolylineOverlay</span> <span class="hljs-variable">polyline</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">PolylineOverlay</span>();
 polyline.setCoords(Arrays.asList(
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.57152</span>, <span class="hljs-number">126.97714</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.56607</span>, <span class="hljs-number">126.98268</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.56445</span>, <span class="hljs-number">126.97707</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.55855</span>, <span class="hljs-number">126.97822</span>)
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.57152</span>, <span class="hljs-number">126.97714</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.56607</span>, <span class="hljs-number">126.98268</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.56445</span>, <span class="hljs-number">126.97707</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.55855</span>, <span class="hljs-number">126.97822</span>)
 ));
 polyline.setMap(naverMap);
 </code></pre>
@@ -577,12 +576,12 @@ polyline.setMap(naverMap);
       <div>
         <h3 class="gbcg-tabname 0-ce91652c8961c8a5f355298f67d1eae1" id="java">Java</h3>
         <div id="0-ce91652c8961c8a5f355298f67d1eae1" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">PolylineOverlay polyline = <span class="hljs-keyword">new</span> PolylineOverlay();
+          <pre><code class="lang-Java"><span class="hljs-type">PolylineOverlay</span> <span class="hljs-variable">polyline</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">PolylineOverlay</span>();
 polyline.setCoords(Arrays.asList(
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.57152</span>, <span class="hljs-number">126.97714</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.56607</span>, <span class="hljs-number">126.98268</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.56445</span>, <span class="hljs-number">126.97707</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.55855</span>, <span class="hljs-number">126.97822</span>)
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.57152</span>, <span class="hljs-number">126.97714</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.56607</span>, <span class="hljs-number">126.98268</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.56445</span>, <span class="hljs-number">126.97707</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.55855</span>, <span class="hljs-number">126.97822</span>)
 ));
 polyline.setMap(naverMap);
 </code></pre>
@@ -591,7 +590,7 @@ polyline.setMap(naverMap);
       <div>
         <h3 class="gbcg-tabname 1-072351638bb76400e345e8ceaf39b511" id="kotlin">Kotlin</h3>
         <div id="1-072351638bb76400e345e8ceaf39b511" class="gbcg-tab-item gbcb-Kotlin">
-          <pre><code class="lang-Kotlin"><span class="hljs-variable"><span class="hljs-keyword">val</span> polyline</span> = PolylineOverlay()
+          <pre><code class="lang-Kotlin"><span class="hljs-keyword">val</span> polyline = PolylineOverlay()
 polyline.coords = listOf(
     LatLng(<span class="hljs-number">37.57152</span>, <span class="hljs-number">126.97714</span>),
     LatLng(<span class="hljs-number">37.56607</span>, <span class="hljs-number">126.98268</span>),
@@ -604,11 +603,11 @@ polyline.map = naverMap
       </div>
     </div>
   </div>
-</div></p>
-<p><img src="../assets/5-4-polyline.png" alt="Polyline overlay added to the map"></p>
+</div><p></p>
+<p><img src="../assets/5-4-polyline.png" alt="Polyline overlay added to the map"></img></p>
 <p>Set the <code>map</code> property to <code>null</code>, and the polyline overlay disappears from the map.</p>
 <p>The following code example removes a polyline overlay from the map.</p>
-<p><div id="bd351bee26dc13c54d2ece6e88b806d3" class="gbcg gbcg-codegroup">
+<p></p><div id="bd351bee26dc13c54d2ece6e88b806d3" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-04b1c657339051a436abfa6cd824bb6b" class="gbcg-selector gbcg-active" data-tab="0-04b1c657339051a436abfa6cd824bb6b" data-tab-category="undefined">Java</a>
     <a id="select-1-c6daf8d45643299d82ea1ce8179238c9" class="gbcg-selector" data-tab="1-c6daf8d45643299d82ea1ce8179238c9" data-tab-category="undefined">Kotlin</a>
@@ -616,7 +615,7 @@ polyline.map = naverMap
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-04b1c657339051a436abfa6cd824bb6b" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">polyline.setMap(<span class="hljs-keyword">null</span>);
+        <pre><code class="lang-Java">polyline.setMap(<span class="hljs-literal">null</span>);
 </code></pre>
       </div>
     </div>
@@ -624,7 +623,7 @@ polyline.map = naverMap
       <div>
         <h3 class="gbcg-tabname 0-04b1c657339051a436abfa6cd824bb6b" id="java">Java</h3>
         <div id="0-04b1c657339051a436abfa6cd824bb6b" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">polyline.setMap(<span class="hljs-keyword">null</span>);
+          <pre><code class="lang-Java">polyline.setMap(<span class="hljs-literal">null</span>);
 </code></pre>
         </div>
       </div>
@@ -637,11 +636,11 @@ polyline.map = naverMap
       </div>
     </div>
   </div>
-</div></p>
+</div><p></p>
 <h3 id="list-of-coordinates">List of coordinates</h3>
 <p>The <a href="ref://../reference/com/naver/maps/map/overlay/PolylineOverlay.html#setCoords%28java.util.List%29" target="_blank"><code>coords</code></a> property specifies a list of coordinates. This property is required; if you add a polyline overlay with no list of coordinates to the map, an exception occurs. Also, if the list of coordinates is less than <code>2</code> in size or has <code>null</code>, an exception occurs.</p>
 <p>The following code example specifies a list of coordinates for a polyline overlay.</p>
-<p><div id="4a5efd827026459e367baea153f22486" class="gbcg gbcg-codegroup">
+<p></p><div id="4a5efd827026459e367baea153f22486" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-be16bc20e6646f516f88f54a4bf96fae" class="gbcg-selector gbcg-active" data-tab="0-be16bc20e6646f516f88f54a4bf96fae" data-tab-category="undefined">Java</a>
     <a id="select-1-05e76aa34becc6c3add8b5a5e794ae9e" class="gbcg-selector" data-tab="1-05e76aa34becc6c3add8b5a5e794ae9e" data-tab-category="undefined">Kotlin</a>
@@ -650,10 +649,10 @@ polyline.map = naverMap
     <div id="gbcg-tab-container">
       <div id="0-be16bc20e6646f516f88f54a4bf96fae" class="gbcg-tab-item gbcb-Java">
         <pre><code class="lang-Java">polyline.setCoords(Arrays.asList(
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.57152</span>, <span class="hljs-number">126.97714</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.56607</span>, <span class="hljs-number">126.98268</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.56445</span>, <span class="hljs-number">126.97707</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.55855</span>, <span class="hljs-number">126.97822</span>)
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.57152</span>, <span class="hljs-number">126.97714</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.56607</span>, <span class="hljs-number">126.98268</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.56445</span>, <span class="hljs-number">126.97707</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.55855</span>, <span class="hljs-number">126.97822</span>)
 ));
 </code></pre>
       </div>
@@ -663,10 +662,10 @@ polyline.map = naverMap
         <h3 class="gbcg-tabname 0-be16bc20e6646f516f88f54a4bf96fae" id="java">Java</h3>
         <div id="0-be16bc20e6646f516f88f54a4bf96fae" class="gbcg-tab-item gbcb-Java">
           <pre><code class="lang-Java">polyline.setCoords(Arrays.asList(
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.57152</span>, <span class="hljs-number">126.97714</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.56607</span>, <span class="hljs-number">126.98268</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.56445</span>, <span class="hljs-number">126.97707</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.55855</span>, <span class="hljs-number">126.97822</span>)
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.57152</span>, <span class="hljs-number">126.97714</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.56607</span>, <span class="hljs-number">126.98268</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.56445</span>, <span class="hljs-number">126.97707</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.55855</span>, <span class="hljs-number">126.97822</span>)
 ));
 </code></pre>
         </div>
@@ -685,10 +684,10 @@ polyline.map = naverMap
       </div>
     </div>
   </div>
-</div></p>
+</div><p></p>
 <p>Even if you change the coordinates object specified in the <code>coords</code> property or the one obtained with the property, the changes are not applied. To apply the changes, the changed coordinates object should be set in the <code>coords</code> property again.</p>
 <p>The following code example changes part of the list of coordinates of a polyline overlay.</p>
-<p><div id="68d1784b309e5a43e8db35c71eae6b7f" class="gbcg gbcg-codegroup">
+<p></p><div id="68d1784b309e5a43e8db35c71eae6b7f" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-14a6c21f78a65811bee4c641202fdbee" class="gbcg-selector gbcg-active" data-tab="0-14a6c21f78a65811bee4c641202fdbee" data-tab-category="undefined">Java</a>
     <a id="select-1-3a0ce080ac8446777d3824f5ce9ae380" class="gbcg-selector" data-tab="1-3a0ce080ac8446777d3824f5ce9ae380" data-tab-category="undefined">Kotlin</a>
@@ -696,16 +695,16 @@ polyline.map = naverMap
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-14a6c21f78a65811bee4c641202fdbee" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">List&lt;LatLng&gt; coords = <span class="hljs-keyword">new</span> ArrayList&lt;&gt;();
+        <pre><code class="lang-Java"><span class="hljs-type">List</span>&lt;LatLng&gt; <span class="hljs-variable">coords</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">ArrayList</span>&lt;&gt;();
 Collections.addAll(coords,
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.57152</span>, <span class="hljs-number">126.97714</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.56607</span>, <span class="hljs-number">126.98268</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.56445</span>, <span class="hljs-number">126.97707</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.55855</span>, <span class="hljs-number">126.97822</span>)
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.57152</span>, <span class="hljs-number">126.97714</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.56607</span>, <span class="hljs-number">126.98268</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.56445</span>, <span class="hljs-number">126.97707</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.55855</span>, <span class="hljs-number">126.97822</span>)
 );
 polyline.setCoords(coords);
 
-coords.set(<span class="hljs-number">0</span>, <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5734571</span>, <span class="hljs-number">126.975335</span>));
+coords.set(<span class="hljs-number">0</span>, <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5734571</span>, <span class="hljs-number">126.975335</span>));
 <span class="hljs-comment">// Not yet applied</span>
 polyline.setCoords(coords);
 <span class="hljs-comment">// Applied</span>
@@ -716,16 +715,16 @@ polyline.setCoords(coords);
       <div>
         <h3 class="gbcg-tabname 0-14a6c21f78a65811bee4c641202fdbee" id="java">Java</h3>
         <div id="0-14a6c21f78a65811bee4c641202fdbee" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">List&lt;LatLng&gt; coords = <span class="hljs-keyword">new</span> ArrayList&lt;&gt;();
+          <pre><code class="lang-Java"><span class="hljs-type">List</span>&lt;LatLng&gt; <span class="hljs-variable">coords</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">ArrayList</span>&lt;&gt;();
 Collections.addAll(coords,
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.57152</span>, <span class="hljs-number">126.97714</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.56607</span>, <span class="hljs-number">126.98268</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.56445</span>, <span class="hljs-number">126.97707</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.55855</span>, <span class="hljs-number">126.97822</span>)
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.57152</span>, <span class="hljs-number">126.97714</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.56607</span>, <span class="hljs-number">126.98268</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.56445</span>, <span class="hljs-number">126.97707</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.55855</span>, <span class="hljs-number">126.97822</span>)
 );
 polyline.setCoords(coords);
 
-coords.set(<span class="hljs-number">0</span>, <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5734571</span>, <span class="hljs-number">126.975335</span>));
+coords.set(<span class="hljs-number">0</span>, <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5734571</span>, <span class="hljs-number">126.975335</span>));
 <span class="hljs-comment">// Not yet applied</span>
 polyline.setCoords(coords);
 <span class="hljs-comment">// Applied</span>
@@ -735,7 +734,7 @@ polyline.setCoords(coords);
       <div>
         <h3 class="gbcg-tabname 1-3a0ce080ac8446777d3824f5ce9ae380" id="kotlin">Kotlin</h3>
         <div id="1-3a0ce080ac8446777d3824f5ce9ae380" class="gbcg-tab-item gbcb-Kotlin">
-          <pre><code class="lang-Kotlin"><span class="hljs-variable"><span class="hljs-keyword">val</span> coords</span> = mutableListOf(
+          <pre><code class="lang-Kotlin"><span class="hljs-keyword">val</span> coords = mutableListOf(
     LatLng(<span class="hljs-number">37.57152</span>, <span class="hljs-number">126.97714</span>),
     LatLng(<span class="hljs-number">37.56607</span>, <span class="hljs-number">126.98268</span>),
     LatLng(<span class="hljs-number">37.56445</span>, <span class="hljs-number">126.97707</span>),
@@ -752,11 +751,11 @@ polyline.coords = coords
       </div>
     </div>
   </div>
-</div></p>
+</div><p></p>
 <h3 id="stroke-width">Stroke width</h3>
 <p>The <a href="ref://../reference/com/naver/maps/map/overlay/PolylineOverlay.html#setWidth%28int%29" target="_blank"><code>width</code></a> property specifies the stroke width of a polyline.</p>
 <p>The following code example sets the width of a polyline overlay to 10 px.</p>
-<p><div id="68a242f441f17444ac89bace74f84b5b" class="gbcg gbcg-codegroup">
+<p></p><div id="68a242f441f17444ac89bace74f84b5b" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-217b272ae740fac90222ef6c81048087" class="gbcg-selector gbcg-active" data-tab="0-217b272ae740fac90222ef6c81048087" data-tab-category="undefined">Java</a>
     <a id="select-1-3bc96a19018cbf8129f88820a7a954fa" class="gbcg-selector" data-tab="1-3bc96a19018cbf8129f88820a7a954fa" data-tab-category="undefined">Kotlin</a>
@@ -785,12 +784,12 @@ polyline.coords = coords
       </div>
     </div>
   </div>
-</div></p>
-<p><img src="../assets/5-4-polyline-width.png" alt="Stroke width specified"></p>
+</div><p></p>
+<p><img src="../assets/5-4-polyline-width.png" alt="Stroke width specified"></img></p>
 <h3 id="fill-color">Fill color</h3>
 <p>The <a href="ref://../reference/com/naver/maps/map/overlay/PolylineOverlay.html#setColor%28int%29" target="_blank"><code>color</code></a> property specifies the color of a polyline overlay.</p>
 <p>The following code example sets the color of a polyline overlay to green.</p>
-<p><div id="74a36ed8316925325548f6fc67a0ed47" class="gbcg gbcg-codegroup">
+<p></p><div id="74a36ed8316925325548f6fc67a0ed47" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-486de8b5ce25957eac81640cd107c2a8" class="gbcg-selector gbcg-active" data-tab="0-486de8b5ce25957eac81640cd107c2a8" data-tab-category="undefined">Java</a>
     <a id="select-1-236697cd2a3ff56768bfd53de055dafd" class="gbcg-selector" data-tab="1-236697cd2a3ff56768bfd53de055dafd" data-tab-category="undefined">Kotlin</a>
@@ -819,12 +818,12 @@ polyline.coords = coords
       </div>
     </div>
   </div>
-</div></p>
-<p><img src="../assets/5-4-polyline-color.png" alt="Polyline color specified"></p>
+</div><p></p>
+<p><img src="../assets/5-4-polyline-color.png" alt="Polyline color specified"></img></p>
 <h3 id="stroke-pattern">Stroke pattern</h3>
 <p>The <a href="ref://../reference/com/naver/maps/map/overlay/PolylineOverlay.html#setPattern%28int...%29" target="_blank"><code>pattern</code></a> property specifies the stroke pattern of a polyline overlay. The stroke pattern is expressed as an array of integers in px, where the elements with even indexes are the length of a dash, and those with odd indexes are the length of a gap. For example, an array of <code>[5, 10, 3, 7]</code> repeats the pattern that includes a dash of 5 px, a gap of 10 px, a dash of 3 px and a gap of 7 px.</p>
 <p>The following code example sets the stroke pattern of a polyline overlay to a dash of 10 px and a gap of 5 px.</p>
-<p><div id="fa06276c1d0c78d28cdf98e80a41d463" class="gbcg gbcg-codegroup">
+<p></p><div id="fa06276c1d0c78d28cdf98e80a41d463" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-427bf9b15e8e1eb9b05fe380667e4363" class="gbcg-selector gbcg-active" data-tab="0-427bf9b15e8e1eb9b05fe380667e4363" data-tab-category="undefined">Java</a>
     <a id="select-1-843835a6fdf8f42129b8b938f1c7f8ad" class="gbcg-selector" data-tab="1-843835a6fdf8f42129b8b938f1c7f8ad" data-tab-category="undefined">Kotlin</a>
@@ -853,8 +852,8 @@ polyline.coords = coords
       </div>
     </div>
   </div>
-</div></p>
-<p><img src="../assets/5-4-polyline-pattern.png" alt="Stroke patter specified"></p>
+</div><p></p>
+<p><img src="../assets/5-4-polyline-pattern.png" alt="Stroke patter specified"></img></p>
 <h3 id="line-cap-type">Line cap type</h3>
 <p>The <a href="ref://../reference/com/naver/maps/map/overlay/PolylineOverlay.html#setCapType%28com.naver.maps.map.overlay.PolylineOverlay.LineCap%29" target="_blank"><code>capType</code></a> property specifies the cap type of a polyline overlay. The available line cap types are defined in the <a href="ref://../reference/com/naver/maps/map/overlay/PolylineOverlay.LineCap.html" target="_blank"><code>LineCap</code></a> enum. The following three types are available:</p>
 <ul>
@@ -862,9 +861,9 @@ polyline.coords = coords
 <li><a href="ref://../reference/com/naver/maps/map/overlay/PolylineOverlay.LineCap.html#Butt" target="_blank"><code>Butt</code></a>: This cap is squared off exactly at the end of the line, at the specified coordinates.</li>
 <li><a href="ref://../reference/com/naver/maps/map/overlay/PolylineOverlay.LineCap.html#Square" target="_blank"><code>Square</code></a>: This cap is squared off after extending half the stroke width at the end of the line.</li>
 </ul>
-<p><img src="../assets/5-4-captype.png" alt="Available line cap types"></p>
+<p><img src="../assets/5-4-captype.png" alt="Available line cap types"></img></p>
 <p>The following code example sets the cap type of a polyline overlay to Round.</p>
-<p><div id="4037986539c838323b98b496e35c4d43" class="gbcg gbcg-codegroup">
+<p></p><div id="4037986539c838323b98b496e35c4d43" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-8987eaed0f2d9d58557d2b0397514812" class="gbcg-selector gbcg-active" data-tab="0-8987eaed0f2d9d58557d2b0397514812" data-tab-category="undefined">Java</a>
     <a id="select-1-181791a5613d73de2d17933982ef7c75" class="gbcg-selector" data-tab="1-181791a5613d73de2d17933982ef7c75" data-tab-category="undefined">Kotlin</a>
@@ -893,7 +892,7 @@ polyline.coords = coords
       </div>
     </div>
   </div>
-</div></p>
+</div><p></p>
 <h3 id="joint-type">Joint type</h3>
 <p>The <a href="ref://../reference/com/naver/maps/map/overlay/PolylineOverlay.html#setJoinType%28com.naver.maps.map.overlay.PolylineOverlay.LineJoin%29" target="_blank"><code>joinType</code></a> property specifies the joint type of a polyline overlay. The available joint types are defined in the <a href="ref://../reference/com/naver/maps/map/overlay/PolylineOverlay.LineJoin.html" target="_blank"><code>LineJoin</code></a> enum. The following three types are available:</p>
 <ul>
@@ -901,9 +900,9 @@ polyline.coords = coords
 <li><a href="ref://../reference/com/naver/maps/map/overlay/PolylineOverlay.LineJoin.html#Miter" target="_blank"><code>Miter</code></a>: Mitered joint with fixed pointed extrusion on the outside of the joint.</li>
 <li><a href="ref://../reference/com/naver/maps/map/overlay/PolylineOverlay.LineJoin.html#Round" target="_blank"><code>Round</code></a>: Rounded on the outside of the joint.</li>
 </ul>
-<p><img src="../assets/5-4-join-bevel.png" alt="Bevel joint"> <img src="../assets/5-4-join-miter.png" alt="Miter joint"> <img src="../assets/5-4-join-round.png" alt="Round joint"></p>
+<p><img src="../assets/5-4-join-bevel.png" alt="Bevel joint"></img> <img src="../assets/5-4-join-miter.png" alt="Miter joint"></img> <img src="../assets/5-4-join-round.png" alt="Round joint"></img></p>
 <p>The following code example sets the joint type of a polyline overlay to Round.</p>
-<p><div id="0f3eae9fec19bf371feaad18530eb5b1" class="gbcg gbcg-codegroup">
+<p></p><div id="0f3eae9fec19bf371feaad18530eb5b1" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-e2b3a12b86e8e617f69c75f276a498b4" class="gbcg-selector gbcg-active" data-tab="0-e2b3a12b86e8e617f69c75f276a498b4" data-tab-category="undefined">Java</a>
     <a id="select-1-466da60563e7875a00a172e033538a93" class="gbcg-selector" data-tab="1-466da60563e7875a00a172e033538a93" data-tab-category="undefined">Kotlin</a>
@@ -932,13 +931,13 @@ polyline.coords = coords
       </div>
     </div>
   </div>
-</div></p>
+</div><p></p>
 <h2 id="polygon-overlays">Polygon overlays</h2>
 <p><a href="ref://../reference/com/naver/maps/map/overlay/PolygonOverlay.html" target="_blank"><code>PolygonOverlay</code></a> is an overlay that draws a polygon. A polygon overlay consists of an exterior ring and an interior ring, expressing various types of figures, including simple triangles, rectangles and polygons with holes. You can specify the fill color, stroke width and stroke color of a polygon overlay.</p>
 <h2 id="add-and-remove-polygon-overlays">Add and remove polygon overlays</h2>
 <p>A polygon overlay can be created just like a general Java object. Create an object, set a list of coordinates in the <a href="ref://../reference/com/naver/maps/map/overlay/PolygonOverlay.html#setCoords%28java.util.List%29" target="_blank"><code>coords</code></a> property and then set a map object in the <a href="ref://../reference/com/naver/maps/map/overlay/PolygonOverlay.html#setMap%28com.naver.maps.map.NaverMap%29" target="_blank"><code>map</code></a> property to add a polygon overlay. Note that you should specify the <code>coords</code> property before specifying the <code>map</code> property; otherwise an exception occurs.</p>
 <p>The following code example creates a polygon overlay object and adds it to the map.</p>
-<p><div id="8338a335a8eaa8890351cbdc194cbbd3" class="gbcg gbcg-codegroup">
+<p></p><div id="8338a335a8eaa8890351cbdc194cbbd3" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-8db65c612c00aa2e5933ea9566ca78f9" class="gbcg-selector gbcg-active" data-tab="0-8db65c612c00aa2e5933ea9566ca78f9" data-tab-category="undefined">Java</a>
     <a id="select-1-6ed4408930fa3a6d229bb444c505be29" class="gbcg-selector" data-tab="1-6ed4408930fa3a6d229bb444c505be29" data-tab-category="undefined">Kotlin</a>
@@ -946,13 +945,13 @@ polyline.coords = coords
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-8db65c612c00aa2e5933ea9566ca78f9" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">PolygonOverlay polygon = <span class="hljs-keyword">new</span> PolygonOverlay();
+        <pre><code class="lang-Java"><span class="hljs-type">PolygonOverlay</span> <span class="hljs-variable">polygon</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">PolygonOverlay</span>();
 polygon.setCoords(Arrays.asList(
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5640984</span>, <span class="hljs-number">126.9712268</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5651279</span>, <span class="hljs-number">126.9767904</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5625365</span>, <span class="hljs-number">126.9832241</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5585305</span>, <span class="hljs-number">126.9809297</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5590777</span>, <span class="hljs-number">126.974617</span>)
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5640984</span>, <span class="hljs-number">126.9712268</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5651279</span>, <span class="hljs-number">126.9767904</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5625365</span>, <span class="hljs-number">126.9832241</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5585305</span>, <span class="hljs-number">126.9809297</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5590777</span>, <span class="hljs-number">126.974617</span>)
 ));
 polygon.setMap(naverMap);
 </code></pre>
@@ -962,13 +961,13 @@ polygon.setMap(naverMap);
       <div>
         <h3 class="gbcg-tabname 0-8db65c612c00aa2e5933ea9566ca78f9" id="java">Java</h3>
         <div id="0-8db65c612c00aa2e5933ea9566ca78f9" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">PolygonOverlay polygon = <span class="hljs-keyword">new</span> PolygonOverlay();
+          <pre><code class="lang-Java"><span class="hljs-type">PolygonOverlay</span> <span class="hljs-variable">polygon</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">PolygonOverlay</span>();
 polygon.setCoords(Arrays.asList(
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5640984</span>, <span class="hljs-number">126.9712268</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5651279</span>, <span class="hljs-number">126.9767904</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5625365</span>, <span class="hljs-number">126.9832241</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5585305</span>, <span class="hljs-number">126.9809297</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5590777</span>, <span class="hljs-number">126.974617</span>)
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5640984</span>, <span class="hljs-number">126.9712268</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5651279</span>, <span class="hljs-number">126.9767904</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5625365</span>, <span class="hljs-number">126.9832241</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5585305</span>, <span class="hljs-number">126.9809297</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5590777</span>, <span class="hljs-number">126.974617</span>)
 ));
 polygon.setMap(naverMap);
 </code></pre>
@@ -977,7 +976,7 @@ polygon.setMap(naverMap);
       <div>
         <h3 class="gbcg-tabname 1-6ed4408930fa3a6d229bb444c505be29" id="kotlin">Kotlin</h3>
         <div id="1-6ed4408930fa3a6d229bb444c505be29" class="gbcg-tab-item gbcb-Kotlin">
-          <pre><code class="lang-Kotlin"><span class="hljs-variable"><span class="hljs-keyword">val</span> polygon</span> = PolygonOverlay()
+          <pre><code class="lang-Kotlin"><span class="hljs-keyword">val</span> polygon = PolygonOverlay()
 polygon.coords = listOf(
     LatLng(<span class="hljs-number">37.5640984</span>, <span class="hljs-number">126.9712268</span>),
     LatLng(<span class="hljs-number">37.5651279</span>, <span class="hljs-number">126.9767904</span>),
@@ -991,11 +990,11 @@ polygon.map = naverMap
       </div>
     </div>
   </div>
-</div></p>
-<p><img src="../assets/5-4-polygon.png" alt="Polygon overlay added to the map"></p>
+</div><p></p>
+<p><img src="../assets/5-4-polygon.png" alt="Polygon overlay added to the map"></img></p>
 <p>Set the <code>map</code> property to <code>null</code>, and the polygon overlay disappears from the map.</p>
 <p>The following code example removes a polygon overlay from the map.</p>
-<p><div id="d16c8a3b136be13dd5b86f0bb3fe9624" class="gbcg gbcg-codegroup">
+<p></p><div id="d16c8a3b136be13dd5b86f0bb3fe9624" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-e73c1a1682c4c22bb13e4b4271c28fa6" class="gbcg-selector gbcg-active" data-tab="0-e73c1a1682c4c22bb13e4b4271c28fa6" data-tab-category="undefined">Java</a>
     <a id="select-1-d3f60a7ab59e0a17eeed04121d9d7853" class="gbcg-selector" data-tab="1-d3f60a7ab59e0a17eeed04121d9d7853" data-tab-category="undefined">Kotlin</a>
@@ -1003,7 +1002,7 @@ polygon.map = naverMap
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-e73c1a1682c4c22bb13e4b4271c28fa6" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">polygon.setMap(<span class="hljs-keyword">null</span>);
+        <pre><code class="lang-Java">polygon.setMap(<span class="hljs-literal">null</span>);
 </code></pre>
       </div>
     </div>
@@ -1011,7 +1010,7 @@ polygon.map = naverMap
       <div>
         <h3 class="gbcg-tabname 0-e73c1a1682c4c22bb13e4b4271c28fa6" id="java">Java</h3>
         <div id="0-e73c1a1682c4c22bb13e4b4271c28fa6" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">polygon.setMap(<span class="hljs-keyword">null</span>);
+          <pre><code class="lang-Java">polygon.setMap(<span class="hljs-literal">null</span>);
 </code></pre>
         </div>
       </div>
@@ -1024,11 +1023,11 @@ polygon.map = naverMap
       </div>
     </div>
   </div>
-</div></p>
+</div><p></p>
 <h3 id="list-of-coordinates">List of coordinates</h3>
 <p>The <a href="ref://../reference/com/naver/maps/map/overlay/PolygonOverlay.html#setCoords%28java.util.List%29" target="_blank"><code>coords</code></a> property specifies a list of coordinates. This property is required. The list of coordinates to specify a polygon should be in clockwise order; otherwise the polygon is not properly drawn or cannot receive an event. If you add a polygon overlay with no list of coordinates to the map, an exception occurs. Also, if the list of coordinates is less than <code>3</code> in size or has <code>null</code>, an exception occurs.</p>
 <p>The following code example specifies a list of coordinates for a polygon overlay.</p>
-<p><div id="a31661886313138fc557e66575e6c062" class="gbcg gbcg-codegroup">
+<p></p><div id="a31661886313138fc557e66575e6c062" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-635d2f3bdd9fa70b7d5605c1a791cae8" class="gbcg-selector gbcg-active" data-tab="0-635d2f3bdd9fa70b7d5605c1a791cae8" data-tab-category="undefined">Java</a>
     <a id="select-1-b6d2972c6cc70175c008abfb8c605c5f" class="gbcg-selector" data-tab="1-b6d2972c6cc70175c008abfb8c605c5f" data-tab-category="undefined">Kotlin</a>
@@ -1037,11 +1036,11 @@ polygon.map = naverMap
     <div id="gbcg-tab-container">
       <div id="0-635d2f3bdd9fa70b7d5605c1a791cae8" class="gbcg-tab-item gbcb-Java">
         <pre><code class="lang-Java">polygon.setCoords(Arrays.asList(
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5640984</span>, <span class="hljs-number">126.9712268</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5651279</span>, <span class="hljs-number">126.9767904</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5625365</span>, <span class="hljs-number">126.9832241</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5585305</span>, <span class="hljs-number">126.9809297</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5590777</span>, <span class="hljs-number">126.974617</span>)
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5640984</span>, <span class="hljs-number">126.9712268</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5651279</span>, <span class="hljs-number">126.9767904</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5625365</span>, <span class="hljs-number">126.9832241</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5585305</span>, <span class="hljs-number">126.9809297</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5590777</span>, <span class="hljs-number">126.974617</span>)
 ));
 </code></pre>
       </div>
@@ -1051,11 +1050,11 @@ polygon.map = naverMap
         <h3 class="gbcg-tabname 0-635d2f3bdd9fa70b7d5605c1a791cae8" id="java">Java</h3>
         <div id="0-635d2f3bdd9fa70b7d5605c1a791cae8" class="gbcg-tab-item gbcb-Java">
           <pre><code class="lang-Java">polygon.setCoords(Arrays.asList(
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5640984</span>, <span class="hljs-number">126.9712268</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5651279</span>, <span class="hljs-number">126.9767904</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5625365</span>, <span class="hljs-number">126.9832241</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5585305</span>, <span class="hljs-number">126.9809297</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5590777</span>, <span class="hljs-number">126.974617</span>)
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5640984</span>, <span class="hljs-number">126.9712268</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5651279</span>, <span class="hljs-number">126.9767904</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5625365</span>, <span class="hljs-number">126.9832241</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5585305</span>, <span class="hljs-number">126.9809297</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5590777</span>, <span class="hljs-number">126.974617</span>)
 ));
 </code></pre>
         </div>
@@ -1075,10 +1074,10 @@ polygon.map = naverMap
       </div>
     </div>
   </div>
-</div></p>
+</div><p></p>
 <p>Even if you change the coordinates object specified in the <code>coords</code> property or the one obtained with the property, the changes are not applied. To apply the changes, the changed coordinates object should be set in the <code>coords</code> property again.</p>
 <p>The following code example changes part of the list of coordinates of a polygon overlay.</p>
-<p><div id="23710f03679bb3b44889c980d117b9b9" class="gbcg gbcg-codegroup">
+<p></p><div id="23710f03679bb3b44889c980d117b9b9" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-7d1b490c5aa0afa0ec556a052fb98c81" class="gbcg-selector gbcg-active" data-tab="0-7d1b490c5aa0afa0ec556a052fb98c81" data-tab-category="undefined">Java</a>
     <a id="select-1-fd59d3542e606bdceb0f3914681931df" class="gbcg-selector" data-tab="1-fd59d3542e606bdceb0f3914681931df" data-tab-category="undefined">Kotlin</a>
@@ -1086,17 +1085,17 @@ polygon.map = naverMap
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-7d1b490c5aa0afa0ec556a052fb98c81" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">List&lt;LatLng&gt; coords = <span class="hljs-keyword">new</span> ArrayList&lt;&gt;();
+        <pre><code class="lang-Java"><span class="hljs-type">List</span>&lt;LatLng&gt; <span class="hljs-variable">coords</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">ArrayList</span>&lt;&gt;();
 Collections.addAll(coords,
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5640984</span>, <span class="hljs-number">126.9712268</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5651279</span>, <span class="hljs-number">126.9767904</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5625365</span>, <span class="hljs-number">126.9832241</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5585305</span>, <span class="hljs-number">126.9809297</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5590777</span>, <span class="hljs-number">126.974617</span>)
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5640984</span>, <span class="hljs-number">126.9712268</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5651279</span>, <span class="hljs-number">126.9767904</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5625365</span>, <span class="hljs-number">126.9832241</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5585305</span>, <span class="hljs-number">126.9809297</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5590777</span>, <span class="hljs-number">126.974617</span>)
 );
 polygon.setCoords(coords);
 
-coords.set(<span class="hljs-number">0</span>, <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5734571</span>, <span class="hljs-number">126.975335</span>));
+coords.set(<span class="hljs-number">0</span>, <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5734571</span>, <span class="hljs-number">126.975335</span>));
 <span class="hljs-comment">// Not yet reflected</span>
 polygon.setCoords(coords);
 <span class="hljs-comment">// Reflected</span>
@@ -1107,17 +1106,17 @@ polygon.setCoords(coords);
       <div>
         <h3 class="gbcg-tabname 0-7d1b490c5aa0afa0ec556a052fb98c81" id="java">Java</h3>
         <div id="0-7d1b490c5aa0afa0ec556a052fb98c81" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">List&lt;LatLng&gt; coords = <span class="hljs-keyword">new</span> ArrayList&lt;&gt;();
+          <pre><code class="lang-Java"><span class="hljs-type">List</span>&lt;LatLng&gt; <span class="hljs-variable">coords</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">ArrayList</span>&lt;&gt;();
 Collections.addAll(coords,
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5640984</span>, <span class="hljs-number">126.9712268</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5651279</span>, <span class="hljs-number">126.9767904</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5625365</span>, <span class="hljs-number">126.9832241</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5585305</span>, <span class="hljs-number">126.9809297</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5590777</span>, <span class="hljs-number">126.974617</span>)
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5640984</span>, <span class="hljs-number">126.9712268</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5651279</span>, <span class="hljs-number">126.9767904</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5625365</span>, <span class="hljs-number">126.9832241</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5585305</span>, <span class="hljs-number">126.9809297</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5590777</span>, <span class="hljs-number">126.974617</span>)
 );
 polygon.setCoords(coords);
 
-coords.set(<span class="hljs-number">0</span>, <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5734571</span>, <span class="hljs-number">126.975335</span>));
+coords.set(<span class="hljs-number">0</span>, <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5734571</span>, <span class="hljs-number">126.975335</span>));
 <span class="hljs-comment">// Not yet reflected</span>
 polygon.setCoords(coords);
 <span class="hljs-comment">// Reflected</span>
@@ -1127,7 +1126,7 @@ polygon.setCoords(coords);
       <div>
         <h3 class="gbcg-tabname 1-fd59d3542e606bdceb0f3914681931df" id="kotlin">Kotlin</h3>
         <div id="1-fd59d3542e606bdceb0f3914681931df" class="gbcg-tab-item gbcb-Kotlin">
-          <pre><code class="lang-Kotlin"><span class="hljs-variable"><span class="hljs-keyword">val</span> coords</span> = mutableListOf(
+          <pre><code class="lang-Kotlin"><span class="hljs-keyword">val</span> coords = mutableListOf(
     LatLng(<span class="hljs-number">37.5640984</span>, <span class="hljs-number">126.9712268</span>),
     LatLng(<span class="hljs-number">37.5651279</span>, <span class="hljs-number">126.9767904</span>),
     LatLng(<span class="hljs-number">37.5625365</span>, <span class="hljs-number">126.9832241</span>),
@@ -1145,11 +1144,11 @@ polygon.coords = coords
       </div>
     </div>
   </div>
-</div></p>
+</div><p></p>
 <h3 id="holes">Holes</h3>
 <p>The <a href="ref://../reference/com/naver/maps/map/overlay/PolygonOverlay.html#setHoles%28java.util.List%29" target="_blank"><code>holes</code></a> property specifies a hole inside a polygon. A polygon can have multiple inner holes, which can neither be colored nor receive events. The list of coordinates to specify each hole should be in counterclockwise order; otherwise it is not properly drawn or the polygon cannot receive an event. Also, if the list of coordinates for each hole is less than <code>3</code> in size or has <code>null</code>, an exception occurs.</p>
 <p>The following code example specifies a hole in a polygon overlay.</p>
-<p><div id="3696d6e3c17f30bb4c6130a6e38ae72f" class="gbcg gbcg-codegroup">
+<p></p><div id="3696d6e3c17f30bb4c6130a6e38ae72f" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-3a6bbb05cd25151f3fb5abbaac55e152" class="gbcg-selector gbcg-active" data-tab="0-3a6bbb05cd25151f3fb5abbaac55e152" data-tab-category="undefined">Java</a>
     <a id="select-1-5bf4cbf1279fbe0da82e1f8bd3747ad6" class="gbcg-selector" data-tab="1-5bf4cbf1279fbe0da82e1f8bd3747ad6" data-tab-category="undefined">Kotlin</a>
@@ -1158,9 +1157,9 @@ polygon.coords = coords
     <div id="gbcg-tab-container">
       <div id="0-3a6bbb05cd25151f3fb5abbaac55e152" class="gbcg-tab-item gbcb-Java">
         <pre><code class="lang-Java">polygon.setHoles(Collections.singletonList(Arrays.asList(
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5612243</span>, <span class="hljs-number">126.9768938</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5627692</span>, <span class="hljs-number">126.9795502</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5628377</span>, <span class="hljs-number">126.976066</span>)
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5612243</span>, <span class="hljs-number">126.9768938</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5627692</span>, <span class="hljs-number">126.9795502</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5628377</span>, <span class="hljs-number">126.976066</span>)
 )));
 </code></pre>
       </div>
@@ -1170,9 +1169,9 @@ polygon.coords = coords
         <h3 class="gbcg-tabname 0-3a6bbb05cd25151f3fb5abbaac55e152" id="java">Java</h3>
         <div id="0-3a6bbb05cd25151f3fb5abbaac55e152" class="gbcg-tab-item gbcb-Java">
           <pre><code class="lang-Java">polygon.setHoles(Collections.singletonList(Arrays.asList(
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5612243</span>, <span class="hljs-number">126.9768938</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5627692</span>, <span class="hljs-number">126.9795502</span>),
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5628377</span>, <span class="hljs-number">126.976066</span>)
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5612243</span>, <span class="hljs-number">126.9768938</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5627692</span>, <span class="hljs-number">126.9795502</span>),
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5628377</span>, <span class="hljs-number">126.976066</span>)
 )));
 </code></pre>
         </div>
@@ -1192,12 +1191,12 @@ polygon.coords = coords
       </div>
     </div>
   </div>
-</div></p>
-<p><img src="../assets/5-4-polygon-with-holes.png" alt="Inner hole specified"></p>
+</div><p></p>
+<p><img src="../assets/5-4-polygon-with-holes.png" alt="Inner hole specified"></img></p>
 <h3 id="fill-color">Fill color</h3>
 <p>The <a href="ref://../reference/com/naver/maps/map/overlay/PolygonOverlay.html#setColor%28int%29" target="_blank"><code>color</code></a> property specifies the fill color of a polygon overlay.</p>
 <p>The following code example sets the color of a polygon overlay to green.</p>
-<p><div id="b421b4b40f6c4b269becb1026ae0d8fd" class="gbcg gbcg-codegroup">
+<p></p><div id="b421b4b40f6c4b269becb1026ae0d8fd" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-a2e62e4a795c3b2dc54416b75f4eac26" class="gbcg-selector gbcg-active" data-tab="0-a2e62e4a795c3b2dc54416b75f4eac26" data-tab-category="undefined">Java</a>
     <a id="select-1-68ec20b453dce697ed25399ba101edf7" class="gbcg-selector" data-tab="1-68ec20b453dce697ed25399ba101edf7" data-tab-category="undefined">Kotlin</a>
@@ -1226,12 +1225,12 @@ polygon.coords = coords
       </div>
     </div>
   </div>
-</div></p>
-<p><img src="../assets/5-4-polygon-color.png" alt="Green polygon"></p>
+</div><p></p>
+<p><img src="../assets/5-4-polygon-color.png" alt="Green polygon"></img></p>
 <h3 id="stroke-width">Stroke width</h3>
 <p>The <a href="ref://../reference/com/naver/maps/map/overlay/PolygonOverlay.html#setOutlineWidth%28int%29" target="_blank"><code>outlineWidth</code></a> property specifies the stroke width of a polygon overlay. Set the property to <code>0</code> to draw no outline.</p>
 <p>The following code example sets the stroke width of a polygon overlay to 5 px.</p>
-<p><div id="1e90aabad6c7c566591d5e9f149eefe5" class="gbcg gbcg-codegroup">
+<p></p><div id="1e90aabad6c7c566591d5e9f149eefe5" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-eaaedd35c143fa577de6bfdabf4b3f27" class="gbcg-selector gbcg-active" data-tab="0-eaaedd35c143fa577de6bfdabf4b3f27" data-tab-category="undefined">Java</a>
     <a id="select-1-10a4416d70d53a40a2a9f47b222e7e2d" class="gbcg-selector" data-tab="1-10a4416d70d53a40a2a9f47b222e7e2d" data-tab-category="undefined">Kotlin</a>
@@ -1260,12 +1259,12 @@ polygon.coords = coords
       </div>
     </div>
   </div>
-</div></p>
-<p><img src="../assets/5-4-polygon-outline.png" alt="Stroke width specified"></p>
+</div><p></p>
+<p><img src="../assets/5-4-polygon-outline.png" alt="Stroke width specified"></img></p>
 <h3 id="stroke-color">Stroke color</h3>
 <p>The <a href="ref://../reference/com/naver/maps/map/overlay/PolygonOverlay.html#setOutlineColor%28int%29" target="_blank"><code>outlineColor</code></a> property specifies the stroke color of a polygon overlay.</p>
 <p>The following code example sets the stroke color of a polygon overlay to green.</p>
-<p><div id="bed371b70cc854f3c04dfa48635798ae" class="gbcg gbcg-codegroup">
+<p></p><div id="bed371b70cc854f3c04dfa48635798ae" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-fdc445d066ce196e3ff86148f23b1729" class="gbcg-selector gbcg-active" data-tab="0-fdc445d066ce196e3ff86148f23b1729" data-tab-category="undefined">Java</a>
     <a id="select-1-8b680cc23aa3cc263734985ecd778ab9" class="gbcg-selector" data-tab="1-8b680cc23aa3cc263734985ecd778ab9" data-tab-category="undefined">Kotlin</a>
@@ -1294,14 +1293,14 @@ polygon.coords = coords
       </div>
     </div>
   </div>
-</div></p>
-<p><img src="../assets/5-4-polygon-line-color.png" alt="Stroke color specified"></p>
+</div><p></p>
+<p><img src="../assets/5-4-polygon-line-color.png" alt="Stroke color specified"></img></p>
 <h2 id="circle-overlays">Circle overlays</h2>
 <p><a href="ref://../reference/com/naver/maps/map/overlay/CircleOverlay.html" target="_blank"><code>CircleOverlay</code></a> is an overlay that draws a circle with the specified center and radius. You can specify the fill color, stroke width and stroke color of a circle overlay.</p>
 <h2 id="add-and-remove-circle-overlays">Add and remove circle overlays</h2>
 <p>A circle overlay can be created just like a general Java object. Create an object, set a center in the <a href="ref://../reference/com/naver/maps/map/overlay/CircleOverlay.html#setCenter%28com.naver.maps.geometry.LatLng%29" target="_blank"><code>center</code></a> property and a radius in the <a href="ref://../reference/com/naver/maps/map/overlay/CircleOverlay.html#setRadius%28double%29" target="_blank"><code>radius</code></a> property, and then set a map object in the <a href="ref://../reference/com/naver/maps/map/overlay/CircleOverlay.html#setMap%28com.naver.maps.map.NaverMap%29" target="_blank"><code>map</code></a> property to draw a circle overlay. Note that you should specify the <code>center</code> property before specifying the <code>map</code> property; otherwise an exception occurs.</p>
 <p>The following code example creates a circle overlay object and adds it to the map.</p>
-<p><div id="7c3731efb5ba5252bf3cac863f83ca12" class="gbcg gbcg-codegroup">
+<p></p><div id="7c3731efb5ba5252bf3cac863f83ca12" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-c136a4750e67951f86fcb0db034b6413" class="gbcg-selector gbcg-active" data-tab="0-c136a4750e67951f86fcb0db034b6413" data-tab-category="undefined">Java</a>
     <a id="select-1-759f3210ec0842754892cd7636268e41" class="gbcg-selector" data-tab="1-759f3210ec0842754892cd7636268e41" data-tab-category="undefined">Kotlin</a>
@@ -1309,8 +1308,8 @@ polygon.coords = coords
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-c136a4750e67951f86fcb0db034b6413" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">CircleOverlay circle = <span class="hljs-keyword">new</span> CircleOverlay();
-circle.setCenter(<span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>));
+        <pre><code class="lang-Java"><span class="hljs-type">CircleOverlay</span> <span class="hljs-variable">circle</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">CircleOverlay</span>();
+circle.setCenter(<span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>));
 circle.setRadius(<span class="hljs-number">500</span>);
 circle.setMap(naverMap);
 </code></pre>
@@ -1320,8 +1319,8 @@ circle.setMap(naverMap);
       <div>
         <h3 class="gbcg-tabname 0-c136a4750e67951f86fcb0db034b6413" id="java">Java</h3>
         <div id="0-c136a4750e67951f86fcb0db034b6413" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">CircleOverlay circle = <span class="hljs-keyword">new</span> CircleOverlay();
-circle.setCenter(<span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>));
+          <pre><code class="lang-Java"><span class="hljs-type">CircleOverlay</span> <span class="hljs-variable">circle</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">CircleOverlay</span>();
+circle.setCenter(<span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>));
 circle.setRadius(<span class="hljs-number">500</span>);
 circle.setMap(naverMap);
 </code></pre>
@@ -1330,7 +1329,7 @@ circle.setMap(naverMap);
       <div>
         <h3 class="gbcg-tabname 1-759f3210ec0842754892cd7636268e41" id="kotlin">Kotlin</h3>
         <div id="1-759f3210ec0842754892cd7636268e41" class="gbcg-tab-item gbcb-Kotlin">
-          <pre><code class="lang-Kotlin"><span class="hljs-variable"><span class="hljs-keyword">val</span> circle</span> = CircleOverlay()
+          <pre><code class="lang-Kotlin"><span class="hljs-keyword">val</span> circle = CircleOverlay()
 circle.center = LatLng(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>)
 circle.radius = <span class="hljs-number">500.0</span>
 circle.map = naverMap
@@ -1339,11 +1338,11 @@ circle.map = naverMap
       </div>
     </div>
   </div>
-</div></p>
-<p><img src="../assets/5-4-circle.png" alt="Circle overlay added to the map"></p>
+</div><p></p>
+<p><img src="../assets/5-4-circle.png" alt="Circle overlay added to the map"></img></p>
 <p>Set the <code>map</code> property to <code>null</code>, and the circle overlay disappears from the map.</p>
 <p>The following code example removes a circle overlay from the map.</p>
-<p><div id="ea3bde6b75275b42cc35e3d36ca75665" class="gbcg gbcg-codegroup">
+<p></p><div id="ea3bde6b75275b42cc35e3d36ca75665" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-1a20d699222110ea37c32d22fe1c4fc4" class="gbcg-selector gbcg-active" data-tab="0-1a20d699222110ea37c32d22fe1c4fc4" data-tab-category="undefined">Java</a>
     <a id="select-1-575acf35d3296ab683d460db562d8b3b" class="gbcg-selector" data-tab="1-575acf35d3296ab683d460db562d8b3b" data-tab-category="undefined">Kotlin</a>
@@ -1351,7 +1350,7 @@ circle.map = naverMap
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-1a20d699222110ea37c32d22fe1c4fc4" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">circle.setMap(<span class="hljs-keyword">null</span>);
+        <pre><code class="lang-Java">circle.setMap(<span class="hljs-literal">null</span>);
 </code></pre>
       </div>
     </div>
@@ -1359,7 +1358,7 @@ circle.map = naverMap
       <div>
         <h3 class="gbcg-tabname 0-1a20d699222110ea37c32d22fe1c4fc4" id="java">Java</h3>
         <div id="0-1a20d699222110ea37c32d22fe1c4fc4" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">circle.setMap(<span class="hljs-keyword">null</span>);
+          <pre><code class="lang-Java">circle.setMap(<span class="hljs-literal">null</span>);
 </code></pre>
         </div>
       </div>
@@ -1372,11 +1371,11 @@ circle.map = naverMap
       </div>
     </div>
   </div>
-</div></p>
+</div><p></p>
 <h3 id="center">Center</h3>
 <p>The <a href="ref://../reference/com/naver/maps/map/overlay/CircleOverlay.html#setCenter%28com.naver.maps.geometry.LatLng%29" target="_blank"><code>center</code></a> property specifies the center of a circle overlay. This property is required; if you add a circle overlay with no center specified to the map, an exception occurs. If you change the coordinates of the circle overlay that is already added to the map, it moves to the changed coordinates.</p>
 <p>The following code example specifies the center of a circle overlay.</p>
-<p><div id="d22dc20f4f592cbe0b2af61bd03446ec" class="gbcg gbcg-codegroup">
+<p></p><div id="d22dc20f4f592cbe0b2af61bd03446ec" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-ae67c8cd932aecd836b8d2898f26d431" class="gbcg-selector gbcg-active" data-tab="0-ae67c8cd932aecd836b8d2898f26d431" data-tab-category="undefined">Java</a>
     <a id="select-1-b6ebb3cd3d4efe674ddd39b4a510c816" class="gbcg-selector" data-tab="1-b6ebb3cd3d4efe674ddd39b4a510c816" data-tab-category="undefined">Kotlin</a>
@@ -1384,7 +1383,7 @@ circle.map = naverMap
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-ae67c8cd932aecd836b8d2898f26d431" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">circle.setCenter(<span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>));
+        <pre><code class="lang-Java">circle.setCenter(<span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>));
 </code></pre>
       </div>
     </div>
@@ -1392,7 +1391,7 @@ circle.map = naverMap
       <div>
         <h3 class="gbcg-tabname 0-ae67c8cd932aecd836b8d2898f26d431" id="java">Java</h3>
         <div id="0-ae67c8cd932aecd836b8d2898f26d431" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">circle.setCenter(<span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>));
+          <pre><code class="lang-Java">circle.setCenter(<span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>));
 </code></pre>
         </div>
       </div>
@@ -1405,11 +1404,11 @@ circle.map = naverMap
       </div>
     </div>
   </div>
-</div></p>
+</div><p></p>
 <h3 id="radius">Radius</h3>
 <p>The <a href="ref://../reference/com/naver/maps/map/overlay/CircleOverlay.html#setRadius%28double%29" target="_blank"><code>radius</code></a> property specifies the radius of a circle overlay.</p>
 <p>The following code example sets the radius of a circle overlay to 500 meters.</p>
-<p><div id="ba6b17440abc71556006e4fd341155d7" class="gbcg gbcg-codegroup">
+<p></p><div id="ba6b17440abc71556006e4fd341155d7" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-d0da5835e827f86c713599b4bb0c11c5" class="gbcg-selector gbcg-active" data-tab="0-d0da5835e827f86c713599b4bb0c11c5" data-tab-category="undefined">Java</a>
     <a id="select-1-b81ae686aeca221138a660a6b38024b8" class="gbcg-selector" data-tab="1-b81ae686aeca221138a660a6b38024b8" data-tab-category="undefined">Kotlin</a>
@@ -1438,11 +1437,11 @@ circle.map = naverMap
       </div>
     </div>
   </div>
-</div></p>
+</div><p></p>
 <h3 id="fill-color">Fill color</h3>
 <p>The <a href="ref://../reference/com/naver/maps/map/overlay/CircleOverlay.html#setColor%28int%29" target="_blank"><code>color</code></a> property specifies the fill color of a circle overlay.</p>
 <p>The following code example sets the fill color of a circle overlay to green.</p>
-<p><div id="43c37365becbeee8b206c2cef0c156c2" class="gbcg gbcg-codegroup">
+<p></p><div id="43c37365becbeee8b206c2cef0c156c2" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-5f27ab9e5395eac173d32cd84dd20c15" class="gbcg-selector gbcg-active" data-tab="0-5f27ab9e5395eac173d32cd84dd20c15" data-tab-category="undefined">Java</a>
     <a id="select-1-c70c0a6273d40f33fba4df4dda31a7b5" class="gbcg-selector" data-tab="1-c70c0a6273d40f33fba4df4dda31a7b5" data-tab-category="undefined">Kotlin</a>
@@ -1471,12 +1470,12 @@ circle.map = naverMap
       </div>
     </div>
   </div>
-</div></p>
-<p><img src="../assets/5-4-circle-color.png" alt="Circle color specified"></p>
+</div><p></p>
+<p><img src="../assets/5-4-circle-color.png" alt="Circle color specified"></img></p>
 <h3 id="stroke-width">Stroke width</h3>
 <p>The <a href="ref://../reference/com/naver/maps/map/overlay/CircleOverlay.html#setOutlineWidth%28int%29" target="_blank"><code>outlineWidth</code></a> property specifies the stroke width of a circle overlay.</p>
 <p>The following code example sets the stroke width of a circle overlay to 10 px.</p>
-<p><div id="e739ae0bb156acbb4659821bc9b8b6f1" class="gbcg gbcg-codegroup">
+<p></p><div id="e739ae0bb156acbb4659821bc9b8b6f1" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-23f7009d89066b879a531987a1808679" class="gbcg-selector gbcg-active" data-tab="0-23f7009d89066b879a531987a1808679" data-tab-category="undefined">Java</a>
     <a id="select-1-a5ca3ce747b21f22dd74251622e6e44d" class="gbcg-selector" data-tab="1-a5ca3ce747b21f22dd74251622e6e44d" data-tab-category="undefined">Kotlin</a>
@@ -1505,12 +1504,12 @@ circle.map = naverMap
       </div>
     </div>
   </div>
-</div></p>
-<p><img src="../assets/5-4-circle-outline.png" alt="Stroke width specified"></p>
+</div><p></p>
+<p><img src="../assets/5-4-circle-outline.png" alt="Stroke width specified"></img></p>
 <h3 id="stroke-color">Stroke color</h3>
 <p>The <a href="ref://../reference/com/naver/maps/map/overlay/CircleOverlay.html#setOutlineColor%28int%29" target="_blank"><code>outlineColor</code></a> property specifies the stroke color of a circle overlay.</p>
 <p>The following code example sets the stroke color of a circle overlay to green.</p>
-<p><div id="ca08c9658ced1479fb62b136f53a0ced" class="gbcg gbcg-codegroup">
+<p></p><div id="ca08c9658ced1479fb62b136f53a0ced" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-ad2689d295ce262b8cb15aa671cd70da" class="gbcg-selector gbcg-active" data-tab="0-ad2689d295ce262b8cb15aa671cd70da" data-tab-category="undefined">Java</a>
     <a id="select-1-69f785758c7e28c925c3d6ff5a9c67e1" class="gbcg-selector" data-tab="1-69f785758c7e28c925c3d6ff5a9c67e1" data-tab-category="undefined">Kotlin</a>
@@ -1539,8 +1538,8 @@ circle.map = naverMap
       </div>
     </div>
   </div>
-</div></p>
-<p><img src="../assets/5-4-circle-linecolor.png" alt="Stroke color specified"></p>
+</div><p></p>
+<p><img src="../assets/5-4-circle-linecolor.png" alt="Stroke color specified"></img></p>
 
                                 
                                 </section>
@@ -1584,12 +1583,56 @@ circle.map = naverMap
     <script>
         var gitbook = gitbook || [];
         gitbook.push(function() {
-            gitbook.page.hasChanged({"page":{"title":"Shapes","level":"2.5.4","depth":2,"next":{"title":"Location Overlay","level":"2.5.5","depth":2,"path":"5-5.md","ref":"5-5.md","articles":[]},"previous":{"title":"Info Window","level":"2.5.3","depth":2,"path":"5-3.md","ref":"5-3.md","articles":[]},"dir":"ltr"},"config":{"plugins":["otherlink","codegroup"],"styles":{"pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css","website":"styles/website.css"},"pluginsConfig":{"otherlink":{},"codegroup":{"defaultTabName":"Code","rememberTabs":"false","tabNameSeperator":"::"},"highlight":{},"search":{},"lunr":{"maxIndexSize":1000000,"ignoreSpecialCharacters":false},"sharing":{"facebook":true,"twitter":true,"google":false,"weibo":false,"instapaper":false,"vk":false,"all":["facebook","google","twitter","weibo","instapaper"]},"fontsettings":{"theme":"white","family":"sans","size":2},"theme-default":{"styles":{"pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css","website":"styles/website.css"},"showLevel":false}},"theme":"default","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56}},"structure":{"langs":"LANGS.md","readme":"home.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"NAVER Map Android SDK","gitbook":"*"},"file":{"path":"5-4.md","mtime":"2026-11-09T00:10:25.406Z","type":"markdown"},"gitbook":{"version":"3.2.3","time":"2026-11-09T00:10:32.318Z"},"basePath":".","book":{"language":""}});
+            gitbook.page.hasChanged({"page":{"title":"Shapes","level":"2.5.4","depth":2,"next":{"title":"Location Overlay","level":"2.5.5","depth":2,"path":"5-5.md","ref":"5-5.md","articles":[]},"previous":{"title":"Info Window","level":"2.5.3","depth":2,"path":"5-3.md","ref":"5-3.md","articles":[]},"dir":"ltr"},"config":{"plugins":["otherlink","codegroup","sharing","br-end-tag"],"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"pluginsConfig":{"search":{},"otherlink":{},"br-end-tag":{},"lunr":{"maxIndexSize":1000000,"ignoreSpecialCharacters":false},"codegroup":{"defaultTabName":"Code","rememberTabs":"false","tabNameSeperator":"::"},"fontsettings":{"theme":"white","family":"sans","size":2},"highlight":{},"sharing":{"facebook":true,"twitter":true,"google":false,"weibo":false,"instapaper":false,"vk":false,"all":["facebook","google","twitter","weibo","instapaper"]},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"home.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"NAVER Map Android SDK","gitbook":"*"},"file":{"path":"5-4.md","mtime":"2026-12-24T02:44:00.027Z","type":"markdown"},"gitbook":{"version":"6.2.2","time":"2026-12-24T02:44:19.090Z"},"basePath":".","book":{"language":""}});
         });
     </script>
 </div>
 
         
+    <noscript>
+        <style>
+            .honkit-cloak {
+                display: block !important;
+            }
+        </style>
+    </noscript>
+    <script>
+        // Restore sidebar state as critical path for prevent layout shift
+        function __init__getSidebarState(defaultValue){
+            var baseKey = "";
+            var key = baseKey + ":sidebar";
+            try {
+                var value = localStorage[key];
+                if (value === undefined) {
+                    return defaultValue;
+                }
+                var parsed = JSON.parse(value);
+                return parsed == null ? defaultValue : parsed;
+            } catch (e) {
+                return defaultValue;
+            }
+        }
+        function __init__restoreLastSidebarState() {
+            var isMobile = window.matchMedia("(max-width: 600px)").matches;
+            if (isMobile) {
+                // Init last state if not mobile
+                return;
+            }
+            var sidebarState = __init__getSidebarState(true);
+            var book = document.querySelector(".book");
+            // Show sidebar if it enabled
+            if (sidebarState && book) {
+                book.classList.add("without-animation", "with-summary");
+            }
+        }
+
+        try {
+            __init__restoreLastSidebarState();
+        } finally {
+            var book = document.querySelector(".book");
+            book.classList.remove("honkit-cloak");
+        }
+    </script>
     <script src="gitbook/gitbook.js"></script>
     <script src="gitbook/theme.js"></script>
     
@@ -1599,6 +1642,10 @@ circle.map = naverMap
     
         
         <script src="gitbook/gitbook-plugin-codegroup/code.group.js"></script>
+        
+    
+        
+        <script src="gitbook/gitbook-plugin-sharing/buttons.js"></script>
         
     
         
@@ -1618,11 +1665,7 @@ circle.map = naverMap
         
     
         
-        <script src="gitbook/gitbook-plugin-sharing/buttons.js"></script>
-        
-    
-        
-        <script src="gitbook/gitbook-plugin-fontsettings/fontsettings.js"></script>
+        <script src="gitbook/@honkit/honkit-plugin-fontsettings/fontsettings.js"></script>
         
     
 

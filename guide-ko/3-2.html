@@ -3,11 +3,10 @@
 <html lang="" >
     <head>
         <meta charset="UTF-8">
-        <meta content="text/html; charset=utf-8" http-equiv="Content-Type">
         <title>카메라 이동 · 네이버 지도 안드로이드 SDK</title>
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />
         <meta name="description" content="">
-        <meta name="generator" content="GitBook 3.2.3">
+        <meta name="generator" content="HonKit 6.2.2">
         
         
         
@@ -21,7 +20,7 @@
                 
             
                 
-                <link rel="stylesheet" href="gitbook/gitbook-plugin-highlight/website.css">
+                <link rel="stylesheet" href="gitbook/@honkit/honkit-plugin-highlight/website.css">
                 
             
                 
@@ -29,7 +28,7 @@
                 
             
                 
-                <link rel="stylesheet" href="gitbook/gitbook-plugin-fontsettings/website.css">
+                <link rel="stylesheet" href="gitbook/@honkit/honkit-plugin-fontsettings/website.css">
                 
             
         
@@ -68,7 +67,7 @@
     </head>
     <body>
         
-<div class="book">
+<div class="book honkit-cloak">
     <div class="book-summary">
         
             
@@ -525,8 +524,8 @@
     <li class="divider"></li>
 
     <li>
-        <a href="https://www.gitbook.com" target="blank" class="gitbook-link">
-            Published with GitBook
+        <a href="https://github.com/honkit/honkit" target="blank" class="gitbook-link">
+            Published with HonKit
         </a>
     </li>
 </ul>
@@ -564,20 +563,20 @@
     
                                 <section class="normal markdown-section">
                                 
-                                <h1 id="&#xCE74;&#xBA54;&#xB77C;-&#xC774;&#xB3D9;">&#xCE74;&#xBA54;&#xB77C; &#xC774;&#xB3D9;</h1>
-<p>&#xCE74;&#xBA54;&#xB77C;&#xB294; API &#xD638;&#xCD9C;, &#xC0AC;&#xC6A9;&#xC790;&#xC758; &#xC81C;&#xC2A4;&#xCC98; &#xB4F1; &#xB2E4;&#xC591;&#xD55C; &#xBC29;&#xBC95;&#xC73C;&#xB85C; &#xC6C0;&#xC9C1;&#xC77C; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. API&#xB97C; &#xD638;&#xCD9C;&#xD574; &#xCE74;&#xBA54;&#xB77C;&#xB97C; &#xC6C0;&#xC9C1;&#xC774;&#xB824;&#xBA74; <a href="ref://../reference/com/naver/maps/map/CameraUpdate.html" target="_blank"><code>CameraUpdate</code></a> &#xAC1D;&#xCCB4;&#xC640; <a href="ref://../reference/com/naver/maps/map/NaverMap.html#moveCamera%28com.naver.maps.map.CameraUpdate%29" target="_blank"><code>moveCamera()</code></a> &#xBA54;&#xC11C;&#xB4DC;&#xB97C; &#xC0AC;&#xC6A9;&#xD569;&#xB2C8;&#xB2E4;. <code>CameraUpdate</code>&#xC758; &#xB2E4;&#xC591;&#xD55C; &#xC18D;&#xC131;&#xC744; &#xC0AC;&#xC6A9;&#xD574; &#xCE74;&#xBA54;&#xB77C;&#xC758; &#xC704;&#xCE58;, &#xC560;&#xB2C8;&#xBA54;&#xC774;&#xC158;, &#xCF5C;&#xBC31; &#xB4F1;&#xC744; &#xC9C0;&#xC815;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<h2 id="api-&#xD638;&#xCD9C;&#xB85C;-&#xCE74;&#xBA54;&#xB77C;-&#xC774;&#xB3D9;&#xD558;&#xAE30;">API &#xD638;&#xCD9C;&#xB85C; &#xCE74;&#xBA54;&#xB77C; &#xC774;&#xB3D9;&#xD558;&#xAE30;</h2>
-<p>&#xCE74;&#xBA54;&#xB77C;&#xB97C; &#xC6C0;&#xC9C1;&#xC774;&#xB824;&#xBA74; &#xBA3C;&#xC800; &#xCE74;&#xBA54;&#xB77C;&#xB97C; &#xC5B4;&#xB5BB;&#xAC8C; &#xC6C0;&#xC9C1;&#xC77C;&#xC9C0;&#xB97C; &#xB098;&#xD0C0;&#xB0B4;&#xB294; <code>CameraUpdate</code> &#xAC1D;&#xCCB4;&#xB97C; &#xC0DD;&#xC131;&#xD574;&#xC57C; &#xD569;&#xB2C8;&#xB2E4;. <code>CameraUpdate</code>&#xB294; &#xCE74;&#xBA54;&#xB77C;&#xB97C; &#xC774;&#xB3D9;&#xD560; &#xC704;&#xCE58;, &#xBC29;&#xBC95; &#xB4F1;&#xC744; &#xC815;&#xC758;&#xD558;&#xB294; &#xD074;&#xB798;&#xC2A4;&#xC785;&#xB2C8;&#xB2E4;. <code>CameraUpdate</code> &#xAC1D;&#xCCB4;&#xB294; &#xC624;&#xC9C1; &#xD329;&#xD1A0;&#xB9AC; &#xBA54;&#xC11C;&#xB4DC;&#xB97C; &#xC774;&#xC6A9;&#xD574;&#xC11C; &#xC0DD;&#xC131;&#xD560; &#xC218; &#xC788;&#xC73C;&#xBA70;, <code>CameraUpdate</code> &#xD074;&#xB798;&#xC2A4;&#xC5D0; &#xB2E4;&#xC591;&#xD55C; &#xD329;&#xD1A0;&#xB9AC; &#xBA54;&#xC11C;&#xB4DC;&#xAC00; &#xC815;&#xC758;&#xB418;&#xC5B4; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xB2E4;&#xC74C;&#xC740; &#xBA87; &#xAC00;&#xC9C0; &#xD329;&#xD1A0;&#xB9AC; &#xBA54;&#xC11C;&#xB4DC;&#xC5D0; &#xB300;&#xD55C; &#xC124;&#xBA85;&#xC785;&#xB2C8;&#xB2E4;.</p>
+                                <h1 id="카메라-이동">카메라 이동</h1>
+<p>카메라는 API 호출, 사용자의 제스처 등 다양한 방법으로 움직일 수 있습니다. API를 호출해 카메라를 움직이려면 <a href="ref://../reference/com/naver/maps/map/CameraUpdate.html" target="_blank"><code>CameraUpdate</code></a> 객체와 <a href="ref://../reference/com/naver/maps/map/NaverMap.html#moveCamera%28com.naver.maps.map.CameraUpdate%29" target="_blank"><code>moveCamera()</code></a> 메서드를 사용합니다. <code>CameraUpdate</code>의 다양한 속성을 사용해 카메라의 위치, 애니메이션, 콜백 등을 지정할 수 있습니다.</p>
+<h2 id="api-호출로-카메라-이동하기">API 호출로 카메라 이동하기</h2>
+<p>카메라를 움직이려면 먼저 카메라를 어떻게 움직일지를 나타내는 <code>CameraUpdate</code> 객체를 생성해야 합니다. <code>CameraUpdate</code>는 카메라를 이동할 위치, 방법 등을 정의하는 클래스입니다. <code>CameraUpdate</code> 객체는 오직 팩토리 메서드를 이용해서 생성할 수 있으며, <code>CameraUpdate</code> 클래스에 다양한 팩토리 메서드가 정의되어 있습니다. 다음은 몇 가지 팩토리 메서드에 대한 설명입니다.</p>
 <ul>
-<li><a href="ref://../reference/com/naver/maps/map/CameraUpdate.html#toCameraPosition%28com.naver.maps.map.CameraPosition%29" target="_blank"><code>toCameraPosition()</code></a>: &#xCE74;&#xBA54;&#xB77C;&#xC758; &#xC704;&#xCE58;&#xB97C; &#xC9C0;&#xC815;&#xD55C; <code>CameraPosition</code>&#xC73C;&#xB85C; &#xC6C0;&#xC9C1;&#xC785;&#xB2C8;&#xB2E4;.</li>
-<li><a href="ref://../reference/com/naver/maps/map/CameraUpdate.html#scrollTo%28com.naver.maps.geometry.LatLng%29" target="_blank"><code>scrollTo()</code></a>: &#xCE74;&#xBA54;&#xB77C;&#xC758; &#xB300;&#xC0C1; &#xC9C0;&#xC810;&#xC744; &#xC9C0;&#xC815;&#xD55C; &#xC88C;&#xD45C;&#xB85C; &#xBCC0;&#xACBD;&#xD569;&#xB2C8;&#xB2E4;.</li>
-<li><a href="ref://../reference/com/naver/maps/map/CameraUpdate.html#scrollBy%28android.graphics.PointF%29" target="_blank"><code>scrollBy()</code></a>: &#xCE74;&#xBA54;&#xB77C;&#xC758; &#xB300;&#xC0C1; &#xC9C0;&#xC810;&#xC744; &#xC9C0;&#xC815;&#xD55C; &#xD53D;&#xC140;&#xB9CC;&#xD07C; &#xC0C1;&#xD558;&#xC88C;&#xC6B0;&#xB85C; &#xC774;&#xB3D9;&#xD569;&#xB2C8;&#xB2E4;.</li>
-<li><a href="ref://../reference/com/naver/maps/map/CameraUpdate.html#zoomTo%28double%29" target="_blank"><code>zoomTo()</code></a>: &#xCE74;&#xBA54;&#xB77C;&#xC758; &#xC90C; &#xB808;&#xBCA8;&#xC744; &#xC9C0;&#xC815;&#xD55C; &#xAC12;&#xC73C;&#xB85C; &#xBCC0;&#xACBD;&#xD569;&#xB2C8;&#xB2E4;.</li>
-<li><a href="ref://../reference/com/naver/maps/map/CameraUpdate.html#fitBounds%28com.naver.maps.geometry.LatLngBounds%29" target="_blank"><code>fitBounds()</code></a>: &#xC601;&#xC5ED;&#xC774; &#xC628;&#xC804;&#xD788; &#xBCF4;&#xC774;&#xB294; &#xC88C;&#xD45C;&#xC640; &#xCD5C;&#xB300; &#xC90C; &#xB808;&#xBCA8;&#xB85C; &#xCE74;&#xBA54;&#xB77C;&#xC758; &#xC704;&#xCE58;&#xB97C; &#xBCC0;&#xACBD;&#xD569;&#xB2C8;&#xB2E4;.</li>
+<li><a href="ref://../reference/com/naver/maps/map/CameraUpdate.html#toCameraPosition%28com.naver.maps.map.CameraPosition%29" target="_blank"><code>toCameraPosition()</code></a>: 카메라의 위치를 지정한 <code>CameraPosition</code>으로 움직입니다.</li>
+<li><a href="ref://../reference/com/naver/maps/map/CameraUpdate.html#scrollTo%28com.naver.maps.geometry.LatLng%29" target="_blank"><code>scrollTo()</code></a>: 카메라의 대상 지점을 지정한 좌표로 변경합니다.</li>
+<li><a href="ref://../reference/com/naver/maps/map/CameraUpdate.html#scrollBy%28android.graphics.PointF%29" target="_blank"><code>scrollBy()</code></a>: 카메라의 대상 지점을 지정한 픽셀만큼 상하좌우로 이동합니다.</li>
+<li><a href="ref://../reference/com/naver/maps/map/CameraUpdate.html#zoomTo%28double%29" target="_blank"><code>zoomTo()</code></a>: 카메라의 줌 레벨을 지정한 값으로 변경합니다.</li>
+<li><a href="ref://../reference/com/naver/maps/map/CameraUpdate.html#fitBounds%28com.naver.maps.geometry.LatLngBounds%29" target="_blank"><code>fitBounds()</code></a>: 영역이 온전히 보이는 좌표와 최대 줌 레벨로 카메라의 위치를 변경합니다.</li>
 </ul>
-<p>&#xC0DD;&#xC131;&#xD55C; &#xAC1D;&#xCCB4;&#xB97C; &#xD30C;&#xB77C;&#xBBF8;&#xD130;&#xB85C; &#xC0BC;&#xC544; <code>NaverMap.moveCamera()</code>&#xB97C; &#xD638;&#xCD9C;&#xD558;&#xBA74; &#xCE74;&#xBA54;&#xB77C;&#xAC00; &#xC6C0;&#xC9C1;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xB300;&#xC0C1; &#xC9C0;&#xC810;&#xC744; <code>(37.5666102, 126.9783881)</code>&#xB85C; &#xBCC0;&#xACBD;&#xD558;&#xB3C4;&#xB85D; &#xC9C0;&#xC815;&#xD558;&#xB294; <code>CameraUpdate</code> &#xAC1D;&#xCCB4;&#xB97C; &#xB9CC;&#xB4E4;&#xACE0; <code>NaverMap.moveCamera()</code>&#xB97C; &#xD638;&#xCD9C;&#xD574; &#xCE74;&#xBA54;&#xB77C;&#xB97C; &#xC6C0;&#xC9C1;&#xC774;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="2eded1f81e73808aac0cd91bb226ee80" class="gbcg gbcg-codegroup">
+<p>생성한 객체를 파라미터로 삼아 <code>NaverMap.moveCamera()</code>를 호출하면 카메라가 움직입니다.</p>
+<p>다음은 대상 지점을 <code>(37.5666102, 126.9783881)</code>로 변경하도록 지정하는 <code>CameraUpdate</code> 객체를 만들고 <code>NaverMap.moveCamera()</code>를 호출해 카메라를 움직이는 예제입니다.</p>
+<p></p><div id="2eded1f81e73808aac0cd91bb226ee80" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-e5cd99f4cc71443d93ad184491ce1ccd" class="gbcg-selector gbcg-active" data-tab="0-e5cd99f4cc71443d93ad184491ce1ccd" data-tab-category="undefined">Java</a>
     <a id="select-1-8dcd46d0b0f0ada78a3fb44c8800704e" class="gbcg-selector" data-tab="1-8dcd46d0b0f0ada78a3fb44c8800704e" data-tab-category="undefined">Kotlin</a>
@@ -585,7 +584,7 @@
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-e5cd99f4cc71443d93ad184491ce1ccd" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">CameraUpdate cameraUpdate = CameraUpdate.scrollTo(<span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>));
+        <pre><code class="lang-Java"><span class="hljs-type">CameraUpdate</span> <span class="hljs-variable">cameraUpdate</span> <span class="hljs-operator">=</span> CameraUpdate.scrollTo(<span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>));
 naverMap.moveCamera(cameraUpdate);
 </code></pre>
       </div>
@@ -594,7 +593,7 @@ naverMap.moveCamera(cameraUpdate);
       <div>
         <h3 class="gbcg-tabname 0-e5cd99f4cc71443d93ad184491ce1ccd" id="java">Java</h3>
         <div id="0-e5cd99f4cc71443d93ad184491ce1ccd" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">CameraUpdate cameraUpdate = CameraUpdate.scrollTo(<span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>));
+          <pre><code class="lang-Java"><span class="hljs-type">CameraUpdate</span> <span class="hljs-variable">cameraUpdate</span> <span class="hljs-operator">=</span> CameraUpdate.scrollTo(<span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>));
 naverMap.moveCamera(cameraUpdate);
 </code></pre>
         </div>
@@ -602,26 +601,26 @@ naverMap.moveCamera(cameraUpdate);
       <div>
         <h3 class="gbcg-tabname 1-8dcd46d0b0f0ada78a3fb44c8800704e" id="kotlin">Kotlin</h3>
         <div id="1-8dcd46d0b0f0ada78a3fb44c8800704e" class="gbcg-tab-item gbcb-Kotlin">
-          <pre><code class="lang-Kotlin"><span class="hljs-variable"><span class="hljs-keyword">val</span> cameraUpdate</span> = CameraUpdate.scrollTo(LatLng(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>))
+          <pre><code class="lang-Kotlin"><span class="hljs-keyword">val</span> cameraUpdate = CameraUpdate.scrollTo(LatLng(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>))
 naverMap.moveCamera(cameraUpdate)
 </code></pre>
         </div>
       </div>
     </div>
   </div>
-</div></p>
-<h2 id="&#xC560;&#xB2C8;&#xBA54;&#xC774;&#xC158;">&#xC560;&#xB2C8;&#xBA54;&#xC774;&#xC158;</h2>
-<p>&#xC0DD;&#xC131;&#xD55C; <code>CameraUpdate</code> &#xAC1D;&#xCCB4;&#xB97C; &#xC774;&#xC6A9;&#xD574; <code>moveCamera()</code>&#xB97C; &#xD638;&#xCD9C;&#xD558;&#xAE30; &#xC804;&#xC5D0; <a href="ref://../reference/com/naver/maps/map/CameraUpdate.html#animate%28com.naver.maps.map.CameraAnimation%29" target="_blank"><code>CameraUpdate.animate()</code></a>&#xB97C; &#xD638;&#xCD9C;&#xD558;&#xBA74; &#xCE74;&#xBA54;&#xB77C; &#xC774;&#xB3D9;&#xC5D0; &#xC560;&#xB2C8;&#xBA54;&#xC774;&#xC158;&#xC744; &#xC801;&#xC6A9;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xC560;&#xB2C8;&#xBA54;&#xC774;&#xC158;&#xC774; &#xC9C0;&#xC815;&#xB418;&#xBA74; &#xC77C;&#xC815;&#xD55C; &#xC2DC;&#xAC04; &#xB3D9;&#xC548; &#xCE74;&#xBA54;&#xB77C;&#xAC00; &#xBAA9;&#xD45C; &#xC9C0;&#xC810;&#xAE4C;&#xC9C0; &#xC11C;&#xC11C;&#xD788; &#xC6C0;&#xC9C1;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<h3 id="&#xC560;&#xB2C8;&#xBA54;&#xC774;&#xC158;-&#xC720;&#xD615;">&#xC560;&#xB2C8;&#xBA54;&#xC774;&#xC158; &#xC720;&#xD615;</h3>
-<p><code>CameraUpdate.animate()</code>&#xB97C; &#xC0AC;&#xC6A9;&#xD558;&#xBA74; &#xCE74;&#xBA54;&#xB77C; &#xC774;&#xB3D9;&#xC5D0; &#xC560;&#xB2C8;&#xBA54;&#xC774;&#xC158;&#xC744; &#xC801;&#xC6A9;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. <code>animate()</code>&#xB294; &#xC560;&#xB2C8;&#xBA54;&#xC774;&#xC158;&#xC758; &#xC720;&#xD615;&#xC744; &#xC758;&#xBBF8;&#xD558;&#xB294; <a href="ref://../reference/com/naver/maps/map/CameraAnimation.html" target="_blank"><code>CameraAnimation</code></a> &#xAC1D;&#xCCB4;&#xB97C; &#xD30C;&#xB77C;&#xBBF8;&#xD130;&#xB85C; &#xBC1B;&#xC2B5;&#xB2C8;&#xB2E4;. <code>CameraAnimation</code> &#xC5F4;&#xAC70;&#xD615;&#xC5D0; &#xB098;&#xC5F4;&#xB418;&#xC5B4; &#xC788;&#xB294; &#xC560;&#xB2C8;&#xBA54;&#xC774;&#xC158; &#xC720;&#xD615;&#xC740; &#xB2E4;&#xC74C;&#xACFC; &#xAC19;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
+</div><p></p>
+<h2 id="애니메이션">애니메이션</h2>
+<p>생성한 <code>CameraUpdate</code> 객체를 이용해 <code>moveCamera()</code>를 호출하기 전에 <a href="ref://../reference/com/naver/maps/map/CameraUpdate.html#animate%28com.naver.maps.map.CameraAnimation%29" target="_blank"><code>CameraUpdate.animate()</code></a>를 호출하면 카메라 이동에 애니메이션을 적용할 수 있습니다. 애니메이션이 지정되면 일정한 시간 동안 카메라가 목표 지점까지 서서히 움직입니다.</p>
+<h3 id="애니메이션-유형">애니메이션 유형</h3>
+<p><code>CameraUpdate.animate()</code>를 사용하면 카메라 이동에 애니메이션을 적용할 수 있습니다. <code>animate()</code>는 애니메이션의 유형을 의미하는 <a href="ref://../reference/com/naver/maps/map/CameraAnimation.html" target="_blank"><code>CameraAnimation</code></a> 객체를 파라미터로 받습니다. <code>CameraAnimation</code> 열거형에 나열되어 있는 애니메이션 유형은 다음과 같습니다.</p>
 <ul>
-<li><a href="ref://../reference/com/naver/maps/map/CameraAnimation.html#None" target="_blank"><code>None</code></a>: &#xC560;&#xB2C8;&#xBA54;&#xC774;&#xC158; &#xC5C6;&#xC774; &#xC774;&#xB3D9;&#xD569;&#xB2C8;&#xB2E4;. &#xAE30;&#xBCF8;&#xAC12;&#xC785;&#xB2C8;&#xB2E4;.</li>
-<li><a href="ref://../reference/com/naver/maps/map/CameraAnimation.html#Linear" target="_blank"><code>Linear</code></a>: &#xC77C;&#xC815;&#xD55C; &#xC18D;&#xB3C4;&#xB85C; &#xC774;&#xB3D9;&#xD569;&#xB2C8;&#xB2E4;.</li>
-<li><a href="ref://../reference/com/naver/maps/map/CameraAnimation.html#Easing" target="_blank"><code>Easing</code></a>: &#xBD80;&#xB4DC;&#xB7FD;&#xAC8C; &#xAC00;&#xAC10;&#xC18D;&#xD558;&#xBA70; &#xC774;&#xB3D9;&#xD569;&#xB2C8;&#xB2E4;. &#xAC00;&#xAE4C;&#xC6B4; &#xAC70;&#xB9AC;&#xB97C; &#xC774;&#xB3D9;&#xD560; &#xB54C; &#xC801;&#xD569;&#xD569;&#xB2C8;&#xB2E4;.</li>
-<li><a href="ref://../reference/com/naver/maps/map/CameraAnimation.html#Fly" target="_blank"><code>Fly</code></a>: &#xBD80;&#xB4DC;&#xB7FD;&#xAC8C; &#xCD95;&#xC18C;&#xB410;&#xB2E4;&#xAC00; &#xD655;&#xB300;&#xB418;&#xBA70; &#xC774;&#xB3D9;&#xD569;&#xB2C8;&#xB2E4;. &#xBA3C; &#xAC70;&#xB9AC;&#xB97C; &#xC774;&#xB3D9;&#xD560; &#xB54C; &#xC801;&#xD569;&#xD569;&#xB2C8;&#xB2E4;.</li>
+<li><a href="ref://../reference/com/naver/maps/map/CameraAnimation.html#None" target="_blank"><code>None</code></a>: 애니메이션 없이 이동합니다. 기본값입니다.</li>
+<li><a href="ref://../reference/com/naver/maps/map/CameraAnimation.html#Linear" target="_blank"><code>Linear</code></a>: 일정한 속도로 이동합니다.</li>
+<li><a href="ref://../reference/com/naver/maps/map/CameraAnimation.html#Easing" target="_blank"><code>Easing</code></a>: 부드럽게 가감속하며 이동합니다. 가까운 거리를 이동할 때 적합합니다.</li>
+<li><a href="ref://../reference/com/naver/maps/map/CameraAnimation.html#Fly" target="_blank"><code>Fly</code></a>: 부드럽게 축소됐다가 확대되며 이동합니다. 먼 거리를 이동할 때 적합합니다.</li>
 </ul>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xCE74;&#xBA54;&#xB77C; &#xC774;&#xB3D9;&#xC5D0; <code>Easing</code> &#xC560;&#xB2C8;&#xBA54;&#xC774;&#xC158;&#xC744; &#xC801;&#xC6A9;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="aee3c218394a721d1019d7f9f346b757" class="gbcg gbcg-codegroup">
+<p>다음은 카메라 이동에 <code>Easing</code> 애니메이션을 적용하는 예제입니다.</p>
+<p></p><div id="aee3c218394a721d1019d7f9f346b757" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-484b007ee5df970e9d60a7f0c3dfb091" class="gbcg-selector gbcg-active" data-tab="0-484b007ee5df970e9d60a7f0c3dfb091" data-tab-category="undefined">Java</a>
     <a id="select-1-53d8c72b1d2fe834032b740e2c6b77fd" class="gbcg-selector" data-tab="1-53d8c72b1d2fe834032b740e2c6b77fd" data-tab-category="undefined">Kotlin</a>
@@ -629,8 +628,8 @@ naverMap.moveCamera(cameraUpdate)
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-484b007ee5df970e9d60a7f0c3dfb091" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">CameraUpdate cameraUpdate = CameraUpdate
-    .scrollTo(<span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>))
+        <pre><code class="lang-Java"><span class="hljs-type">CameraUpdate</span> <span class="hljs-variable">cameraUpdate</span> <span class="hljs-operator">=</span> CameraUpdate
+    .scrollTo(<span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>))
     .animate(CameraAnimation.Easing);
 naverMap.moveCamera(cameraUpdate);
 </code></pre>
@@ -640,8 +639,8 @@ naverMap.moveCamera(cameraUpdate);
       <div>
         <h3 class="gbcg-tabname 0-484b007ee5df970e9d60a7f0c3dfb091" id="java">Java</h3>
         <div id="0-484b007ee5df970e9d60a7f0c3dfb091" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">CameraUpdate cameraUpdate = CameraUpdate
-    .scrollTo(<span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>))
+          <pre><code class="lang-Java"><span class="hljs-type">CameraUpdate</span> <span class="hljs-variable">cameraUpdate</span> <span class="hljs-operator">=</span> CameraUpdate
+    .scrollTo(<span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>))
     .animate(CameraAnimation.Easing);
 naverMap.moveCamera(cameraUpdate);
 </code></pre>
@@ -650,7 +649,7 @@ naverMap.moveCamera(cameraUpdate);
       <div>
         <h3 class="gbcg-tabname 1-53d8c72b1d2fe834032b740e2c6b77fd" id="kotlin">Kotlin</h3>
         <div id="1-53d8c72b1d2fe834032b740e2c6b77fd" class="gbcg-tab-item gbcb-Kotlin">
-          <pre><code class="lang-Kotlin"><span class="hljs-variable"><span class="hljs-keyword">val</span> cameraUpdate</span> = CameraUpdate
+          <pre><code class="lang-Kotlin"><span class="hljs-keyword">val</span> cameraUpdate = CameraUpdate
     .scrollTo(LatLng(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>))
     .animate(CameraAnimation.Easing)
 naverMap.moveCamera(cameraUpdate)
@@ -659,11 +658,11 @@ naverMap.moveCamera(cameraUpdate)
       </div>
     </div>
   </div>
-</div></p>
-<h3 id="&#xC9C0;&#xC18D;-&#xC2DC;&#xAC04;">&#xC9C0;&#xC18D; &#xC2DC;&#xAC04;</h3>
-<p><code>animate()</code>&#xC758; <code>duration</code> &#xD30C;&#xB77C;&#xBBF8;&#xD130;&#xB97C; &#xC9C0;&#xC815;&#xD558;&#xBA74; &#xC560;&#xB2C8;&#xBA54;&#xC774;&#xC158;&#xC758; &#xC9C0;&#xC18D; &#xC2DC;&#xAC04;&#xC744; &#xBCC0;&#xACBD;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xB2E8;, &#xC560;&#xB2C8;&#xBA54;&#xC774;&#xC158;&#xC758; &#xC720;&#xD615;&#xC774; <code>None</code>&#xC77C; &#xACBD;&#xC6B0; &#xC2DC;&#xAC04;&#xC740; &#xBB34;&#xC2DC;&#xB429;&#xB2C8;&#xB2E4;. &#xB610;&#xD55C; <code>duration</code>&#xC774; <code>0</code>&#xC77C; &#xACBD;&#xC6B0; &#xC560;&#xB2C8;&#xBA54;&#xC774;&#xC158;&#xC758; &#xC720;&#xD615;&#xC744; &#xC9C0;&#xC815;&#xD558;&#xB354;&#xB77C;&#xB3C4; &#xC560;&#xB2C8;&#xBA54;&#xC774;&#xC158; &#xC5C6;&#xC774; &#xC774;&#xB3D9;&#xD569;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xCE74;&#xBA54;&#xB77C; &#xC774;&#xB3D9;&#xC5D0; <code>Fly</code> &#xC560;&#xB2C8;&#xBA54;&#xC774;&#xC158;&#xC744; &#xC801;&#xC6A9;&#xD558;&#xACE0; &#xC9C0;&#xC18D; &#xC2DC;&#xAC04;&#xC744; 1&#xCD08;&#xB85C; &#xC9C0;&#xC815;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="b5bb8d030d59309e1fe6f6324c286a68" class="gbcg gbcg-codegroup">
+</div><p></p>
+<h3 id="지속-시간">지속 시간</h3>
+<p><code>animate()</code>의 <code>duration</code> 파라미터를 지정하면 애니메이션의 지속 시간을 변경할 수 있습니다. 단, 애니메이션의 유형이 <code>None</code>일 경우 시간은 무시됩니다. 또한 <code>duration</code>이 <code>0</code>일 경우 애니메이션의 유형을 지정하더라도 애니메이션 없이 이동합니다.</p>
+<p>다음은 카메라 이동에 <code>Fly</code> 애니메이션을 적용하고 지속 시간을 1초로 지정하는 예제입니다.</p>
+<p></p><div id="b5bb8d030d59309e1fe6f6324c286a68" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-2c1de35bcfcd8f84a72c234857522d06" class="gbcg-selector gbcg-active" data-tab="0-2c1de35bcfcd8f84a72c234857522d06" data-tab-category="undefined">Java</a>
     <a id="select-1-54847456876b32650460d4c0309d28da" class="gbcg-selector" data-tab="1-54847456876b32650460d4c0309d28da" data-tab-category="undefined">Kotlin</a>
@@ -671,8 +670,8 @@ naverMap.moveCamera(cameraUpdate)
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-2c1de35bcfcd8f84a72c234857522d06" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">CameraUpdate cameraUpdate = CameraUpdate
-    .scrollTo(<span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>))
+        <pre><code class="lang-Java"><span class="hljs-type">CameraUpdate</span> <span class="hljs-variable">cameraUpdate</span> <span class="hljs-operator">=</span> CameraUpdate
+    .scrollTo(<span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>))
     .animate(CameraAnimation.Fly, <span class="hljs-number">1000</span>);
 naverMap.moveCamera(cameraUpdate);
 </code></pre>
@@ -682,8 +681,8 @@ naverMap.moveCamera(cameraUpdate);
       <div>
         <h3 class="gbcg-tabname 0-2c1de35bcfcd8f84a72c234857522d06" id="java">Java</h3>
         <div id="0-2c1de35bcfcd8f84a72c234857522d06" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">CameraUpdate cameraUpdate = CameraUpdate
-    .scrollTo(<span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>))
+          <pre><code class="lang-Java"><span class="hljs-type">CameraUpdate</span> <span class="hljs-variable">cameraUpdate</span> <span class="hljs-operator">=</span> CameraUpdate
+    .scrollTo(<span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>))
     .animate(CameraAnimation.Fly, <span class="hljs-number">1000</span>);
 naverMap.moveCamera(cameraUpdate);
 </code></pre>
@@ -692,7 +691,7 @@ naverMap.moveCamera(cameraUpdate);
       <div>
         <h3 class="gbcg-tabname 1-54847456876b32650460d4c0309d28da" id="kotlin">Kotlin</h3>
         <div id="1-54847456876b32650460d4c0309d28da" class="gbcg-tab-item gbcb-Kotlin">
-          <pre><code class="lang-Kotlin"><span class="hljs-variable"><span class="hljs-keyword">val</span> cameraUpdate</span> = CameraUpdate
+          <pre><code class="lang-Kotlin"><span class="hljs-keyword">val</span> cameraUpdate = CameraUpdate
     .scrollTo(LatLng(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>))
     .animate(CameraAnimation.Fly, <span class="hljs-number">1000</span>)
 naverMap.moveCamera(cameraUpdate)
@@ -701,10 +700,10 @@ naverMap.moveCamera(cameraUpdate)
       </div>
     </div>
   </div>
-</div></p>
-<p>&#xC9C0;&#xC18D; &#xC2DC;&#xAC04;&#xC744; &#xC9C0;&#xC815;&#xD558;&#xC9C0; &#xC54A;&#xC73C;&#xBA74; &#xC9C0;&#xB3C4;&#xC758; &#xAE30;&#xBCF8; &#xC560;&#xB2C8;&#xBA54;&#xC774;&#xC158; &#xC2DC;&#xAC04;&#xC774; &#xC801;&#xC6A9;&#xB429;&#xB2C8;&#xB2E4;. &#xAE30;&#xBCF8; &#xC560;&#xB2C8;&#xBA54;&#xC774;&#xC158; &#xC2DC;&#xAC04;&#xC740; <code>NaverMap</code>&#xC758; <code>defaultCameraAnimationDuration</code> &#xC18D;&#xC131;&#xC744; &#xC0AC;&#xC6A9;&#xD574; &#xBCC0;&#xACBD;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xC9C0;&#xB3C4;&#xC758; &#xAE30;&#xBCF8; &#xC560;&#xB2C8;&#xBA54;&#xC774;&#xC158; &#xC2DC;&#xAC04;&#xC744; 500&#xBC00;&#xB9AC;&#xCD08;&#xB85C; &#xBCC0;&#xACBD;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="e393d5b2573099798fc304dfdd217d33" class="gbcg gbcg-codegroup">
+</div><p></p>
+<p>지속 시간을 지정하지 않으면 지도의 기본 애니메이션 시간이 적용됩니다. 기본 애니메이션 시간은 <code>NaverMap</code>의 <code>defaultCameraAnimationDuration</code> 속성을 사용해 변경할 수 있습니다.</p>
+<p>다음은 지도의 기본 애니메이션 시간을 500밀리초로 변경하는 예제입니다.</p>
+<p></p><div id="e393d5b2573099798fc304dfdd217d33" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-1f075afdecfa99c8bd57bbb092b01b58" class="gbcg-selector gbcg-active" data-tab="0-1f075afdecfa99c8bd57bbb092b01b58" data-tab-category="undefined">Java</a>
     <a id="select-1-112e06eefc01e55d86906ce2d4642081" class="gbcg-selector" data-tab="1-112e06eefc01e55d86906ce2d4642081" data-tab-category="undefined">Kotlin</a>
@@ -733,11 +732,11 @@ naverMap.moveCamera(cameraUpdate)
       </div>
     </div>
   </div>
-</div></p>
-<h3 id="&#xC560;&#xB2C8;&#xBA54;&#xC774;&#xC158;-&#xCDE8;&#xC18C;">&#xC560;&#xB2C8;&#xBA54;&#xC774;&#xC158; &#xCDE8;&#xC18C;</h3>
-<p>&#xC9C4;&#xD589; &#xC911;&#xC778; &#xCE74;&#xBA54;&#xB77C; &#xC774;&#xB3D9; &#xC560;&#xB2C8;&#xBA54;&#xC774;&#xC158;&#xC740; &#xB2E4;&#xC591;&#xD55C; &#xC774;&#xC720;&#xB85C; &#xCDE8;&#xC18C;&#xB418;&#xAC70;&#xB098; &#xCDE8;&#xC18C;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. <code>NaverMap.moveCamera()</code>&#xB97C; &#xD638;&#xCD9C;&#xD574; &#xC0C8;&#xB85C;&#xC6B4; &#xCE74;&#xBA54;&#xB77C; &#xC774;&#xB3D9;&#xC744; &#xC2DC;&#xC791;&#xD558;&#xBA74; &#xC774;&#xC804;&#xC5D0; &#xC9C4;&#xD589; &#xC911;&#xC774;&#xB358; &#xCE74;&#xBA54;&#xB77C; &#xC774;&#xB3D9;&#xC774; &#xC790;&#xB3D9;&#xC73C;&#xB85C; &#xCDE8;&#xC18C;&#xB429;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xC9C0;&#xC18D; &#xC2DC;&#xAC04;&#xC774; 2&#xCD08;&#xC778; &#xCE74;&#xBA54;&#xB77C; &#xC560;&#xB2C8;&#xBA54;&#xC774;&#xC158;&#xC744; &#xC2DC;&#xC791;&#xD558;&#xACE0; 1&#xCD08; &#xD6C4; &#xB2E4;&#xB978; &#xCE74;&#xBA54;&#xB77C; &#xC774;&#xB3D9;&#xC744; &#xC2DC;&#xC791;&#xD574; &#xAE30;&#xC874; &#xCE74;&#xBA54;&#xB77C; &#xC560;&#xB2C8;&#xBA54;&#xC774;&#xC158;&#xC744; &#xCDE8;&#xC18C;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="8dafb884fb4243bd77017794f567f057" class="gbcg gbcg-codegroup">
+</div><p></p>
+<h3 id="애니메이션-취소">애니메이션 취소</h3>
+<p>진행 중인 카메라 이동 애니메이션은 다양한 이유로 취소되거나 취소할 수 있습니다. <code>NaverMap.moveCamera()</code>를 호출해 새로운 카메라 이동을 시작하면 이전에 진행 중이던 카메라 이동이 자동으로 취소됩니다.</p>
+<p>다음은 지속 시간이 2초인 카메라 애니메이션을 시작하고 1초 후 다른 카메라 이동을 시작해 기존 카메라 애니메이션을 취소하는 예제입니다.</p>
+<p></p><div id="8dafb884fb4243bd77017794f567f057" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-9e3c8323aad0444cae13f2ab0bf069b7" class="gbcg-selector gbcg-active" data-tab="0-9e3c8323aad0444cae13f2ab0bf069b7" data-tab-category="undefined">Java</a>
     <a id="select-1-c986f1ca3910b26f591457fe0e51897b" class="gbcg-selector" data-tab="1-c986f1ca3910b26f591457fe0e51897b" data-tab-category="undefined">Kotlin</a>
@@ -745,15 +744,15 @@ naverMap.moveCamera(cameraUpdate)
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-9e3c8323aad0444cae13f2ab0bf069b7" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">LatLng coord1 = <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>);
-LatLng coord2 = <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.57000</span>, <span class="hljs-number">126.97618</span>);
+        <pre><code class="lang-Java"><span class="hljs-type">LatLng</span> <span class="hljs-variable">coord1</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>);
+<span class="hljs-type">LatLng</span> <span class="hljs-variable">coord2</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.57000</span>, <span class="hljs-number">126.97618</span>);
 
-<span class="hljs-comment">// 2&#xCD08;&#xAC04; &#xCE74;&#xBA54;&#xB77C; &#xC560;&#xB2C8;&#xBA54;&#xC774;&#xC158;</span>
+<span class="hljs-comment">// 2초간 카메라 애니메이션</span>
 naverMap.moveCamera(
     CameraUpdate.scrollTo(coord1).animate(CameraAnimation.Easing, <span class="hljs-number">2000</span>));
 
-<span class="hljs-comment">// 1&#xCD08; &#xD6C4; &#xB2E4;&#xB978; &#xCE74;&#xBA54;&#xB77C; &#xC774;&#xB3D9;&#xC774; &#xC2DC;&#xC791;&#xB418;&#xBA70; &#xAE30;&#xC874; &#xCE74;&#xBA54;&#xB77C; &#xC560;&#xB2C8;&#xBA54;&#xC774;&#xC158;&#xC774; &#xCDE8;&#xC18C;&#xB428;</span>
-<span class="hljs-keyword">new</span> Handler().postDelayed(() -&gt; {
+<span class="hljs-comment">// 1초 후 다른 카메라 이동이 시작되며 기존 카메라 애니메이션이 취소됨</span>
+<span class="hljs-keyword">new</span> <span class="hljs-title class_">Handler</span>().postDelayed(() -&gt; {
     naverMap.moveCamera(
         CameraUpdate.scrollTo(coord2).animate(CameraAnimation.Easing))
 }, <span class="hljs-number">1000</span>);
@@ -764,15 +763,15 @@ naverMap.moveCamera(
       <div>
         <h3 class="gbcg-tabname 0-9e3c8323aad0444cae13f2ab0bf069b7" id="java">Java</h3>
         <div id="0-9e3c8323aad0444cae13f2ab0bf069b7" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">LatLng coord1 = <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>);
-LatLng coord2 = <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.57000</span>, <span class="hljs-number">126.97618</span>);
+          <pre><code class="lang-Java"><span class="hljs-type">LatLng</span> <span class="hljs-variable">coord1</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>);
+<span class="hljs-type">LatLng</span> <span class="hljs-variable">coord2</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.57000</span>, <span class="hljs-number">126.97618</span>);
 
-<span class="hljs-comment">// 2&#xCD08;&#xAC04; &#xCE74;&#xBA54;&#xB77C; &#xC560;&#xB2C8;&#xBA54;&#xC774;&#xC158;</span>
+<span class="hljs-comment">// 2초간 카메라 애니메이션</span>
 naverMap.moveCamera(
     CameraUpdate.scrollTo(coord1).animate(CameraAnimation.Easing, <span class="hljs-number">2000</span>));
 
-<span class="hljs-comment">// 1&#xCD08; &#xD6C4; &#xB2E4;&#xB978; &#xCE74;&#xBA54;&#xB77C; &#xC774;&#xB3D9;&#xC774; &#xC2DC;&#xC791;&#xB418;&#xBA70; &#xAE30;&#xC874; &#xCE74;&#xBA54;&#xB77C; &#xC560;&#xB2C8;&#xBA54;&#xC774;&#xC158;&#xC774; &#xCDE8;&#xC18C;&#xB428;</span>
-<span class="hljs-keyword">new</span> Handler().postDelayed(() -&gt; {
+<span class="hljs-comment">// 1초 후 다른 카메라 이동이 시작되며 기존 카메라 애니메이션이 취소됨</span>
+<span class="hljs-keyword">new</span> <span class="hljs-title class_">Handler</span>().postDelayed(() -&gt; {
     naverMap.moveCamera(
         CameraUpdate.scrollTo(coord2).animate(CameraAnimation.Easing))
 }, <span class="hljs-number">1000</span>);
@@ -782,15 +781,15 @@ naverMap.moveCamera(
       <div>
         <h3 class="gbcg-tabname 1-c986f1ca3910b26f591457fe0e51897b" id="kotlin">Kotlin</h3>
         <div id="1-c986f1ca3910b26f591457fe0e51897b" class="gbcg-tab-item gbcb-Kotlin">
-          <pre><code class="lang-Kotlin"><span class="hljs-variable"><span class="hljs-keyword">val</span> coord1</span> = LatLng(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>)
-<span class="hljs-variable"><span class="hljs-keyword">val</span> coord2</span> = LatLng(<span class="hljs-number">37.57000</span>, <span class="hljs-number">126.97618</span>)
+          <pre><code class="lang-Kotlin"><span class="hljs-keyword">val</span> coord1 = LatLng(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>)
+<span class="hljs-keyword">val</span> coord2 = LatLng(<span class="hljs-number">37.57000</span>, <span class="hljs-number">126.97618</span>)
 
-<span class="hljs-comment">// 2&#xCD08;&#xAC04; &#xCE74;&#xBA54;&#xB77C; &#xC560;&#xB2C8;&#xBA54;&#xC774;&#xC158;</span>
+<span class="hljs-comment">// 2초간 카메라 애니메이션</span>
 naverMap.moveCamera(
     CameraUpdate.scrollTo(coord1).animate(CameraAnimation.Easing, <span class="hljs-number">2000</span>)
 )
 
-<span class="hljs-comment">// 1&#xCD08; &#xD6C4; &#xB2E4;&#xB978; &#xCE74;&#xBA54;&#xB77C; &#xC774;&#xB3D9;&#xC774; &#xC2DC;&#xC791;&#xB418;&#xBA70; &#xAE30;&#xC874; &#xCE74;&#xBA54;&#xB77C; &#xC560;&#xB2C8;&#xBA54;&#xC774;&#xC158;&#xC774; &#xCDE8;&#xC18C;&#xB428;</span>
+<span class="hljs-comment">// 1초 후 다른 카메라 이동이 시작되며 기존 카메라 애니메이션이 취소됨</span>
 Handler().postDelayed({
     naverMap.moveCamera(
         CameraUpdate.scrollTo(coord2).animate(CameraAnimation.Easing)
@@ -801,10 +800,10 @@ Handler().postDelayed({
       </div>
     </div>
   </div>
-</div></p>
-<p><a href="ref://../reference/com/naver/maps/map/NaverMap.html#cancelTransitions%28%29" target="_blank"><code>NaverMap.cancelTransitions()</code></a>&#xB97C; &#xC0AC;&#xC6A9;&#xD574;&#xC11C; &#xBA85;&#xC2DC;&#xC801;&#xC73C;&#xB85C; &#xCE74;&#xBA54;&#xB77C; &#xC560;&#xB2C8;&#xBA54;&#xC774;&#xC158;&#xC744; &#xCDE8;&#xC18C;&#xD560; &#xC218;&#xB3C4; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xD638;&#xCD9C;&#xD558;&#xBA74; &#xD604;&#xC7AC; &#xC9C4;&#xD589; &#xC911;&#xC778; &#xCE74;&#xBA54;&#xB77C; &#xC560;&#xB2C8;&#xBA54;&#xC774;&#xC158;&#xC774; &#xCDE8;&#xC18C;&#xB418;&#xACE0; &#xCE74;&#xBA54;&#xB77C;&#xAC00; &#xD604;&#xC7AC; &#xC704;&#xCE58;&#xC5D0; &#xBA48;&#xCDA5;&#xB2C8;&#xB2E4;. &#xC2A4;&#xD1B1; &#xC81C;&#xC2A4;&#xCC98;&#xAC00; &#xD65C;&#xC131;&#xD654;&#xB418;&#xC5B4; &#xC788;&#xB2E4;&#xBA74; &#xC0AC;&#xC6A9;&#xC790;&#xAC00; &#xC9C0;&#xB3C4;&#xB97C; &#xD0ED;&#xD588;&#xC744; &#xB54C;&#xC5D0;&#xB3C4; &#xB3D9;&#xC77C;&#xD55C; &#xACB0;&#xACFC;&#xAC00; &#xC77C;&#xC5B4;&#xB0A9;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; <code>cancelTransitions()</code>&#xB97C; &#xD638;&#xCD9C;&#xD574; &#xCE74;&#xBA54;&#xB77C; &#xC560;&#xB2C8;&#xBA54;&#xC774;&#xC158;&#xC744; &#xCDE8;&#xC18C;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="d55cc7767b8addff24a885741222483b" class="gbcg gbcg-codegroup">
+</div><p></p>
+<p><a href="ref://../reference/com/naver/maps/map/NaverMap.html#cancelTransitions%28%29" target="_blank"><code>NaverMap.cancelTransitions()</code></a>를 사용해서 명시적으로 카메라 애니메이션을 취소할 수도 있습니다. 호출하면 현재 진행 중인 카메라 애니메이션이 취소되고 카메라가 현재 위치에 멈춥니다. 스톱 제스처가 활성화되어 있다면 사용자가 지도를 탭했을 때에도 동일한 결과가 일어납니다.</p>
+<p>다음은 <code>cancelTransitions()</code>를 호출해 카메라 애니메이션을 취소하는 예제입니다.</p>
+<p></p><div id="d55cc7767b8addff24a885741222483b" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-3cd44250aa4f355afde8f12032b165bb" class="gbcg-selector gbcg-active" data-tab="0-3cd44250aa4f355afde8f12032b165bb" data-tab-category="undefined">Java</a>
     <a id="select-1-50f9dd30638c0a7e7b7df800b21293a4" class="gbcg-selector" data-tab="1-50f9dd30638c0a7e7b7df800b21293a4" data-tab-category="undefined">Kotlin</a>
@@ -812,12 +811,12 @@ Handler().postDelayed({
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-3cd44250aa4f355afde8f12032b165bb" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java"><span class="hljs-comment">// 2&#xCD08;&#xAC04; &#xCE74;&#xBA54;&#xB77C; &#xC560;&#xB2C8;&#xBA54;&#xC774;&#xC158;</span>
+        <pre><code class="lang-Java"><span class="hljs-comment">// 2초간 카메라 애니메이션</span>
 naverMap.moveCamera(
     CameraUpdate.scrollTo(coord1).animate(CameraAnimation.Easing, <span class="hljs-number">2000</span>));
 
-<span class="hljs-comment">// 1&#xCD08; &#xD6C4; cancelTransitions()&#xAC00; &#xD638;&#xCD9C;&#xB418;&#xBA70; &#xAE30;&#xC874; &#xCE74;&#xBA54;&#xB77C; &#xC560;&#xB2C8;&#xBA54;&#xC774;&#xC158;&#xC774; &#xCDE8;&#xC18C;&#xB428;</span>
-<span class="hljs-keyword">new</span> Handler().postDelayed(() -&gt; {
+<span class="hljs-comment">// 1초 후 cancelTransitions()가 호출되며 기존 카메라 애니메이션이 취소됨</span>
+<span class="hljs-keyword">new</span> <span class="hljs-title class_">Handler</span>().postDelayed(() -&gt; {
     naverMap.cancelTransitions();
 }, <span class="hljs-number">1000</span>);
 </code></pre>
@@ -827,12 +826,12 @@ naverMap.moveCamera(
       <div>
         <h3 class="gbcg-tabname 0-3cd44250aa4f355afde8f12032b165bb" id="java">Java</h3>
         <div id="0-3cd44250aa4f355afde8f12032b165bb" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java"><span class="hljs-comment">// 2&#xCD08;&#xAC04; &#xCE74;&#xBA54;&#xB77C; &#xC560;&#xB2C8;&#xBA54;&#xC774;&#xC158;</span>
+          <pre><code class="lang-Java"><span class="hljs-comment">// 2초간 카메라 애니메이션</span>
 naverMap.moveCamera(
     CameraUpdate.scrollTo(coord1).animate(CameraAnimation.Easing, <span class="hljs-number">2000</span>));
 
-<span class="hljs-comment">// 1&#xCD08; &#xD6C4; cancelTransitions()&#xAC00; &#xD638;&#xCD9C;&#xB418;&#xBA70; &#xAE30;&#xC874; &#xCE74;&#xBA54;&#xB77C; &#xC560;&#xB2C8;&#xBA54;&#xC774;&#xC158;&#xC774; &#xCDE8;&#xC18C;&#xB428;</span>
-<span class="hljs-keyword">new</span> Handler().postDelayed(() -&gt; {
+<span class="hljs-comment">// 1초 후 cancelTransitions()가 호출되며 기존 카메라 애니메이션이 취소됨</span>
+<span class="hljs-keyword">new</span> <span class="hljs-title class_">Handler</span>().postDelayed(() -&gt; {
     naverMap.cancelTransitions();
 }, <span class="hljs-number">1000</span>);
 </code></pre>
@@ -841,12 +840,12 @@ naverMap.moveCamera(
       <div>
         <h3 class="gbcg-tabname 1-50f9dd30638c0a7e7b7df800b21293a4" id="kotlin">Kotlin</h3>
         <div id="1-50f9dd30638c0a7e7b7df800b21293a4" class="gbcg-tab-item gbcb-Kotlin">
-          <pre><code class="lang-Kotlin"><span class="hljs-comment">// 2&#xCD08;&#xAC04; &#xCE74;&#xBA54;&#xB77C; &#xC560;&#xB2C8;&#xBA54;&#xC774;&#xC158;</span>
+          <pre><code class="lang-Kotlin"><span class="hljs-comment">// 2초간 카메라 애니메이션</span>
 naverMap.moveCamera(
     CameraUpdate.scrollTo(coord1).animate(CameraAnimation.Easing, <span class="hljs-number">2000</span>)
 )
 
-<span class="hljs-comment">// 1&#xCD08; &#xD6C4; cancelTransitions()&#xAC00; &#xD638;&#xCD9C;&#xB418;&#xBA70; &#xAE30;&#xC874; &#xCE74;&#xBA54;&#xB77C; &#xC560;&#xB2C8;&#xBA54;&#xC774;&#xC158;&#xC774; &#xCDE8;&#xC18C;&#xB428;</span>
+<span class="hljs-comment">// 1초 후 cancelTransitions()가 호출되며 기존 카메라 애니메이션이 취소됨</span>
 Handler().postDelayed({
     naverMap.cancelTransitions()
 }, <span class="hljs-number">1000</span>)
@@ -855,13 +854,13 @@ Handler().postDelayed({
       </div>
     </div>
   </div>
-</div></p>
-<h2 id="&#xCF5C;&#xBC31;&#xACFC;-&#xC774;&#xBCA4;&#xD2B8;">&#xCF5C;&#xBC31;&#xACFC; &#xC774;&#xBCA4;&#xD2B8;</h2>
-<p><code>CameraUpdate</code>&#xC758; &#xCF5C;&#xBC31; &#xC18D;&#xC131;&#xC744; &#xC0AC;&#xC6A9;&#xD558;&#xBA74; &#xD55C; &#xBC88;&#xC758; &#xCE74;&#xBA54;&#xB77C; &#xC774;&#xB3D9;&#xC5D0; &#xB300;&#xD55C; &#xACB0;&#xACFC; &#xCF5C;&#xBC31;&#xC744; &#xBC1B;&#xC744; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xB610;&#xD55C; <code>NaverMap</code>&#xC5D0; &#xC774;&#xBCA4;&#xD2B8; &#xB9AC;&#xC2A4;&#xB108;&#xB97C; &#xB4F1;&#xB85D;&#xD558;&#xBA74; &#xC9C0;&#xB3C4;&#xC5D0;&#xC11C; &#xC77C;&#xC5B4;&#xB098;&#xB294; &#xBAA8;&#xB4E0; &#xCE74;&#xBA54;&#xB77C; &#xC774;&#xB3D9;&#xC5D0; &#xB300;&#xD55C; &#xC774;&#xBCA4;&#xD2B8;&#xB97C; &#xBC1B;&#xC744; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<h3 id="&#xCE74;&#xBA54;&#xB77C;-&#xC774;&#xB3D9;-&#xCF5C;&#xBC31;">&#xCE74;&#xBA54;&#xB77C; &#xC774;&#xB3D9; &#xCF5C;&#xBC31;</h3>
-<p><a href="ref://../reference/com/naver/maps/map/CameraUpdate.html#finishCallback%28com.naver.maps.map.CameraUpdate.FinishCallback%29" target="_blank"><code>finishCallback()</code></a> &#xBC0F; <a href="ref://../reference/com/naver/maps/map/CameraUpdate.html#cancelCallback%28com.naver.maps.map.CameraUpdate.CancelCallback%29" target="_blank"><code>cancelCallback()</code></a>&#xC73C;&#xB85C; &#xCF5C;&#xBC31; &#xAC1D;&#xCCB4;&#xB97C; &#xC9C0;&#xC815;&#xD558;&#xBA74; &#xD574;&#xB2F9;&#xD558;&#xB294; <code>CameraUpdate</code>&#xC5D0; &#xB300;&#xD55C; &#xCE74;&#xBA54;&#xB77C; &#xC774;&#xB3D9;&#xC774; &#xC644;&#xB8CC;&#xB410;&#xAC70;&#xB098; &#xC2E4;&#xD328;&#xD588;&#xC744; &#xB54C; &#xCF5C;&#xBC31;&#xC744; &#xBC1B;&#xC744; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xCE74;&#xBA54;&#xB77C; &#xC774;&#xB3D9;&#xC5D0; &#xC560;&#xB2C8;&#xBA54;&#xC774;&#xC158;&#xC774; &#xC9C0;&#xC815;&#xB418;&#xC5B4; &#xC788;&#xACE0; &#xADF8; &#xC560;&#xB2C8;&#xBA54;&#xC774;&#xC158;&#xC774; &#xCDE8;&#xC18C;&#xB418;&#xC5C8;&#xC744; &#xACBD;&#xC6B0; <code>cancelCallback()</code>&#xC5D0; &#xC9C0;&#xC815;&#xB41C; &#xCF5C;&#xBC31;&#xC774; &#xD638;&#xCD9C;&#xB418;&#xACE0;, &#xADF8; &#xC678;&#xC758; &#xACBD;&#xC6B0;&#xC5D0;&#xB294; <code>finishCallback()</code>&#xC5D0; &#xC9C0;&#xC815;&#xB41C; &#xCF5C;&#xBC31;&#xC774; &#xD638;&#xCD9C;&#xB429;&#xB2C8;&#xB2E4;. &#xC989;, &#xCE74;&#xBA54;&#xB77C; &#xC774;&#xB3D9;&#xC5D0; &#xC560;&#xB2C8;&#xBA54;&#xC774;&#xC158;&#xC774; &#xC9C0;&#xC815;&#xB418;&#xC9C0; &#xC54A;&#xC558;&#xC73C;&#xBA74; &#xCE74;&#xBA54;&#xB77C; &#xC774;&#xB3D9;&#xC740; &#xD56D;&#xC0C1; &#xC131;&#xACF5;&#xC801;&#xC73C;&#xB85C; &#xC644;&#xB8CC;&#xB41C; &#xAC83;&#xC73C;&#xB85C; &#xAC04;&#xC8FC;&#xB429;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xCE74;&#xBA54;&#xB77C; &#xC774;&#xB3D9; &#xC644;&#xB8CC; &#xBC0F; &#xC2E4;&#xD328; &#xC2DC; &#xD1A0;&#xC2A4;&#xD2B8;&#xB97C; &#xD45C;&#xC2DC;&#xD558;&#xB294; &#xCF5C;&#xBC31;&#xC744; &#xC9C0;&#xC815;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="9b86cc9ca1a2e233d2e4819eb91df3f9" class="gbcg gbcg-codegroup">
+</div><p></p>
+<h2 id="콜백과-이벤트">콜백과 이벤트</h2>
+<p><code>CameraUpdate</code>의 콜백 속성을 사용하면 한 번의 카메라 이동에 대한 결과 콜백을 받을 수 있습니다. 또한 <code>NaverMap</code>에 이벤트 리스너를 등록하면 지도에서 일어나는 모든 카메라 이동에 대한 이벤트를 받을 수 있습니다.</p>
+<h3 id="카메라-이동-콜백">카메라 이동 콜백</h3>
+<p><a href="ref://../reference/com/naver/maps/map/CameraUpdate.html#finishCallback%28com.naver.maps.map.CameraUpdate.FinishCallback%29" target="_blank"><code>finishCallback()</code></a> 및 <a href="ref://../reference/com/naver/maps/map/CameraUpdate.html#cancelCallback%28com.naver.maps.map.CameraUpdate.CancelCallback%29" target="_blank"><code>cancelCallback()</code></a>으로 콜백 객체를 지정하면 해당하는 <code>CameraUpdate</code>에 대한 카메라 이동이 완료됐거나 실패했을 때 콜백을 받을 수 있습니다. 카메라 이동에 애니메이션이 지정되어 있고 그 애니메이션이 취소되었을 경우 <code>cancelCallback()</code>에 지정된 콜백이 호출되고, 그 외의 경우에는 <code>finishCallback()</code>에 지정된 콜백이 호출됩니다. 즉, 카메라 이동에 애니메이션이 지정되지 않았으면 카메라 이동은 항상 성공적으로 완료된 것으로 간주됩니다.</p>
+<p>다음은 카메라 이동 완료 및 실패 시 토스트를 표시하는 콜백을 지정하는 예제입니다.</p>
+<p></p><div id="9b86cc9ca1a2e233d2e4819eb91df3f9" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-013994efe2a3de74b9c5a09c002c2522" class="gbcg-selector gbcg-active" data-tab="0-013994efe2a3de74b9c5a09c002c2522" data-tab-category="undefined">Java</a>
     <a id="select-1-a8e2afd5e12eb9c6975f714da5673387" class="gbcg-selector" data-tab="1-a8e2afd5e12eb9c6975f714da5673387" data-tab-category="undefined">Kotlin</a>
@@ -869,13 +868,13 @@ Handler().postDelayed({
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-013994efe2a3de74b9c5a09c002c2522" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">CameraUpdate cameraUpdate = CameraUpdate.scrollTo(<span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>))
+        <pre><code class="lang-Java"><span class="hljs-type">CameraUpdate</span> <span class="hljs-variable">cameraUpdate</span> <span class="hljs-operator">=</span> CameraUpdate.scrollTo(<span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>))
     .animate(CameraAnimation.Easing, <span class="hljs-number">2000</span>)
     .finishCallback(() -&gt; {
-        Toast.makeText(context, <span class="hljs-string">&quot;&#xCE74;&#xBA54;&#xB77C; &#xC774;&#xB3D9; &#xC644;&#xB8CC;&quot;</span>, Toast.LENGTH_SHORT).show();
+        Toast.makeText(context, <span class="hljs-string">"카메라 이동 완료"</span>, Toast.LENGTH_SHORT).show();
     })
     .cancelCallback(() -&gt; {
-        Toast.makeText(context, <span class="hljs-string">&quot;&#xCE74;&#xBA54;&#xB77C; &#xC774;&#xB3D9; &#xCDE8;&#xC18C;&quot;</span>, Toast.LENGTH_SHORT).show();
+        Toast.makeText(context, <span class="hljs-string">"카메라 이동 취소"</span>, Toast.LENGTH_SHORT).show();
     });
 
 naverMap.moveCamera(cameraUpdate);
@@ -886,13 +885,13 @@ naverMap.moveCamera(cameraUpdate);
       <div>
         <h3 class="gbcg-tabname 0-013994efe2a3de74b9c5a09c002c2522" id="java">Java</h3>
         <div id="0-013994efe2a3de74b9c5a09c002c2522" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">CameraUpdate cameraUpdate = CameraUpdate.scrollTo(<span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>))
+          <pre><code class="lang-Java"><span class="hljs-type">CameraUpdate</span> <span class="hljs-variable">cameraUpdate</span> <span class="hljs-operator">=</span> CameraUpdate.scrollTo(<span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>))
     .animate(CameraAnimation.Easing, <span class="hljs-number">2000</span>)
     .finishCallback(() -&gt; {
-        Toast.makeText(context, <span class="hljs-string">&quot;&#xCE74;&#xBA54;&#xB77C; &#xC774;&#xB3D9; &#xC644;&#xB8CC;&quot;</span>, Toast.LENGTH_SHORT).show();
+        Toast.makeText(context, <span class="hljs-string">"카메라 이동 완료"</span>, Toast.LENGTH_SHORT).show();
     })
     .cancelCallback(() -&gt; {
-        Toast.makeText(context, <span class="hljs-string">&quot;&#xCE74;&#xBA54;&#xB77C; &#xC774;&#xB3D9; &#xCDE8;&#xC18C;&quot;</span>, Toast.LENGTH_SHORT).show();
+        Toast.makeText(context, <span class="hljs-string">"카메라 이동 취소"</span>, Toast.LENGTH_SHORT).show();
     });
 
 naverMap.moveCamera(cameraUpdate);
@@ -902,14 +901,14 @@ naverMap.moveCamera(cameraUpdate);
       <div>
         <h3 class="gbcg-tabname 1-a8e2afd5e12eb9c6975f714da5673387" id="kotlin">Kotlin</h3>
         <div id="1-a8e2afd5e12eb9c6975f714da5673387" class="gbcg-tab-item gbcb-Kotlin">
-          <pre><code class="lang-Kotlin"><span class="hljs-variable"><span class="hljs-keyword">val</span> cameraUpdate</span> = CameraUpdate
+          <pre><code class="lang-Kotlin"><span class="hljs-keyword">val</span> cameraUpdate = CameraUpdate
     .scrollTo(LatLng(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>))
     .animate(CameraAnimation.Easing, <span class="hljs-number">2000</span>)
     .finishCallback {
-        Toast.makeText(context, <span class="hljs-string">&quot;&#xCE74;&#xBA54;&#xB77C; &#xC774;&#xB3D9; &#xC644;&#xB8CC;&quot;</span>, Toast.LENGTH_SHORT).show()
+        Toast.makeText(context, <span class="hljs-string">"카메라 이동 완료"</span>, Toast.LENGTH_SHORT).show()
     }
     .cancelCallback {
-        Toast.makeText(context, <span class="hljs-string">&quot;&#xCE74;&#xBA54;&#xB77C; &#xC774;&#xB3D9; &#xCDE8;&#xC18C;&quot;</span>, Toast.LENGTH_SHORT).show()
+        Toast.makeText(context, <span class="hljs-string">"카메라 이동 취소"</span>, Toast.LENGTH_SHORT).show()
     }
 
 naverMap.moveCamera(cameraUpdate)
@@ -918,19 +917,19 @@ naverMap.moveCamera(cameraUpdate)
       </div>
     </div>
   </div>
-</div></p>
-<h3 id="&#xCE74;&#xBA54;&#xB77C;-&#xBCC0;&#xACBD;-&#xC774;&#xBCA4;&#xD2B8;">&#xCE74;&#xBA54;&#xB77C; &#xBCC0;&#xACBD; &#xC774;&#xBCA4;&#xD2B8;</h3>
-<p>&#xC5B4;&#xB5A4; &#xC774;&#xC720;&#xC5D0; &#xC758;&#xD574;&#xC11C;&#xAC74; &#xCE74;&#xBA54;&#xB77C;&#xAC00; &#xC6C0;&#xC9C1;&#xC774;&#xBA74; &#xCE74;&#xBA54;&#xB77C; &#xBCC0;&#xACBD; &#xC774;&#xBCA4;&#xD2B8;&#xAC00; &#xBC1C;&#xC0DD;&#xD569;&#xB2C8;&#xB2E4;. <a href="ref://../reference/com/naver/maps/map/NaverMap.html#addOnCameraChangeListener%28com.naver.maps.map.NaverMap.OnCameraChangeListener%29" target="_blank"><code>NaverMap.addOnCameraChangeListener()</code></a> &#xBA54;&#xC11C;&#xB4DC;&#xB85C; <a href="ref://../reference/com/naver/maps/map/NaverMap.OnCameraChangeListener.html" target="_blank"><code>OnCameraChangeListener</code></a>&#xB97C; &#xB4F1;&#xB85D;&#xD558;&#xBA74; &#xCE74;&#xBA54;&#xB77C; &#xBCC0;&#xACBD; &#xC774;&#xBCA4;&#xD2B8;&#xB97C; &#xBC1B;&#xC744; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xCE74;&#xBA54;&#xB77C;&#xC758; &#xC704;&#xCE58;&#xAC00; &#xBCC0;&#xACBD;&#xB418;&#xBA74; <a href="ref://../reference/com/naver/maps/map/NaverMap.OnCameraChangeListener.html#onCameraChange%28int%2Cboolean%29" target="_blank"><code>onCameraChange()</code></a> &#xCF5C;&#xBC31; &#xBA54;&#xC11C;&#xB4DC;&#xAC00; &#xD638;&#xCD9C;&#xB429;&#xB2C8;&#xB2E4;.</p>
-<p><code>onCameraChange()</code>&#xC5D0;&#xB294; <code>reason</code>&#xACFC; <code>animated</code> &#xD30C;&#xB77C;&#xBBF8;&#xD130;&#xAC00; &#xC804;&#xB2EC;&#xB429;&#xB2C8;&#xB2E4;. <code>reason</code>&#xC740; &#xC774;&#xBCA4;&#xD2B8;&#xB97C; &#xBC1C;&#xC0DD;&#xC2DC;&#xD0A8; &#xCE74;&#xBA54;&#xB77C; &#xC774;&#xB3D9;&#xC758; &#xC6D0;&#xC778;&#xC785;&#xB2C8;&#xB2E4;. <a href="ref://../reference/com/naver/maps/map/CameraUpdate.html#reason%28int%29" target="_blank"><code>CameraUpdate.reason()</code></a>&#xC744; &#xD638;&#xCD9C;&#xD574; &#xCE74;&#xBA54;&#xB77C; &#xC774;&#xB3D9;&#xC758; &#xC6D0;&#xC778;&#xC744; &#xC9C0;&#xC815;&#xD560; &#xC218; &#xC788;&#xC73C;&#xBA70;, &#xC774;&#xBCA4;&#xD2B8; &#xB9AC;&#xC2A4;&#xB108; &#xB0B4;&#xC5D0;&#xC11C; &#xC774; &#xAC12;&#xC744; &#xC774;&#xC6A9;&#xD574; &#xC5B4;&#xB5A4; &#xC6D0;&#xC778;&#xC5D0; &#xC758;&#xD574; &#xBC1C;&#xC0DD;&#xD55C; &#xC774;&#xBCA4;&#xD2B8;&#xC778;&#xC9C0;&#xB97C; &#xD310;&#xB2E8;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xC81C;&#xC2A4;&#xCC98;, &#xCEE8;&#xD2B8;&#xB864; &#xB4F1; &#xB124;&#xC774;&#xBC84; &#xC9C0;&#xB3C4; SDK&#xC758; &#xB0B4;&#xC7A5; &#xAE30;&#xB2A5;&#xC5D0; &#xC758;&#xD574; &#xCE74;&#xBA54;&#xB77C;&#xAC00; &#xC774;&#xB3D9;&#xD55C; &#xACBD;&#xC6B0; &#xBBF8;&#xB9AC; &#xC815;&#xC758;&#xB41C; &#xC74C;&#xC22B;&#xAC12;&#xC744; &#xAC00;&#xC9C0;&#xBA70;, &#xAC1C;&#xBC1C;&#xC790;&#xAC00; &#xC784;&#xC758;&#xC758; &#xC591;&#xC22B;&#xAC12;&#xC744; &#xC9C0;&#xC815;&#xD560; &#xC218;&#xB3C4; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xBBF8;&#xB9AC; &#xC815;&#xC758;&#xB418;&#xC5B4; &#xC788;&#xB294; &#xC6D0;&#xC778;&#xC740; &#xB2E4;&#xC74C;&#xACFC; &#xAC19;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
+</div><p></p>
+<h3 id="카메라-변경-이벤트">카메라 변경 이벤트</h3>
+<p>어떤 이유에 의해서건 카메라가 움직이면 카메라 변경 이벤트가 발생합니다. <a href="ref://../reference/com/naver/maps/map/NaverMap.html#addOnCameraChangeListener%28com.naver.maps.map.NaverMap.OnCameraChangeListener%29" target="_blank"><code>NaverMap.addOnCameraChangeListener()</code></a> 메서드로 <a href="ref://../reference/com/naver/maps/map/NaverMap.OnCameraChangeListener.html" target="_blank"><code>OnCameraChangeListener</code></a>를 등록하면 카메라 변경 이벤트를 받을 수 있습니다. 카메라의 위치가 변경되면 <a href="ref://../reference/com/naver/maps/map/NaverMap.OnCameraChangeListener.html#onCameraChange%28int%2Cboolean%29" target="_blank"><code>onCameraChange()</code></a> 콜백 메서드가 호출됩니다.</p>
+<p><code>onCameraChange()</code>에는 <code>reason</code>과 <code>animated</code> 파라미터가 전달됩니다. <code>reason</code>은 이벤트를 발생시킨 카메라 이동의 원인입니다. <a href="ref://../reference/com/naver/maps/map/CameraUpdate.html#reason%28int%29" target="_blank"><code>CameraUpdate.reason()</code></a>을 호출해 카메라 이동의 원인을 지정할 수 있으며, 이벤트 리스너 내에서 이 값을 이용해 어떤 원인에 의해 발생한 이벤트인지를 판단할 수 있습니다. 제스처, 컨트롤 등 네이버 지도 SDK의 내장 기능에 의해 카메라가 이동한 경우 미리 정의된 음숫값을 가지며, 개발자가 임의의 양숫값을 지정할 수도 있습니다. 미리 정의되어 있는 원인은 다음과 같습니다.</p>
 <ul>
-<li><a href="ref://../reference/com/naver/maps/map/CameraUpdate.html#REASON_DEVELOPER" target="_blank"><code>REASON_DEVELOPER</code></a>: &#xAC1C;&#xBC1C;&#xC790;&#xAC00; API&#xB97C; &#xD638;&#xCD9C;&#xD574; &#xCE74;&#xBA54;&#xB77C;&#xAC00; &#xC6C0;&#xC9C1;&#xC600;&#xC74C;&#xC744; &#xB098;&#xD0C0;&#xB0C5;&#xB2C8;&#xB2E4;. &#xAE30;&#xBCF8;&#xAC12;&#xC785;&#xB2C8;&#xB2E4;.</li>
-<li><a href="ref://../reference/com/naver/maps/map/CameraUpdate.html#REASON_GESTURE" target="_blank"><code>REASON_GESTURE</code></a>: &#xC0AC;&#xC6A9;&#xC790;&#xC758; &#xC81C;&#xC2A4;&#xCC98;&#xB85C; &#xC778;&#xD574; &#xCE74;&#xBA54;&#xB77C;&#xAC00; &#xC6C0;&#xC9C1;&#xC600;&#xC74C;&#xC744; &#xB098;&#xD0C0;&#xB0C5;&#xB2C8;&#xB2E4;.</li>
-<li><a href="ref://../reference/com/naver/maps/map/CameraUpdate.html#REASON_CONTROL" target="_blank"><code>REASON_CONTROL</code></a>: &#xC0AC;&#xC6A9;&#xC790;&#xC758; &#xBC84;&#xD2BC; &#xC120;&#xD0DD;&#xC73C;&#xB85C; &#xC778;&#xD574; &#xCE74;&#xBA54;&#xB77C;&#xAC00; &#xC6C0;&#xC9C1;&#xC600;&#xC74C;&#xC744; &#xB098;&#xD0C0;&#xB0C5;&#xB2C8;&#xB2E4;.</li>
-<li><a href="ref://../reference/com/naver/maps/map/CameraUpdate.html#REASON_LOCATION" target="_blank"><code>REASON_LOCATION</code></a>: &#xC704;&#xCE58; &#xD2B8;&#xB798;&#xD0B9; &#xAE30;&#xB2A5;&#xC73C;&#xB85C; &#xC778;&#xD574; &#xCE74;&#xBA54;&#xB77C;&#xAC00; &#xC6C0;&#xC9C1;&#xC600;&#xC74C;&#xC744; &#xB098;&#xD0C0;&#xB0C5;&#xB2C8;&#xB2E4;.</li>
+<li><a href="ref://../reference/com/naver/maps/map/CameraUpdate.html#REASON_DEVELOPER" target="_blank"><code>REASON_DEVELOPER</code></a>: 개발자가 API를 호출해 카메라가 움직였음을 나타냅니다. 기본값입니다.</li>
+<li><a href="ref://../reference/com/naver/maps/map/CameraUpdate.html#REASON_GESTURE" target="_blank"><code>REASON_GESTURE</code></a>: 사용자의 제스처로 인해 카메라가 움직였음을 나타냅니다.</li>
+<li><a href="ref://../reference/com/naver/maps/map/CameraUpdate.html#REASON_CONTROL" target="_blank"><code>REASON_CONTROL</code></a>: 사용자의 버튼 선택으로 인해 카메라가 움직였음을 나타냅니다.</li>
+<li><a href="ref://../reference/com/naver/maps/map/CameraUpdate.html#REASON_LOCATION" target="_blank"><code>REASON_LOCATION</code></a>: 위치 트래킹 기능으로 인해 카메라가 움직였음을 나타냅니다.</li>
 </ul>
-<p><code>animated</code>&#xB294; &#xC774;&#xBCA4;&#xD2B8;&#xB97C; &#xBC1C;&#xC0DD;&#xC2DC;&#xD0A8; &#xCE74;&#xBA54;&#xB77C; &#xC774;&#xB3D9;&#xC5D0; &#xC560;&#xB2C8;&#xBA54;&#xC774;&#xC158;&#xC774; &#xC9C0;&#xC815;&#xB418;&#xC5B4; &#xC788;&#xB294;&#xC9C0; &#xC5EC;&#xBD80;&#xB97C; &#xB098;&#xD0C0;&#xB0C5;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xCE74;&#xBA54;&#xB77C; &#xBCC0;&#xACBD;&#xC2DC; &#xC6D0;&#xC778;&#xC744; &#xB85C;&#xAE45;&#xD558;&#xB294; &#xC774;&#xBCA4;&#xD2B8; &#xB9AC;&#xC2A4;&#xB108;&#xB97C; &#xB4F1;&#xB85D;&#xD558;&#xACE0;, &#xC6D0;&#xC778;&#xC744; &#xC9C0;&#xC815;&#xD574; &#xCE74;&#xBA54;&#xB77C;&#xB97C; &#xC774;&#xB3D9;&#xC2DC;&#xD0A4;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="d8ab80bf2e8348ba97261be982edb00f" class="gbcg gbcg-codegroup">
+<p><code>animated</code>는 이벤트를 발생시킨 카메라 이동에 애니메이션이 지정되어 있는지 여부를 나타냅니다.</p>
+<p>다음은 카메라 변경시 원인을 로깅하는 이벤트 리스너를 등록하고, 원인을 지정해 카메라를 이동시키는 예제입니다.</p>
+<p></p><div id="d8ab80bf2e8348ba97261be982edb00f" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-c1b01a8a56a5dd5772f990a6d981268d" class="gbcg-selector gbcg-active" data-tab="0-c1b01a8a56a5dd5772f990a6d981268d" data-tab-category="undefined">Java</a>
     <a id="select-1-06a72af813f9e8b490ac6f48e3604e37" class="gbcg-selector" data-tab="1-06a72af813f9e8b490ac6f48e3604e37" data-tab-category="undefined">Kotlin</a>
@@ -939,11 +938,11 @@ naverMap.moveCamera(cameraUpdate)
     <div id="gbcg-tab-container">
       <div id="0-c1b01a8a56a5dd5772f990a6d981268d" class="gbcg-tab-item gbcb-Java">
         <pre><code class="lang-Java">naverMap.addOnCameraChangeListener((reason, animated) -&gt; {
-    Log.i(<span class="hljs-string">&quot;NaverMap&quot;</span>, <span class="hljs-string">&quot;&#xCE74;&#xBA54;&#xB77C; &#xBCC0;&#xACBD; - reson: &quot;</span> + reason + <span class="hljs-string">&quot;, animated: &quot;</span> + animated);
+    Log.i(<span class="hljs-string">"NaverMap"</span>, <span class="hljs-string">"카메라 변경 - reson: "</span> + reason + <span class="hljs-string">", animated: "</span> + animated);
 });
 
-CameraUpdate cameraUpdate = CameraUpdate
-    .scrollTo(<span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>))
+<span class="hljs-type">CameraUpdate</span> <span class="hljs-variable">cameraUpdate</span> <span class="hljs-operator">=</span> CameraUpdate
+    .scrollTo(<span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>))
     .animate(CameraAnimation.Easing, <span class="hljs-number">2000</span>)
     .reason(<span class="hljs-number">1000</span>);
 
@@ -956,11 +955,11 @@ naverMap.moveCamera(cameraUpdate);
         <h3 class="gbcg-tabname 0-c1b01a8a56a5dd5772f990a6d981268d" id="java">Java</h3>
         <div id="0-c1b01a8a56a5dd5772f990a6d981268d" class="gbcg-tab-item gbcb-Java">
           <pre><code class="lang-Java">naverMap.addOnCameraChangeListener((reason, animated) -&gt; {
-    Log.i(<span class="hljs-string">&quot;NaverMap&quot;</span>, <span class="hljs-string">&quot;&#xCE74;&#xBA54;&#xB77C; &#xBCC0;&#xACBD; - reson: &quot;</span> + reason + <span class="hljs-string">&quot;, animated: &quot;</span> + animated);
+    Log.i(<span class="hljs-string">"NaverMap"</span>, <span class="hljs-string">"카메라 변경 - reson: "</span> + reason + <span class="hljs-string">", animated: "</span> + animated);
 });
 
-CameraUpdate cameraUpdate = CameraUpdate
-    .scrollTo(<span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>))
+<span class="hljs-type">CameraUpdate</span> <span class="hljs-variable">cameraUpdate</span> <span class="hljs-operator">=</span> CameraUpdate
+    .scrollTo(<span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>))
     .animate(CameraAnimation.Easing, <span class="hljs-number">2000</span>)
     .reason(<span class="hljs-number">1000</span>);
 
@@ -972,10 +971,10 @@ naverMap.moveCamera(cameraUpdate);
         <h3 class="gbcg-tabname 1-06a72af813f9e8b490ac6f48e3604e37" id="kotlin">Kotlin</h3>
         <div id="1-06a72af813f9e8b490ac6f48e3604e37" class="gbcg-tab-item gbcb-Kotlin">
           <pre><code class="lang-Kotlin">naverMap.addOnCameraChangeListener { reason, animated -&gt;
-    Log.i(<span class="hljs-string">&quot;NaverMap&quot;</span>, <span class="hljs-string">&quot;&#xCE74;&#xBA54;&#xB77C; &#xBCC0;&#xACBD; - reson: $reason, animated: $animated&quot;</span>)
+    Log.i(<span class="hljs-string">"NaverMap"</span>, <span class="hljs-string">"카메라 변경 - reson: <span class="hljs-variable">$reason</span>, animated: <span class="hljs-variable">$animated</span>"</span>)
 }
 
-<span class="hljs-variable"><span class="hljs-keyword">val</span> cameraUpdate</span> = CameraUpdate
+<span class="hljs-keyword">val</span> cameraUpdate = CameraUpdate
     .scrollTo(LatLng(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>))
     .animate(CameraAnimation.Easing, <span class="hljs-number">2000</span>)
     .reason(<span class="hljs-number">1000</span>)
@@ -986,17 +985,17 @@ naverMap.moveCamera(cameraUpdate)
       </div>
     </div>
   </div>
-</div></p>
-<h3 id="&#xCE74;&#xBA54;&#xB77C;-&#xB300;&#xAE30;-&#xC774;&#xBCA4;&#xD2B8;">&#xCE74;&#xBA54;&#xB77C; &#xB300;&#xAE30; &#xC774;&#xBCA4;&#xD2B8;</h3>
-<p>&#xCE74;&#xBA54;&#xB77C;&#xC758; &#xC6C0;&#xC9C1;&#xC784;&#xC774; &#xB05D;&#xB098; &#xB300;&#xAE30; &#xC0C1;&#xD0DC;&#xAC00; &#xB418;&#xBA74; &#xCE74;&#xBA54;&#xB77C; &#xB300;&#xAE30; &#xC774;&#xBCA4;&#xD2B8;&#xAC00; &#xBC1C;&#xC0DD;&#xD569;&#xB2C8;&#xB2E4;. <a href="ref://../reference/com/naver/maps/map/NaverMap.html#addOnCameraIdleListener%28com.naver.maps.map.NaverMap.OnCameraIdleListener%29" target="_blank"><code>NaverMap.addOnCameraIdleListener()</code></a> &#xBA54;&#xC11C;&#xB4DC;&#xB85C; <a href="ref://../reference/com/naver/maps/map/NaverMap.OnCameraIdleListener.html" target="_blank"><code>OnCameraIdleListener</code></a>&#xB97C; &#xB4F1;&#xB85D;&#xD558;&#xBA74; &#xCE74;&#xBA54;&#xB77C; &#xB300;&#xAE30; &#xC774;&#xBCA4;&#xD2B8;&#xB97C; &#xBC1B;&#xC744; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xCE74;&#xBA54;&#xB77C;&#xAC00; &#xB300;&#xAE30; &#xC0C1;&#xD0DC;&#xAC00; &#xB418;&#xBA74; <a href="ref://../reference/com/naver/maps/map/NaverMap.OnCameraChangeListener.html#onCameraChange%28int%2Cboolean%29" target="_blank"><code>onCameraIdle()</code></a> &#xCF5C;&#xBC31; &#xBA54;&#xC11C;&#xB4DC;&#xAC00; &#xD638;&#xCD9C;&#xB429;&#xB2C8;&#xB2E4;.</p>
-<p>&#xCE74;&#xBA54;&#xB77C;&#xB294; &#xB2E4;&#xC74C;&#xACFC; &#xAC19;&#xC740; &#xC2DC;&#xC810;&#xC5D0; &#xB300;&#xAE30; &#xC0C1;&#xD0DC;&#xAC00; &#xB41C; &#xAC83;&#xC73C;&#xB85C; &#xAC04;&#xC8FC;&#xB418;&#xC5B4; &#xC774;&#xBCA4;&#xD2B8;&#xAC00; &#xBC1C;&#xC0DD;&#xD569;&#xB2C8;&#xB2E4;.</p>
+</div><p></p>
+<h3 id="카메라-대기-이벤트">카메라 대기 이벤트</h3>
+<p>카메라의 움직임이 끝나 대기 상태가 되면 카메라 대기 이벤트가 발생합니다. <a href="ref://../reference/com/naver/maps/map/NaverMap.html#addOnCameraIdleListener%28com.naver.maps.map.NaverMap.OnCameraIdleListener%29" target="_blank"><code>NaverMap.addOnCameraIdleListener()</code></a> 메서드로 <a href="ref://../reference/com/naver/maps/map/NaverMap.OnCameraIdleListener.html" target="_blank"><code>OnCameraIdleListener</code></a>를 등록하면 카메라 대기 이벤트를 받을 수 있습니다. 카메라가 대기 상태가 되면 <a href="ref://../reference/com/naver/maps/map/NaverMap.OnCameraChangeListener.html#onCameraChange%28int%2Cboolean%29" target="_blank"><code>onCameraIdle()</code></a> 콜백 메서드가 호출됩니다.</p>
+<p>카메라는 다음과 같은 시점에 대기 상태가 된 것으로 간주되어 이벤트가 발생합니다.</p>
 <ul>
-<li>&#xCE74;&#xBA54;&#xB77C;&#xAC00; &#xC560;&#xB2C8;&#xBA54;&#xC774;&#xC158; &#xC5C6;&#xC774; &#xC6C0;&#xC9C1;&#xC77C; &#xB54C;. &#xB2E8;, &#xC0AC;&#xC6A9;&#xC790;&#xAC00; &#xC81C;&#xC2A4;&#xCC98;&#xB85C; &#xC9C0;&#xB3C4;&#xB97C; &#xC6C0;&#xC9C1;&#xC774;&#xB294; &#xACBD;&#xC6B0; &#xC81C;&#xC2A4;&#xCC98;&#xAC00; &#xC644;&#xC804;&#xD788; &#xB05D;&#xB0A0; &#xB54C;&#xAE4C;&#xC9C0;(<a href="https://developer.android.com/reference/android/view/MotionEvent#ACTION_UP" target="_blank"><code>ACTION_UP</code></a>&#xC774; &#xBC1C;&#xC0DD;&#xD560; &#xB54C;&#xAE4C;&#xC9C0;)&#xB294; &#xC5F0;&#xC18D;&#xC801;&#xC778; &#xC774;&#xB3D9;&#xC73C;&#xB85C; &#xAC04;&#xC8FC;&#xB418;&#xC5B4; &#xC774;&#xBCA4;&#xD2B8;&#xAC00; &#xBC1C;&#xC0DD;&#xD558;&#xC9C0; &#xC54A;&#xC2B5;&#xB2C8;&#xB2E4;.</li>
-<li>&#xCE74;&#xBA54;&#xB77C; &#xC560;&#xB2C8;&#xBA54;&#xC774;&#xC158;&#xC774; &#xC644;&#xB8CC;&#xB420; &#xB54C;. &#xB2E8;, &#xCE74;&#xBA54;&#xB77C; &#xC560;&#xB2C8;&#xBA54;&#xC774;&#xC158;&#xC774; &#xC9C4;&#xD589; &#xC911;&#xC77C; &#xB54C; &#xC0C8;&#xB85C;&#xC6B4; &#xC560;&#xB2C8;&#xBA54;&#xC774;&#xC158;&#xC774; &#xBC1C;&#xC0DD;&#xD558;&#xAC70;&#xB098;, &#xAE30;&#xC874; &#xCE74;&#xBA54;&#xB77C; &#xC774;&#xB3D9;&#xC758; <code>finishCallback()</code> &#xB610;&#xB294; <code>cancelCallback()</code>&#xC73C;&#xB85C; &#xC9C0;&#xC815;&#xB41C; &#xCF5C;&#xBC31; &#xB0B4;&#xC5D0;&#xC11C; &#xCE74;&#xBA54;&#xB77C; &#xC774;&#xB3D9;&#xC774; &#xC77C;&#xC5B4;&#xB0A0; &#xACBD;&#xC6B0; &#xC5F0;&#xC18D;&#xC801;&#xC778; &#xC774;&#xB3D9;&#xC73C;&#xB85C; &#xAC04;&#xC8FC;&#xB418;&#xC5B4; &#xC774;&#xBCA4;&#xD2B8;&#xAC00; &#xBC1C;&#xC0DD;&#xD558;&#xC9C0; &#xC54A;&#xC2B5;&#xB2C8;&#xB2E4;.</li>
-<li><code>NaverMap.cancelTransitions()</code>&#xAC00; &#xD638;&#xCD9C;&#xB418;&#xC5B4; &#xCE74;&#xBA54;&#xB77C; &#xC560;&#xB2C8;&#xBA54;&#xC774;&#xC158;&#xC774; &#xBA85;&#xC2DC;&#xC801;&#xC73C;&#xB85C; &#xCDE8;&#xC18C;&#xB420; &#xB54C;.</li>
+<li>카메라가 애니메이션 없이 움직일 때. 단, 사용자가 제스처로 지도를 움직이는 경우 제스처가 완전히 끝날 때까지(<a href="https://developer.android.com/reference/android/view/MotionEvent#ACTION_UP" target="_blank"><code>ACTION_UP</code></a>이 발생할 때까지)는 연속적인 이동으로 간주되어 이벤트가 발생하지 않습니다.</li>
+<li>카메라 애니메이션이 완료될 때. 단, 카메라 애니메이션이 진행 중일 때 새로운 애니메이션이 발생하거나, 기존 카메라 이동의 <code>finishCallback()</code> 또는 <code>cancelCallback()</code>으로 지정된 콜백 내에서 카메라 이동이 일어날 경우 연속적인 이동으로 간주되어 이벤트가 발생하지 않습니다.</li>
+<li><code>NaverMap.cancelTransitions()</code>가 호출되어 카메라 애니메이션이 명시적으로 취소될 때.</li>
 </ul>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xCE74;&#xBA54;&#xB77C;&#xAC00; &#xB300;&#xAE30; &#xC0C1;&#xD0DC;&#xAC00; &#xB418;&#xBA74; &#xD1A0;&#xC2A4;&#xD2B8;&#xB97C; &#xD45C;&#xC2DC;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="5e06c87abf56310a012c52f0637dfbc8" class="gbcg gbcg-codegroup">
+<p>다음은 카메라가 대기 상태가 되면 토스트를 표시하는 예제입니다.</p>
+<p></p><div id="5e06c87abf56310a012c52f0637dfbc8" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-f78f7bd41fda0e626a3b465b6fdc3822" class="gbcg-selector gbcg-active" data-tab="0-f78f7bd41fda0e626a3b465b6fdc3822" data-tab-category="undefined">Java</a>
     <a id="select-1-84188e89b1deb046183d471d3084f883" class="gbcg-selector" data-tab="1-84188e89b1deb046183d471d3084f883" data-tab-category="undefined">Kotlin</a>
@@ -1005,7 +1004,7 @@ naverMap.moveCamera(cameraUpdate)
     <div id="gbcg-tab-container">
       <div id="0-f78f7bd41fda0e626a3b465b6fdc3822" class="gbcg-tab-item gbcb-Java">
         <pre><code class="lang-Java">naverMap.addOnCameraIdleListener(() -&gt; {
-    Toast.makeText(context, <span class="hljs-string">&quot;&#xCE74;&#xBA54;&#xB77C; &#xC6C0;&#xC9C1;&#xC784; &#xC885;&#xB8CC;&quot;</span>, Toast.LENGTH_SHORT).show();
+    Toast.makeText(context, <span class="hljs-string">"카메라 움직임 종료"</span>, Toast.LENGTH_SHORT).show();
 });
 </code></pre>
       </div>
@@ -1015,7 +1014,7 @@ naverMap.moveCamera(cameraUpdate)
         <h3 class="gbcg-tabname 0-f78f7bd41fda0e626a3b465b6fdc3822" id="java">Java</h3>
         <div id="0-f78f7bd41fda0e626a3b465b6fdc3822" class="gbcg-tab-item gbcb-Java">
           <pre><code class="lang-Java">naverMap.addOnCameraIdleListener(() -&gt; {
-    Toast.makeText(context, <span class="hljs-string">&quot;&#xCE74;&#xBA54;&#xB77C; &#xC6C0;&#xC9C1;&#xC784; &#xC885;&#xB8CC;&quot;</span>, Toast.LENGTH_SHORT).show();
+    Toast.makeText(context, <span class="hljs-string">"카메라 움직임 종료"</span>, Toast.LENGTH_SHORT).show();
 });
 </code></pre>
         </div>
@@ -1024,20 +1023,20 @@ naverMap.moveCamera(cameraUpdate)
         <h3 class="gbcg-tabname 1-84188e89b1deb046183d471d3084f883" id="kotlin">Kotlin</h3>
         <div id="1-84188e89b1deb046183d471d3084f883" class="gbcg-tab-item gbcb-Kotlin">
           <pre><code class="lang-Kotlin">naverMap.addOnCameraIdleListener {
-    Toast.makeText(context, <span class="hljs-string">&quot;&#xCE74;&#xBA54;&#xB77C; &#xC6C0;&#xC9C1;&#xC784; &#xC885;&#xB8CC;&quot;</span>, Toast.LENGTH_SHORT).show()
+    Toast.makeText(context, <span class="hljs-string">"카메라 움직임 종료"</span>, Toast.LENGTH_SHORT).show()
 }
 </code></pre>
         </div>
       </div>
     </div>
   </div>
-</div></p>
-<h2 id="&#xD53C;&#xBD07;">&#xD53C;&#xBD07;</h2>
-<p><code>CameraUpdate.pivot()</code> &#xBA54;&#xC11C;&#xB4DC;&#xB97C; &#xC0AC;&#xC6A9;&#xD574; &#xD53C;&#xBD07; &#xC9C0;&#xC810;&#xC744; &#xC9C0;&#xC815;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xD53C;&#xBD07; &#xC9C0;&#xC810;&#xC740; &#xD654;&#xBA74;&#xC758; &#xC67C;&#xCABD; &#xC704;&#xB97C; <code>(0, 0)</code>, &#xC624;&#xB978;&#xCABD; &#xC544;&#xB798;&#xB97C; <code>(1, 1)</code>&#xB85C; &#xC0BC;&#xB294; &#xBE44;&#xC728;&#xAC12;&#xC73C;&#xB85C;, &#xCE74;&#xBA54;&#xB77C;&#xB97C; &#xC6C0;&#xC9C1;&#xC77C; &#xB54C; &#xAE30;&#xC900;&#xC810;&#xC774; &#xB418;&#xB294; &#xD654;&#xBA74;&#xC0C1; &#xC9C0;&#xC810;&#xC744; &#xC758;&#xBBF8;&#xD569;&#xB2C8;&#xB2E4;. &#xD53C;&#xBD07; &#xC9C0;&#xC810;&#xC774; &#xC9C0;&#xC815;&#xB418;&#xBA74; &#xC774;&#xB3D9;, &#xC90C; &#xB808;&#xBCA8; &#xBCC0;&#xACBD;, &#xD68C;&#xC804;&#xC774; &#xD654;&#xBA74; &#xC911;&#xC2EC;&#xC774; &#xC544;&#xB2CC; &#xD574;&#xB2F9; &#xC9C0;&#xC810;&#xC744; &#xAE30;&#xC900;&#xC73C;&#xB85C; &#xC774;&#xB8E8;&#xC5B4;&#xC9D1;&#xB2C8;&#xB2E4;.</p>
-<p>&#xC608;&#xB97C; &#xB4E4;&#xC5B4; &#xD53C;&#xBD07; &#xC9C0;&#xC810;&#xC744; <code>(0.5, 0.8)</code>&#xB85C; &#xC9C0;&#xC815;&#xD558;&#xACE0; &#xCE74;&#xBA54;&#xB77C;&#xB97C; &#xC774;&#xB3D9;&#xD558;&#xBA74;, &#xCE74;&#xBA54;&#xB77C; &#xC774;&#xB3D9;&#xC774; &#xC644;&#xB8CC;&#xB41C; &#xD6C4; <code>(0.5, 0.8)</code> &#xC9C0;&#xC810;&#xC758; &#xC88C;&#xD45C;&#xAC00; &#xCE74;&#xBA54;&#xB77C; &#xC774;&#xB3D9;&#xC758; &#xB300;&#xC0C1; &#xC9C0;&#xC810;&#xACFC; &#xC77C;&#xCE58;&#xD558;&#xAC8C; &#xB429;&#xB2C8;&#xB2E4;. &#xB3D9;&#xC77C;&#xD55C; &#xD53C;&#xBD07; &#xC9C0;&#xC810;&#xC744; &#xC9C0;&#xC815;&#xD558;&#xACE0; &#xC9C0;&#xB3C4;&#xB97C; &#xD655;&#xB300;&#xD558;&#xBA74; &#xC9C0;&#xB3C4;&#xC758; &#xC911;&#xC2EC;&#xC774; &#xC544;&#xB2CC; <code>(0.5, 0.8)</code> &#xC9C0;&#xC810;&#xC744; &#xAE30;&#xC900;&#xC73C;&#xB85C; &#xC9C0;&#xB3C4;&#xAC00; &#xD655;&#xB300;&#xB429;&#xB2C8;&#xB2E4;. &#xB530;&#xB77C;&#xC11C; &#xD53C;&#xBD07; &#xC9C0;&#xC810;&#xC744; &#xC9C0;&#xC815;&#xD558;&#xBA74; &#xCE74;&#xBA54;&#xB77C; &#xC774;&#xB3D9;&#xC774; &#xC644;&#xB8CC;&#xB41C; &#xD6C4; &#xCE74;&#xBA54;&#xB77C;&#xC758; &#xC704;&#xCE58;&#xAC00; &#xCE74;&#xBA54;&#xB77C; &#xC774;&#xB3D9;&#xC5D0;&#xC11C; &#xC9C0;&#xC815;&#xD588;&#xB358; &#xC704;&#xCE58;&#xC640; &#xB2E4;&#xB97C; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<p>&#xD53C;&#xBD07;&#xC740; &#xCE74;&#xBA54;&#xB77C;&#xAC00; &#xC704;&#xCE58;&#xD574;&#xC57C; &#xD558;&#xB294; &#xD654;&#xBA74;&#xC0C1; &#xC9C0;&#xC810;&#xC744; &#xC9C0;&#xC815;&#xD55C;&#xB2E4;&#xB294; &#xCE21;&#xBA74;&#xC5D0;&#xC11C;&#xB294; &#xCF58;&#xD150;&#xCE20; &#xD328;&#xB529;&#xACFC; &#xB3D9;&#xC77C;&#xD55C; &#xC5ED;&#xD560;&#xC744; &#xD569;&#xB2C8;&#xB2E4;. &#xADF8;&#xB7EC;&#xB098; <code>NaverMap</code>&#xC758; &#xC18D;&#xC131;&#xC778; &#xCF58;&#xD150;&#xCE20; &#xD328;&#xB529;&#xACFC; &#xB2EC;&#xB9AC; &#xD53C;&#xBD07;&#xC740; <code>CameraUpdate</code>&#xC758; &#xC18D;&#xC131;&#xC774;&#xBBC0;&#xB85C; &#xD558;&#xB098;&#xC758; &#xCE74;&#xBA54;&#xB77C; &#xBCC0;&#xACBD;&#xC5D0;&#xB9CC; &#xC801;&#xC6A9;&#xB418;&#xBA70;, &#xC9C0;&#xB3C4; &#xAC1D;&#xCCB4;&#xC5D0; &#xC601;&#xAD6C;&#xC801;&#xC73C;&#xB85C; &#xC601;&#xD5A5;&#xC744; &#xBBF8;&#xCE58;&#xC9C0; &#xC54A;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xD53C;&#xBD07; &#xC9C0;&#xC810;&#xC744; <code>(0.5, 0.8)</code>&#xB85C; &#xC9C0;&#xC815;&#xD558;&#xACE0; &#xCE74;&#xBA54;&#xB77C;&#xB97C; &#xC774;&#xB3D9;&#xC2DC;&#xD0A4;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="00af6ed276ad08da947f1063285e7c7b" class="gbcg gbcg-codegroup">
+</div><p></p>
+<h2 id="피봇">피봇</h2>
+<p><code>CameraUpdate.pivot()</code> 메서드를 사용해 피봇 지점을 지정할 수 있습니다. 피봇 지점은 화면의 왼쪽 위를 <code>(0, 0)</code>, 오른쪽 아래를 <code>(1, 1)</code>로 삼는 비율값으로, 카메라를 움직일 때 기준점이 되는 화면상 지점을 의미합니다. 피봇 지점이 지정되면 이동, 줌 레벨 변경, 회전이 화면 중심이 아닌 해당 지점을 기준으로 이루어집니다.</p>
+<p>예를 들어 피봇 지점을 <code>(0.5, 0.8)</code>로 지정하고 카메라를 이동하면, 카메라 이동이 완료된 후 <code>(0.5, 0.8)</code> 지점의 좌표가 카메라 이동의 대상 지점과 일치하게 됩니다. 동일한 피봇 지점을 지정하고 지도를 확대하면 지도의 중심이 아닌 <code>(0.5, 0.8)</code> 지점을 기준으로 지도가 확대됩니다. 따라서 피봇 지점을 지정하면 카메라 이동이 완료된 후 카메라의 위치가 카메라 이동에서 지정했던 위치와 다를 수 있습니다.</p>
+<p>피봇은 카메라가 위치해야 하는 화면상 지점을 지정한다는 측면에서는 콘텐츠 패딩과 동일한 역할을 합니다. 그러나 <code>NaverMap</code>의 속성인 콘텐츠 패딩과 달리 피봇은 <code>CameraUpdate</code>의 속성이므로 하나의 카메라 변경에만 적용되며, 지도 객체에 영구적으로 영향을 미치지 않습니다.</p>
+<p>다음은 피봇 지점을 <code>(0.5, 0.8)</code>로 지정하고 카메라를 이동시키는 예제입니다.</p>
+<p></p><div id="00af6ed276ad08da947f1063285e7c7b" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-5bf293b4f0f436cf4fa6dc5fc3d84e01" class="gbcg-selector gbcg-active" data-tab="0-5bf293b4f0f436cf4fa6dc5fc3d84e01" data-tab-category="undefined">Java</a>
     <a id="select-1-7748d733bb18b373deab1ec303af8604" class="gbcg-selector" data-tab="1-7748d733bb18b373deab1ec303af8604" data-tab-category="undefined">Kotlin</a>
@@ -1045,9 +1044,9 @@ naverMap.moveCamera(cameraUpdate)
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-5bf293b4f0f436cf4fa6dc5fc3d84e01" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">CameraUpdate cameraUpdate = CameraUpdate
-    .scrollTo(<span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>))
-    .pivot(<span class="hljs-keyword">new</span> PointF(<span class="hljs-number">0.5f</span>, <span class="hljs-number">0.8f</span>));
+        <pre><code class="lang-Java"><span class="hljs-type">CameraUpdate</span> <span class="hljs-variable">cameraUpdate</span> <span class="hljs-operator">=</span> CameraUpdate
+    .scrollTo(<span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>))
+    .pivot(<span class="hljs-keyword">new</span> <span class="hljs-title class_">PointF</span>(<span class="hljs-number">0.5f</span>, <span class="hljs-number">0.8f</span>));
 
 naverMap.moveCamera(cameraUpdate);
 </code></pre>
@@ -1057,9 +1056,9 @@ naverMap.moveCamera(cameraUpdate);
       <div>
         <h3 class="gbcg-tabname 0-5bf293b4f0f436cf4fa6dc5fc3d84e01" id="java">Java</h3>
         <div id="0-5bf293b4f0f436cf4fa6dc5fc3d84e01" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">CameraUpdate cameraUpdate = CameraUpdate
-    .scrollTo(<span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>))
-    .pivot(<span class="hljs-keyword">new</span> PointF(<span class="hljs-number">0.5f</span>, <span class="hljs-number">0.8f</span>));
+          <pre><code class="lang-Java"><span class="hljs-type">CameraUpdate</span> <span class="hljs-variable">cameraUpdate</span> <span class="hljs-operator">=</span> CameraUpdate
+    .scrollTo(<span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>))
+    .pivot(<span class="hljs-keyword">new</span> <span class="hljs-title class_">PointF</span>(<span class="hljs-number">0.5f</span>, <span class="hljs-number">0.8f</span>));
 
 naverMap.moveCamera(cameraUpdate);
 </code></pre>
@@ -1068,9 +1067,9 @@ naverMap.moveCamera(cameraUpdate);
       <div>
         <h3 class="gbcg-tabname 1-7748d733bb18b373deab1ec303af8604" id="kotlin">Kotlin</h3>
         <div id="1-7748d733bb18b373deab1ec303af8604" class="gbcg-tab-item gbcb-Kotlin">
-          <pre><code class="lang-Kotlin"><span class="hljs-variable"><span class="hljs-keyword">val</span> cameraUpdate</span> = CameraUpdate
+          <pre><code class="lang-Kotlin"><span class="hljs-keyword">val</span> cameraUpdate = CameraUpdate
     .scrollTo(LatLng(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>))
-    .pivot(PointF(<span class="hljs-number">0.5</span>f, <span class="hljs-number">0.8</span>f))
+    .pivot(PointF(<span class="hljs-number">0.5f</span>, <span class="hljs-number">0.8f</span>))
 
 naverMap.moveCamera(cameraUpdate)
 </code></pre>
@@ -1078,13 +1077,13 @@ naverMap.moveCamera(cameraUpdate)
       </div>
     </div>
   </div>
-</div></p>
-<h2 id="&#xC774;&#xB3D9;-&#xC81C;&#xD55C;">&#xC774;&#xB3D9; &#xC81C;&#xD55C;</h2>
-<p><code>NaverMap</code>&#xC758; &#xC18D;&#xC131;&#xC744; &#xC9C0;&#xC815;&#xD558;&#xBA74; &#xCE74;&#xBA54;&#xB77C;&#xAC00; &#xC774;&#xB3D9;&#xD560; &#xC218; &#xC788;&#xB294; &#xC601;&#xC5ED;&#xACFC; &#xCD5C;&#xC18C; &#xBC0F; &#xCD5C;&#xB300; &#xC90C; &#xB808;&#xBCA8;&#xC744; &#xC81C;&#xD55C;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<h3 id="&#xCD5C;&#xC18C;-&#xBC0F;-&#xCD5C;&#xB300;-&#xC90C;-&#xB808;&#xBCA8;">&#xCD5C;&#xC18C; &#xBC0F; &#xCD5C;&#xB300; &#xC90C; &#xB808;&#xBCA8;</h3>
-<p><a href="ref://../reference/com/naver/maps/map/NaverMap.html#setMinZoom%28double%29" target="_blank"><code>minZoom</code></a> &#xBC0F; <a href="ref://../reference/com/naver/maps/map/NaverMap.html#setMaxZoom%28double%29" target="_blank"><code>maxZoom</code></a> &#xC18D;&#xC131;&#xC744; &#xC9C0;&#xC815;&#xD558;&#xBA74; &#xCE74;&#xBA54;&#xB77C;&#xC758; &#xCD5C;&#xC18C; &#xBC0F; &#xCD5C;&#xB300; &#xC90C; &#xB808;&#xBCA8;&#xC744; &#xC81C;&#xD55C;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xCE74;&#xBA54;&#xB77C;&#xC758; &#xC90C; &#xB808;&#xBCA8;&#xC744; 5~18 &#xBC94;&#xC704;&#xB85C; &#xC81C;&#xD55C;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="02bbe5567ba9071aeb08ca89c78cbf23" class="gbcg gbcg-codegroup">
+</div><p></p>
+<h2 id="이동-제한">이동 제한</h2>
+<p><code>NaverMap</code>의 속성을 지정하면 카메라가 이동할 수 있는 영역과 최소 및 최대 줌 레벨을 제한할 수 있습니다.</p>
+<h3 id="최소-및-최대-줌-레벨">최소 및 최대 줌 레벨</h3>
+<p><a href="ref://../reference/com/naver/maps/map/NaverMap.html#setMinZoom%28double%29" target="_blank"><code>minZoom</code></a> 및 <a href="ref://../reference/com/naver/maps/map/NaverMap.html#setMaxZoom%28double%29" target="_blank"><code>maxZoom</code></a> 속성을 지정하면 카메라의 최소 및 최대 줌 레벨을 제한할 수 있습니다.</p>
+<p>다음은 카메라의 줌 레벨을 5~18 범위로 제한하는 예제입니다.</p>
+<p></p><div id="02bbe5567ba9071aeb08ca89c78cbf23" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-acf5c054f28a1b3f332e19f0fc19b104" class="gbcg-selector gbcg-active" data-tab="0-acf5c054f28a1b3f332e19f0fc19b104" data-tab-category="undefined">Java</a>
     <a id="select-1-45d09e9a870f1b6b8eaef768d0ecf7c6" class="gbcg-selector" data-tab="1-45d09e9a870f1b6b8eaef768d0ecf7c6" data-tab-category="undefined">Kotlin</a>
@@ -1116,11 +1115,11 @@ naverMap.maxZoom = <span class="hljs-number">18.0</span>
       </div>
     </div>
   </div>
-</div></p>
-<h3 id="&#xCE74;&#xBA54;&#xB77C;-&#xC601;&#xC5ED;-&#xC81C;&#xD55C;">&#xCE74;&#xBA54;&#xB77C; &#xC601;&#xC5ED; &#xC81C;&#xD55C;</h3>
-<p><a href="ref://../reference/com/naver/maps/map/NaverMap.html#setExtent%28com.naver.maps.geometry.LatLngBounds%29" target="_blank"><code>extent</code></a> &#xC18D;&#xC131;&#xC744; &#xC9C0;&#xC815;&#xD558;&#xBA74; &#xCE74;&#xBA54;&#xB77C;&#xC758; &#xB300;&#xC0C1; &#xC9C0;&#xC810;&#xC744; &#xC601;&#xC5ED; &#xB0B4;&#xB85C; &#xC81C;&#xD55C;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xCE74;&#xBA54;&#xB77C;&#xAC00; &#xC81C;&#xD55C; &#xC601;&#xC5ED;&#xC744; &#xBC97;&#xC5B4;&#xB098;&#xB3C4;&#xB85D; API&#xB97C; &#xD638;&#xCD9C;&#xD558;&#xB354;&#xB77C;&#xB3C4; &#xB300;&#xC0C1; &#xC9C0;&#xC810;&#xC774; &#xC601;&#xC5ED; &#xB0B4;&#xB85C; &#xC870;&#xC815;&#xB429;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xCE74;&#xBA54;&#xB77C;&#xC758; &#xB300;&#xC0C1; &#xC9C0;&#xC810;&#xC744; &#xD55C;&#xBC18;&#xB3C4; &#xC778;&#xADFC;&#xC73C;&#xB85C; &#xC81C;&#xD55C;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="ff74372c4d71368b772767275ae8fee2" class="gbcg gbcg-codegroup">
+</div><p></p>
+<h3 id="카메라-영역-제한">카메라 영역 제한</h3>
+<p><a href="ref://../reference/com/naver/maps/map/NaverMap.html#setExtent%28com.naver.maps.geometry.LatLngBounds%29" target="_blank"><code>extent</code></a> 속성을 지정하면 카메라의 대상 지점을 영역 내로 제한할 수 있습니다. 카메라가 제한 영역을 벗어나도록 API를 호출하더라도 대상 지점이 영역 내로 조정됩니다.</p>
+<p>다음은 카메라의 대상 지점을 한반도 인근으로 제한하는 예제입니다.</p>
+<p></p><div id="ff74372c4d71368b772767275ae8fee2" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-8a3de86eb21a6a143bc6ee4ebcd7c0a1" class="gbcg-selector gbcg-active" data-tab="0-8a3de86eb21a6a143bc6ee4ebcd7c0a1" data-tab-category="undefined">Java</a>
     <a id="select-1-84d8381cfb741999321a6d1c28949b64" class="gbcg-selector" data-tab="1-84d8381cfb741999321a6d1c28949b64" data-tab-category="undefined">Kotlin</a>
@@ -1129,7 +1128,7 @@ naverMap.maxZoom = <span class="hljs-number">18.0</span>
     <div id="gbcg-tab-container">
       <div id="0-8a3de86eb21a6a143bc6ee4ebcd7c0a1" class="gbcg-tab-item gbcb-Java">
         <pre><code class="lang-Java">naverMap.setExtent(
-    <span class="hljs-keyword">new</span> LatLngBounds(<span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">31.43</span>, <span class="hljs-number">122.37</span>), <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">44.35</span>, <span class="hljs-number">132</span>)));
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLngBounds</span>(<span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">31.43</span>, <span class="hljs-number">122.37</span>), <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">44.35</span>, <span class="hljs-number">132</span>)));
 </code></pre>
       </div>
     </div>
@@ -1138,7 +1137,7 @@ naverMap.maxZoom = <span class="hljs-number">18.0</span>
         <h3 class="gbcg-tabname 0-8a3de86eb21a6a143bc6ee4ebcd7c0a1" id="java">Java</h3>
         <div id="0-8a3de86eb21a6a143bc6ee4ebcd7c0a1" class="gbcg-tab-item gbcb-Java">
           <pre><code class="lang-Java">naverMap.setExtent(
-    <span class="hljs-keyword">new</span> LatLngBounds(<span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">31.43</span>, <span class="hljs-number">122.37</span>), <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">44.35</span>, <span class="hljs-number">132</span>)));
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLngBounds</span>(<span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">31.43</span>, <span class="hljs-number">122.37</span>), <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">44.35</span>, <span class="hljs-number">132</span>)));
 </code></pre>
         </div>
       </div>
@@ -1151,8 +1150,8 @@ naverMap.maxZoom = <span class="hljs-number">18.0</span>
       </div>
     </div>
   </div>
-</div></p>
-<p>&#xCE74;&#xBA54;&#xB77C; &#xC601;&#xC5ED;&#xC744; &#xC81C;&#xD55C;&#xD560; &#xB54C; &#xCD5C;&#xC18C; &#xC90C; &#xB808;&#xBCA8;&#xB3C4; &#xD568;&#xAED8; &#xC81C;&#xD55C;&#xD558;&#xB294; &#xAC83;&#xC774; &#xC88B;&#xC2B5;&#xB2C8;&#xB2E4;. &#xADF8;&#xB807;&#xC9C0; &#xC54A;&#xC73C;&#xBA74; &#xC9C0;&#xB3C4;&#xAC00; &#xCD95;&#xC18C;&#xB418;&#xC5C8;&#xC744; &#xB54C; &#xC81C;&#xD55C; &#xC601;&#xC5ED;&#xC774; &#xB108;&#xBB34; &#xC791;&#xAC8C; &#xB098;&#xD0C0;&#xB0A0; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
+</div><p></p>
+<p>카메라 영역을 제한할 때 최소 줌 레벨도 함께 제한하는 것이 좋습니다. 그렇지 않으면 지도가 축소되었을 때 제한 영역이 너무 작게 나타날 수 있습니다.</p>
 
                                 
                                 </section>
@@ -1192,12 +1191,56 @@ naverMap.maxZoom = <span class="hljs-number">18.0</span>
     <script>
         var gitbook = gitbook || [];
         gitbook.push(function() {
-            gitbook.page.hasChanged({"page":{"title":"카메라 이동","level":"1.5.2","depth":2,"next":{"title":"상호작용","level":"1.6","depth":1,"ref":"","articles":[{"title":"사용자 인터페이스","level":"1.6.1","depth":2,"path":"4-1.md","ref":"4-1.md","articles":[]},{"title":"위치","level":"1.6.2","depth":2,"path":"4-2.md","ref":"4-2.md","articles":[]}]},"previous":{"title":"카메라와 투영","level":"1.5.1","depth":2,"path":"3-1.md","ref":"3-1.md","articles":[]},"dir":"ltr"},"config":{"plugins":["otherlink","codegroup"],"styles":{"pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css","website":"styles/website.css"},"pluginsConfig":{"otherlink":{},"codegroup":{"defaultTabName":"Code","rememberTabs":"false","tabNameSeperator":"::"},"highlight":{},"search":{},"lunr":{"maxIndexSize":1000000,"ignoreSpecialCharacters":false},"sharing":{"facebook":true,"twitter":true,"google":false,"weibo":false,"instapaper":false,"vk":false,"all":["facebook","google","twitter","weibo","instapaper"]},"fontsettings":{"theme":"white","family":"sans","size":2},"theme-default":{"styles":{"pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css","website":"styles/website.css"},"showLevel":false}},"theme":"default","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56}},"structure":{"langs":"LANGS.md","readme":"home.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"네이버 지도 안드로이드 SDK","gitbook":"*"},"file":{"path":"3-2.md","mtime":"2026-11-09T00:10:36.914Z","type":"markdown"},"gitbook":{"version":"3.2.3","time":"2026-11-09T00:10:38.942Z"},"basePath":".","book":{"language":""}});
+            gitbook.page.hasChanged({"page":{"title":"카메라 이동","level":"1.5.2","depth":2,"next":{"title":"상호작용","level":"1.6","depth":1,"ref":"","articles":[{"title":"사용자 인터페이스","level":"1.6.1","depth":2,"path":"4-1.md","ref":"4-1.md","articles":[]},{"title":"위치","level":"1.6.2","depth":2,"path":"4-2.md","ref":"4-2.md","articles":[]}]},"previous":{"title":"카메라와 투영","level":"1.5.1","depth":2,"path":"3-1.md","ref":"3-1.md","articles":[]},"dir":"ltr"},"config":{"plugins":["otherlink","codegroup","sharing","br-end-tag"],"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"pluginsConfig":{"search":{},"otherlink":{},"br-end-tag":{},"lunr":{"maxIndexSize":1000000,"ignoreSpecialCharacters":false},"codegroup":{"defaultTabName":"Code","rememberTabs":"false","tabNameSeperator":"::"},"fontsettings":{"theme":"white","family":"sans","size":2},"highlight":{},"sharing":{"facebook":true,"twitter":true,"google":false,"weibo":false,"instapaper":false,"vk":false,"all":["facebook","google","twitter","weibo","instapaper"]},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"home.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"네이버 지도 안드로이드 SDK","gitbook":"*"},"file":{"path":"3-2.md","mtime":"2026-12-24T02:44:23.066Z","type":"markdown"},"gitbook":{"version":"6.2.2","time":"2026-12-24T02:44:25.512Z"},"basePath":".","book":{"language":""}});
         });
     </script>
 </div>
 
         
+    <noscript>
+        <style>
+            .honkit-cloak {
+                display: block !important;
+            }
+        </style>
+    </noscript>
+    <script>
+        // Restore sidebar state as critical path for prevent layout shift
+        function __init__getSidebarState(defaultValue){
+            var baseKey = "";
+            var key = baseKey + ":sidebar";
+            try {
+                var value = localStorage[key];
+                if (value === undefined) {
+                    return defaultValue;
+                }
+                var parsed = JSON.parse(value);
+                return parsed == null ? defaultValue : parsed;
+            } catch (e) {
+                return defaultValue;
+            }
+        }
+        function __init__restoreLastSidebarState() {
+            var isMobile = window.matchMedia("(max-width: 600px)").matches;
+            if (isMobile) {
+                // Init last state if not mobile
+                return;
+            }
+            var sidebarState = __init__getSidebarState(true);
+            var book = document.querySelector(".book");
+            // Show sidebar if it enabled
+            if (sidebarState && book) {
+                book.classList.add("without-animation", "with-summary");
+            }
+        }
+
+        try {
+            __init__restoreLastSidebarState();
+        } finally {
+            var book = document.querySelector(".book");
+            book.classList.remove("honkit-cloak");
+        }
+    </script>
     <script src="gitbook/gitbook.js"></script>
     <script src="gitbook/theme.js"></script>
     
@@ -1207,6 +1250,10 @@ naverMap.maxZoom = <span class="hljs-number">18.0</span>
     
         
         <script src="gitbook/gitbook-plugin-codegroup/code.group.js"></script>
+        
+    
+        
+        <script src="gitbook/gitbook-plugin-sharing/buttons.js"></script>
         
     
         
@@ -1226,11 +1273,7 @@ naverMap.maxZoom = <span class="hljs-number">18.0</span>
         
     
         
-        <script src="gitbook/gitbook-plugin-sharing/buttons.js"></script>
-        
-    
-        
-        <script src="gitbook/gitbook-plugin-fontsettings/fontsettings.js"></script>
+        <script src="gitbook/@honkit/honkit-plugin-fontsettings/fontsettings.js"></script>
         
     
 

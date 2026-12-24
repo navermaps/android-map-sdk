@@ -3,11 +3,10 @@
 <html lang="" >
     <head>
         <meta charset="UTF-8">
-        <meta content="text/html; charset=utf-8" http-equiv="Content-Type">
         <title>카메라와 투영 · 네이버 지도 안드로이드 SDK</title>
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />
         <meta name="description" content="">
-        <meta name="generator" content="GitBook 3.2.3">
+        <meta name="generator" content="HonKit 6.2.2">
         
         
         
@@ -21,7 +20,7 @@
                 
             
                 
-                <link rel="stylesheet" href="gitbook/gitbook-plugin-highlight/website.css">
+                <link rel="stylesheet" href="gitbook/@honkit/honkit-plugin-highlight/website.css">
                 
             
                 
@@ -29,7 +28,7 @@
                 
             
                 
-                <link rel="stylesheet" href="gitbook/gitbook-plugin-fontsettings/website.css">
+                <link rel="stylesheet" href="gitbook/@honkit/honkit-plugin-fontsettings/website.css">
                 
             
         
@@ -68,7 +67,7 @@
     </head>
     <body>
         
-<div class="book">
+<div class="book honkit-cloak">
     <div class="book-summary">
         
             
@@ -525,8 +524,8 @@
     <li class="divider"></li>
 
     <li>
-        <a href="https://www.gitbook.com" target="blank" class="gitbook-link">
-            Published with GitBook
+        <a href="https://github.com/honkit/honkit" target="blank" class="gitbook-link">
+            Published with HonKit
         </a>
     </li>
 </ul>
@@ -564,25 +563,25 @@
     
                                 <section class="normal markdown-section">
                                 
-                                <h1 id="&#xCE74;&#xBA54;&#xB77C;&#xC640;-&#xD22C;&#xC601;">&#xCE74;&#xBA54;&#xB77C;&#xC640; &#xD22C;&#xC601;</h1>
-<p>&#xB124;&#xC774;&#xBC84; &#xC9C0;&#xB3C4; SDK&#xB294; &#xAE30;&#xAE30; &#xD654;&#xBA74; &#xAC74;&#xB108;&#xD3B8;&#xC758; &#xC9C0;&#xB3C4;&#xB97C; &#xCE74;&#xBA54;&#xB77C;&#xB85C; &#xBC14;&#xB77C;&#xBCF4;&#xB294; &#xBC29;&#xC2DD;&#xC73C;&#xB85C; &#xC9C0;&#xB3C4;&#xB97C; &#xD45C;&#xD604;&#xD569;&#xB2C8;&#xB2E4;. &#xCE74;&#xBA54;&#xB77C;&#xB97C; &#xC774;&#xB3D9;, &#xD655;&#xB300; &#xBC0F; &#xCD95;&#xC18C;, &#xAE30;&#xC6B8;&#xC784;, &#xD68C;&#xC804;&#xC2DC;&#xD0B4;&#xC73C;&#xB85C;&#xC368; &#xD654;&#xBA74;&#xC5D0; &#xBCF4;&#xC774;&#xB294; &#xC9C0;&#xB3C4;&#xB97C; &#xC790;&#xC720;&#xC790;&#xC7AC;&#xB85C; &#xC6C0;&#xC9C1;&#xC77C; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<h2 id="&#xCE74;&#xBA54;&#xB77C;&#xC758;-&#xC704;&#xCE58;">&#xCE74;&#xBA54;&#xB77C;&#xC758; &#xC704;&#xCE58;</h2>
-<p>&#xCE74;&#xBA54;&#xB77C;&#xC758; &#xC704;&#xCE58;&#xB294; &#xCE74;&#xBA54;&#xB77C;&#xAC00; &#xB193;&#xC5EC; &#xC788;&#xB294; &#xB300;&#xC0C1; &#xC9C0;&#xC810;&#xC758; &#xC88C;&#xD45C;&#xC640; &#xC90C; &#xB808;&#xBCA8;, &#xAE30;&#xC6B8;&#xAE30;, &#xBCA0;&#xC5B4;&#xB9C1;&#xC73C;&#xB85C; &#xAD6C;&#xC131;&#xB429;&#xB2C8;&#xB2E4;.</p>
-<h3 id="&#xB300;&#xC0C1;-&#xC9C0;&#xC810;">&#xB300;&#xC0C1; &#xC9C0;&#xC810;</h3>
-<p><a href="ref://../reference/com/naver/maps/map/CameraPosition.html#target" target="_blank"><code>target</code></a>&#xC740; &#xCE74;&#xBA54;&#xB77C;&#xAC00; &#xB193;&#xC5EC; &#xC788;&#xB294; &#xB300;&#xC0C1; &#xC9C0;&#xC810;&#xC758; &#xC88C;&#xD45C;&#xB97C; &#xB098;&#xD0C0;&#xB0B4;&#xB294; &#xC18D;&#xC131;&#xC785;&#xB2C8;&#xB2E4;. &#xB300;&#xC0C1; &#xC9C0;&#xC810;&#xC774; &#xBCC0;&#xACBD;&#xB418;&#xBA74; &#xC9C0;&#xB3C4;&#xAC00; &#xB3D9;&#xC11C;&#xB0A8;&#xBD81;&#xC73C;&#xB85C; &#xC6C0;&#xC9C1;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><img src="../assets/3-1-target.png" alt="&#xB300;&#xC0C1; &#xC9C0;&#xC810;"></p>
-<h3 id="&#xC90C;-&#xB808;&#xBCA8;">&#xC90C; &#xB808;&#xBCA8;</h3>
-<p><a href="ref://../reference/com/naver/maps/map/CameraPosition.html#zoom" target="_blank"><code>zoom</code></a>&#xC740; &#xCE74;&#xBA54;&#xB77C;&#xC758; &#xC90C; &#xB808;&#xBCA8;&#xC744; &#xB098;&#xD0C0;&#xB0B4;&#xB294; &#xC18D;&#xC131;&#xC785;&#xB2C8;&#xB2E4;. &#xC90C; &#xB808;&#xBCA8;&#xC740; &#xC9C0;&#xB3C4;&#xC758; &#xCD95;&#xCC99;&#xC744; &#xB098;&#xD0C0;&#xB0C5;&#xB2C8;&#xB2E4;. &#xC989;, &#xC90C; &#xB808;&#xBCA8;&#xC774; &#xC791;&#xC744;&#xC218;&#xB85D; &#xC9C0;&#xB3C4;&#xAC00; &#xCD95;&#xC18C;&#xB418;&#xACE0; &#xD074;&#xC218;&#xB85D; &#xD655;&#xB300;&#xB429;&#xB2C8;&#xB2E4;. &#xC90C; &#xB808;&#xBCA8;&#xC774; &#xCEE4;&#xC9C0;&#xBA74; &#xC9C0;&#xB3C4;&#xC5D0; &#xB098;&#xD0C0;&#xB098;&#xB294; &#xC815;&#xBCF4;&#xB3C4; &#xB354;&#xC6B1; &#xC138;&#xBC00;&#xD574;&#xC9D1;&#xB2C8;&#xB2E4;.</p>
-<h3 id="&#xAE30;&#xC6B8;&#xC784;-&#xAC01;&#xB3C4;">&#xAE30;&#xC6B8;&#xC784; &#xAC01;&#xB3C4;</h3>
-<p><a href="ref://../reference/com/naver/maps/map/CameraPosition.html#tilt" target="_blank"><code>tilt</code></a>&#xB294; &#xCE74;&#xBA54;&#xB77C;&#xC758; &#xAE30;&#xC6B8;&#xC784; &#xAC01;&#xB3C4;&#xB97C; &#xB098;&#xD0C0;&#xB0B4;&#xB294; &#xC18D;&#xC131;&#xC785;&#xB2C8;&#xB2E4;. &#xCE74;&#xBA54;&#xB77C;&#xB294; &#xAE30;&#xC6B8;&#xC784; &#xAC01;&#xB3C4;&#xB9CC;&#xD07C; &#xC9C0;&#xBA74;&#xC744; &#xBE44;&#xC2A4;&#xB4EC;&#xD558;&#xAC8C; &#xB0B4;&#xB824;&#xB2E4;&#xBD05;&#xB2C8;&#xB2E4;. &#xAE30;&#xC6B8;&#xC784; &#xAC01;&#xB3C4;&#xAC00; 0&#xB3C4;&#xC774;&#xBA74; &#xCE74;&#xBA54;&#xB77C;&#xAC00; &#xC9C0;&#xBA74;&#xC744; &#xC218;&#xC9C1;&#xC73C;&#xB85C; &#xB0B4;&#xB824;&#xB2E4;&#xBCF4;&#xBA70;, &#xAC01;&#xB3C4;&#xAC00; &#xC99D;&#xAC00;&#xD558;&#xBA74; &#xCE74;&#xBA54;&#xB77C;&#xC758; &#xC2DC;&#xC120;&#xB3C4; &#xC810;&#xC810; &#xC218;&#xD3C9;&#xC5D0; &#xAC00;&#xAE5D;&#xAC8C; &#xAE30;&#xC6B8;&#xC5B4;&#xC9D1;&#xB2C8;&#xB2E4;. &#xB530;&#xB77C;&#xC11C; &#xAE30;&#xC6B8;&#xC784; &#xAC01;&#xB3C4;&#xAC00; &#xD074;&#xC218;&#xB85D; &#xB354; &#xBA3C; &#xACF3;&#xC744; &#xBCFC; &#xC218; &#xC788;&#xAC8C; &#xB429;&#xB2C8;&#xB2E4;. &#xCE74;&#xBA54;&#xB77C;&#xAC00; &#xAE30;&#xC6B8;&#xC5B4;&#xC9C0;&#xBA74; &#xD654;&#xBA74;&#xC5D0; &#xBCF4;&#xC774;&#xB294; &#xC9C0;&#xB3C4;&#xC5D0; &#xC6D0;&#xADFC;&#xAC10;&#xC774; &#xC801;&#xC6A9;&#xB429;&#xB2C8;&#xB2E4;. &#xC989;, &#xD654;&#xBA74;&#xC758; &#xC911;&#xC2EC;&#xC744; &#xAE30;&#xC900;&#xC73C;&#xB85C; &#xBA3C; &#xACF3;&#xC740; &#xB354; &#xC791;&#xAC8C; &#xBCF4;&#xC774;&#xACE0; &#xAC00;&#xAE4C;&#xC6B4; &#xACF3;&#xC740; &#xB354; &#xD06C;&#xAC8C; &#xBCF4;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><img src="../assets/3-1-tilt.png" alt="&#xAE30;&#xC6B8;&#xC784; &#xAC01;&#xB3C4;"></p>
-<h3 id="&#xBCA0;&#xC5B4;&#xB9C1;-&#xAC01;&#xB3C4;">&#xBCA0;&#xC5B4;&#xB9C1; &#xAC01;&#xB3C4;</h3>
-<p><a href="ref://../reference/com/naver/maps/map/CameraPosition.html#bearing" target="_blank"><code>bearing</code></a>&#xC740; &#xCE74;&#xBA54;&#xB77C;&#xC758; &#xBCA0;&#xC5B4;&#xB9C1; &#xAC01;&#xB3C4;&#xB97C; &#xB098;&#xD0C0;&#xB0B4;&#xB294; &#xC18D;&#xC131;&#xC785;&#xB2C8;&#xB2E4;. &#xBCA0;&#xC5B4;&#xB9C1;&#xC740; &#xCE74;&#xBA54;&#xB77C;&#xAC00; &#xBC14;&#xB77C;&#xBCF4;&#xB294; &#xBC29;&#xC704;&#xB97C; &#xC758;&#xBBF8;&#xD569;&#xB2C8;&#xB2E4;. &#xCE74;&#xBA54;&#xB77C;&#xAC00; &#xC815;&#xBD81; &#xBC29;&#xD5A5;&#xC744; &#xBC14;&#xB77C;&#xBCFC; &#xB54C; &#xBCA0;&#xC5B4;&#xB9C1; &#xAC01;&#xB3C4;&#xB294; 0&#xB3C4;&#xC774;&#xBA70;, &#xC2DC;&#xACC4; &#xBC29;&#xD5A5;&#xC73C;&#xB85C; &#xAC12;&#xC774; &#xC99D;&#xAC00;&#xD569;&#xB2C8;&#xB2E4;. &#xC989;, &#xB3D9;&#xCABD;&#xC744; &#xBC14;&#xB77C;&#xBCFC; &#xB54C; 90&#xB3C4;, &#xB0A8;&#xCABD;&#xC744; &#xBC14;&#xB77C;&#xBCFC; &#xB54C; 180&#xB3C4;&#xAC00; &#xB429;&#xB2C8;&#xB2E4;.</p>
-<p><img src="../assets/3-1-bearing.png" alt="&#xBCA0;&#xC5B4;&#xB9C1; &#xAC01;&#xB3C4;"></p>
-<h3 id="cameraposition-&#xAC1D;&#xCCB4;">CameraPosition &#xAC1D;&#xCCB4;</h3>
-<p><a href="ref://../reference/com/naver/maps/map/CameraPosition.html" target="_blank"><code>CameraPosition</code></a>&#xC740; &#xCE74;&#xBA54;&#xB77C;&#xC758; &#xC704;&#xCE58;&#xB97C; &#xB098;&#xD0C0;&#xB0B4;&#xB294; &#xD074;&#xB798;&#xC2A4;&#xC785;&#xB2C8;&#xB2E4;. <code>CameraPosition</code>&#xC758; &#xBAA8;&#xB4E0; &#xC18D;&#xC131;&#xC740; <code>final</code>&#xC774;&#xBBC0;&#xB85C; &#xC0DD;&#xC131;&#xC790;&#xB85C;&#xB9CC; &#xC9C0;&#xC815;&#xD560; &#xC218; &#xC788;&#xACE0;, &#xD55C; &#xBC88; &#xC0DD;&#xC131;&#xB41C; &#xAC1D;&#xCCB4;&#xC758; &#xC18D;&#xC131;&#xC740; &#xBCC0;&#xACBD;&#xD560; &#xC218; &#xC5C6;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; <code>CameraPosition</code> &#xAC1D;&#xCCB4;&#xB97C; &#xC0DD;&#xC131;&#xD558;&#xACE0; &#xD1A0;&#xC2A4;&#xD2B8;&#xB85C; &#xAC01; &#xC18D;&#xC131;&#xC744; &#xCD9C;&#xB825;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="802c49452d6a6658e67ebdc609ef15e2" class="gbcg gbcg-codegroup">
+                                <h1 id="카메라와-투영">카메라와 투영</h1>
+<p>네이버 지도 SDK는 기기 화면 건너편의 지도를 카메라로 바라보는 방식으로 지도를 표현합니다. 카메라를 이동, 확대 및 축소, 기울임, 회전시킴으로써 화면에 보이는 지도를 자유자재로 움직일 수 있습니다.</p>
+<h2 id="카메라의-위치">카메라의 위치</h2>
+<p>카메라의 위치는 카메라가 놓여 있는 대상 지점의 좌표와 줌 레벨, 기울기, 베어링으로 구성됩니다.</p>
+<h3 id="대상-지점">대상 지점</h3>
+<p><a href="ref://../reference/com/naver/maps/map/CameraPosition.html#target" target="_blank"><code>target</code></a>은 카메라가 놓여 있는 대상 지점의 좌표를 나타내는 속성입니다. 대상 지점이 변경되면 지도가 동서남북으로 움직입니다.</p>
+<p><img src="../assets/3-1-target.png" alt="대상 지점"></img></p>
+<h3 id="줌-레벨">줌 레벨</h3>
+<p><a href="ref://../reference/com/naver/maps/map/CameraPosition.html#zoom" target="_blank"><code>zoom</code></a>은 카메라의 줌 레벨을 나타내는 속성입니다. 줌 레벨은 지도의 축척을 나타냅니다. 즉, 줌 레벨이 작을수록 지도가 축소되고 클수록 확대됩니다. 줌 레벨이 커지면 지도에 나타나는 정보도 더욱 세밀해집니다.</p>
+<h3 id="기울임-각도">기울임 각도</h3>
+<p><a href="ref://../reference/com/naver/maps/map/CameraPosition.html#tilt" target="_blank"><code>tilt</code></a>는 카메라의 기울임 각도를 나타내는 속성입니다. 카메라는 기울임 각도만큼 지면을 비스듬하게 내려다봅니다. 기울임 각도가 0도이면 카메라가 지면을 수직으로 내려다보며, 각도가 증가하면 카메라의 시선도 점점 수평에 가깝게 기울어집니다. 따라서 기울임 각도가 클수록 더 먼 곳을 볼 수 있게 됩니다. 카메라가 기울어지면 화면에 보이는 지도에 원근감이 적용됩니다. 즉, 화면의 중심을 기준으로 먼 곳은 더 작게 보이고 가까운 곳은 더 크게 보입니다.</p>
+<p><img src="../assets/3-1-tilt.png" alt="기울임 각도"></img></p>
+<h3 id="베어링-각도">베어링 각도</h3>
+<p><a href="ref://../reference/com/naver/maps/map/CameraPosition.html#bearing" target="_blank"><code>bearing</code></a>은 카메라의 베어링 각도를 나타내는 속성입니다. 베어링은 카메라가 바라보는 방위를 의미합니다. 카메라가 정북 방향을 바라볼 때 베어링 각도는 0도이며, 시계 방향으로 값이 증가합니다. 즉, 동쪽을 바라볼 때 90도, 남쪽을 바라볼 때 180도가 됩니다.</p>
+<p><img src="../assets/3-1-bearing.png" alt="베어링 각도"></img></p>
+<h3 id="cameraposition-객체">CameraPosition 객체</h3>
+<p><a href="ref://../reference/com/naver/maps/map/CameraPosition.html" target="_blank"><code>CameraPosition</code></a>은 카메라의 위치를 나타내는 클래스입니다. <code>CameraPosition</code>의 모든 속성은 <code>final</code>이므로 생성자로만 지정할 수 있고, 한 번 생성된 객체의 속성은 변경할 수 없습니다.</p>
+<p>다음은 <code>CameraPosition</code> 객체를 생성하고 토스트로 각 속성을 출력하는 예제입니다.</p>
+<p></p><div id="802c49452d6a6658e67ebdc609ef15e2" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-030fec90e1c9a2ff3cbcaee664ce9082" class="gbcg-selector gbcg-active" data-tab="0-030fec90e1c9a2ff3cbcaee664ce9082" data-tab-category="undefined">Java</a>
     <a id="select-1-4d688e1d971f8ecfb3441a2270dda4e7" class="gbcg-selector" data-tab="1-4d688e1d971f8ecfb3441a2270dda4e7" data-tab-category="undefined">Kotlin</a>
@@ -590,19 +589,19 @@
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-030fec90e1c9a2ff3cbcaee664ce9082" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">CameraPosition cameraPosition = <span class="hljs-keyword">new</span> CameraPosition(
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>), <span class="hljs-comment">// &#xB300;&#xC0C1; &#xC9C0;&#xC810;</span>
-    <span class="hljs-number">16</span>, <span class="hljs-comment">// &#xC90C; &#xB808;&#xBCA8;</span>
-    <span class="hljs-number">20</span>, <span class="hljs-comment">// &#xAE30;&#xC6B8;&#xC784; &#xAC01;&#xB3C4;</span>
-    <span class="hljs-number">180</span> <span class="hljs-comment">// &#xBCA0;&#xC5B4;&#xB9C1; &#xAC01;&#xB3C4;</span>
+        <pre><code class="lang-Java"><span class="hljs-type">CameraPosition</span> <span class="hljs-variable">cameraPosition</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">CameraPosition</span>(
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>), <span class="hljs-comment">// 대상 지점</span>
+    <span class="hljs-number">16</span>, <span class="hljs-comment">// 줌 레벨</span>
+    <span class="hljs-number">20</span>, <span class="hljs-comment">// 기울임 각도</span>
+    <span class="hljs-number">180</span> <span class="hljs-comment">// 베어링 각도</span>
 );
 
 Toast.makeText(context,
-    <span class="hljs-string">&quot;&#xB300;&#xC0C1; &#xC9C0;&#xC810; &#xC704;&#xB3C4;: &quot;</span> + cameraPosition.target.latitude + <span class="hljs-string">&quot;, &quot;</span> +
-    <span class="hljs-string">&quot;&#xB300;&#xC0C1; &#xC9C0;&#xC810; &#xACBD;&#xB3C4;: &quot;</span> + cameraPosition.target.longitude + <span class="hljs-string">&quot;, &quot;</span> +
-    <span class="hljs-string">&quot;&#xC90C; &#xB808;&#xBCA8;: &quot;</span> + cameraPosition.zoom + <span class="hljs-string">&quot;, &quot;</span> +
-    <span class="hljs-string">&quot;&#xAE30;&#xC6B8;&#xC784; &#xAC01;&#xB3C4;: &quot;</span> + cameraPosition.tilt + <span class="hljs-string">&quot;, &quot;</span> +
-    <span class="hljs-string">&quot;&#xBCA0;&#xC5B4;&#xB9C1; &#xAC01;&#xB3C4;: &quot;</span> + cameraPosition.bearing,
+    <span class="hljs-string">"대상 지점 위도: "</span> + cameraPosition.target.latitude + <span class="hljs-string">", "</span> +
+    <span class="hljs-string">"대상 지점 경도: "</span> + cameraPosition.target.longitude + <span class="hljs-string">", "</span> +
+    <span class="hljs-string">"줌 레벨: "</span> + cameraPosition.zoom + <span class="hljs-string">", "</span> +
+    <span class="hljs-string">"기울임 각도: "</span> + cameraPosition.tilt + <span class="hljs-string">", "</span> +
+    <span class="hljs-string">"베어링 각도: "</span> + cameraPosition.bearing,
     Toast.LENGTH_SHORT).show();
 </code></pre>
       </div>
@@ -611,19 +610,19 @@ Toast.makeText(context,
       <div>
         <h3 class="gbcg-tabname 0-030fec90e1c9a2ff3cbcaee664ce9082" id="java">Java</h3>
         <div id="0-030fec90e1c9a2ff3cbcaee664ce9082" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">CameraPosition cameraPosition = <span class="hljs-keyword">new</span> CameraPosition(
-    <span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>), <span class="hljs-comment">// &#xB300;&#xC0C1; &#xC9C0;&#xC810;</span>
-    <span class="hljs-number">16</span>, <span class="hljs-comment">// &#xC90C; &#xB808;&#xBCA8;</span>
-    <span class="hljs-number">20</span>, <span class="hljs-comment">// &#xAE30;&#xC6B8;&#xC784; &#xAC01;&#xB3C4;</span>
-    <span class="hljs-number">180</span> <span class="hljs-comment">// &#xBCA0;&#xC5B4;&#xB9C1; &#xAC01;&#xB3C4;</span>
+          <pre><code class="lang-Java"><span class="hljs-type">CameraPosition</span> <span class="hljs-variable">cameraPosition</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">CameraPosition</span>(
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>), <span class="hljs-comment">// 대상 지점</span>
+    <span class="hljs-number">16</span>, <span class="hljs-comment">// 줌 레벨</span>
+    <span class="hljs-number">20</span>, <span class="hljs-comment">// 기울임 각도</span>
+    <span class="hljs-number">180</span> <span class="hljs-comment">// 베어링 각도</span>
 );
 
 Toast.makeText(context,
-    <span class="hljs-string">&quot;&#xB300;&#xC0C1; &#xC9C0;&#xC810; &#xC704;&#xB3C4;: &quot;</span> + cameraPosition.target.latitude + <span class="hljs-string">&quot;, &quot;</span> +
-    <span class="hljs-string">&quot;&#xB300;&#xC0C1; &#xC9C0;&#xC810; &#xACBD;&#xB3C4;: &quot;</span> + cameraPosition.target.longitude + <span class="hljs-string">&quot;, &quot;</span> +
-    <span class="hljs-string">&quot;&#xC90C; &#xB808;&#xBCA8;: &quot;</span> + cameraPosition.zoom + <span class="hljs-string">&quot;, &quot;</span> +
-    <span class="hljs-string">&quot;&#xAE30;&#xC6B8;&#xC784; &#xAC01;&#xB3C4;: &quot;</span> + cameraPosition.tilt + <span class="hljs-string">&quot;, &quot;</span> +
-    <span class="hljs-string">&quot;&#xBCA0;&#xC5B4;&#xB9C1; &#xAC01;&#xB3C4;: &quot;</span> + cameraPosition.bearing,
+    <span class="hljs-string">"대상 지점 위도: "</span> + cameraPosition.target.latitude + <span class="hljs-string">", "</span> +
+    <span class="hljs-string">"대상 지점 경도: "</span> + cameraPosition.target.longitude + <span class="hljs-string">", "</span> +
+    <span class="hljs-string">"줌 레벨: "</span> + cameraPosition.zoom + <span class="hljs-string">", "</span> +
+    <span class="hljs-string">"기울임 각도: "</span> + cameraPosition.tilt + <span class="hljs-string">", "</span> +
+    <span class="hljs-string">"베어링 각도: "</span> + cameraPosition.bearing,
     Toast.LENGTH_SHORT).show();
 </code></pre>
         </div>
@@ -631,29 +630,29 @@ Toast.makeText(context,
       <div>
         <h3 class="gbcg-tabname 1-4d688e1d971f8ecfb3441a2270dda4e7" id="kotlin">Kotlin</h3>
         <div id="1-4d688e1d971f8ecfb3441a2270dda4e7" class="gbcg-tab-item gbcb-Kotlin">
-          <pre><code class="lang-Kotlin"><span class="hljs-variable"><span class="hljs-keyword">val</span> cameraPosition</span> = CameraPosition(
-    LatLng(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>), <span class="hljs-comment">// &#xB300;&#xC0C1; &#xC9C0;&#xC810;</span>
-    <span class="hljs-number">16.0</span>, <span class="hljs-comment">// &#xC90C; &#xB808;&#xBCA8;</span>
-    <span class="hljs-number">20.0</span>, <span class="hljs-comment">// &#xAE30;&#xC6B8;&#xC784; &#xAC01;&#xB3C4;</span>
-    <span class="hljs-number">180.0</span> <span class="hljs-comment">// &#xBCA0;&#xC5B4;&#xB9C1; &#xAC01;&#xB3C4;</span>
+          <pre><code class="lang-Kotlin"><span class="hljs-keyword">val</span> cameraPosition = CameraPosition(
+    LatLng(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>), <span class="hljs-comment">// 대상 지점</span>
+    <span class="hljs-number">16.0</span>, <span class="hljs-comment">// 줌 레벨</span>
+    <span class="hljs-number">20.0</span>, <span class="hljs-comment">// 기울임 각도</span>
+    <span class="hljs-number">180.0</span> <span class="hljs-comment">// 베어링 각도</span>
 )
 
-Toast.makeText(this,
-    <span class="hljs-string">&quot;&#xB300;&#xC0C1; &#xC9C0;&#xC810; &#xC704;&#xB3C4;: ${cameraPosition.target.latitude}, &quot;</span> +
-    <span class="hljs-string">&quot;&#xB300;&#xC0C1; &#xC9C0;&#xC810; &#xACBD;&#xB3C4;: ${cameraPosition.target.longitude}, &quot;</span> +
-    <span class="hljs-string">&quot;&#xC90C; &#xB808;&#xBCA8;: ${cameraPosition.zoom}, &quot;</span> +
-    <span class="hljs-string">&quot;&#xAE30;&#xC6B8;&#xC784; &#xAC01;&#xB3C4;: ${cameraPosition.tilt}, &quot;</span> +
-    <span class="hljs-string">&quot;&#xBCA0;&#xC5B4;&#xB9C1; &#xAC01;&#xB3C4;: ${cameraPosition.bearing}&quot;</span>,
+Toast.makeText(<span class="hljs-keyword">this</span>,
+    <span class="hljs-string">"대상 지점 위도: <span class="hljs-subst">${cameraPosition.target.latitude}</span>, "</span> +
+    <span class="hljs-string">"대상 지점 경도: <span class="hljs-subst">${cameraPosition.target.longitude}</span>, "</span> +
+    <span class="hljs-string">"줌 레벨: <span class="hljs-subst">${cameraPosition.zoom}</span>, "</span> +
+    <span class="hljs-string">"기울임 각도: <span class="hljs-subst">${cameraPosition.tilt}</span>, "</span> +
+    <span class="hljs-string">"베어링 각도: <span class="hljs-subst">${cameraPosition.bearing}</span>"</span>,
     Toast.LENGTH_SHORT).show()
 </code></pre>
         </div>
       </div>
     </div>
   </div>
-</div></p>
-<p><code>CameraPosition</code> &#xAC1D;&#xCCB4;&#xB97C; &#xC0DD;&#xC131;&#xD560; &#xB54C; &#xAE30;&#xC6B8;&#xC784; &#xAC01;&#xB3C4;&#xC640; &#xBCA0;&#xC5B4;&#xB9C1; &#xAC01;&#xB3C4;&#xB294; &#xC0DD;&#xB7B5;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xC0DD;&#xB7B5;&#xD560; &#xACBD;&#xC6B0; <code>0</code>&#xC73C;&#xB85C; &#xC9C0;&#xC815;&#xB429;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xB300;&#xC0C1; &#xC9C0;&#xC810;&#xACFC; &#xC90C; &#xB808;&#xBCA8;&#xB9CC;&#xC744; &#xC9C0;&#xC815;&#xD574; <code>CameraPosition</code> &#xAC1D;&#xCCB4;&#xB97C; &#xC0DD;&#xC131;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="963cf205a6891784c7b5b2f8003aaa46" class="gbcg gbcg-codegroup">
+</div><p></p>
+<p><code>CameraPosition</code> 객체를 생성할 때 기울임 각도와 베어링 각도는 생략할 수 있습니다. 생략할 경우 <code>0</code>으로 지정됩니다.</p>
+<p>다음은 대상 지점과 줌 레벨만을 지정해 <code>CameraPosition</code> 객체를 생성하는 예제입니다.</p>
+<p></p><div id="963cf205a6891784c7b5b2f8003aaa46" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-d67de989558100a5b53ec0c721f180b9" class="gbcg-selector gbcg-active" data-tab="0-d67de989558100a5b53ec0c721f180b9" data-tab-category="undefined">Java</a>
     <a id="select-1-60a91f3e43b7d2ac06916f16a35e9ed4" class="gbcg-selector" data-tab="1-60a91f3e43b7d2ac06916f16a35e9ed4" data-tab-category="undefined">Kotlin</a>
@@ -661,8 +660,8 @@ Toast.makeText(this,
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-d67de989558100a5b53ec0c721f180b9" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">CameraPosition cameraPosition =
-    <span class="hljs-keyword">new</span> CameraPosition(<span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>), <span class="hljs-number">16</span>);
+        <pre><code class="lang-Java"><span class="hljs-type">CameraPosition</span> <span class="hljs-variable">cameraPosition</span> <span class="hljs-operator">=</span>
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">CameraPosition</span>(<span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>), <span class="hljs-number">16</span>);
 </code></pre>
       </div>
     </div>
@@ -670,27 +669,27 @@ Toast.makeText(this,
       <div>
         <h3 class="gbcg-tabname 0-d67de989558100a5b53ec0c721f180b9" id="java">Java</h3>
         <div id="0-d67de989558100a5b53ec0c721f180b9" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">CameraPosition cameraPosition =
-    <span class="hljs-keyword">new</span> CameraPosition(<span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>), <span class="hljs-number">16</span>);
+          <pre><code class="lang-Java"><span class="hljs-type">CameraPosition</span> <span class="hljs-variable">cameraPosition</span> <span class="hljs-operator">=</span>
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">CameraPosition</span>(<span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>), <span class="hljs-number">16</span>);
 </code></pre>
         </div>
       </div>
       <div>
         <h3 class="gbcg-tabname 1-60a91f3e43b7d2ac06916f16a35e9ed4" id="kotlin">Kotlin</h3>
         <div id="1-60a91f3e43b7d2ac06916f16a35e9ed4" class="gbcg-tab-item gbcb-Kotlin">
-          <pre><code class="lang-Kotlin"><span class="hljs-variable"><span class="hljs-keyword">val</span> cameraPosition</span> = CameraPosition(LatLng(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>), <span class="hljs-number">16.0</span>)
+          <pre><code class="lang-Kotlin"><span class="hljs-keyword">val</span> cameraPosition = CameraPosition(LatLng(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>), <span class="hljs-number">16.0</span>)
 </code></pre>
         </div>
       </div>
     </div>
   </div>
-</div></p>
-<h2 id="&#xBDF0;&#xC640;-&#xCE74;&#xBA54;&#xB77C;">&#xBDF0;&#xC640; &#xCE74;&#xBA54;&#xB77C;</h2>
-<p>&#xCE74;&#xBA54;&#xB77C;&#xB294; &#xAE30;&#xBCF8;&#xC801;&#xC73C;&#xB85C; &#xC9C0;&#xB3C4; &#xBDF0;&#xC758; &#xC911;&#xC2EC;&#xC5D0; &#xC704;&#xCE58;&#xD569;&#xB2C8;&#xB2E4;. &#xADF8;&#xB7EC;&#xB098; &#xCF58;&#xD150;&#xCE20; &#xD328;&#xB529;&#xC774; &#xC9C0;&#xC815;&#xB418;&#xBA74; &#xCE74;&#xBA54;&#xB77C;&#xC758; &#xC704;&#xCE58;&#xC5D0; &#xC601;&#xD5A5;&#xC744; &#xBBF8;&#xCE69;&#xB2C8;&#xB2E4;.</p>
-<h3 id="&#xCE74;&#xBA54;&#xB77C;&#xC758;-&#xD604;&#xC7AC;-&#xC704;&#xCE58;">&#xCE74;&#xBA54;&#xB77C;&#xC758; &#xD604;&#xC7AC; &#xC704;&#xCE58;</h3>
-<p><a href="ref://../reference/com/naver/maps/map/NaverMap.html#getCameraPosition%28%29" target="_blank"><code>NaverMap.getCameraPosition()</code></a>&#xC744; &#xD638;&#xCD9C;&#xD558;&#xBA74; &#xCE74;&#xBA54;&#xB77C;&#xC758; &#xD604;&#xC7AC; &#xC704;&#xCE58;&#xB97C; &#xC5BB;&#xC744; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xCE74;&#xBA54;&#xB77C;&#xC758; &#xD604;&#xC7AC; &#xC704;&#xCE58;&#xB97C; &#xC5BB;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="76961de12085cbd54701e52a5d457a3f" class="gbcg gbcg-codegroup">
+</div><p></p>
+<h2 id="뷰와-카메라">뷰와 카메라</h2>
+<p>카메라는 기본적으로 지도 뷰의 중심에 위치합니다. 그러나 콘텐츠 패딩이 지정되면 카메라의 위치에 영향을 미칩니다.</p>
+<h3 id="카메라의-현재-위치">카메라의 현재 위치</h3>
+<p><a href="ref://../reference/com/naver/maps/map/NaverMap.html#getCameraPosition%28%29" target="_blank"><code>NaverMap.getCameraPosition()</code></a>을 호출하면 카메라의 현재 위치를 얻을 수 있습니다.</p>
+<p>다음은 카메라의 현재 위치를 얻는 예제입니다.</p>
+<p></p><div id="76961de12085cbd54701e52a5d457a3f" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-040c6b0d1941f51156ea548aeb6f7cff" class="gbcg-selector gbcg-active" data-tab="0-040c6b0d1941f51156ea548aeb6f7cff" data-tab-category="undefined">Java</a>
     <a id="select-1-8681b208e35e127efcd045482e767f34" class="gbcg-selector" data-tab="1-8681b208e35e127efcd045482e767f34" data-tab-category="undefined">Kotlin</a>
@@ -698,7 +697,7 @@ Toast.makeText(this,
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-040c6b0d1941f51156ea548aeb6f7cff" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">CameraPosition cameraPosition = naverMap.getCameraPosition();
+        <pre><code class="lang-Java"><span class="hljs-type">CameraPosition</span> <span class="hljs-variable">cameraPosition</span> <span class="hljs-operator">=</span> naverMap.getCameraPosition();
 </code></pre>
       </div>
     </div>
@@ -706,27 +705,27 @@ Toast.makeText(this,
       <div>
         <h3 class="gbcg-tabname 0-040c6b0d1941f51156ea548aeb6f7cff" id="java">Java</h3>
         <div id="0-040c6b0d1941f51156ea548aeb6f7cff" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">CameraPosition cameraPosition = naverMap.getCameraPosition();
+          <pre><code class="lang-Java"><span class="hljs-type">CameraPosition</span> <span class="hljs-variable">cameraPosition</span> <span class="hljs-operator">=</span> naverMap.getCameraPosition();
 </code></pre>
         </div>
       </div>
       <div>
         <h3 class="gbcg-tabname 1-8681b208e35e127efcd045482e767f34" id="kotlin">Kotlin</h3>
         <div id="1-8681b208e35e127efcd045482e767f34" class="gbcg-tab-item gbcb-Kotlin">
-          <pre><code class="lang-Kotlin"><span class="hljs-variable"><span class="hljs-keyword">val</span> cameraPosition</span> = naverMap.cameraPosition
+          <pre><code class="lang-Kotlin"><span class="hljs-keyword">val</span> cameraPosition = naverMap.cameraPosition
 </code></pre>
         </div>
       </div>
     </div>
   </div>
-</div></p>
-<h3 id="&#xCF58;&#xD150;&#xCE20;-&#xD328;&#xB529;">&#xCF58;&#xD150;&#xCE20; &#xD328;&#xB529;</h3>
-<p><a href="ref://../reference/com/naver/maps/map/NaverMap.html#setContentPadding%28int%2Cint%2Cint%2Cint%29" target="_blank"><code>NaverMap.setContentPadding()</code></a>&#xC744; &#xD638;&#xCD9C;&#xD558;&#xBA74; &#xCF58;&#xD150;&#xCE20; &#xD328;&#xB529;&#xC744; &#xC9C0;&#xC815;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xB2E4;&#xC74C; &#xADF8;&#xB9BC;&#xACFC; &#xAC19;&#xC774; UI &#xC694;&#xC18C;&#xAC00; &#xC9C0;&#xB3C4;&#xC758; &#xC77C;&#xBD80;&#xB97C; &#xB36E;&#xC744; &#xACBD;&#xC6B0;, &#xCE74;&#xBA54;&#xB77C;&#xB294; &#xC9C0;&#xB3C4; &#xBDF0;&#xC758; &#xC911;&#xC2EC;&#xC5D0; &#xC704;&#xCE58;&#xD558;&#xBBC0;&#xB85C; &#xC2E4;&#xC81C;&#xB85C; &#xBCF4;&#xC774;&#xB294; &#xC9C0;&#xB3C4;&#xC758; &#xC911;&#xC2EC;&#xACFC; &#xCE74;&#xBA54;&#xB77C;&#xC758; &#xC704;&#xCE58;&#xAC00; &#xBD88;&#xC77C;&#xCE58;&#xD558;&#xAC8C; &#xB429;&#xB2C8;&#xB2E4;.</p>
-<p><img src="../assets/3-1-contentspadding1.png" alt="&#xC9C0;&#xB3C4; &#xC911;&#xC2EC; &#xBD88;&#xC77C;&#xCE58;"></p>
-<p>&#xC774; &#xACBD;&#xC6B0; UI &#xC694;&#xC18C;&#xC5D0; &#xAC00;&#xB824;&#xC9C4; &#xC601;&#xC5ED;&#xC744; &#xCF58;&#xD150;&#xCE20; &#xD328;&#xB529;&#xC73C;&#xB85C; &#xC9C0;&#xC815;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xCF58;&#xD150;&#xCE20; &#xD328;&#xB529;&#xC744; &#xC9C0;&#xC815;&#xD558;&#xBA74; &#xCE74;&#xBA54;&#xB77C;&#xB294; &#xCF58;&#xD150;&#xCE20; &#xD328;&#xB529;&#xC744; &#xC81C;&#xC678;&#xD55C; &#xC601;&#xC5ED;&#xC758; &#xC911;&#xC2EC;&#xC5D0; &#xC704;&#xCE58;&#xD558;&#xAC8C; &#xB429;&#xB2C8;&#xB2E4;.</p>
-<p><img src="../assets/3-1-contentspadding2.png" alt="&#xCF58;&#xD150;&#xCE20; &#xD328;&#xB529; &#xC801;&#xC6A9;"></p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xC544;&#xB798;&#xCABD; &#xCF58;&#xD150;&#xCE20; &#xD328;&#xB529;&#xC744; 200&#xD53D;&#xC140;&#xB85C; &#xC9C0;&#xC815;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="6f6af74df488c01d9dd7866bf3cd6711" class="gbcg gbcg-codegroup">
+</div><p></p>
+<h3 id="콘텐츠-패딩">콘텐츠 패딩</h3>
+<p><a href="ref://../reference/com/naver/maps/map/NaverMap.html#setContentPadding%28int%2Cint%2Cint%2Cint%29" target="_blank"><code>NaverMap.setContentPadding()</code></a>을 호출하면 콘텐츠 패딩을 지정할 수 있습니다. 다음 그림과 같이 UI 요소가 지도의 일부를 덮을 경우, 카메라는 지도 뷰의 중심에 위치하므로 실제로 보이는 지도의 중심과 카메라의 위치가 불일치하게 됩니다.</p>
+<p><img src="../assets/3-1-contentspadding1.png" alt="지도 중심 불일치"></img></p>
+<p>이 경우 UI 요소에 가려진 영역을 콘텐츠 패딩으로 지정할 수 있습니다. 콘텐츠 패딩을 지정하면 카메라는 콘텐츠 패딩을 제외한 영역의 중심에 위치하게 됩니다.</p>
+<p><img src="../assets/3-1-contentspadding2.png" alt="콘텐츠 패딩 적용"></img></p>
+<p>다음은 아래쪽 콘텐츠 패딩을 200픽셀로 지정하는 예제입니다.</p>
+<p></p><div id="6f6af74df488c01d9dd7866bf3cd6711" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-971277ee8d8aec2b9c391112fea54498" class="gbcg-selector gbcg-active" data-tab="0-971277ee8d8aec2b9c391112fea54498" data-tab-category="undefined">Java</a>
     <a id="select-1-2fb0c6686d4ff4e36f1ed294eaec25ce" class="gbcg-selector" data-tab="1-2fb0c6686d4ff4e36f1ed294eaec25ce" data-tab-category="undefined">Kotlin</a>
@@ -755,12 +754,12 @@ Toast.makeText(this,
       </div>
     </div>
   </div>
-</div></p>
-<p>&#xCF58;&#xD150;&#xCE20; &#xD328;&#xB529;&#xC744; &#xBCC0;&#xACBD;&#xD558;&#xB354;&#xB77C;&#xB3C4; &#xB208;&#xC5D0; &#xBCF4;&#xC774;&#xB294; &#xC9C0;&#xB3C4;&#xC5D0;&#xB294; &#xBCC0;&#xD654;&#xAC00; &#xC77C;&#xC5B4;&#xB098;&#xC9C0; &#xC54A;&#xC2B5;&#xB2C8;&#xB2E4;. &#xADF8;&#xB7EC;&#xB098; &#xCE74;&#xBA54;&#xB77C;&#xAC00; &#xC704;&#xCE58;&#xD560; &#xC9C0;&#xB3C4;&#xC758; &#xC911;&#xC2EC;&#xC774; &#xBCC0;&#xACBD;&#xB418;&#xBBC0;&#xB85C; &#xCE74;&#xBA54;&#xB77C;&#xC758; &#xC704;&#xCE58;&#xB3C4; &#xBCC0;&#xACBD;&#xB429;&#xB2C8;&#xB2E4;.</p>
-<h2 id="&#xD22C;&#xC601;">&#xD22C;&#xC601;</h2>
-<p>&#xD654;&#xBA74;&#xC740; &#xC67C;&#xCABD; &#xC704;&#xB97C; &#xAE30;&#xC900;&#xC810;&#xC73C;&#xB85C; &#xC0BC;&#xB294; &#xD53D;&#xC140; &#xB2E8;&#xC704; &#xC88C;&#xD45C;&#xACC4;&#xB97C; &#xC0AC;&#xC6A9;&#xD558;&#xACE0;, &#xC9C0;&#xB3C4;&#xB294; &#xC9C0;&#xB9AC;&#xC801; &#xC704;&#xACBD;&#xB3C4; &#xC88C;&#xD45C;&#xACC4;&#xB97C; &#xC0AC;&#xC6A9;&#xD569;&#xB2C8;&#xB2E4;. <a href="ref://../reference/com/naver/maps/map/Projection.html" target="_blank"><code>Projection</code></a> &#xD074;&#xB798;&#xC2A4;&#xC758; &#xBA54;&#xC11C;&#xB4DC;&#xB97C; &#xC0AC;&#xC6A9;&#xD558;&#xBA74; &#xD654;&#xBA74; &#xC88C;&#xD45C;&#xC640; &#xC9C0;&#xB3C4; &#xC88C;&#xD45C;&#xB97C; &#xC11C;&#xB85C; &#xBCC0;&#xD658;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. <code>Projection</code> &#xD074;&#xB798;&#xC2A4;&#xC758; &#xC778;&#xC2A4;&#xD134;&#xC2A4;&#xB294; &#xC9C1;&#xC811; &#xC0DD;&#xC131;&#xD560; &#xC218; &#xC5C6;&#xACE0; <a href="ref://../reference/com/naver/maps/map/NaverMap.html#getProjection%28%29" target="_blank"><code>NaverMap.getProjection()</code></a>&#xC744; &#xD638;&#xCD9C;&#xD574; &#xAC00;&#xC838;&#xC640;&#xC57C; &#xD569;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; <code>Projection</code> &#xD074;&#xB798;&#xC2A4;&#xC758; &#xC778;&#xC2A4;&#xD134;&#xC2A4;&#xB97C; &#xC5BB;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="d0ba72089acb7aacdc44e401bc120a1f" class="gbcg gbcg-codegroup">
+</div><p></p>
+<p>콘텐츠 패딩을 변경하더라도 눈에 보이는 지도에는 변화가 일어나지 않습니다. 그러나 카메라가 위치할 지도의 중심이 변경되므로 카메라의 위치도 변경됩니다.</p>
+<h2 id="투영">투영</h2>
+<p>화면은 왼쪽 위를 기준점으로 삼는 픽셀 단위 좌표계를 사용하고, 지도는 지리적 위경도 좌표계를 사용합니다. <a href="ref://../reference/com/naver/maps/map/Projection.html" target="_blank"><code>Projection</code></a> 클래스의 메서드를 사용하면 화면 좌표와 지도 좌표를 서로 변환할 수 있습니다. <code>Projection</code> 클래스의 인스턴스는 직접 생성할 수 없고 <a href="ref://../reference/com/naver/maps/map/NaverMap.html#getProjection%28%29" target="_blank"><code>NaverMap.getProjection()</code></a>을 호출해 가져와야 합니다.</p>
+<p>다음은 <code>Projection</code> 클래스의 인스턴스를 얻는 예제입니다.</p>
+<p></p><div id="d0ba72089acb7aacdc44e401bc120a1f" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-8cedce612c241e4278c3f61b2396d739" class="gbcg-selector gbcg-active" data-tab="0-8cedce612c241e4278c3f61b2396d739" data-tab-category="undefined">Java</a>
     <a id="select-1-b70e083526279f26fd2461f6ab1856fc" class="gbcg-selector" data-tab="1-b70e083526279f26fd2461f6ab1856fc" data-tab-category="undefined">Kotlin</a>
@@ -768,7 +767,7 @@ Toast.makeText(this,
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-8cedce612c241e4278c3f61b2396d739" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">Projection projection = naverMap.getProjection();
+        <pre><code class="lang-Java"><span class="hljs-type">Projection</span> <span class="hljs-variable">projection</span> <span class="hljs-operator">=</span> naverMap.getProjection();
 </code></pre>
       </div>
     </div>
@@ -776,24 +775,24 @@ Toast.makeText(this,
       <div>
         <h3 class="gbcg-tabname 0-8cedce612c241e4278c3f61b2396d739" id="java">Java</h3>
         <div id="0-8cedce612c241e4278c3f61b2396d739" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">Projection projection = naverMap.getProjection();
+          <pre><code class="lang-Java"><span class="hljs-type">Projection</span> <span class="hljs-variable">projection</span> <span class="hljs-operator">=</span> naverMap.getProjection();
 </code></pre>
         </div>
       </div>
       <div>
         <h3 class="gbcg-tabname 1-b70e083526279f26fd2461f6ab1856fc" id="kotlin">Kotlin</h3>
         <div id="1-b70e083526279f26fd2461f6ab1856fc" class="gbcg-tab-item gbcb-Kotlin">
-          <pre><code class="lang-Kotlin"><span class="hljs-variable"><span class="hljs-keyword">val</span> projection</span> = naverMap.projection
+          <pre><code class="lang-Kotlin"><span class="hljs-keyword">val</span> projection = naverMap.projection
 </code></pre>
         </div>
       </div>
     </div>
   </div>
-</div></p>
-<h3 id="&#xD654;&#xBA74;-&#xC88C;&#xD45C;&#xC640;-&#xC9C0;&#xB3C4;-&#xC88C;&#xD45C;-&#xAC04;-&#xBCC0;&#xD658;">&#xD654;&#xBA74; &#xC88C;&#xD45C;&#xC640; &#xC9C0;&#xB3C4; &#xC88C;&#xD45C; &#xAC04; &#xBCC0;&#xD658;</h3>
-<p><a href="ref://../reference/com/naver/maps/map/Projection.html#fromScreenLocation%28android.graphics.PointF%29" target="_blank"><code>fromScreenLocation()</code></a>&#xC744; &#xC0AC;&#xC6A9;&#xD558;&#xBA74; &#xD654;&#xBA74; &#xC88C;&#xD45C;&#xB97C; &#xC9C0;&#xB3C4; &#xC88C;&#xD45C;&#xB85C;, <a href="ref://../reference/com/naver/maps/map/Projection.html#toScreenLocation%28com.naver.maps.geometry.LatLng%29" target="_blank"><code>toScreenLocation()</code></a>&#xC744; &#xC0AC;&#xC6A9;&#xD558;&#xBA74; &#xC9C0;&#xB3C4; &#xC88C;&#xD45C;&#xB97C; &#xD654;&#xBA74; &#xC88C;&#xD45C;&#xB85C; &#xBCC0;&#xD658;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xD654;&#xBA74;&#xC758; <code>(100, 100)</code> &#xC9C0;&#xC810;&#xC744; &#xC9C0;&#xB3C4; &#xC88C;&#xD45C;&#xB85C; &#xBCC0;&#xD658;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="5c5239853800bfd3d607fb61dc532798" class="gbcg gbcg-codegroup">
+</div><p></p>
+<h3 id="화면-좌표와-지도-좌표-간-변환">화면 좌표와 지도 좌표 간 변환</h3>
+<p><a href="ref://../reference/com/naver/maps/map/Projection.html#fromScreenLocation%28android.graphics.PointF%29" target="_blank"><code>fromScreenLocation()</code></a>을 사용하면 화면 좌표를 지도 좌표로, <a href="ref://../reference/com/naver/maps/map/Projection.html#toScreenLocation%28com.naver.maps.geometry.LatLng%29" target="_blank"><code>toScreenLocation()</code></a>을 사용하면 지도 좌표를 화면 좌표로 변환할 수 있습니다.</p>
+<p>다음은 화면의 <code>(100, 100)</code> 지점을 지도 좌표로 변환하는 예제입니다.</p>
+<p></p><div id="5c5239853800bfd3d607fb61dc532798" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-2c6cb00639cbc39e9f4372f71ccedd1b" class="gbcg-selector gbcg-active" data-tab="0-2c6cb00639cbc39e9f4372f71ccedd1b" data-tab-category="undefined">Java</a>
     <a id="select-1-4e50853a91d708fb08c3451e2bc8c2b9" class="gbcg-selector" data-tab="1-4e50853a91d708fb08c3451e2bc8c2b9" data-tab-category="undefined">Kotlin</a>
@@ -801,7 +800,7 @@ Toast.makeText(this,
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-2c6cb00639cbc39e9f4372f71ccedd1b" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">LatLng coord = projection.fromScreenLocation(<span class="hljs-keyword">new</span> PointF(<span class="hljs-number">100</span>, <span class="hljs-number">100</span>));
+        <pre><code class="lang-Java"><span class="hljs-type">LatLng</span> <span class="hljs-variable">coord</span> <span class="hljs-operator">=</span> projection.fromScreenLocation(<span class="hljs-keyword">new</span> <span class="hljs-title class_">PointF</span>(<span class="hljs-number">100</span>, <span class="hljs-number">100</span>));
 </code></pre>
       </div>
     </div>
@@ -809,22 +808,22 @@ Toast.makeText(this,
       <div>
         <h3 class="gbcg-tabname 0-2c6cb00639cbc39e9f4372f71ccedd1b" id="java">Java</h3>
         <div id="0-2c6cb00639cbc39e9f4372f71ccedd1b" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">LatLng coord = projection.fromScreenLocation(<span class="hljs-keyword">new</span> PointF(<span class="hljs-number">100</span>, <span class="hljs-number">100</span>));
+          <pre><code class="lang-Java"><span class="hljs-type">LatLng</span> <span class="hljs-variable">coord</span> <span class="hljs-operator">=</span> projection.fromScreenLocation(<span class="hljs-keyword">new</span> <span class="hljs-title class_">PointF</span>(<span class="hljs-number">100</span>, <span class="hljs-number">100</span>));
 </code></pre>
         </div>
       </div>
       <div>
         <h3 class="gbcg-tabname 1-4e50853a91d708fb08c3451e2bc8c2b9" id="kotlin">Kotlin</h3>
         <div id="1-4e50853a91d708fb08c3451e2bc8c2b9" class="gbcg-tab-item gbcb-Kotlin">
-          <pre><code class="lang-Kotlin"><span class="hljs-variable"><span class="hljs-keyword">val</span> coord</span> = projection.fromScreenLocation(PointF(<span class="hljs-number">100</span>f, <span class="hljs-number">100</span>f))
+          <pre><code class="lang-Kotlin"><span class="hljs-keyword">val</span> coord = projection.fromScreenLocation(PointF(<span class="hljs-number">100f</span>, <span class="hljs-number">100f</span>))
 </code></pre>
         </div>
       </div>
     </div>
   </div>
-</div></p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xC9C0;&#xB3C4;&#xC758; <code>(37.5666102, 126.9783881)</code> &#xC9C0;&#xC810;&#xC744; &#xD654;&#xBA74; &#xC88C;&#xD45C;&#xB85C; &#xBCC0;&#xD658;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="5261a3ac79dc6ce9998d655296c6a7fd" class="gbcg gbcg-codegroup">
+</div><p></p>
+<p>다음은 지도의 <code>(37.5666102, 126.9783881)</code> 지점을 화면 좌표로 변환하는 예제입니다.</p>
+<p></p><div id="5261a3ac79dc6ce9998d655296c6a7fd" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-f8fc5e34f61037b852941be97e480f46" class="gbcg-selector gbcg-active" data-tab="0-f8fc5e34f61037b852941be97e480f46" data-tab-category="undefined">Java</a>
     <a id="select-1-04071759caaf3e5cc74a0d6c239807a9" class="gbcg-selector" data-tab="1-04071759caaf3e5cc74a0d6c239807a9" data-tab-category="undefined">Kotlin</a>
@@ -832,7 +831,7 @@ Toast.makeText(this,
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-f8fc5e34f61037b852941be97e480f46" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">PointF point = projection.toScreenLocation(<span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>));
+        <pre><code class="lang-Java"><span class="hljs-type">PointF</span> <span class="hljs-variable">point</span> <span class="hljs-operator">=</span> projection.toScreenLocation(<span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>));
 </code></pre>
       </div>
     </div>
@@ -840,24 +839,24 @@ Toast.makeText(this,
       <div>
         <h3 class="gbcg-tabname 0-f8fc5e34f61037b852941be97e480f46" id="java">Java</h3>
         <div id="0-f8fc5e34f61037b852941be97e480f46" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">PointF point = projection.toScreenLocation(<span class="hljs-keyword">new</span> LatLng(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>));
+          <pre><code class="lang-Java"><span class="hljs-type">PointF</span> <span class="hljs-variable">point</span> <span class="hljs-operator">=</span> projection.toScreenLocation(<span class="hljs-keyword">new</span> <span class="hljs-title class_">LatLng</span>(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>));
 </code></pre>
         </div>
       </div>
       <div>
         <h3 class="gbcg-tabname 1-04071759caaf3e5cc74a0d6c239807a9" id="kotlin">Kotlin</h3>
         <div id="1-04071759caaf3e5cc74a0d6c239807a9" class="gbcg-tab-item gbcb-Kotlin">
-          <pre><code class="lang-Kotlin"><span class="hljs-variable"><span class="hljs-keyword">val</span> point</span> = projection.toScreenLocation(LatLng(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>))
+          <pre><code class="lang-Kotlin"><span class="hljs-keyword">val</span> point = projection.toScreenLocation(LatLng(<span class="hljs-number">37.5666102</span>, <span class="hljs-number">126.9783881</span>))
 </code></pre>
         </div>
       </div>
     </div>
   </div>
-</div></p>
-<h3 id="&#xCD95;&#xCC99;">&#xCD95;&#xCC99;</h3>
-<p>&#xC9C0;&#xB3C4;&#xB294; 3&#xCC28;&#xC6D0;&#xC778; &#xC9C0;&#xAD6C;&#xC758; &#xD45C;&#xBA74;&#xC744; 2&#xCC28;&#xC6D0;&#xC73C;&#xB85C; &#xD45C;&#xD604;&#xD558;&#xB294; &#xAC83;&#xC774;&#xBBC0;&#xB85C; &#xC65C;&#xACE1;&#xC774; &#xBC1C;&#xC0DD;&#xD569;&#xB2C8;&#xB2E4;. &#xB124;&#xC774;&#xBC84; &#xC9C0;&#xB3C4; SDK&#xB294; <a href="https://en.wikipedia.org/wiki/Web_Mercator_projection" target="_blank">&#xC6F9; &#xBA54;&#xB974;&#xCE74;&#xD1A0;&#xB974; &#xD22C;&#xC601;&#xBC95;</a>&#xC744; &#xC0AC;&#xC6A9;&#xD574; &#xC9C0;&#xAD6C; &#xAD6C;&#xCCB4;&#xB97C; &#xD3C9;&#xBA74;&#xC73C;&#xB85C; &#xD45C;&#xD604;&#xD558;&#xAE30; &#xB54C;&#xBB38;&#xC5D0; &#xC90C; &#xB808;&#xBCA8;&#xBFD0;&#xB9CC; &#xC544;&#xB2C8;&#xB77C; &#xC704;&#xB3C4;&#xC5D0; &#xB530;&#xB77C;&#xC11C;&#xB3C4; &#xCD95;&#xCC99;&#xC774; &#xB2EC;&#xB77C;&#xC9D1;&#xB2C8;&#xB2E4;. <a href="ref://../reference/com/naver/maps/map/Projection.html#getMetersPerPixel%28%29" target="_blank"><code>getMetersPerPixel()</code></a> &#xB610;&#xB294; <a href="ref://../reference/com/naver/maps/map/Projection.html#getMetersPerDp%28%29" target="_blank"><code>getMetersPerDp()</code></a>&#xB97C; &#xC0AC;&#xC6A9;&#xD558;&#xBA74; &#xD604;&#xC7AC; &#xCE74;&#xBA54;&#xB77C;&#xAC00; &#xC704;&#xCE58;&#xD55C; &#xC9C0;&#xC810;&#xC758; &#xCD95;&#xCC99;&#xC744; &#xAC01;&#xAC01; &#xBBF8;&#xD130;/&#xD53D;&#xC140;, &#xBBF8;&#xD130;/DP &#xB2E8;&#xC704;&#xB85C; &#xC5BB;&#xC744; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xD604;&#xC7AC; &#xCE74;&#xBA54;&#xB77C;&#xAC00; &#xC704;&#xCE58;&#xD55C; &#xC9C0;&#xC810;&#xC758; &#xCD95;&#xCC99;&#xC744; &#xC5BB;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="7a05732729ffc165b35a28bbf2ecb7f5" class="gbcg gbcg-codegroup">
+</div><p></p>
+<h3 id="축척">축척</h3>
+<p>지도는 3차원인 지구의 표면을 2차원으로 표현하는 것이므로 왜곡이 발생합니다. 네이버 지도 SDK는 <a href="https://en.wikipedia.org/wiki/Web_Mercator_projection" target="_blank">웹 메르카토르 투영법</a>을 사용해 지구 구체를 평면으로 표현하기 때문에 줌 레벨뿐만 아니라 위도에 따라서도 축척이 달라집니다. <a href="ref://../reference/com/naver/maps/map/Projection.html#getMetersPerPixel%28%29" target="_blank"><code>getMetersPerPixel()</code></a> 또는 <a href="ref://../reference/com/naver/maps/map/Projection.html#getMetersPerDp%28%29" target="_blank"><code>getMetersPerDp()</code></a>를 사용하면 현재 카메라가 위치한 지점의 축척을 각각 미터/픽셀, 미터/DP 단위로 얻을 수 있습니다.</p>
+<p>다음은 현재 카메라가 위치한 지점의 축척을 얻는 예제입니다.</p>
+<p></p><div id="7a05732729ffc165b35a28bbf2ecb7f5" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-eced500114582a5d3aaf1a676f18f3d4" class="gbcg-selector gbcg-active" data-tab="0-eced500114582a5d3aaf1a676f18f3d4" data-tab-category="undefined">Java</a>
     <a id="select-1-61d86ad32fe8424ef9e4f9368c8803a6" class="gbcg-selector" data-tab="1-61d86ad32fe8424ef9e4f9368c8803a6" data-tab-category="undefined">Kotlin</a>
@@ -865,8 +864,8 @@ Toast.makeText(this,
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-eced500114582a5d3aaf1a676f18f3d4" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java"><span class="hljs-keyword">double</span> metersPerPixel = projection.getMetersPerPixel(); <span class="hljs-comment">// &#xBBF8;&#xD130;/&#xD53D;&#xC140; &#xB2E8;&#xC704;</span>
-<span class="hljs-keyword">double</span> metersPerDp = projection.getMetersPerDp();       <span class="hljs-comment">// &#xBBF8;&#xD130;/DP &#xB2E8;&#xC704;</span>
+        <pre><code class="lang-Java"><span class="hljs-type">double</span> <span class="hljs-variable">metersPerPixel</span> <span class="hljs-operator">=</span> projection.getMetersPerPixel(); <span class="hljs-comment">// 미터/픽셀 단위</span>
+<span class="hljs-type">double</span> <span class="hljs-variable">metersPerDp</span> <span class="hljs-operator">=</span> projection.getMetersPerDp();       <span class="hljs-comment">// 미터/DP 단위</span>
 </code></pre>
       </div>
     </div>
@@ -874,25 +873,25 @@ Toast.makeText(this,
       <div>
         <h3 class="gbcg-tabname 0-eced500114582a5d3aaf1a676f18f3d4" id="java">Java</h3>
         <div id="0-eced500114582a5d3aaf1a676f18f3d4" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java"><span class="hljs-keyword">double</span> metersPerPixel = projection.getMetersPerPixel(); <span class="hljs-comment">// &#xBBF8;&#xD130;/&#xD53D;&#xC140; &#xB2E8;&#xC704;</span>
-<span class="hljs-keyword">double</span> metersPerDp = projection.getMetersPerDp();       <span class="hljs-comment">// &#xBBF8;&#xD130;/DP &#xB2E8;&#xC704;</span>
+          <pre><code class="lang-Java"><span class="hljs-type">double</span> <span class="hljs-variable">metersPerPixel</span> <span class="hljs-operator">=</span> projection.getMetersPerPixel(); <span class="hljs-comment">// 미터/픽셀 단위</span>
+<span class="hljs-type">double</span> <span class="hljs-variable">metersPerDp</span> <span class="hljs-operator">=</span> projection.getMetersPerDp();       <span class="hljs-comment">// 미터/DP 단위</span>
 </code></pre>
         </div>
       </div>
       <div>
         <h3 class="gbcg-tabname 1-61d86ad32fe8424ef9e4f9368c8803a6" id="kotlin">Kotlin</h3>
         <div id="1-61d86ad32fe8424ef9e4f9368c8803a6" class="gbcg-tab-item gbcb-Kotlin">
-          <pre><code class="lang-Kotlin"><span class="hljs-variable"><span class="hljs-keyword">val</span> metersPerPixel</span> = projection.metersPerPixel <span class="hljs-comment">// &#xBBF8;&#xD130;/&#xD53D;&#xC140; &#xB2E8;&#xC704;</span>
-<span class="hljs-variable"><span class="hljs-keyword">val</span> metersPerDp</span> = projection.metersPerDp       <span class="hljs-comment">// &#xBBF8;&#xD130;/DP &#xB2E8;&#xC704;</span>
+          <pre><code class="lang-Kotlin"><span class="hljs-keyword">val</span> metersPerPixel = projection.metersPerPixel <span class="hljs-comment">// 미터/픽셀 단위</span>
+<span class="hljs-keyword">val</span> metersPerDp = projection.metersPerDp       <span class="hljs-comment">// 미터/DP 단위</span>
 </code></pre>
         </div>
       </div>
     </div>
   </div>
-</div></p>
-<p><a href="ref://../reference/com/naver/maps/map/Projection.html#getMetersPerPixel%28double%2Cdouble%29" target="_blank"><code>getMetersPerPixel(latitude, zoom)</code></a> &#xB610;&#xB294; <a href="ref://../reference/com/naver/maps/map/Projection.html#getMetersPerDp%28double%2Cdouble%29" target="_blank"><code>getMetersPerDp(latitude, zoom)</code></a>&#xB97C; &#xC0AC;&#xC6A9;&#xD558;&#xBA74; &#xD604;&#xC7AC; &#xCE74;&#xBA54;&#xB77C;&#xC758; &#xC704;&#xCE58;&#xC640; &#xBB34;&#xAD00;&#xD558;&#xAC8C; &#xD2B9;&#xC815;&#xD55C; &#xC704;&#xB3C4;&#xC640; &#xC90C; &#xB808;&#xBCA8;&#xC5D0;&#xC11C;&#xC758; &#xCD95;&#xCC99;&#xC744; &#xAD6C;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xD2B9;&#xD788; <code>getMetersPerDp</code>&#xB294; &#xC2A4;&#xD0DC;&#xD2F1; &#xBA54;&#xC11C;&#xB4DC;&#xC774;&#xBBC0;&#xB85C; &#xC9C0;&#xB3C4; &#xAC1D;&#xCCB4;&#xB97C; &#xC0DD;&#xC131;&#xD558;&#xC9C0; &#xC54A;&#xC544;&#xB3C4; &#xC0AC;&#xC6A9;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xB2E4;&#xC591;&#xD55C; &#xC704;&#xB3C4;&#xC640; &#xC90C; &#xB808;&#xBCA8;&#xC5D0;&#xC11C;&#xC758; &#xCD95;&#xCC99;&#xC744; &#xAD6C;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="33d6332f50df33dbdd58f0179ce1764d" class="gbcg gbcg-codegroup">
+</div><p></p>
+<p><a href="ref://../reference/com/naver/maps/map/Projection.html#getMetersPerPixel%28double%2Cdouble%29" target="_blank"><code>getMetersPerPixel(latitude, zoom)</code></a> 또는 <a href="ref://../reference/com/naver/maps/map/Projection.html#getMetersPerDp%28double%2Cdouble%29" target="_blank"><code>getMetersPerDp(latitude, zoom)</code></a>를 사용하면 현재 카메라의 위치와 무관하게 특정한 위도와 줌 레벨에서의 축척을 구할 수 있습니다. 특히 <code>getMetersPerDp</code>는 스태틱 메서드이므로 지도 객체를 생성하지 않아도 사용할 수 있습니다.</p>
+<p>다음은 다양한 위도와 줌 레벨에서의 축척을 구하는 예제입니다.</p>
+<p></p><div id="33d6332f50df33dbdd58f0179ce1764d" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-c9d243353f2f4f1f84979d08bbf08062" class="gbcg-selector gbcg-active" data-tab="0-c9d243353f2f4f1f84979d08bbf08062" data-tab-category="undefined">Java</a>
     <a id="select-1-9f1883a7eeaf81ea9084add6e9880d13" class="gbcg-selector" data-tab="1-9f1883a7eeaf81ea9084add6e9880d13" data-tab-category="undefined">Kotlin</a>
@@ -900,18 +899,18 @@ Toast.makeText(this,
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-c9d243353f2f4f1f84979d08bbf08062" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java"><span class="hljs-comment">// &#xC801;&#xB3C4;, &#xC90C; &#xB808;&#xBCA8; 10</span>
-<span class="hljs-keyword">double</span> metersPerPixel1 = projection.getMetersPerPixel(<span class="hljs-number">0</span>, <span class="hljs-number">10</span>);
+        <pre><code class="lang-Java"><span class="hljs-comment">// 적도, 줌 레벨 10</span>
+<span class="hljs-type">double</span> <span class="hljs-variable">metersPerPixel1</span> <span class="hljs-operator">=</span> projection.getMetersPerPixel(<span class="hljs-number">0</span>, <span class="hljs-number">10</span>);
 
-<span class="hljs-comment">// &#xC704;&#xB3C4; 35&#xB3C4;, &#xC90C; &#xB808;&#xBCA8; 10: &#xC801;&#xB3C4;&#xBCF4;&#xB2E4; &#xCD95;&#xCC99;&#xC774; &#xCEE4;&#xC9D0;</span>
-<span class="hljs-keyword">double</span> metersPerPixel2 = projection.getMetersPerPixel(<span class="hljs-number">35</span>, <span class="hljs-number">10</span>);
+<span class="hljs-comment">// 위도 35도, 줌 레벨 10: 적도보다 축척이 커짐</span>
+<span class="hljs-type">double</span> <span class="hljs-variable">metersPerPixel2</span> <span class="hljs-operator">=</span> projection.getMetersPerPixel(<span class="hljs-number">35</span>, <span class="hljs-number">10</span>);
 
-<span class="hljs-comment">// &#xC704;&#xB3C4; 35&#xB3C4;, &#xC90C; &#xB808;&#xBCA8; 14: &#xC90C; &#xB808;&#xBCA8; 10&#xBCF4;&#xB2E4; &#xCD95;&#xCC99;&#xC774; &#xCEE4;&#xC9D0;</span>
-<span class="hljs-keyword">double</span> metersPerPixel3 = projection.getMetersPerPixel(<span class="hljs-number">35</span>, <span class="hljs-number">14</span>);
+<span class="hljs-comment">// 위도 35도, 줌 레벨 14: 줌 레벨 10보다 축척이 커짐</span>
+<span class="hljs-type">double</span> <span class="hljs-variable">metersPerPixel3</span> <span class="hljs-operator">=</span> projection.getMetersPerPixel(<span class="hljs-number">35</span>, <span class="hljs-number">14</span>);
 
-<span class="hljs-comment">// &#xC801;&#xB3C4;, &#xC90C; &#xB808;&#xBCA8; 10, &#xBBF8;&#xD130;/DP &#xB2E8;&#xC704;</span>
-<span class="hljs-comment">// &#xC2A4;&#xD0DC;&#xD2F1; &#xBA54;&#xC11C;&#xB4DC;&#xC774;&#xBBC0;&#xB85C; &#xC778;&#xC2A4;&#xD134;&#xC2A4; &#xD544;&#xC694; &#xC5C6;&#xC74C;</span>
-<span class="hljs-keyword">double</span> metersPerDp1 = Projection.getMetersPerDp(<span class="hljs-number">0</span>, <span class="hljs-number">10</span>);
+<span class="hljs-comment">// 적도, 줌 레벨 10, 미터/DP 단위</span>
+<span class="hljs-comment">// 스태틱 메서드이므로 인스턴스 필요 없음</span>
+<span class="hljs-type">double</span> <span class="hljs-variable">metersPerDp1</span> <span class="hljs-operator">=</span> Projection.getMetersPerDp(<span class="hljs-number">0</span>, <span class="hljs-number">10</span>);
 </code></pre>
       </div>
     </div>
@@ -919,42 +918,42 @@ Toast.makeText(this,
       <div>
         <h3 class="gbcg-tabname 0-c9d243353f2f4f1f84979d08bbf08062" id="java">Java</h3>
         <div id="0-c9d243353f2f4f1f84979d08bbf08062" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java"><span class="hljs-comment">// &#xC801;&#xB3C4;, &#xC90C; &#xB808;&#xBCA8; 10</span>
-<span class="hljs-keyword">double</span> metersPerPixel1 = projection.getMetersPerPixel(<span class="hljs-number">0</span>, <span class="hljs-number">10</span>);
+          <pre><code class="lang-Java"><span class="hljs-comment">// 적도, 줌 레벨 10</span>
+<span class="hljs-type">double</span> <span class="hljs-variable">metersPerPixel1</span> <span class="hljs-operator">=</span> projection.getMetersPerPixel(<span class="hljs-number">0</span>, <span class="hljs-number">10</span>);
 
-<span class="hljs-comment">// &#xC704;&#xB3C4; 35&#xB3C4;, &#xC90C; &#xB808;&#xBCA8; 10: &#xC801;&#xB3C4;&#xBCF4;&#xB2E4; &#xCD95;&#xCC99;&#xC774; &#xCEE4;&#xC9D0;</span>
-<span class="hljs-keyword">double</span> metersPerPixel2 = projection.getMetersPerPixel(<span class="hljs-number">35</span>, <span class="hljs-number">10</span>);
+<span class="hljs-comment">// 위도 35도, 줌 레벨 10: 적도보다 축척이 커짐</span>
+<span class="hljs-type">double</span> <span class="hljs-variable">metersPerPixel2</span> <span class="hljs-operator">=</span> projection.getMetersPerPixel(<span class="hljs-number">35</span>, <span class="hljs-number">10</span>);
 
-<span class="hljs-comment">// &#xC704;&#xB3C4; 35&#xB3C4;, &#xC90C; &#xB808;&#xBCA8; 14: &#xC90C; &#xB808;&#xBCA8; 10&#xBCF4;&#xB2E4; &#xCD95;&#xCC99;&#xC774; &#xCEE4;&#xC9D0;</span>
-<span class="hljs-keyword">double</span> metersPerPixel3 = projection.getMetersPerPixel(<span class="hljs-number">35</span>, <span class="hljs-number">14</span>);
+<span class="hljs-comment">// 위도 35도, 줌 레벨 14: 줌 레벨 10보다 축척이 커짐</span>
+<span class="hljs-type">double</span> <span class="hljs-variable">metersPerPixel3</span> <span class="hljs-operator">=</span> projection.getMetersPerPixel(<span class="hljs-number">35</span>, <span class="hljs-number">14</span>);
 
-<span class="hljs-comment">// &#xC801;&#xB3C4;, &#xC90C; &#xB808;&#xBCA8; 10, &#xBBF8;&#xD130;/DP &#xB2E8;&#xC704;</span>
-<span class="hljs-comment">// &#xC2A4;&#xD0DC;&#xD2F1; &#xBA54;&#xC11C;&#xB4DC;&#xC774;&#xBBC0;&#xB85C; &#xC778;&#xC2A4;&#xD134;&#xC2A4; &#xD544;&#xC694; &#xC5C6;&#xC74C;</span>
-<span class="hljs-keyword">double</span> metersPerDp1 = Projection.getMetersPerDp(<span class="hljs-number">0</span>, <span class="hljs-number">10</span>);
+<span class="hljs-comment">// 적도, 줌 레벨 10, 미터/DP 단위</span>
+<span class="hljs-comment">// 스태틱 메서드이므로 인스턴스 필요 없음</span>
+<span class="hljs-type">double</span> <span class="hljs-variable">metersPerDp1</span> <span class="hljs-operator">=</span> Projection.getMetersPerDp(<span class="hljs-number">0</span>, <span class="hljs-number">10</span>);
 </code></pre>
         </div>
       </div>
       <div>
         <h3 class="gbcg-tabname 1-9f1883a7eeaf81ea9084add6e9880d13" id="kotlin">Kotlin</h3>
         <div id="1-9f1883a7eeaf81ea9084add6e9880d13" class="gbcg-tab-item gbcb-Kotlin">
-          <pre><code class="lang-Kotlin"><span class="hljs-comment">// &#xC801;&#xB3C4;, &#xC90C; &#xB808;&#xBCA8; 10</span>
-<span class="hljs-variable"><span class="hljs-keyword">val</span> metersPerPixel1</span> = projection.getMetersPerPixel(<span class="hljs-number">0.0</span>, <span class="hljs-number">10.0</span>)
+          <pre><code class="lang-Kotlin"><span class="hljs-comment">// 적도, 줌 레벨 10</span>
+<span class="hljs-keyword">val</span> metersPerPixel1 = projection.getMetersPerPixel(<span class="hljs-number">0.0</span>, <span class="hljs-number">10.0</span>)
 
-<span class="hljs-comment">// &#xC704;&#xB3C4; 35&#xB3C4;, &#xC90C; &#xB808;&#xBCA8; 10: &#xC801;&#xB3C4;&#xBCF4;&#xB2E4; &#xCD95;&#xCC99;&#xC774; &#xCEE4;&#xC9D0;</span>
-<span class="hljs-variable"><span class="hljs-keyword">val</span> metersPerPixel2</span> = projection.getMetersPerPixel(<span class="hljs-number">35.0</span>, <span class="hljs-number">10.0</span>)
+<span class="hljs-comment">// 위도 35도, 줌 레벨 10: 적도보다 축척이 커짐</span>
+<span class="hljs-keyword">val</span> metersPerPixel2 = projection.getMetersPerPixel(<span class="hljs-number">35.0</span>, <span class="hljs-number">10.0</span>)
 
-<span class="hljs-comment">// &#xC704;&#xB3C4; 35&#xB3C4;, &#xC90C; &#xB808;&#xBCA8; 14: &#xC90C; &#xB808;&#xBCA8; 10&#xBCF4;&#xB2E4; &#xCD95;&#xCC99;&#xC774; &#xCEE4;&#xC9D0;</span>
-<span class="hljs-variable"><span class="hljs-keyword">val</span> metersPerPixel3</span> = projection.getMetersPerPixel(<span class="hljs-number">35.0</span>, <span class="hljs-number">14.0</span>)
+<span class="hljs-comment">// 위도 35도, 줌 레벨 14: 줌 레벨 10보다 축척이 커짐</span>
+<span class="hljs-keyword">val</span> metersPerPixel3 = projection.getMetersPerPixel(<span class="hljs-number">35.0</span>, <span class="hljs-number">14.0</span>)
 
-<span class="hljs-comment">// &#xC801;&#xB3C4;, &#xC90C; &#xB808;&#xBCA8; 10, &#xBBF8;&#xD130;/DP &#xB2E8;&#xC704;</span>
-<span class="hljs-comment">// &#xC2A4;&#xD0DC;&#xD2F1; &#xBA54;&#xC11C;&#xB4DC;&#xC774;&#xBBC0;&#xB85C; &#xC778;&#xC2A4;&#xD134;&#xC2A4; &#xD544;&#xC694; &#xC5C6;&#xC74C;</span>
-<span class="hljs-variable"><span class="hljs-keyword">val</span> metersPerDp1</span> = Projection.getMetersPerDp(<span class="hljs-number">0</span>, <span class="hljs-number">10</span>)
+<span class="hljs-comment">// 적도, 줌 레벨 10, 미터/DP 단위</span>
+<span class="hljs-comment">// 스태틱 메서드이므로 인스턴스 필요 없음</span>
+<span class="hljs-keyword">val</span> metersPerDp1 = Projection.getMetersPerDp(<span class="hljs-number">0</span>, <span class="hljs-number">10</span>)
 </code></pre>
         </div>
       </div>
     </div>
   </div>
-</div></p>
+</div><p></p>
 
                                 
                                 </section>
@@ -994,12 +993,56 @@ Toast.makeText(this,
     <script>
         var gitbook = gitbook || [];
         gitbook.push(function() {
-            gitbook.page.hasChanged({"page":{"title":"카메라와 투영","level":"1.5.1","depth":2,"next":{"title":"카메라 이동","level":"1.5.2","depth":2,"path":"3-2.md","ref":"3-2.md","articles":[]},"previous":{"title":"카메라","level":"1.5","depth":1,"ref":"","articles":[{"title":"카메라와 투영","level":"1.5.1","depth":2,"path":"3-1.md","ref":"3-1.md","articles":[]},{"title":"카메라 이동","level":"1.5.2","depth":2,"path":"3-2.md","ref":"3-2.md","articles":[]}]},"dir":"ltr"},"config":{"plugins":["otherlink","codegroup"],"styles":{"pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css","website":"styles/website.css"},"pluginsConfig":{"otherlink":{},"codegroup":{"defaultTabName":"Code","rememberTabs":"false","tabNameSeperator":"::"},"highlight":{},"search":{},"lunr":{"maxIndexSize":1000000,"ignoreSpecialCharacters":false},"sharing":{"facebook":true,"twitter":true,"google":false,"weibo":false,"instapaper":false,"vk":false,"all":["facebook","google","twitter","weibo","instapaper"]},"fontsettings":{"theme":"white","family":"sans","size":2},"theme-default":{"styles":{"pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css","website":"styles/website.css"},"showLevel":false}},"theme":"default","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56}},"structure":{"langs":"LANGS.md","readme":"home.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"네이버 지도 안드로이드 SDK","gitbook":"*"},"file":{"path":"3-1.md","mtime":"2026-11-09T00:10:36.648Z","type":"markdown"},"gitbook":{"version":"3.2.3","time":"2026-11-09T00:10:38.942Z"},"basePath":".","book":{"language":""}});
+            gitbook.page.hasChanged({"page":{"title":"카메라와 투영","level":"1.5.1","depth":2,"next":{"title":"카메라 이동","level":"1.5.2","depth":2,"path":"3-2.md","ref":"3-2.md","articles":[]},"previous":{"title":"카메라","level":"1.5","depth":1,"ref":"","articles":[{"title":"카메라와 투영","level":"1.5.1","depth":2,"path":"3-1.md","ref":"3-1.md","articles":[]},{"title":"카메라 이동","level":"1.5.2","depth":2,"path":"3-2.md","ref":"3-2.md","articles":[]}]},"dir":"ltr"},"config":{"plugins":["otherlink","codegroup","sharing","br-end-tag"],"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"pluginsConfig":{"search":{},"otherlink":{},"br-end-tag":{},"lunr":{"maxIndexSize":1000000,"ignoreSpecialCharacters":false},"codegroup":{"defaultTabName":"Code","rememberTabs":"false","tabNameSeperator":"::"},"fontsettings":{"theme":"white","family":"sans","size":2},"highlight":{},"sharing":{"facebook":true,"twitter":true,"google":false,"weibo":false,"instapaper":false,"vk":false,"all":["facebook","google","twitter","weibo","instapaper"]},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"home.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"네이버 지도 안드로이드 SDK","gitbook":"*"},"file":{"path":"3-1.md","mtime":"2026-12-24T02:44:22.992Z","type":"markdown"},"gitbook":{"version":"6.2.2","time":"2026-12-24T02:44:25.512Z"},"basePath":".","book":{"language":""}});
         });
     </script>
 </div>
 
         
+    <noscript>
+        <style>
+            .honkit-cloak {
+                display: block !important;
+            }
+        </style>
+    </noscript>
+    <script>
+        // Restore sidebar state as critical path for prevent layout shift
+        function __init__getSidebarState(defaultValue){
+            var baseKey = "";
+            var key = baseKey + ":sidebar";
+            try {
+                var value = localStorage[key];
+                if (value === undefined) {
+                    return defaultValue;
+                }
+                var parsed = JSON.parse(value);
+                return parsed == null ? defaultValue : parsed;
+            } catch (e) {
+                return defaultValue;
+            }
+        }
+        function __init__restoreLastSidebarState() {
+            var isMobile = window.matchMedia("(max-width: 600px)").matches;
+            if (isMobile) {
+                // Init last state if not mobile
+                return;
+            }
+            var sidebarState = __init__getSidebarState(true);
+            var book = document.querySelector(".book");
+            // Show sidebar if it enabled
+            if (sidebarState && book) {
+                book.classList.add("without-animation", "with-summary");
+            }
+        }
+
+        try {
+            __init__restoreLastSidebarState();
+        } finally {
+            var book = document.querySelector(".book");
+            book.classList.remove("honkit-cloak");
+        }
+    </script>
     <script src="gitbook/gitbook.js"></script>
     <script src="gitbook/theme.js"></script>
     
@@ -1009,6 +1052,10 @@ Toast.makeText(this,
     
         
         <script src="gitbook/gitbook-plugin-codegroup/code.group.js"></script>
+        
+    
+        
+        <script src="gitbook/gitbook-plugin-sharing/buttons.js"></script>
         
     
         
@@ -1028,11 +1075,7 @@ Toast.makeText(this,
         
     
         
-        <script src="gitbook/gitbook-plugin-sharing/buttons.js"></script>
-        
-    
-        
-        <script src="gitbook/gitbook-plugin-fontsettings/fontsettings.js"></script>
+        <script src="gitbook/@honkit/honkit-plugin-fontsettings/fontsettings.js"></script>
         
     
 

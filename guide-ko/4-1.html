@@ -3,11 +3,10 @@
 <html lang="" >
     <head>
         <meta charset="UTF-8">
-        <meta content="text/html; charset=utf-8" http-equiv="Content-Type">
         <title>사용자 인터페이스 · 네이버 지도 안드로이드 SDK</title>
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />
         <meta name="description" content="">
-        <meta name="generator" content="GitBook 3.2.3">
+        <meta name="generator" content="HonKit 6.2.2">
         
         
         
@@ -21,7 +20,7 @@
                 
             
                 
-                <link rel="stylesheet" href="gitbook/gitbook-plugin-highlight/website.css">
+                <link rel="stylesheet" href="gitbook/@honkit/honkit-plugin-highlight/website.css">
                 
             
                 
@@ -29,7 +28,7 @@
                 
             
                 
-                <link rel="stylesheet" href="gitbook/gitbook-plugin-fontsettings/website.css">
+                <link rel="stylesheet" href="gitbook/@honkit/honkit-plugin-fontsettings/website.css">
                 
             
         
@@ -68,7 +67,7 @@
     </head>
     <body>
         
-<div class="book">
+<div class="book honkit-cloak">
     <div class="book-summary">
         
             
@@ -525,8 +524,8 @@
     <li class="divider"></li>
 
     <li>
-        <a href="https://www.gitbook.com" target="blank" class="gitbook-link">
-            Published with GitBook
+        <a href="https://github.com/honkit/honkit" target="blank" class="gitbook-link">
+            Published with HonKit
         </a>
     </li>
 </ul>
@@ -564,14 +563,14 @@
     
                                 <section class="normal markdown-section">
                                 
-                                <h1 id="&#xC0AC;&#xC6A9;&#xC790;-&#xC778;&#xD130;&#xD398;&#xC774;&#xC2A4;">&#xC0AC;&#xC6A9;&#xC790; &#xC778;&#xD130;&#xD398;&#xC774;&#xC2A4;</h1>
-<p>&#xC0AC;&#xC6A9;&#xC790;&#xB294; &#xCEE8;&#xD2B8;&#xB864;, &#xC81C;&#xC2A4;&#xCC98; &#xB4F1; &#xB2E4;&#xC591;&#xD55C; &#xBC29;&#xBC95;&#xC73C;&#xB85C; &#xC9C0;&#xB3C4;&#xC640; &#xC0C1;&#xD638;&#xC791;&#xC6A9;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xAC1C;&#xBC1C;&#xC790;&#xB294; &#xC0AC;&#xC6A9;&#xC790;&#xAC00; &#xC9C0;&#xB3C4;&#xC640; &#xC0C1;&#xD638;&#xC791;&#xC6A9;&#xD558;&#xB294; &#xBC29;&#xBC95;&#xC744; &#xC81C;&#xC5B4;&#xD558;&#xACE0;, UI &#xC774;&#xBCA4;&#xD2B8;&#xB97C; &#xCC98;&#xB9AC;&#xD574; &#xC54C;&#xB9DE;&#xC740; &#xD53C;&#xB4DC;&#xBC31;&#xC744; &#xC904; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<h2 id="ui-&#xC124;&#xC815;">UI &#xC124;&#xC815;</h2>
-<p><a href="ref://../reference/com/naver/maps/map/UiSettings.html" target="_blank"><code>UiSettings</code></a>&#xB294; UI&#xC640; &#xAD00;&#xB828;&#xB41C; &#xC124;&#xC815;&#xC744; &#xB2F4;&#xB2F9;&#xD558;&#xB294; &#xD074;&#xB798;&#xC2A4;&#xC785;&#xB2C8;&#xB2E4;. <code>UiSettings</code>&#xC758; &#xC18D;&#xC131;&#xC744; &#xBCC0;&#xACBD;&#xD558;&#xBA74; &#xCEE8;&#xD2B8;&#xB864;, &#xC81C;&#xC2A4;&#xCC98; &#xB4F1; UI&#xC640; &#xAD00;&#xB828;&#xB41C; &#xC694;&#xC18C;&#xB97C; &#xC81C;&#xC5B4;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<h3 id="&#xAC1D;&#xCCB4;-&#xC811;&#xADFC;">&#xAC1D;&#xCCB4; &#xC811;&#xADFC;</h3>
-<p><code>UiSettings</code> &#xD074;&#xB798;&#xC2A4;&#xC758; &#xC778;&#xC2A4;&#xD134;&#xC2A4;&#xB294; &#xC9C1;&#xC811; &#xC0DD;&#xC131;&#xD560; &#xC218; &#xC5C6;&#xACE0; <a href="ref://../reference/com/naver/maps/map/NaverMap.html#getUiSettings%28%29" target="_blank"><code>NaverMap.getUiSettings()</code></a>&#xB97C; &#xD638;&#xCD9C;&#xD574; &#xAC00;&#xC838;&#xC640;&#xC57C; &#xD569;&#xB2C8;&#xB2E4;. &#xD558;&#xB098;&#xC758; <code>UiSettings</code> &#xC778;&#xC2A4;&#xD134;&#xC2A4;&#xB294; &#xD558;&#xB098;&#xC758; <code>NaverMap</code> &#xC778;&#xC2A4;&#xD134;&#xC2A4;&#xC640; 1:1&#xB85C; &#xB300;&#xC751;&#xB429;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; <code>NaverMap</code>&#xC73C;&#xB85C;&#xBD80;&#xD130; <code>UiSettings</code> &#xC778;&#xC2A4;&#xD134;&#xC2A4;&#xB97C; &#xAC00;&#xC838;&#xC624;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="72c2f7cd494d5afccb3bd76800ca11eb" class="gbcg gbcg-codegroup">
+                                <h1 id="사용자-인터페이스">사용자 인터페이스</h1>
+<p>사용자는 컨트롤, 제스처 등 다양한 방법으로 지도와 상호작용할 수 있습니다. 개발자는 사용자가 지도와 상호작용하는 방법을 제어하고, UI 이벤트를 처리해 알맞은 피드백을 줄 수 있습니다.</p>
+<h2 id="ui-설정">UI 설정</h2>
+<p><a href="ref://../reference/com/naver/maps/map/UiSettings.html" target="_blank"><code>UiSettings</code></a>는 UI와 관련된 설정을 담당하는 클래스입니다. <code>UiSettings</code>의 속성을 변경하면 컨트롤, 제스처 등 UI와 관련된 요소를 제어할 수 있습니다.</p>
+<h3 id="객체-접근">객체 접근</h3>
+<p><code>UiSettings</code> 클래스의 인스턴스는 직접 생성할 수 없고 <a href="ref://../reference/com/naver/maps/map/NaverMap.html#getUiSettings%28%29" target="_blank"><code>NaverMap.getUiSettings()</code></a>를 호출해 가져와야 합니다. 하나의 <code>UiSettings</code> 인스턴스는 하나의 <code>NaverMap</code> 인스턴스와 1:1로 대응됩니다.</p>
+<p>다음은 <code>NaverMap</code>으로부터 <code>UiSettings</code> 인스턴스를 가져오는 예제입니다.</p>
+<p></p><div id="72c2f7cd494d5afccb3bd76800ca11eb" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-2d05a9933cdfd31cf269a6e31a624c5f" class="gbcg-selector gbcg-active" data-tab="0-2d05a9933cdfd31cf269a6e31a624c5f" data-tab-category="undefined">Java</a>
     <a id="select-1-3cdbd5048b7b41714ac7b1ca23ac2d74" class="gbcg-selector" data-tab="1-3cdbd5048b7b41714ac7b1ca23ac2d74" data-tab-category="undefined">Kotlin</a>
@@ -579,7 +578,7 @@
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-2d05a9933cdfd31cf269a6e31a624c5f" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">UiSettings uiSettings = naverMap.getUiSettings();
+        <pre><code class="lang-Java"><span class="hljs-type">UiSettings</span> <span class="hljs-variable">uiSettings</span> <span class="hljs-operator">=</span> naverMap.getUiSettings();
 </code></pre>
       </div>
     </div>
@@ -587,53 +586,53 @@
       <div>
         <h3 class="gbcg-tabname 0-2d05a9933cdfd31cf269a6e31a624c5f" id="java">Java</h3>
         <div id="0-2d05a9933cdfd31cf269a6e31a624c5f" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">UiSettings uiSettings = naverMap.getUiSettings();
+          <pre><code class="lang-Java"><span class="hljs-type">UiSettings</span> <span class="hljs-variable">uiSettings</span> <span class="hljs-operator">=</span> naverMap.getUiSettings();
 </code></pre>
         </div>
       </div>
       <div>
         <h3 class="gbcg-tabname 1-3cdbd5048b7b41714ac7b1ca23ac2d74" id="kotlin">Kotlin</h3>
         <div id="1-3cdbd5048b7b41714ac7b1ca23ac2d74" class="gbcg-tab-item gbcb-Kotlin">
-          <pre><code class="lang-Kotlin"><span class="hljs-variable"><span class="hljs-keyword">val</span> uiSettings</span> = naverMap.uiSettings
+          <pre><code class="lang-Kotlin"><span class="hljs-keyword">val</span> uiSettings = naverMap.uiSettings
 </code></pre>
         </div>
       </div>
     </div>
   </div>
-</div></p>
-<h3 id="&#xCEE8;&#xD2B8;&#xB864;">&#xCEE8;&#xD2B8;&#xB864;</h3>
-<p>&#xCEE8;&#xD2B8;&#xB864;&#xC740; &#xC9C0;&#xB3C4;&#xC5D0; &#xB300;&#xD55C; &#xC815;&#xBCF4; &#xBC0F; &#xAC04;&#xB2E8;&#xD55C; &#xC870;&#xC791; &#xAE30;&#xB2A5;&#xC744; &#xC81C;&#xACF5;&#xD558;&#xB294; &#xC9C0;&#xB3C4; &#xC704; &#xBC84;&#xD2BC;&#xC744; &#xC758;&#xBBF8;&#xD569;&#xB2C8;&#xB2E4;. &#xB124;&#xC774;&#xBC84; &#xC9C0;&#xB3C4; SDK&#xB294; &#xB2E4;&#xC74C;&#xACFC; &#xAC19;&#xC740; &#xC5EC;&#xC12F; &#xAC00;&#xC9C0; &#xCEE8;&#xD2B8;&#xB864;&#xC744; &#xC81C;&#xACF5;&#xD569;&#xB2C8;&#xB2E4;.</p>
+</div><p></p>
+<h3 id="컨트롤">컨트롤</h3>
+<p>컨트롤은 지도에 대한 정보 및 간단한 조작 기능을 제공하는 지도 위 버튼을 의미합니다. 네이버 지도 SDK는 다음과 같은 여섯 가지 컨트롤을 제공합니다.</p>
 <ul>
-<li>&#xB098;&#xCE68;&#xBC18;: &#xCE74;&#xBA54;&#xB77C;&#xC758; &#xD68C;&#xC804; &#xBC0F; &#xD2F8;&#xD2B8; &#xC0C1;&#xD0DC;&#xB97C; &#xD45C;&#xD604;&#xD569;&#xB2C8;&#xB2E4;. &#xD074;&#xB9AD;&#xD558;&#xBA74; &#xCE74;&#xBA54;&#xB77C;&#xC758; &#xBCA0;&#xC5B4;&#xB9C1;&#xACFC; &#xD2F8;&#xD2B8;&#xAC00; 0&#xC73C;&#xB85C; &#xCD08;&#xAE30;&#xD654;&#xB429;&#xB2C8;&#xB2E4;. &#xBCA0;&#xC5B4;&#xB9C1;&#xACFC; &#xD2F8;&#xD2B8;&#xAC00; 0&#xC774; &#xB418;&#xBA74; &#xC790;&#xB3D9;&#xC73C;&#xB85C; &#xC0AC;&#xB77C;&#xC9D1;&#xB2C8;&#xB2E4;. <a href="ref://../reference/com/naver/maps/map/UiSettings.html#setCompassEnabled%28boolean%29" target="_blank"><code>compassEnabled</code></a> &#xC18D;&#xC131;&#xC73C;&#xB85C; &#xD65C;&#xC131;&#xD654; &#xC5EC;&#xBD80;&#xB97C; &#xC9C0;&#xC815;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;.</li>
+<li>나침반: 카메라의 회전 및 틸트 상태를 표현합니다. 클릭하면 카메라의 베어링과 틸트가 0으로 초기화됩니다. 베어링과 틸트가 0이 되면 자동으로 사라집니다. <a href="ref://../reference/com/naver/maps/map/UiSettings.html#setCompassEnabled%28boolean%29" target="_blank"><code>compassEnabled</code></a> 속성으로 활성화 여부를 지정할 수 있습니다.</li>
 </ul>
-<p><img src="../assets/4-compass.png" alt="&#xB098;&#xCE68;&#xBC18;"></p>
+<p><img src="../assets/4-compass.png" alt="나침반"></img></p>
 <ul>
-<li>&#xCD95;&#xCC99; &#xBC14;: &#xC9C0;&#xB3C4;&#xC758; &#xCD95;&#xCC99;&#xC744; &#xD45C;&#xD604;&#xD569;&#xB2C8;&#xB2E4;. &#xC9C0;&#xB3C4;&#xB97C; &#xC870;&#xC791;&#xD558;&#xB294; &#xAE30;&#xB2A5;&#xC740; &#xC5C6;&#xC2B5;&#xB2C8;&#xB2E4;. <a href="ref://../reference/com/naver/maps/map/UiSettings.html#setScaleBarEnabled%28boolean%29" target="_blank"><code>scaleBarEnabled</code></a> &#xC18D;&#xC131;&#xC73C;&#xB85C; &#xD65C;&#xC131;&#xD654; &#xC5EC;&#xBD80;&#xB97C; &#xC9C0;&#xC815;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;.</li>
+<li>축척 바: 지도의 축척을 표현합니다. 지도를 조작하는 기능은 없습니다. <a href="ref://../reference/com/naver/maps/map/UiSettings.html#setScaleBarEnabled%28boolean%29" target="_blank"><code>scaleBarEnabled</code></a> 속성으로 활성화 여부를 지정할 수 있습니다.</li>
 </ul>
-<p><img src="../assets/4-scale-bar.png" alt="&#xCD95;&#xCC99; &#xBC14;"></p>
+<p><img src="../assets/4-scale-bar.png" alt="축척 바"></img></p>
 <ul>
-<li>&#xC90C; &#xBC84;&#xD2BC;: &#xD074;&#xB9AD;&#xD558;&#xBA74; &#xC9C0;&#xB3C4;&#xC758; &#xC90C; &#xB808;&#xBCA8;&#xC744; 1&#xC529; &#xC99D;&#xAC00; &#xB610;&#xB294; &#xAC10;&#xC18C;&#xD569;&#xB2C8;&#xB2E4;. <a href="ref://../reference/com/naver/maps/map/UiSettings.html#setZoomButtonEnabled%28boolean%29" target="_blank"><code>zoomButtonEnabled</code></a> &#xC18D;&#xC131;&#xC73C;&#xB85C; &#xD65C;&#xC131;&#xD654; &#xC5EC;&#xBD80;&#xB97C; &#xC9C0;&#xC815;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;.</li>
+<li>줌 버튼: 클릭하면 지도의 줌 레벨을 1씩 증가 또는 감소합니다. <a href="ref://../reference/com/naver/maps/map/UiSettings.html#setZoomButtonEnabled%28boolean%29" target="_blank"><code>zoomButtonEnabled</code></a> 속성으로 활성화 여부를 지정할 수 있습니다.</li>
 </ul>
-<p><img src="../assets/4-zoom-button.png" alt="&#xC90C; &#xBC84;&#xD2BC;"></p>
+<p><img src="../assets/4-zoom-button.png" alt="줌 버튼"></img></p>
 <ul>
-<li>&#xC2E4;&#xB0B4;&#xC9C0;&#xB3C4; &#xCE35; &#xD53C;&#xCEE4;: &#xB178;&#xCD9C; &#xC911;&#xC778; &#xC2E4;&#xB0B4;&#xC9C0;&#xB3C4; &#xAD6C;&#xC5ED;&#xC758; &#xCE35; &#xC815;&#xBCF4;&#xB97C; &#xD45C;&#xD604;&#xD569;&#xB2C8;&#xB2E4;. &#xCE35;&#xC744; &#xC120;&#xD0DD;&#xD558;&#xBA74; &#xD574;&#xB2F9; &#xCE35;&#xC758; &#xC2E4;&#xB0B4;&#xC9C0;&#xB3C4;&#xAC00; &#xB178;&#xCD9C;&#xB429;&#xB2C8;&#xB2E4;. &#xC2E4;&#xB0B4;&#xC9C0;&#xB3C4;&#xAC00; &#xBCF4;&#xC774;&#xB294; &#xC0C1;&#xD669;&#xC5D0;&#xB9CC; &#xB098;&#xD0C0;&#xB0A9;&#xB2C8;&#xB2E4;. <a href="ref://../reference/com/naver/maps/map/UiSettings.html#setIndoorLevelPickerEnabled%28boolean%29" target="_blank"><code>indoorLevelPickerEnabled</code></a> &#xC18D;&#xC131;&#xC73C;&#xB85C; &#xD65C;&#xC131;&#xD654; &#xC5EC;&#xBD80;&#xB97C; &#xC9C0;&#xC815;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;.</li>
+<li>실내지도 층 피커: 노출 중인 실내지도 구역의 층 정보를 표현합니다. 층을 선택하면 해당 층의 실내지도가 노출됩니다. 실내지도가 보이는 상황에만 나타납니다. <a href="ref://../reference/com/naver/maps/map/UiSettings.html#setIndoorLevelPickerEnabled%28boolean%29" target="_blank"><code>indoorLevelPickerEnabled</code></a> 속성으로 활성화 여부를 지정할 수 있습니다.</li>
 </ul>
-<p><img src="../assets/4-indoor-panel.png" alt="&#xC2E4;&#xB0B4;&#xC9C0;&#xB3C4; &#xCE35; &#xD328;&#xB110;"></p>
+<p><img src="../assets/4-indoor-panel.png" alt="실내지도 층 패널"></img></p>
 <ul>
-<li>&#xD604;&#xC704;&#xCE58; &#xBC84;&#xD2BC;: &#xC704;&#xCE58; &#xCD94;&#xC801; &#xBAA8;&#xB4DC;&#xB97C; &#xD45C;&#xD604;&#xD569;&#xB2C8;&#xB2E4;. &#xD074;&#xB9AD;&#xD558;&#xBA74; &#xBAA8;&#xB4DC;&#xAC00; &#xBCC0;&#xACBD;&#xB429;&#xB2C8;&#xB2E4;. <a href="ref://../reference/com/naver/maps/map/UiSettings.html#setLocationButtonEnabled%28boolean%29" target="_blank"><code>locationButtonEnabled</code></a> &#xC18D;&#xC131;&#xC73C;&#xB85C; &#xD65C;&#xC131;&#xD654; &#xC5EC;&#xBD80;&#xB97C; &#xC9C0;&#xC815;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xB2E8;, &#xD604;&#xC704;&#xCE58; &#xBC84;&#xD2BC;&#xC744; &#xD65C;&#xC131;&#xD654;&#xD558;&#xB354;&#xB77C;&#xB3C4; <a href="ref://../reference/com/naver/maps/map/LocationSource.html" target="_blank"><code>LocationSource</code></a>&#xAC00; &#xC9C0;&#xC815;&#xB418;&#xC9C0; &#xC54A;&#xC73C;&#xBA74; &#xCEE8;&#xD2B8;&#xB864;&#xC744; &#xD074;&#xB9AD;&#xD558;&#xB354;&#xB77C;&#xB3C4; &#xC704;&#xCE58; &#xCD94;&#xC801; &#xAE30;&#xB2A5;&#xC774; &#xB3D9;&#xC791;&#xD558;&#xC9C0; &#xC54A;&#xC2B5;&#xB2C8;&#xB2E4;. &#xC790;&#xC138;&#xD55C; &#xB0B4;&#xC6A9;&#xC740; <a href="4-2.html">&#xC704;&#xCE58;</a> &#xBB38;&#xC11C;&#xB97C; &#xCC38;&#xACE0;&#xD558;&#xC138;&#xC694;.</li>
+<li>현위치 버튼: 위치 추적 모드를 표현합니다. 클릭하면 모드가 변경됩니다. <a href="ref://../reference/com/naver/maps/map/UiSettings.html#setLocationButtonEnabled%28boolean%29" target="_blank"><code>locationButtonEnabled</code></a> 속성으로 활성화 여부를 지정할 수 있습니다. 단, 현위치 버튼을 활성화하더라도 <a href="ref://../reference/com/naver/maps/map/LocationSource.html" target="_blank"><code>LocationSource</code></a>가 지정되지 않으면 컨트롤을 클릭하더라도 위치 추적 기능이 동작하지 않습니다. 자세한 내용은 <a href="4-2.html">위치</a> 문서를 참고하세요.</li>
 </ul>
-<p><img src="../assets/4-current-location.png" alt="&#xD604;&#xC704;&#xCE58; &#xBC84;&#xD2BC;"></p>
+<p><img src="../assets/4-current-location.png" alt="현위치 버튼"></img></p>
 <ul>
-<li>&#xB124;&#xC774;&#xBC84; &#xB85C;&#xACE0;: &#xD074;&#xB9AD;&#xD558;&#xBA74; &#xBC94;&#xB840;, &#xBC95;&#xC801; &#xACF5;&#xC9C0;, &#xC624;&#xD508;&#xC18C;&#xC2A4; &#xB77C;&#xC774;&#xC120;&#xC2A4;&#xB97C; &#xBCF4;&#xC5EC;&#xC8FC;&#xB294; &#xB2E4;&#xC774;&#xC5BC;&#xB85C;&#xADF8;&#xAC00; &#xC5F4;&#xB9BD;&#xB2C8;&#xB2E4;. &#xB124;&#xC774;&#xBC84; &#xB85C;&#xACE0;&#xB294; &#xBE44;&#xD65C;&#xC131;&#xD654;&#xD560; &#xC218; &#xC5C6;&#xC73C;&#xB098;, &#xC704;&#xCE58;&#xB97C; &#xC870;&#xC815;&#xD558;&#xAC70;&#xB098; &#xD074;&#xB9AD;&#xC744; &#xBE44;&#xD65C;&#xC131;&#xD654;&#xD560; &#xC218;&#xB294; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. <strong>&#xB124;&#xC774;&#xBC84; &#xC9C0;&#xB3C4; SDK&#xB97C; &#xC0AC;&#xC6A9;&#xD558;&#xB294; &#xC571;&#xC740; &#xBC18;&#xB4DC;&#xC2DC; &#xB124;&#xC774;&#xBC84; &#xB85C;&#xACE0;&#xAC00; &#xC571;&#xC758; UI &#xC694;&#xC18C;&#xC5D0; &#xAC00;&#xB824;&#xC9C0;&#xC9C0; &#xC54A;&#xB3C4;&#xB85D; &#xD574;&#xC57C; &#xD569;&#xB2C8;&#xB2E4;.</strong><ul>
-<li><a href="ref://../reference/com/naver/maps/map/UiSettings.html#setLogoGravity%28int%29" target="_blank"><code>logoGravity</code></a> &#xC18D;&#xC131;&#xC73C;&#xB85C; &#xADF8;&#xB798;&#xBE44;&#xD2F0;&#xB97C;, <a href="ref://../reference/com/naver/maps/map/UiSettings.html#setLogoMargin%28int%2Cint%2Cint%2Cint%29" target="_blank"><code>logoMargin</code></a> &#xC18D;&#xC131;&#xC73C;&#xB85C; &#xB9C8;&#xC9C4;&#xC744; &#xC9C0;&#xC815;&#xD574; &#xC704;&#xCE58;&#xB97C; &#xC870;&#xC815;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;.</li>
-<li><a href="ref://../reference/com/naver/maps/map/UiSettings.html#setLogoClickEnabled%28boolean%29" target="_blank"><code>logoClickEnabled</code></a> &#xC18D;&#xC131;&#xC73C;&#xB85C; &#xD074;&#xB9AD; &#xD65C;&#xC131;&#xD654; &#xC5EC;&#xBD80;&#xB97C; &#xC9C0;&#xC815;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. <strong>&#xB85C;&#xACE0; &#xD074;&#xB9AD;&#xC744; &#xBE44;&#xD65C;&#xC131;&#xD654;&#xD55C; &#xC571;&#xC740; &#xBC18;&#xB4DC;&#xC2DC; &#xC571; &#xB0B4;&#xC5D0; &#xB124;&#xC774;&#xBC84; &#xC9C0;&#xB3C4; SDK&#xC758; &#xBC95;&#xC801; &#xACF5;&#xC9C0; &#xC561;&#xD2F0;&#xBE44;&#xD2F0;(<a href="ref://../reference/com/naver/maps/map/app/LegalNoticeActivity.html" target="_blank"><code>LegalNoticeActivity</code></a>) &#xBC0F; &#xC624;&#xD508;&#xC18C;&#xC2A4; &#xB77C;&#xC774;&#xC120;&#xC2A4; &#xC561;&#xD2F0;&#xBE44;&#xD2F0;(<a href="ref://../reference/com/naver/maps/map/app/OpenSourceLicenseActivity.html" target="_blank"><code>OpenSourceLicenseActivity</code></a>)&#xB85C; &#xC5F0;&#xACB0;&#xB418;&#xB294; &#xBA54;&#xB274;&#xB97C; &#xB9CC;&#xB4E4;&#xC5B4;&#xC57C; &#xD569;&#xB2C8;&#xB2E4;.</strong></li>
+<li>네이버 로고: 클릭하면 범례, 법적 공지, 오픈소스 라이선스를 보여주는 다이얼로그가 열립니다. 네이버 로고는 비활성화할 수 없으나, 위치를 조정하거나 클릭을 비활성화할 수는 있습니다. <strong>네이버 지도 SDK를 사용하는 앱은 반드시 네이버 로고가 앱의 UI 요소에 가려지지 않도록 해야 합니다.</strong><ul>
+<li><a href="ref://../reference/com/naver/maps/map/UiSettings.html#setLogoGravity%28int%29" target="_blank"><code>logoGravity</code></a> 속성으로 그래비티를, <a href="ref://../reference/com/naver/maps/map/UiSettings.html#setLogoMargin%28int%2Cint%2Cint%2Cint%29" target="_blank"><code>logoMargin</code></a> 속성으로 마진을 지정해 위치를 조정할 수 있습니다.</li>
+<li><a href="ref://../reference/com/naver/maps/map/UiSettings.html#setLogoClickEnabled%28boolean%29" target="_blank"><code>logoClickEnabled</code></a> 속성으로 클릭 활성화 여부를 지정할 수 있습니다. <strong>로고 클릭을 비활성화한 앱은 반드시 앱 내에 네이버 지도 SDK의 법적 공지 액티비티(<a href="ref://../reference/com/naver/maps/map/app/LegalNoticeActivity.html" target="_blank"><code>LegalNoticeActivity</code></a>) 및 오픈소스 라이선스 액티비티(<a href="ref://../reference/com/naver/maps/map/app/OpenSourceLicenseActivity.html" target="_blank"><code>OpenSourceLicenseActivity</code></a>)로 연결되는 메뉴를 만들어야 합니다.</strong></li>
 </ul>
 </li>
 </ul>
-<p><img src="../assets/4-naver-logo.png" alt="&#xB124;&#xC774;&#xBC84; &#xB85C;&#xACE0;"></p>
-<p><code>UiSettings</code>&#xC758; &#xC18D;&#xC131;&#xC744; &#xBCC0;&#xACBD;&#xD558;&#xBA74; &#xAC01; &#xCEE8;&#xD2B8;&#xB864;&#xC758; &#xD65C;&#xC131;&#xD654; &#xC5EC;&#xBD80;&#xB97C; &#xC81C;&#xC5B4;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xBE44;&#xD65C;&#xC131;&#xD654;&#xB41C; &#xCEE8;&#xD2B8;&#xB864;&#xC740; &#xD654;&#xBA74;&#xC5D0;&#xC11C; &#xC0AC;&#xB77C;&#xC9D1;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xB098;&#xCE68;&#xBC18;&#xC744; &#xBE44;&#xD65C;&#xC131;&#xD654;&#xD558;&#xACE0; &#xD604;&#xC704;&#xCE58; &#xBC84;&#xD2BC;&#xC744; &#xD65C;&#xC131;&#xD654;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="8d179b54d0fd436d1865d2c54b55768d" class="gbcg gbcg-codegroup">
+<p><img src="../assets/4-naver-logo.png" alt="네이버 로고"></img></p>
+<p><code>UiSettings</code>의 속성을 변경하면 각 컨트롤의 활성화 여부를 제어할 수 있습니다. 비활성화된 컨트롤은 화면에서 사라집니다.</p>
+<p>다음은 나침반을 비활성화하고 현위치 버튼을 활성화하는 예제입니다.</p>
+<p></p><div id="8d179b54d0fd436d1865d2c54b55768d" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-13086b446c92ccc6aa2909a47d1f51a8" class="gbcg-selector gbcg-active" data-tab="0-13086b446c92ccc6aa2909a47d1f51a8" data-tab-category="undefined">Java</a>
     <a id="select-1-f437d2597351ef9fd841f143bb4fd0e2" class="gbcg-selector" data-tab="1-f437d2597351ef9fd841f143bb4fd0e2" data-tab-category="undefined">Kotlin</a>
@@ -641,8 +640,8 @@
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-13086b446c92ccc6aa2909a47d1f51a8" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">uiSettings.setCompassEnabled(<span class="hljs-keyword">false</span>);
-uiSettings.setLocationButtonEnabled(<span class="hljs-keyword">true</span>);
+        <pre><code class="lang-Java">uiSettings.setCompassEnabled(<span class="hljs-literal">false</span>);
+uiSettings.setLocationButtonEnabled(<span class="hljs-literal">true</span>);
 </code></pre>
       </div>
     </div>
@@ -650,8 +649,8 @@ uiSettings.setLocationButtonEnabled(<span class="hljs-keyword">true</span>);
       <div>
         <h3 class="gbcg-tabname 0-13086b446c92ccc6aa2909a47d1f51a8" id="java">Java</h3>
         <div id="0-13086b446c92ccc6aa2909a47d1f51a8" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">uiSettings.setCompassEnabled(<span class="hljs-keyword">false</span>);
-uiSettings.setLocationButtonEnabled(<span class="hljs-keyword">true</span>);
+          <pre><code class="lang-Java">uiSettings.setCompassEnabled(<span class="hljs-literal">false</span>);
+uiSettings.setLocationButtonEnabled(<span class="hljs-literal">true</span>);
 </code></pre>
         </div>
       </div>
@@ -665,25 +664,25 @@ uiSettings.isLocationButtonEnabled = <span class="hljs-literal">true</span>
       </div>
     </div>
   </div>
-</div></p>
-<h3 id="&#xCEE8;&#xD2B8;&#xB864;-&#xBC30;&#xCE58;">&#xCEE8;&#xD2B8;&#xB864; &#xBC30;&#xCE58;</h3>
-<p><code>UiSettings</code>&#xB85C; &#xD65C;&#xC131;&#xD654; &#xC5EC;&#xBD80;&#xB97C; &#xC81C;&#xC5B4;&#xD558;&#xB294; &#xAE30;&#xBCF8; &#xCEE8;&#xD2B8;&#xB864;&#xC758; &#xC704;&#xCE58;&#xB294; &#xBCC0;&#xACBD;&#xD560; &#xC218; &#xC5C6;&#xC2B5;&#xB2C8;&#xB2E4;. &#xADF8;&#xB7EC;&#xB098; &#xAC01; &#xCEE8;&#xD2B8;&#xB864;&#xC740; &#xBDF0;&#xC758; &#xD615;&#xD0DC;&#xB85C; &#xC81C;&#xACF5;&#xB418;&#xBBC0;&#xB85C; <code>UiSettings</code>&#xC5D0;&#xC11C; &#xAE30;&#xBCF8; &#xCEE8;&#xD2B8;&#xB864;&#xC744; &#xBE44;&#xD65C;&#xC131;&#xD654;&#xD558;&#xACE0; &#xBCC4;&#xB3C4;&#xC758; &#xCEE8;&#xD2B8;&#xB864; &#xBDF0;&#xB97C; &#xC6D0;&#xD558;&#xB294; &#xC704;&#xCE58;&#xC5D0; &#xBC30;&#xCE58;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xCEE8;&#xD2B8;&#xB864; &#xBDF0;&#xB294; <a href="ref://../reference/com/naver/maps/map/widget/package-summary.html" target="_blank"><code>widget</code></a> &#xD328;&#xD0A4;&#xC9C0;&#xC5D0; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xBDF0;&#xB97C; &#xB808;&#xC774;&#xC544;&#xC6C3;&#xC5D0; &#xCD94;&#xAC00;&#xD558;&#xACE0; <code>map</code> &#xC18D;&#xC131;&#xC5D0; &#xC9C0;&#xB3C4; &#xAC1D;&#xCCB4;&#xB97C; &#xC9C0;&#xC815;&#xD558;&#xBA74; &#xCEE8;&#xD2B8;&#xB864;&#xC774; &#xB3D9;&#xC791;&#xD569;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xAE30;&#xBCF8; &#xC90C; &#xCEE8;&#xD2B8;&#xB864;&#xC744; &#xBE44;&#xD65C;&#xC131;&#xD654;&#xD558;&#xACE0; &#xC624;&#xB978;&#xCABD; &#xC544;&#xB798;&#xC5D0; &#xBCC4;&#xB3C4;&#xC758; &#xC90C; &#xCEE8;&#xD2B8;&#xB864;&#xC744; &#xBC30;&#xCE58;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
+</div><p></p>
+<h3 id="컨트롤-배치">컨트롤 배치</h3>
+<p><code>UiSettings</code>로 활성화 여부를 제어하는 기본 컨트롤의 위치는 변경할 수 없습니다. 그러나 각 컨트롤은 뷰의 형태로 제공되므로 <code>UiSettings</code>에서 기본 컨트롤을 비활성화하고 별도의 컨트롤 뷰를 원하는 위치에 배치할 수 있습니다. 컨트롤 뷰는 <a href="ref://../reference/com/naver/maps/map/widget/package-summary.html" target="_blank"><code>widget</code></a> 패키지에 있습니다. 뷰를 레이아웃에 추가하고 <code>map</code> 속성에 지도 객체를 지정하면 컨트롤이 동작합니다.</p>
+<p>다음은 기본 줌 컨트롤을 비활성화하고 오른쪽 아래에 별도의 줌 컨트롤을 배치하는 예제입니다.</p>
 <pre><code class="lang-XML"><span class="hljs-tag">&lt;<span class="hljs-name">FrameLayout</span> <span class="hljs-attr">...</span>&gt;</span>
     <span class="hljs-tag">&lt;<span class="hljs-name">FrameLayout</span>
-        <span class="hljs-attr">android:id</span>=<span class="hljs-string">&quot;@+id/map&quot;</span>
-        <span class="hljs-attr">android:layout_width</span>=<span class="hljs-string">&quot;match_parent&quot;</span>
-        <span class="hljs-attr">android:layout_height</span>=<span class="hljs-string">&quot;match_parent&quot;</span> /&gt;</span>
+        <span class="hljs-attr">android:id</span>=<span class="hljs-string">"@+id/map"</span>
+        <span class="hljs-attr">android:layout_width</span>=<span class="hljs-string">"match_parent"</span>
+        <span class="hljs-attr">android:layout_height</span>=<span class="hljs-string">"match_parent"</span> /&gt;</span>
 
     <span class="hljs-tag">&lt;<span class="hljs-name">com.naver.maps.map.widget.ZoomControlView</span>
-        <span class="hljs-attr">android:id</span>=<span class="hljs-string">&quot;@+id/zoom&quot;</span>
-        <span class="hljs-attr">android:layout_width</span>=<span class="hljs-string">&quot;wrap_content&quot;</span>
-        <span class="hljs-attr">android:layout_height</span>=<span class="hljs-string">&quot;wrap_content&quot;</span>
-        <span class="hljs-attr">android:layout_margin</span>=<span class="hljs-string">&quot;12dp&quot;</span> 
-        <span class="hljs-attr">android:layout_gravity</span>=<span class="hljs-string">&quot;end|bottom&quot;</span> /&gt;</span>
+        <span class="hljs-attr">android:id</span>=<span class="hljs-string">"@+id/zoom"</span>
+        <span class="hljs-attr">android:layout_width</span>=<span class="hljs-string">"wrap_content"</span>
+        <span class="hljs-attr">android:layout_height</span>=<span class="hljs-string">"wrap_content"</span>
+        <span class="hljs-attr">android:layout_margin</span>=<span class="hljs-string">"12dp"</span> 
+        <span class="hljs-attr">android:layout_gravity</span>=<span class="hljs-string">"end|bottom"</span> /&gt;</span>
 <span class="hljs-tag">&lt;/<span class="hljs-name">FrameLayout</span>&gt;</span>
 </code></pre>
-<p><div id="baec10aab355a85ba57deedbc3e0d1be" class="gbcg gbcg-codegroup">
+<p></p><div id="baec10aab355a85ba57deedbc3e0d1be" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-527a1f3ed38cf68ae68c505c6238a9ac" class="gbcg-selector gbcg-active" data-tab="0-527a1f3ed38cf68ae68c505c6238a9ac" data-tab-category="undefined">Java</a>
     <a id="select-1-45c009e86d95506e9c9d2c5563658432" class="gbcg-selector" data-tab="1-45c009e86d95506e9c9d2c5563658432" data-tab-category="undefined">Kotlin</a>
@@ -691,15 +690,15 @@ uiSettings.isLocationButtonEnabled = <span class="hljs-literal">true</span>
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-527a1f3ed38cf68ae68c505c6238a9ac" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">FragmentManager fm = getSupportFragmentManager();
-MapFragment mapFragment = (MapFragment)fm.findFragmentById(R.id.map);
-<span class="hljs-keyword">if</span> (mapFragment == <span class="hljs-keyword">null</span>) {
-    NaverMapOptions options = <span class="hljs-keyword">new</span> NaverMapOptions().zoomControlEnabled(<span class="hljs-keyword">false</span>);
+        <pre><code class="lang-Java"><span class="hljs-type">FragmentManager</span> <span class="hljs-variable">fm</span> <span class="hljs-operator">=</span> getSupportFragmentManager();
+<span class="hljs-type">MapFragment</span> <span class="hljs-variable">mapFragment</span> <span class="hljs-operator">=</span> (MapFragment)fm.findFragmentById(R.id.map);
+<span class="hljs-keyword">if</span> (mapFragment == <span class="hljs-literal">null</span>) {
+    <span class="hljs-type">NaverMapOptions</span> <span class="hljs-variable">options</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">NaverMapOptions</span>().zoomControlEnabled(<span class="hljs-literal">false</span>);
     mapFragment = MapFragment.newInstance(options);
     fm.beginTransaction().add(R.id.map, mapFragment).commit();
 }
 mapFragment.getMapAsync(naverMap -&gt; {
-    ZoomControlView zoomControlView = findViewById(R.id.zoom);
+    <span class="hljs-type">ZoomControlView</span> <span class="hljs-variable">zoomControlView</span> <span class="hljs-operator">=</span> findViewById(R.id.zoom);
     zoomControlView.setMap(naverMap);
 });
 </code></pre>
@@ -709,15 +708,15 @@ mapFragment.getMapAsync(naverMap -&gt; {
       <div>
         <h3 class="gbcg-tabname 0-527a1f3ed38cf68ae68c505c6238a9ac" id="java">Java</h3>
         <div id="0-527a1f3ed38cf68ae68c505c6238a9ac" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">FragmentManager fm = getSupportFragmentManager();
-MapFragment mapFragment = (MapFragment)fm.findFragmentById(R.id.map);
-<span class="hljs-keyword">if</span> (mapFragment == <span class="hljs-keyword">null</span>) {
-    NaverMapOptions options = <span class="hljs-keyword">new</span> NaverMapOptions().zoomControlEnabled(<span class="hljs-keyword">false</span>);
+          <pre><code class="lang-Java"><span class="hljs-type">FragmentManager</span> <span class="hljs-variable">fm</span> <span class="hljs-operator">=</span> getSupportFragmentManager();
+<span class="hljs-type">MapFragment</span> <span class="hljs-variable">mapFragment</span> <span class="hljs-operator">=</span> (MapFragment)fm.findFragmentById(R.id.map);
+<span class="hljs-keyword">if</span> (mapFragment == <span class="hljs-literal">null</span>) {
+    <span class="hljs-type">NaverMapOptions</span> <span class="hljs-variable">options</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">NaverMapOptions</span>().zoomControlEnabled(<span class="hljs-literal">false</span>);
     mapFragment = MapFragment.newInstance(options);
     fm.beginTransaction().add(R.id.map, mapFragment).commit();
 }
 mapFragment.getMapAsync(naverMap -&gt; {
-    ZoomControlView zoomControlView = findViewById(R.id.zoom);
+    <span class="hljs-type">ZoomControlView</span> <span class="hljs-variable">zoomControlView</span> <span class="hljs-operator">=</span> findViewById(R.id.zoom);
     zoomControlView.setMap(naverMap);
 });
 </code></pre>
@@ -726,15 +725,15 @@ mapFragment.getMapAsync(naverMap -&gt; {
       <div>
         <h3 class="gbcg-tabname 1-45c009e86d95506e9c9d2c5563658432" id="kotlin">Kotlin</h3>
         <div id="1-45c009e86d95506e9c9d2c5563658432" class="gbcg-tab-item gbcb-Kotlin">
-          <pre><code class="lang-Kotlin"><span class="hljs-variable"><span class="hljs-keyword">val</span> fm</span> = supportFragmentManager
-<span class="hljs-variable"><span class="hljs-keyword">val</span> mapFragment</span> = fm.findFragmentById(R.id.map) <span class="hljs-keyword">as</span> MapFragment?
+          <pre><code class="lang-Kotlin"><span class="hljs-keyword">val</span> fm = supportFragmentManager
+<span class="hljs-keyword">val</span> mapFragment = fm.findFragmentById(R.id.map) <span class="hljs-keyword">as</span> MapFragment?
     ?: MapFragment.newInstance(
         NaverMapOptions().zoomControlEnabled(<span class="hljs-literal">false</span>)
     ).also {
         fm.beginTransaction().add(R.id.map, it).commit()
     }
 mapFragment.getMapAsync {
-    <span class="hljs-variable"><span class="hljs-keyword">val</span> zoomControlView</span> = findViewById(R.id.zoom) <span class="hljs-keyword">as</span> ZoomControlView
+    <span class="hljs-keyword">val</span> zoomControlView = findViewById(R.id.zoom) <span class="hljs-keyword">as</span> ZoomControlView
     zoomControlView.map = naverMap
 }
 </code></pre>
@@ -742,19 +741,19 @@ mapFragment.getMapAsync {
       </div>
     </div>
   </div>
-</div></p>
-<h3 id="&#xC81C;&#xC2A4;&#xCC98;">&#xC81C;&#xC2A4;&#xCC98;</h3>
-<p>&#xC0AC;&#xC6A9;&#xC790;&#xB294; &#xD0ED;, &#xB4DC;&#xB798;&#xADF8;, &#xD540;&#xCE58; &#xB4F1;&#xC758; &#xAC01;&#xC885; &#xC81C;&#xC2A4;&#xCC98;&#xB85C; &#xCE74;&#xBA54;&#xB77C;&#xB97C; &#xC774;&#xB3D9;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xB124;&#xC774;&#xBC84; &#xC9C0;&#xB3C4; SDK&#xB294; &#xB2E4;&#xC74C;&#xACFC; &#xAC19;&#xC740; &#xB2E4;&#xC12F; &#xAC00;&#xC9C0; &#xC81C;&#xC2A4;&#xCC98;&#xB97C; &#xC81C;&#xACF5;&#xD569;&#xB2C8;&#xB2E4;.</p>
+</div><p></p>
+<h3 id="제스처">제스처</h3>
+<p>사용자는 탭, 드래그, 핀치 등의 각종 제스처로 카메라를 이동할 수 있습니다. 네이버 지도 SDK는 다음과 같은 다섯 가지 제스처를 제공합니다.</p>
 <ul>
-<li>&#xC2A4;&#xD06C;&#xB864;: &#xD55C; &#xAC1C; &#xB610;&#xB294; &#xB450; &#xAC1C; &#xC774;&#xC0C1;&#xC758; &#xC190;&#xAC00;&#xB77D;&#xC73C;&#xB85C; &#xC9C0;&#xB3C4;&#xB97C; &#xB4DC;&#xB798;&#xADF8;&#xD558;&#xBA74; &#xCE74;&#xBA54;&#xB77C;&#xAC00; &#xC190;&#xAC00;&#xB77D;&#xC744; &#xB530;&#xB77C; &#xC774;&#xB3D9;&#xD569;&#xB2C8;&#xB2E4;. <a href="ref://../reference/com/naver/maps/map/UiSettings.html#setScrollGesturesEnabled%28boolean%29" target="_blank"><code>scrollGesturesEnabled</code></a> &#xC18D;&#xC131;&#xC73C;&#xB85C; &#xD65C;&#xC131;&#xD654; &#xC5EC;&#xBD80;&#xB97C; &#xC9C0;&#xC815;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;.</li>
-<li>&#xC90C;: &#xC9C0;&#xB3C4;&#xB97C; &#xB354;&#xBE14; &#xD0ED;&#xD558;&#xBA74; &#xC90C; &#xB808;&#xBCA8;&#xC774; &#xD55C; &#xB2E8;&#xACC4; &#xD655;&#xB300;&#xB429;&#xB2C8;&#xB2E4;. &#xB450; &#xC190;&#xAC00;&#xB77D; &#xD0ED;&#xD558;&#xBA74; &#xD55C; &#xB2E8;&#xACC4; &#xCD95;&#xC18C;&#xB429;&#xB2C8;&#xB2E4;. &#xD540;&#xCE58;&#xC640; &#xC2A4;&#xD2B8;&#xB808;&#xCE58; &#xB610;&#xB294; &#xD55C; &#xC190;&#xAC00;&#xB77D; &#xC90C; &#xC81C;&#xC2A4;&#xCC98;&#xB85C;&#xB3C4; &#xC9C0;&#xB3C4;&#xC758; &#xC90C; &#xB808;&#xBCA8;&#xC744; &#xBCC0;&#xACBD;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. <a href="ref://../reference/com/naver/maps/map/UiSettings.html#setZoomGesturesEnabled%28boolean%29" target="_blank"><code>zoomGesturesEnabled</code></a> &#xC18D;&#xC131;&#xC73C;&#xB85C; &#xD65C;&#xC131;&#xD654; &#xC5EC;&#xBD80;&#xB97C; &#xC9C0;&#xC815;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;.</li>
-<li>&#xD2F8;&#xD2B8;: &#xB450; &#xAC1C;&#xC758; &#xC190;&#xAC00;&#xB77D;&#xC73C;&#xB85C; &#xC9C0;&#xB3C4;&#xB97C; &#xC704;&#xC544;&#xB798;&#xB85C; &#xB4DC;&#xB798;&#xADF8;&#xD558;&#xBA74; &#xAE30;&#xC6B8;&#xC784; &#xAC01;&#xB3C4;&#xAC00; &#xBC14;&#xB01D;&#xB2C8;&#xB2E4;. <a href="ref://../reference/com/naver/maps/map/UiSettings.html#setTiltGesturesEnabled%28boolean%29" target="_blank"><code>tiltGesturesEnabled</code></a> &#xC18D;&#xC131;&#xC73C;&#xB85C; &#xD65C;&#xC131;&#xD654; &#xC5EC;&#xBD80;&#xB97C; &#xC9C0;&#xC815;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;.</li>
-<li>&#xD68C;&#xC804;: &#xB450; &#xAC1C;&#xC758; &#xC190;&#xAC00;&#xB77D;&#xC73C;&#xB85C; &#xC9C0;&#xB3C4;&#xB97C; &#xB3CC;&#xB9AC;&#xBA74; &#xBCA0;&#xC5B4;&#xB9C1; &#xAC01;&#xB3C4;&#xAC00; &#xBC14;&#xB01D;&#xB2C8;&#xB2E4;. <a href="ref://../reference/com/naver/maps/map/UiSettings.html#setRotateGesturesEnabled%28boolean%29" target="_blank"><code>rotateGesturesEnabled</code></a> &#xC18D;&#xC131;&#xC73C;&#xB85C; &#xD65C;&#xC131;&#xD654; &#xC5EC;&#xBD80;&#xB97C; &#xC9C0;&#xC815;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;.</li>
-<li>&#xC2A4;&#xD1B1;: &#xCE74;&#xBA54;&#xB77C; &#xC560;&#xB2C8;&#xBA54;&#xC774;&#xC158;&#xC774; &#xC9C4;&#xD589; &#xC911;&#xC77C; &#xB54C; &#xC9C0;&#xB3C4;&#xB97C; &#xD130;&#xCE58;&#xD558;&#xBA74; &#xC560;&#xB2C8;&#xBA54;&#xC774;&#xC158;&#xC774; &#xCDE8;&#xC18C;&#xB418;&#xACE0; &#xCE74;&#xBA54;&#xB77C;&#xAC00; &#xD604;&#xC7AC; &#xC704;&#xCE58;&#xC5D0; &#xBA48;&#xCDA5;&#xB2C8;&#xB2E4;. <a href="ref://../reference/com/naver/maps/map/UiSettings.html#setStopGesturesEnabled%28boolean%29" target="_blank"><code>stopGesturesEnabled</code></a> &#xC18D;&#xC131;&#xC73C;&#xB85C; &#xD65C;&#xC131;&#xD654; &#xC5EC;&#xBD80;&#xB97C; &#xC9C0;&#xC815;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;.</li>
+<li>스크롤: 한 개 또는 두 개 이상의 손가락으로 지도를 드래그하면 카메라가 손가락을 따라 이동합니다. <a href="ref://../reference/com/naver/maps/map/UiSettings.html#setScrollGesturesEnabled%28boolean%29" target="_blank"><code>scrollGesturesEnabled</code></a> 속성으로 활성화 여부를 지정할 수 있습니다.</li>
+<li>줌: 지도를 더블 탭하면 줌 레벨이 한 단계 확대됩니다. 두 손가락 탭하면 한 단계 축소됩니다. 핀치와 스트레치 또는 한 손가락 줌 제스처로도 지도의 줌 레벨을 변경할 수 있습니다. <a href="ref://../reference/com/naver/maps/map/UiSettings.html#setZoomGesturesEnabled%28boolean%29" target="_blank"><code>zoomGesturesEnabled</code></a> 속성으로 활성화 여부를 지정할 수 있습니다.</li>
+<li>틸트: 두 개의 손가락으로 지도를 위아래로 드래그하면 기울임 각도가 바뀝니다. <a href="ref://../reference/com/naver/maps/map/UiSettings.html#setTiltGesturesEnabled%28boolean%29" target="_blank"><code>tiltGesturesEnabled</code></a> 속성으로 활성화 여부를 지정할 수 있습니다.</li>
+<li>회전: 두 개의 손가락으로 지도를 돌리면 베어링 각도가 바뀝니다. <a href="ref://../reference/com/naver/maps/map/UiSettings.html#setRotateGesturesEnabled%28boolean%29" target="_blank"><code>rotateGesturesEnabled</code></a> 속성으로 활성화 여부를 지정할 수 있습니다.</li>
+<li>스톱: 카메라 애니메이션이 진행 중일 때 지도를 터치하면 애니메이션이 취소되고 카메라가 현재 위치에 멈춥니다. <a href="ref://../reference/com/naver/maps/map/UiSettings.html#setStopGesturesEnabled%28boolean%29" target="_blank"><code>stopGesturesEnabled</code></a> 속성으로 활성화 여부를 지정할 수 있습니다.</li>
 </ul>
-<p><code>UiSettings</code>&#xC758; &#xC18D;&#xC131;&#xC744; &#xBCC0;&#xACBD;&#xD558;&#xBA74; &#xAC01; &#xC81C;&#xC2A4;&#xCC98;&#xC758; &#xD65C;&#xC131;&#xD654; &#xC5EC;&#xBD80;&#xB97C; &#xC81C;&#xC5B4;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xB9CC;&#xC57D; &#xC0AC;&#xC6A9;&#xC790;&#xC5D0;&#xAC8C; &#xAE30;&#xC6B8;&#xC5B4;&#xC9C0;&#xAC70;&#xB098; &#xD68C;&#xC804;&#xB418;&#xC9C0; &#xC54A;&#xC740; &#xC9C0;&#xB3C4;&#xB9CC;&#xC744; &#xBCF4;&#xC5EC;&#xC8FC;&#xACE0;&#xC790; &#xD55C;&#xB2E4;&#xBA74;, &#xCE74;&#xBA54;&#xB77C; &#xC774;&#xB3D9; &#xC2DC; &#xD2F8;&#xD2B8;&#xB098; &#xBCA0;&#xC5B4;&#xB9C1; &#xAC01;&#xB3C4;&#xB97C; &#xC9C0;&#xC815;&#xD558;&#xC9C0; &#xC54A;&#xB294; &#xAC83;&#xBFD0;&#xB9CC; &#xC544;&#xB2C8;&#xB77C; &#xC81C;&#xC2A4;&#xCC98; &#xB610;&#xD55C; &#xBE44;&#xD65C;&#xC131;&#xD654;&#xD574;&#xC11C; &#xC0AC;&#xC6A9;&#xC790;&#xAC00; &#xC9C0;&#xB3C4;&#xB97C; &#xAE30;&#xC6B8;&#xC774;&#xAC70;&#xB098; &#xD68C;&#xC804;&#xD558;&#xC9C0; &#xBABB;&#xD558;&#xB3C4;&#xB85D; &#xD574;&#xC57C; &#xD569;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xD2F8;&#xD2B8;&#xC640; &#xD68C;&#xC804; &#xC81C;&#xC2A4;&#xCC98;&#xB97C; &#xBE44;&#xD65C;&#xC131;&#xD654;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="4d5f73cc8b9fd97f4cb4a50db7eb1533" class="gbcg gbcg-codegroup">
+<p><code>UiSettings</code>의 속성을 변경하면 각 제스처의 활성화 여부를 제어할 수 있습니다. 만약 사용자에게 기울어지거나 회전되지 않은 지도만을 보여주고자 한다면, 카메라 이동 시 틸트나 베어링 각도를 지정하지 않는 것뿐만 아니라 제스처 또한 비활성화해서 사용자가 지도를 기울이거나 회전하지 못하도록 해야 합니다.</p>
+<p>다음은 틸트와 회전 제스처를 비활성화하는 예제입니다.</p>
+<p></p><div id="4d5f73cc8b9fd97f4cb4a50db7eb1533" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-ba52272aca6b1d62123c50c458fd2daf" class="gbcg-selector gbcg-active" data-tab="0-ba52272aca6b1d62123c50c458fd2daf" data-tab-category="undefined">Java</a>
     <a id="select-1-75ca9e67e4214e4a2f8c51873f55abd6" class="gbcg-selector" data-tab="1-75ca9e67e4214e4a2f8c51873f55abd6" data-tab-category="undefined">Kotlin</a>
@@ -762,8 +761,8 @@ mapFragment.getMapAsync {
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-ba52272aca6b1d62123c50c458fd2daf" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">uiSettings.setTiltGesturesEnabled(<span class="hljs-keyword">false</span>);
-uiSettings.setRotateGesturesEnabled(<span class="hljs-keyword">false</span>);
+        <pre><code class="lang-Java">uiSettings.setTiltGesturesEnabled(<span class="hljs-literal">false</span>);
+uiSettings.setRotateGesturesEnabled(<span class="hljs-literal">false</span>);
 </code></pre>
       </div>
     </div>
@@ -771,8 +770,8 @@ uiSettings.setRotateGesturesEnabled(<span class="hljs-keyword">false</span>);
       <div>
         <h3 class="gbcg-tabname 0-ba52272aca6b1d62123c50c458fd2daf" id="java">Java</h3>
         <div id="0-ba52272aca6b1d62123c50c458fd2daf" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">uiSettings.setTiltGesturesEnabled(<span class="hljs-keyword">false</span>);
-uiSettings.setRotateGesturesEnabled(<span class="hljs-keyword">false</span>);
+          <pre><code class="lang-Java">uiSettings.setTiltGesturesEnabled(<span class="hljs-literal">false</span>);
+uiSettings.setRotateGesturesEnabled(<span class="hljs-literal">false</span>);
 </code></pre>
         </div>
       </div>
@@ -786,11 +785,11 @@ uiSettings.isRotateGesturesEnabled = <span class="hljs-literal">false</span>
       </div>
     </div>
   </div>
-</div></p>
-<h3 id="&#xCD08;&#xAE43;&#xAC12;-&#xC9C0;&#xC815;">&#xCD08;&#xAE43;&#xAC12; &#xC9C0;&#xC815;</h3>
-<p><code>NaverMapOptions</code> &#xB610;&#xB294; XML &#xC18D;&#xC131;&#xC744; &#xC0AC;&#xC6A9;&#xD558;&#xBA74; &#xC9C0;&#xB3C4; &#xAC1D;&#xCCB4;&#xB97C; &#xC0DD;&#xC131;&#xD558;&#xAE30; &#xC804;&#xC5D0; &#xAC01; &#xC18D;&#xC131;&#xC758; &#xCD08;&#xAE43;&#xAC12;&#xC744; &#xC9C0;&#xC815;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; <code>NaverMapOptions</code>&#xB97C; &#xC0AC;&#xC6A9;&#xD574; &#xD604;&#xC704;&#xCE58; &#xBC84;&#xD2BC;&#xC744; &#xD65C;&#xC131;&#xD654;&#xD558;&#xACE0; &#xD2F8;&#xD2B8; &#xC81C;&#xC2A4;&#xCC98;&#xB97C; &#xBE44;&#xD65C;&#xC131;&#xD654;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="ad112758ef50417f0a96893332ed908e" class="gbcg gbcg-codegroup">
+</div><p></p>
+<h3 id="초깃값-지정">초깃값 지정</h3>
+<p><code>NaverMapOptions</code> 또는 XML 속성을 사용하면 지도 객체를 생성하기 전에 각 속성의 초깃값을 지정할 수 있습니다.</p>
+<p>다음은 <code>NaverMapOptions</code>를 사용해 현위치 버튼을 활성화하고 틸트 제스처를 비활성화하는 예제입니다.</p>
+<p></p><div id="ad112758ef50417f0a96893332ed908e" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-016b56a5b96891366d27a59351f1607f" class="gbcg-selector gbcg-active" data-tab="0-016b56a5b96891366d27a59351f1607f" data-tab-category="undefined">Java</a>
     <a id="select-1-3c6e2a434351ba5a4ba3533c0653b480" class="gbcg-selector" data-tab="1-3c6e2a434351ba5a4ba3533c0653b480" data-tab-category="undefined">Kotlin</a>
@@ -798,9 +797,9 @@ uiSettings.isRotateGesturesEnabled = <span class="hljs-literal">false</span>
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-016b56a5b96891366d27a59351f1607f" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">NaverMapOptions options = <span class="hljs-keyword">new</span> NaverMapOptions()
-    .locationButtonEnabled(<span class="hljs-keyword">true</span>)
-    .tiltGesturesEnabled(<span class="hljs-keyword">false</span>);
+        <pre><code class="lang-Java"><span class="hljs-type">NaverMapOptions</span> <span class="hljs-variable">options</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">NaverMapOptions</span>()
+    .locationButtonEnabled(<span class="hljs-literal">true</span>)
+    .tiltGesturesEnabled(<span class="hljs-literal">false</span>);
 </code></pre>
       </div>
     </div>
@@ -808,16 +807,16 @@ uiSettings.isRotateGesturesEnabled = <span class="hljs-literal">false</span>
       <div>
         <h3 class="gbcg-tabname 0-016b56a5b96891366d27a59351f1607f" id="java">Java</h3>
         <div id="0-016b56a5b96891366d27a59351f1607f" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">NaverMapOptions options = <span class="hljs-keyword">new</span> NaverMapOptions()
-    .locationButtonEnabled(<span class="hljs-keyword">true</span>)
-    .tiltGesturesEnabled(<span class="hljs-keyword">false</span>);
+          <pre><code class="lang-Java"><span class="hljs-type">NaverMapOptions</span> <span class="hljs-variable">options</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">NaverMapOptions</span>()
+    .locationButtonEnabled(<span class="hljs-literal">true</span>)
+    .tiltGesturesEnabled(<span class="hljs-literal">false</span>);
 </code></pre>
         </div>
       </div>
       <div>
         <h3 class="gbcg-tabname 1-3c6e2a434351ba5a4ba3533c0653b480" id="kotlin">Kotlin</h3>
         <div id="1-3c6e2a434351ba5a4ba3533c0653b480" class="gbcg-tab-item gbcb-Kotlin">
-          <pre><code class="lang-Kotlin"><span class="hljs-variable"><span class="hljs-keyword">val</span> options</span> = NaverMapOptions()
+          <pre><code class="lang-Kotlin"><span class="hljs-keyword">val</span> options = NaverMapOptions()
     .locationButtonEnabled(<span class="hljs-literal">true</span>)
     .tiltGesturesEnabled(<span class="hljs-literal">false</span>)
 </code></pre>
@@ -825,22 +824,22 @@ uiSettings.isRotateGesturesEnabled = <span class="hljs-literal">false</span>
       </div>
     </div>
   </div>
-</div></p>
-<p>&#xB2E4;&#xC74C;&#xC740; XML &#xC18D;&#xC131;&#xC744; &#xC0AC;&#xC6A9;&#xD574; &#xD604;&#xC704;&#xCE58; &#xBC84;&#xD2BC;&#xC744; &#xD65C;&#xC131;&#xD654;&#xD558;&#xACE0; &#xD2F8;&#xD2B8; &#xC81C;&#xC2A4;&#xCC98;&#xB97C; &#xBE44;&#xD65C;&#xC131;&#xD654;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<pre><code class="lang-XML"><span class="hljs-tag">&lt;<span class="hljs-name">androidx.fragment.app.FragmentContainerView</span> <span class="hljs-attr">xmlns:app</span>=<span class="hljs-string">&quot;http://schemas.android.com/apk/res-auto&quot;</span>
-    <span class="hljs-attr">android:id</span>=<span class="hljs-string">&quot;@+id/map&quot;</span>
-    <span class="hljs-attr">android:name</span>=<span class="hljs-string">&quot;com.naver.maps.map.MapFragment&quot;</span>
-    <span class="hljs-attr">android:layout_width</span>=<span class="hljs-string">&quot;match_parent&quot;</span>
-    <span class="hljs-attr">android:layout_height</span>=<span class="hljs-string">&quot;match_parent&quot;</span>
-    <span class="hljs-attr">app:navermap_locationButtonEnabled</span>=<span class="hljs-string">&quot;true&quot;</span>
-    <span class="hljs-attr">app:navermap_tiltGesturesEnabled</span>=<span class="hljs-string">&quot;false&quot;</span> /&gt;</span>
+</div><p></p>
+<p>다음은 XML 속성을 사용해 현위치 버튼을 활성화하고 틸트 제스처를 비활성화하는 예제입니다.</p>
+<pre><code class="lang-XML"><span class="hljs-tag">&lt;<span class="hljs-name">androidx.fragment.app.FragmentContainerView</span> <span class="hljs-attr">xmlns:app</span>=<span class="hljs-string">"http://schemas.android.com/apk/res-auto"</span>
+    <span class="hljs-attr">android:id</span>=<span class="hljs-string">"@+id/map"</span>
+    <span class="hljs-attr">android:name</span>=<span class="hljs-string">"com.naver.maps.map.MapFragment"</span>
+    <span class="hljs-attr">android:layout_width</span>=<span class="hljs-string">"match_parent"</span>
+    <span class="hljs-attr">android:layout_height</span>=<span class="hljs-string">"match_parent"</span>
+    <span class="hljs-attr">app:navermap_locationButtonEnabled</span>=<span class="hljs-string">"true"</span>
+    <span class="hljs-attr">app:navermap_tiltGesturesEnabled</span>=<span class="hljs-string">"false"</span> /&gt;</span>
 </code></pre>
-<h2 id="ui-&#xC774;&#xBCA4;&#xD2B8;">UI &#xC774;&#xBCA4;&#xD2B8;</h2>
-<p>&#xB124;&#xC774;&#xBC84; &#xC9C0;&#xB3C4; SDK&#xB294; &#xC0AC;&#xC6A9;&#xC790;&#xC758; &#xD130;&#xCE58;&#xC5D0; &#xBC18;&#xC751;&#xD558;&#xB294; &#xB2E4;&#xC591;&#xD55C; UI &#xC774;&#xBCA4;&#xD2B8;&#xB97C; &#xC81C;&#xACF5;&#xD569;&#xB2C8;&#xB2E4;.</p>
-<h3 id="&#xD074;&#xB9AD;&#xACFC;-&#xB871;-&#xD074;&#xB9AD;">&#xD074;&#xB9AD;&#xACFC; &#xB871; &#xD074;&#xB9AD;</h3>
-<p><a href="ref://../reference/com/naver/maps/map/NaverMap.html#setOnMapClickListener%28com.naver.maps.map.NaverMap.OnMapClickListener%29" target="_blank"><code>setOnMapClickListener()</code></a> &#xBA54;&#xC11C;&#xB4DC;&#xB85C; <a href="ref://../reference/com/naver/maps/map/NaverMap.OnMapClickListener.html" target="_blank"><code>OnMapClickListener</code></a>&#xB97C; &#xC9C0;&#xC815;&#xD558;&#xBA74; &#xC9C0;&#xB3C4;&#xC5D0; &#xB300;&#xD55C; &#xD074;&#xB9AD; &#xC774;&#xBCA4;&#xD2B8;&#xB97C; &#xBC1B;&#xC744; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xC9C0;&#xB3C4;&#xAC00; &#xD074;&#xB9AD;&#xB418;&#xBA74; <a href="ref://../reference/com/naver/maps/map/NaverMap.OnMapClickListener.html#onMapClick%28android.graphics.PointF%2Ccom.naver.maps.geometry.LatLng%29" target="_blank"><code>onMapClick()</code></a> &#xCF5C;&#xBC31; &#xBA54;&#xC11C;&#xB4DC;&#xAC00; &#xD638;&#xCD9C;&#xB418;&#xBA70;, &#xD30C;&#xB77C;&#xBBF8;&#xD130;&#xB85C; &#xD074;&#xB9AD;&#xB41C; &#xC9C0;&#xC810;&#xC758; &#xD654;&#xBA74; &#xC88C;&#xD45C;&#xC640; &#xC9C0;&#xB3C4; &#xC88C;&#xD45C;&#xAC00; &#xC804;&#xB2EC;&#xB429;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xC9C0;&#xB3C4;&#xB97C; &#xD074;&#xB9AD;&#xD588;&#xC744; &#xB54C; &#xD074;&#xB9AD;&#xB41C; &#xC9C0;&#xC810;&#xC758; &#xC88C;&#xD45C;&#xB97C; &#xD1A0;&#xC2A4;&#xD2B8;&#xB85C; &#xD45C;&#xC2DC;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="3a246e9588ca0f69290041c46ff51d44" class="gbcg gbcg-codegroup">
+<h2 id="ui-이벤트">UI 이벤트</h2>
+<p>네이버 지도 SDK는 사용자의 터치에 반응하는 다양한 UI 이벤트를 제공합니다.</p>
+<h3 id="클릭과-롱-클릭">클릭과 롱 클릭</h3>
+<p><a href="ref://../reference/com/naver/maps/map/NaverMap.html#setOnMapClickListener%28com.naver.maps.map.NaverMap.OnMapClickListener%29" target="_blank"><code>setOnMapClickListener()</code></a> 메서드로 <a href="ref://../reference/com/naver/maps/map/NaverMap.OnMapClickListener.html" target="_blank"><code>OnMapClickListener</code></a>를 지정하면 지도에 대한 클릭 이벤트를 받을 수 있습니다. 지도가 클릭되면 <a href="ref://../reference/com/naver/maps/map/NaverMap.OnMapClickListener.html#onMapClick%28android.graphics.PointF%2Ccom.naver.maps.geometry.LatLng%29" target="_blank"><code>onMapClick()</code></a> 콜백 메서드가 호출되며, 파라미터로 클릭된 지점의 화면 좌표와 지도 좌표가 전달됩니다.</p>
+<p>다음은 지도를 클릭했을 때 클릭된 지점의 좌표를 토스트로 표시하는 예제입니다.</p>
+<p></p><div id="3a246e9588ca0f69290041c46ff51d44" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-c39355d2e2e07131ed2f3336eb6c0b0a" class="gbcg-selector gbcg-active" data-tab="0-c39355d2e2e07131ed2f3336eb6c0b0a" data-tab-category="undefined">Java</a>
     <a id="select-1-d290fdb0af9973e0b19fed9cd58815c8" class="gbcg-selector" data-tab="1-d290fdb0af9973e0b19fed9cd58815c8" data-tab-category="undefined">Kotlin</a>
@@ -849,7 +848,7 @@ uiSettings.isRotateGesturesEnabled = <span class="hljs-literal">false</span>
     <div id="gbcg-tab-container">
       <div id="0-c39355d2e2e07131ed2f3336eb6c0b0a" class="gbcg-tab-item gbcb-Java">
         <pre><code class="lang-Java">naverMap.setOnMapClickListener((point, coord) -&gt;
-    Toast.makeText(<span class="hljs-keyword">this</span>, coord.latitude + <span class="hljs-string">&quot;, &quot;</span> + coord.longitude,
+    Toast.makeText(<span class="hljs-built_in">this</span>, coord.latitude + <span class="hljs-string">", "</span> + coord.longitude,
         Toast.LENGTH_SHORT).show());
 </code></pre>
       </div>
@@ -859,7 +858,7 @@ uiSettings.isRotateGesturesEnabled = <span class="hljs-literal">false</span>
         <h3 class="gbcg-tabname 0-c39355d2e2e07131ed2f3336eb6c0b0a" id="java">Java</h3>
         <div id="0-c39355d2e2e07131ed2f3336eb6c0b0a" class="gbcg-tab-item gbcb-Java">
           <pre><code class="lang-Java">naverMap.setOnMapClickListener((point, coord) -&gt;
-    Toast.makeText(<span class="hljs-keyword">this</span>, coord.latitude + <span class="hljs-string">&quot;, &quot;</span> + coord.longitude,
+    Toast.makeText(<span class="hljs-built_in">this</span>, coord.latitude + <span class="hljs-string">", "</span> + coord.longitude,
         Toast.LENGTH_SHORT).show());
 </code></pre>
         </div>
@@ -869,8 +868,8 @@ uiSettings.isRotateGesturesEnabled = <span class="hljs-literal">false</span>
         <div id="1-d290fdb0af9973e0b19fed9cd58815c8" class="gbcg-tab-item gbcb-Kotlin">
           <pre><code class="lang-Kotlin">naverMap.setOnMapClickListener { point, coord -&gt;
     Toast.makeText(
-        this,
-        <span class="hljs-string">&quot;${coord.latitude}, ${coord.longitude}&quot;</span>,
+        <span class="hljs-keyword">this</span>,
+        <span class="hljs-string">"<span class="hljs-subst">${coord.latitude}</span>, <span class="hljs-subst">${coord.longitude}</span>"</span>,
         Toast.LENGTH_SHORT
     ).show()
 }
@@ -879,10 +878,10 @@ uiSettings.isRotateGesturesEnabled = <span class="hljs-literal">false</span>
       </div>
     </div>
   </div>
-</div></p>
-<p><a href="ref://../reference/com/naver/maps/map/NaverMap.html#setOnMapLongClickListener%28com.naver.maps.map.NaverMap.OnMapLongClickListener%29" target="_blank"><code>setOnMapLongClickListener()</code></a> &#xBA54;&#xC11C;&#xB4DC;&#xB85C; <a href="ref://../reference/com/naver/maps/map/NaverMap.OnMapLongClickListener.html" target="_blank"><code>OnMapLongClickListener</code></a>&#xB97C; &#xC9C0;&#xC815;&#xD558;&#xBA74; &#xC9C0;&#xB3C4;&#xC5D0; &#xB300;&#xD55C; &#xB871; &#xD074;&#xB9AD; &#xC774;&#xBCA4;&#xD2B8;&#xB97C; &#xBC1B;&#xC744; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xC9C0;&#xB3C4;&#xAC00; &#xB871; &#xD074;&#xB9AD;&#xB418;&#xBA74; <a href="ref://../reference/com/naver/maps/map/NaverMap.OnMapLongClickListener.html#onMapLongClick%28android.graphics.PointF%2Ccom.naver.maps.geometry.LatLng%29" target="_blank"><code>onMapLongClick()</code></a> &#xCF5C;&#xBC31; &#xBA54;&#xC11C;&#xB4DC;&#xAC00; &#xD638;&#xCD9C;&#xB418;&#xBA70;, &#xD30C;&#xB77C;&#xBBF8;&#xD130;&#xB85C; &#xD074;&#xB9AD;&#xB41C; &#xC9C0;&#xC810;&#xC758; &#xD654;&#xBA74; &#xC88C;&#xD45C;&#xC640; &#xC9C0;&#xB3C4; &#xC88C;&#xD45C;&#xAC00; &#xC804;&#xB2EC;&#xB429;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xC9C0;&#xB3C4;&#xB97C; &#xB871; &#xD074;&#xB9AD;&#xD588;&#xC744; &#xB54C; &#xB871; &#xD074;&#xB9AD;&#xB41C; &#xC9C0;&#xC810;&#xC758; &#xC88C;&#xD45C;&#xB97C; &#xD1A0;&#xC2A4;&#xD2B8;&#xB85C; &#xB744;&#xC6B0;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="e1548149764beaa106097817bd9c9180" class="gbcg gbcg-codegroup">
+</div><p></p>
+<p><a href="ref://../reference/com/naver/maps/map/NaverMap.html#setOnMapLongClickListener%28com.naver.maps.map.NaverMap.OnMapLongClickListener%29" target="_blank"><code>setOnMapLongClickListener()</code></a> 메서드로 <a href="ref://../reference/com/naver/maps/map/NaverMap.OnMapLongClickListener.html" target="_blank"><code>OnMapLongClickListener</code></a>를 지정하면 지도에 대한 롱 클릭 이벤트를 받을 수 있습니다. 지도가 롱 클릭되면 <a href="ref://../reference/com/naver/maps/map/NaverMap.OnMapLongClickListener.html#onMapLongClick%28android.graphics.PointF%2Ccom.naver.maps.geometry.LatLng%29" target="_blank"><code>onMapLongClick()</code></a> 콜백 메서드가 호출되며, 파라미터로 클릭된 지점의 화면 좌표와 지도 좌표가 전달됩니다.</p>
+<p>다음은 지도를 롱 클릭했을 때 롱 클릭된 지점의 좌표를 토스트로 띄우는 예제입니다.</p>
+<p></p><div id="e1548149764beaa106097817bd9c9180" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-8879f6e65e87e06af9f7a05bed484098" class="gbcg-selector gbcg-active" data-tab="0-8879f6e65e87e06af9f7a05bed484098" data-tab-category="undefined">Java</a>
     <a id="select-1-30dc22383e1fa6cf38a0f49bb8d564e7" class="gbcg-selector" data-tab="1-30dc22383e1fa6cf38a0f49bb8d564e7" data-tab-category="undefined">Kotlin</a>
@@ -891,7 +890,7 @@ uiSettings.isRotateGesturesEnabled = <span class="hljs-literal">false</span>
     <div id="gbcg-tab-container">
       <div id="0-8879f6e65e87e06af9f7a05bed484098" class="gbcg-tab-item gbcb-Java">
         <pre><code class="lang-Java">naverMap.setOnMapLongClickListener((point, coord) -&gt;
-    Toast.makeText(<span class="hljs-keyword">this</span>, coord.latitude + <span class="hljs-string">&quot;, &quot;</span> + coord.longitude,
+    Toast.makeText(<span class="hljs-built_in">this</span>, coord.latitude + <span class="hljs-string">", "</span> + coord.longitude,
         Toast.LENGTH_SHORT).show());
 </code></pre>
       </div>
@@ -901,7 +900,7 @@ uiSettings.isRotateGesturesEnabled = <span class="hljs-literal">false</span>
         <h3 class="gbcg-tabname 0-8879f6e65e87e06af9f7a05bed484098" id="java">Java</h3>
         <div id="0-8879f6e65e87e06af9f7a05bed484098" class="gbcg-tab-item gbcb-Java">
           <pre><code class="lang-Java">naverMap.setOnMapLongClickListener((point, coord) -&gt;
-    Toast.makeText(<span class="hljs-keyword">this</span>, coord.latitude + <span class="hljs-string">&quot;, &quot;</span> + coord.longitude,
+    Toast.makeText(<span class="hljs-built_in">this</span>, coord.latitude + <span class="hljs-string">", "</span> + coord.longitude,
         Toast.LENGTH_SHORT).show());
 </code></pre>
         </div>
@@ -911,8 +910,8 @@ uiSettings.isRotateGesturesEnabled = <span class="hljs-literal">false</span>
         <div id="1-30dc22383e1fa6cf38a0f49bb8d564e7" class="gbcg-tab-item gbcb-Kotlin">
           <pre><code class="lang-Kotlin">naverMap.setOnMapLongClickListener { point, coord -&gt;
     Toast.makeText(
-        this, 
-        <span class="hljs-string">&quot;${coord.latitude}, ${coord.longitude}&quot;</span>,
+        <span class="hljs-keyword">this</span>, 
+        <span class="hljs-string">"<span class="hljs-subst">${coord.latitude}</span>, <span class="hljs-subst">${coord.longitude}</span>"</span>,
         Toast.LENGTH_SHORT
     ).show()
 }
@@ -921,12 +920,12 @@ uiSettings.isRotateGesturesEnabled = <span class="hljs-literal">false</span>
       </div>
     </div>
   </div>
-</div></p>
-<h3 id="&#xC2EC;&#xBC8C;-&#xD074;&#xB9AD;">&#xC2EC;&#xBC8C; &#xD074;&#xB9AD;</h3>
-<p>&#xB124;&#xC774;&#xBC84; &#xC9C0;&#xB3C4; SDK&#xB294; &#xC9C0;&#xB3C4; &#xC2EC;&#xBC8C;&#xC744; &#xD074;&#xB9AD;&#xD55C; &#xACBD;&#xC6B0;&#xC640; &#xC9C0;&#xB3C4; &#xC790;&#xCCB4;&#xB97C; &#xD074;&#xB9AD;&#xD55C; &#xACBD;&#xC6B0;&#xB97C; &#xAD6C;&#xBD84;&#xD569;&#xB2C8;&#xB2E4;. <a href="ref://../reference/com/naver/maps/map/NaverMap.html#setOnSymbolClickListener%28com.naver.maps.map.NaverMap.OnSymbolClickListener%29" target="_blank"><code>setOnSymbolClickListener()</code></a> &#xBA54;&#xC11C;&#xB4DC;&#xB85C; <a href="ref://../reference/com/naver/maps/map/NaverMap.OnSymbolClickListener.html" target="_blank"><code>OnSymbolClickListener</code></a>&#xB97C; &#xC9C0;&#xC815;&#xD558;&#xBA74; &#xC9C0;&#xB3C4; &#xC2EC;&#xBC8C;&#xC5D0; &#xB300;&#xD55C; &#xD074;&#xB9AD; &#xC774;&#xBCA4;&#xD2B8;&#xB97C; &#xBC1B;&#xC744; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xC2EC;&#xBC8C;&#xC774; &#xD074;&#xB9AD;&#xB418;&#xBA74; <a href="ref://../reference/com/naver/maps/map/NaverMap.OnSymbolClickListener.html#onSymbolClick%28com.naver.maps.map.Symbol%29" target="_blank"><code>onSymbolClick()</code></a> &#xCF5C;&#xBC31; &#xBA54;&#xC11C;&#xB4DC;&#xAC00; &#xD638;&#xCD9C;&#xB418;&#xBA70;, &#xD074;&#xB9AD;&#xB41C; &#xC2EC;&#xBC8C; &#xAC1D;&#xCCB4;&#xAC00; &#xD30C;&#xB77C;&#xBBF8;&#xD130;&#xB85C; &#xC804;&#xB2EC;&#xB429;&#xB2C8;&#xB2E4;. &#xC2EC;&#xBC8C; &#xAC1D;&#xCCB4;&#xB85C;&#xBD80;&#xD130; &#xD074;&#xB9AD;&#xB41C; &#xC2EC;&#xBC8C;&#xC758; &#xC704;&#xCE58;&#xC640; &#xCEA1;&#xC158; &#xD14D;&#xC2A4;&#xD2B8;&#xB97C; &#xC5BB;&#xC744; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<p>&#xC2EC;&#xBC8C; &#xD074;&#xB9AD; &#xC774;&#xBCA4;&#xD2B8;&#xB294; &#xC9C0;&#xB3C4;&#xB85C; &#xC804;&#xD30C;&#xB420; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xC774;&#xBCA4;&#xD2B8;&#xB97C; &#xC9C0;&#xB3C4;&#xB85C; &#xC804;&#xD30C;&#xD558;&#xB824;&#xBA74; <code>OnSymbolClickListener</code>&#xC758; <code>onSymbolClick()</code>&#xC774; <code>false</code>&#xB97C; &#xBC18;&#xD658;&#xD558;&#xB3C4;&#xB85D; &#xAD6C;&#xD604;&#xD574;&#xC57C; &#xD569;&#xB2C8;&#xB2E4;. &#xADF8;&#xB807;&#xAC8C; &#xD558;&#xBA74; <code>onSymbolClick()</code>&#xC774; &#xBC18;&#xD658;&#xB41C; &#xD6C4; &#xC9C0;&#xB3C4;&#xC758; <code>OnClickListener.onClick()</code>&#xC774; &#xD638;&#xCD9C;&#xB429;&#xB2C8;&#xB2E4;. &#xBC18;&#xB300;&#xB85C; <code>onSymbolClick()</code>&#xC774; <code>true</code>&#xB97C; &#xBC18;&#xD658;&#xD560; &#xACBD;&#xC6B0; &#xC2EC;&#xBC8C;&#xC774; &#xC774;&#xBCA4;&#xD2B8;&#xB97C; &#xC18C;&#xBE44;&#xD55C; &#xAC83;&#xC73C;&#xB85C; &#xAC04;&#xC8FC;&#xB418;&#xC5B4; &#xC9C0;&#xB3C4;&#xC758; <code>OnClickListener.onClick()</code>&#xC740; &#xD638;&#xCD9C;&#xB418;&#xC9C0; &#xC54A;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xCEA1;&#xC158; &#xD14D;&#xC2A4;&#xD2B8;&#xAC00; &quot;&#xC11C;&#xC6B8;&#xD2B9;&#xBCC4;&#xC2DC;&#xCCAD;&quot;&#xC778; &#xC2EC;&#xBC8C;&#xC774; &#xD074;&#xB9AD;&#xB418;&#xBA74; &quot;&#xC11C;&#xC6B8;&#xC2DC;&#xCCAD; &#xD074;&#xB9AD;&quot;&#xC774;&#xB77C;&#xB294; &#xD1A0;&#xC2A4;&#xD2B8;&#xB97C;, &#xADF8; &#xC678;&#xC758; &#xC2EC;&#xBC8C; &#xB610;&#xB294; &#xC9C0;&#xB3C4;&#xAC00; &#xD074;&#xB9AD;&#xB418;&#xBA74; &quot;&#xC9C0;&#xB3C4; &#xD074;&#xB9AD;&quot;&#xC774;&#xB77C;&#xB294; &#xD1A0;&#xC2A4;&#xD2B8;&#xB97C; &#xD45C;&#xC2DC;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="d590e23ef4a8d858a2f4845dbc1db648" class="gbcg gbcg-codegroup">
+</div><p></p>
+<h3 id="심벌-클릭">심벌 클릭</h3>
+<p>네이버 지도 SDK는 지도 심벌을 클릭한 경우와 지도 자체를 클릭한 경우를 구분합니다. <a href="ref://../reference/com/naver/maps/map/NaverMap.html#setOnSymbolClickListener%28com.naver.maps.map.NaverMap.OnSymbolClickListener%29" target="_blank"><code>setOnSymbolClickListener()</code></a> 메서드로 <a href="ref://../reference/com/naver/maps/map/NaverMap.OnSymbolClickListener.html" target="_blank"><code>OnSymbolClickListener</code></a>를 지정하면 지도 심벌에 대한 클릭 이벤트를 받을 수 있습니다. 심벌이 클릭되면 <a href="ref://../reference/com/naver/maps/map/NaverMap.OnSymbolClickListener.html#onSymbolClick%28com.naver.maps.map.Symbol%29" target="_blank"><code>onSymbolClick()</code></a> 콜백 메서드가 호출되며, 클릭된 심벌 객체가 파라미터로 전달됩니다. 심벌 객체로부터 클릭된 심벌의 위치와 캡션 텍스트를 얻을 수 있습니다.</p>
+<p>심벌 클릭 이벤트는 지도로 전파될 수 있습니다. 이벤트를 지도로 전파하려면 <code>OnSymbolClickListener</code>의 <code>onSymbolClick()</code>이 <code>false</code>를 반환하도록 구현해야 합니다. 그렇게 하면 <code>onSymbolClick()</code>이 반환된 후 지도의 <code>OnClickListener.onClick()</code>이 호출됩니다. 반대로 <code>onSymbolClick()</code>이 <code>true</code>를 반환할 경우 심벌이 이벤트를 소비한 것으로 간주되어 지도의 <code>OnClickListener.onClick()</code>은 호출되지 않습니다.</p>
+<p>다음은 캡션 텍스트가 "서울특별시청"인 심벌이 클릭되면 "서울시청 클릭"이라는 토스트를, 그 외의 심벌 또는 지도가 클릭되면 "지도 클릭"이라는 토스트를 표시하는 예제입니다.</p>
+<p></p><div id="d590e23ef4a8d858a2f4845dbc1db648" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-862e6c7417e4a492986a8479e4d02360" class="gbcg-selector gbcg-active" data-tab="0-862e6c7417e4a492986a8479e4d02360" data-tab-category="undefined">Java</a>
     <a id="select-1-4c7f5ffe853f6f64f6b9da5479e54902" class="gbcg-selector" data-tab="1-4c7f5ffe853f6f64f6b9da5479e54902" data-tab-category="undefined">Kotlin</a>
@@ -935,17 +934,17 @@ uiSettings.isRotateGesturesEnabled = <span class="hljs-literal">false</span>
     <div id="gbcg-tab-container">
       <div id="0-862e6c7417e4a492986a8479e4d02360" class="gbcg-tab-item gbcb-Java">
         <pre><code class="lang-Java">naverMap.setOnMapClickListener((point, coord) -&gt;
-    Toast.makeText(<span class="hljs-keyword">this</span>, <span class="hljs-string">&quot;&#xC9C0;&#xB3C4; &#xD074;&#xB9AD;&quot;</span>, Toast.LENGTH_SHORT).show()
+    Toast.makeText(<span class="hljs-built_in">this</span>, <span class="hljs-string">"지도 클릭"</span>, Toast.LENGTH_SHORT).show()
 );
 
 naverMap.setOnSymbolClickListener(symbol -&gt; {
-    <span class="hljs-keyword">if</span> (<span class="hljs-string">&quot;&#xC11C;&#xC6B8;&#xD2B9;&#xBCC4;&#xC2DC;&#xCCAD;&quot;</span>.equals(symbol.getCaption())) {
-        Toast.makeText(<span class="hljs-keyword">this</span>, <span class="hljs-string">&quot;&#xC11C;&#xC6B8;&#xC2DC;&#xCCAD; &#xD074;&#xB9AD;&quot;</span>, Toast.LENGTH_SHORT).show();
-        <span class="hljs-comment">// &#xC774;&#xBCA4;&#xD2B8; &#xC18C;&#xBE44;, OnMapClick &#xC774;&#xBCA4;&#xD2B8;&#xB294; &#xBC1C;&#xC0DD;&#xD558;&#xC9C0; &#xC54A;&#xC74C;</span>
-        <span class="hljs-keyword">return</span> <span class="hljs-keyword">true</span>;
+    <span class="hljs-keyword">if</span> (<span class="hljs-string">"서울특별시청"</span>.equals(symbol.getCaption())) {
+        Toast.makeText(<span class="hljs-built_in">this</span>, <span class="hljs-string">"서울시청 클릭"</span>, Toast.LENGTH_SHORT).show();
+        <span class="hljs-comment">// 이벤트 소비, OnMapClick 이벤트는 발생하지 않음</span>
+        <span class="hljs-keyword">return</span> <span class="hljs-literal">true</span>;
     }
-    <span class="hljs-comment">// &#xC774;&#xBCA4;&#xD2B8; &#xC804;&#xD30C;, OnMapClick &#xC774;&#xBCA4;&#xD2B8;&#xAC00; &#xBC1C;&#xC0DD;&#xD568;</span>
-    <span class="hljs-keyword">return</span> <span class="hljs-keyword">false</span>;
+    <span class="hljs-comment">// 이벤트 전파, OnMapClick 이벤트가 발생함</span>
+    <span class="hljs-keyword">return</span> <span class="hljs-literal">false</span>;
 });
 </code></pre>
       </div>
@@ -955,17 +954,17 @@ naverMap.setOnSymbolClickListener(symbol -&gt; {
         <h3 class="gbcg-tabname 0-862e6c7417e4a492986a8479e4d02360" id="java">Java</h3>
         <div id="0-862e6c7417e4a492986a8479e4d02360" class="gbcg-tab-item gbcb-Java">
           <pre><code class="lang-Java">naverMap.setOnMapClickListener((point, coord) -&gt;
-    Toast.makeText(<span class="hljs-keyword">this</span>, <span class="hljs-string">&quot;&#xC9C0;&#xB3C4; &#xD074;&#xB9AD;&quot;</span>, Toast.LENGTH_SHORT).show()
+    Toast.makeText(<span class="hljs-built_in">this</span>, <span class="hljs-string">"지도 클릭"</span>, Toast.LENGTH_SHORT).show()
 );
 
 naverMap.setOnSymbolClickListener(symbol -&gt; {
-    <span class="hljs-keyword">if</span> (<span class="hljs-string">&quot;&#xC11C;&#xC6B8;&#xD2B9;&#xBCC4;&#xC2DC;&#xCCAD;&quot;</span>.equals(symbol.getCaption())) {
-        Toast.makeText(<span class="hljs-keyword">this</span>, <span class="hljs-string">&quot;&#xC11C;&#xC6B8;&#xC2DC;&#xCCAD; &#xD074;&#xB9AD;&quot;</span>, Toast.LENGTH_SHORT).show();
-        <span class="hljs-comment">// &#xC774;&#xBCA4;&#xD2B8; &#xC18C;&#xBE44;, OnMapClick &#xC774;&#xBCA4;&#xD2B8;&#xB294; &#xBC1C;&#xC0DD;&#xD558;&#xC9C0; &#xC54A;&#xC74C;</span>
-        <span class="hljs-keyword">return</span> <span class="hljs-keyword">true</span>;
+    <span class="hljs-keyword">if</span> (<span class="hljs-string">"서울특별시청"</span>.equals(symbol.getCaption())) {
+        Toast.makeText(<span class="hljs-built_in">this</span>, <span class="hljs-string">"서울시청 클릭"</span>, Toast.LENGTH_SHORT).show();
+        <span class="hljs-comment">// 이벤트 소비, OnMapClick 이벤트는 발생하지 않음</span>
+        <span class="hljs-keyword">return</span> <span class="hljs-literal">true</span>;
     }
-    <span class="hljs-comment">// &#xC774;&#xBCA4;&#xD2B8; &#xC804;&#xD30C;, OnMapClick &#xC774;&#xBCA4;&#xD2B8;&#xAC00; &#xBC1C;&#xC0DD;&#xD568;</span>
-    <span class="hljs-keyword">return</span> <span class="hljs-keyword">false</span>;
+    <span class="hljs-comment">// 이벤트 전파, OnMapClick 이벤트가 발생함</span>
+    <span class="hljs-keyword">return</span> <span class="hljs-literal">false</span>;
 });
 </code></pre>
         </div>
@@ -974,16 +973,16 @@ naverMap.setOnSymbolClickListener(symbol -&gt; {
         <h3 class="gbcg-tabname 1-4c7f5ffe853f6f64f6b9da5479e54902" id="kotlin">Kotlin</h3>
         <div id="1-4c7f5ffe853f6f64f6b9da5479e54902" class="gbcg-tab-item gbcb-Kotlin">
           <pre><code class="lang-Kotlin">naverMap.setOnMapClickListener {
-    Toast.makeText(this, <span class="hljs-string">&quot;&#xC9C0;&#xB3C4; &#xD074;&#xB9AD;&quot;</span>, Toast.LENGTH_SHORT).show()
+    Toast.makeText(<span class="hljs-keyword">this</span>, <span class="hljs-string">"지도 클릭"</span>, Toast.LENGTH_SHORT).show()
 }
 
 naverMap.setOnSymbolClickListener { symbol -&gt;
-    <span class="hljs-keyword">if</span> (symbol.caption == <span class="hljs-string">&quot;&#xC11C;&#xC6B8;&#xD2B9;&#xBCC4;&#xC2DC;&#xCCAD;&quot;</span>) {
-        Toast.makeText(this, <span class="hljs-string">&quot;&#xC11C;&#xC6B8;&#xC2DC;&#xCCAD; &#xD074;&#xB9AD;&quot;</span>, Toast.LENGTH_SHORT).show()
-        <span class="hljs-comment">// &#xC774;&#xBCA4;&#xD2B8; &#xC18C;&#xBE44;, OnMapClick &#xC774;&#xBCA4;&#xD2B8;&#xB294; &#xBC1C;&#xC0DD;&#xD558;&#xC9C0; &#xC54A;&#xC74C;</span>
+    <span class="hljs-keyword">if</span> (symbol.caption == <span class="hljs-string">"서울특별시청"</span>) {
+        Toast.makeText(<span class="hljs-keyword">this</span>, <span class="hljs-string">"서울시청 클릭"</span>, Toast.LENGTH_SHORT).show()
+        <span class="hljs-comment">// 이벤트 소비, OnMapClick 이벤트는 발생하지 않음</span>
         <span class="hljs-literal">true</span>
     } <span class="hljs-keyword">else</span> {
-        <span class="hljs-comment">// &#xC774;&#xBCA4;&#xD2B8; &#xC804;&#xD30C;, OnMapClick &#xC774;&#xBCA4;&#xD2B8;&#xAC00; &#xBC1C;&#xC0DD;&#xD568;</span>
+        <span class="hljs-comment">// 이벤트 전파, OnMapClick 이벤트가 발생함</span>
         <span class="hljs-literal">false</span>
     }
 }
@@ -992,12 +991,12 @@ naverMap.setOnSymbolClickListener { symbol -&gt;
       </div>
     </div>
   </div>
-</div></p>
-<h3 id="&#xC624;&#xBC84;&#xB808;&#xC774;-&#xD074;&#xB9AD;">&#xC624;&#xBC84;&#xB808;&#xC774; &#xD074;&#xB9AD;</h3>
-<p>&#xC624;&#xBC84;&#xB808;&#xC774;&#xB3C4; &#xC2EC;&#xBC8C;&#xACFC; &#xB9C8;&#xCC2C;&#xAC00;&#xC9C0;&#xB85C; &#xD074;&#xB9AD; &#xC774;&#xBCA4;&#xD2B8;&#xB97C; &#xBC1B;&#xACE0;, &#xC774;&#xBCA4;&#xD2B8;&#xB97C; &#xC18C;&#xBE44;&#xD558;&#xAC70;&#xB098; &#xC804;&#xD30C;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xC624;&#xBC84;&#xB808;&#xC774;&#xC758; &#xD074;&#xB9AD; &#xC774;&#xBCA4;&#xD2B8;&#xB294; &#xC9C0;&#xB3C4; &#xB610;&#xB294; &#xC2EC;&#xBC8C; &#xD074;&#xB9AD; &#xC774;&#xBCA4;&#xD2B8;&#xC640; &#xB2EC;&#xB9AC; &#xAC01; &#xC624;&#xBC84;&#xB808;&#xC774;&#xAC00; &#xBC1B;&#xC73C;&#xBBC0;&#xB85C; &#xC774;&#xBCA4;&#xD2B8; &#xB9AC;&#xC2A4;&#xB108;&#xB3C4; &#xAC01; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC5D0; &#xB4F1;&#xB85D;&#xD574;&#xC57C; &#xD569;&#xB2C8;&#xB2E4;. &#xC624;&#xBC84;&#xB808;&#xC774;&#xC758; <a href="ref://../reference/com/naver/maps/map/overlay/Overlay.html#setOnClickListener%28com.naver.maps.map.overlay.Overlay.OnClickListener%29" target="_blank"><code>setOnClickListener()</code></a> &#xBA54;&#xC11C;&#xB4DC;&#xB85C; <a href="ref://../reference/com/naver/maps/map/overlay/Overlay.OnClickListener.html" target="_blank"><code>Overlay.OnClickListener</code></a>&#xB97C; &#xC9C0;&#xC815;&#xD558;&#xBA74; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC5D0; &#xB300;&#xD55C; &#xD074;&#xB9AD; &#xC774;&#xBCA4;&#xD2B8;&#xB97C; &#xBC1B;&#xC744; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xC624;&#xBC84;&#xB808;&#xC774;&#xAC00; &#xD074;&#xB9AD;&#xB418;&#xBA74; <a href="ref://../reference/com/naver/maps/map/overlay/Overlay.OnClickListener.html#onClick%28com.naver.maps.map.overlay.Overlay%29" target="_blank"><code>onClick()</code></a> &#xCF5C;&#xBC31; &#xBA54;&#xC11C;&#xB4DC;&#xAC00; &#xD638;&#xCD9C;&#xB418;&#xBA70;, &#xD074;&#xB9AD;&#xB41C; &#xC624;&#xBC84;&#xB808;&#xC774; &#xAC1D;&#xCCB4;&#xAC00; &#xD30C;&#xB77C;&#xBBF8;&#xD130;&#xB85C; &#xC804;&#xB2EC;&#xB429;&#xB2C8;&#xB2E4;.</p>
-<p>&#xC624;&#xBC84;&#xB808;&#xC774;&#xC758; &#xD074;&#xB9AD; &#xC774;&#xBCA4;&#xD2B8;&#xB294; &#xC9C0;&#xB3C4;&#xB85C; &#xC804;&#xD30C;&#xB420; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xC774;&#xBCA4;&#xD2B8;&#xB97C; &#xC9C0;&#xB3C4;&#xB85C; &#xC804;&#xD30C;&#xD558;&#xB824;&#xBA74; <code>Overlay.OnClickListener</code>&#xC758; <code>onClick()</code>&#xC774; <code>false</code>&#xB97C; &#xBC18;&#xD658;&#xD558;&#xB3C4;&#xB85D; &#xAD6C;&#xD604;&#xD569;&#xB2C8;&#xB2E4;. &#xADF8;&#xB807;&#xAC8C; &#xD558;&#xBA74; <code>onClick()</code>&#xC774; &#xBC18;&#xD658;&#xB41C; &#xD6C4; &#xC9C0;&#xB3C4;&#xC758; <code>OnClickListener.onClick()</code>&#xC774; &#xD638;&#xCD9C;&#xB429;&#xB2C8;&#xB2E4;. &#xBC18;&#xB300;&#xB85C; <code>onClick()</code>&#xC774; <code>true</code>&#xB97C; &#xBC18;&#xD658;&#xD560; &#xACBD;&#xC6B0; &#xC624;&#xBC84;&#xB808;&#xC774;&#xAC00; &#xC774;&#xBCA4;&#xD2B8;&#xB97C; &#xC18C;&#xBE44;&#xD55C; &#xAC83;&#xC73C;&#xB85C; &#xAC04;&#xC8FC;&#xB418;&#xC5B4; &#xC9C0;&#xB3C4;&#xC758; <code>OnClickListener</code>&#xB294; &#xD638;&#xCD9C;&#xB418;&#xC9C0; &#xC54A;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xB9C8;&#xCEE4;&#xAC00; &#xD074;&#xB9AD;&#xB418;&#xBA74; &quot;&#xB9C8;&#xCEE4; &#xD074;&#xB9AD;&quot;&#xC774;&#xB77C;&#xB294; &#xD1A0;&#xC2A4;&#xD2B8;&#xB97C; &#xD45C;&#xC2DC;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="d72e621ea71b4583ccec29f060a9edce" class="gbcg gbcg-codegroup">
+</div><p></p>
+<h3 id="오버레이-클릭">오버레이 클릭</h3>
+<p>오버레이도 심벌과 마찬가지로 클릭 이벤트를 받고, 이벤트를 소비하거나 전파할 수 있습니다. 오버레이의 클릭 이벤트는 지도 또는 심벌 클릭 이벤트와 달리 각 오버레이가 받으므로 이벤트 리스너도 각 오버레이에 등록해야 합니다. 오버레이의 <a href="ref://../reference/com/naver/maps/map/overlay/Overlay.html#setOnClickListener%28com.naver.maps.map.overlay.Overlay.OnClickListener%29" target="_blank"><code>setOnClickListener()</code></a> 메서드로 <a href="ref://../reference/com/naver/maps/map/overlay/Overlay.OnClickListener.html" target="_blank"><code>Overlay.OnClickListener</code></a>를 지정하면 오버레이에 대한 클릭 이벤트를 받을 수 있습니다. 오버레이가 클릭되면 <a href="ref://../reference/com/naver/maps/map/overlay/Overlay.OnClickListener.html#onClick%28com.naver.maps.map.overlay.Overlay%29" target="_blank"><code>onClick()</code></a> 콜백 메서드가 호출되며, 클릭된 오버레이 객체가 파라미터로 전달됩니다.</p>
+<p>오버레이의 클릭 이벤트는 지도로 전파될 수 있습니다. 이벤트를 지도로 전파하려면 <code>Overlay.OnClickListener</code>의 <code>onClick()</code>이 <code>false</code>를 반환하도록 구현합니다. 그렇게 하면 <code>onClick()</code>이 반환된 후 지도의 <code>OnClickListener.onClick()</code>이 호출됩니다. 반대로 <code>onClick()</code>이 <code>true</code>를 반환할 경우 오버레이가 이벤트를 소비한 것으로 간주되어 지도의 <code>OnClickListener</code>는 호출되지 않습니다.</p>
+<p>다음은 마커가 클릭되면 "마커 클릭"이라는 토스트를 표시하는 예제입니다.</p>
+<p></p><div id="d72e621ea71b4583ccec29f060a9edce" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-c9ac5700eff8264f18a49c130f56f7ef" class="gbcg-selector gbcg-active" data-tab="0-c9ac5700eff8264f18a49c130f56f7ef" data-tab-category="undefined">Java</a>
     <a id="select-1-564d435937786ba5c0616af7877816f4" class="gbcg-selector" data-tab="1-564d435937786ba5c0616af7877816f4" data-tab-category="undefined">Kotlin</a>
@@ -1006,9 +1005,9 @@ naverMap.setOnSymbolClickListener { symbol -&gt;
     <div id="gbcg-tab-container">
       <div id="0-c9ac5700eff8264f18a49c130f56f7ef" class="gbcg-tab-item gbcb-Java">
         <pre><code class="lang-Java">marker.setOnClickListener(overlay -&gt; {
-    Toast.makeText(<span class="hljs-keyword">this</span>, <span class="hljs-string">&quot;&#xB9C8;&#xCEE4; 1 &#xD074;&#xB9AD;&quot;</span>, Toast.LENGTH_SHORT).show();
-    <span class="hljs-comment">// &#xC774;&#xBCA4;&#xD2B8; &#xC18C;&#xBE44;, OnMapClick &#xC774;&#xBCA4;&#xD2B8;&#xB294; &#xBC1C;&#xC0DD;&#xD558;&#xC9C0; &#xC54A;&#xC74C;</span>
-    <span class="hljs-keyword">return</span> <span class="hljs-keyword">true</span>;
+    Toast.makeText(<span class="hljs-built_in">this</span>, <span class="hljs-string">"마커 1 클릭"</span>, Toast.LENGTH_SHORT).show();
+    <span class="hljs-comment">// 이벤트 소비, OnMapClick 이벤트는 발생하지 않음</span>
+    <span class="hljs-keyword">return</span> <span class="hljs-literal">true</span>;
 });
 </code></pre>
       </div>
@@ -1018,9 +1017,9 @@ naverMap.setOnSymbolClickListener { symbol -&gt;
         <h3 class="gbcg-tabname 0-c9ac5700eff8264f18a49c130f56f7ef" id="java">Java</h3>
         <div id="0-c9ac5700eff8264f18a49c130f56f7ef" class="gbcg-tab-item gbcb-Java">
           <pre><code class="lang-Java">marker.setOnClickListener(overlay -&gt; {
-    Toast.makeText(<span class="hljs-keyword">this</span>, <span class="hljs-string">&quot;&#xB9C8;&#xCEE4; 1 &#xD074;&#xB9AD;&quot;</span>, Toast.LENGTH_SHORT).show();
-    <span class="hljs-comment">// &#xC774;&#xBCA4;&#xD2B8; &#xC18C;&#xBE44;, OnMapClick &#xC774;&#xBCA4;&#xD2B8;&#xB294; &#xBC1C;&#xC0DD;&#xD558;&#xC9C0; &#xC54A;&#xC74C;</span>
-    <span class="hljs-keyword">return</span> <span class="hljs-keyword">true</span>;
+    Toast.makeText(<span class="hljs-built_in">this</span>, <span class="hljs-string">"마커 1 클릭"</span>, Toast.LENGTH_SHORT).show();
+    <span class="hljs-comment">// 이벤트 소비, OnMapClick 이벤트는 발생하지 않음</span>
+    <span class="hljs-keyword">return</span> <span class="hljs-literal">true</span>;
 });
 </code></pre>
         </div>
@@ -1029,8 +1028,8 @@ naverMap.setOnSymbolClickListener { symbol -&gt;
         <h3 class="gbcg-tabname 1-564d435937786ba5c0616af7877816f4" id="kotlin">Kotlin</h3>
         <div id="1-564d435937786ba5c0616af7877816f4" class="gbcg-tab-item gbcb-Kotlin">
           <pre><code class="lang-Kotlin">marker.setOnClickListener { overlay -&gt;
-    Toast.makeText(this, <span class="hljs-string">&quot;&#xB9C8;&#xCEE4; 1 &#xD074;&#xB9AD;&quot;</span>, Toast.LENGTH_SHORT).show()
-    <span class="hljs-comment">// &#xC774;&#xBCA4;&#xD2B8; &#xC18C;&#xBE44;, OnMapClick &#xC774;&#xBCA4;&#xD2B8;&#xB294; &#xBC1C;&#xC0DD;&#xD558;&#xC9C0; &#xC54A;&#xC74C;</span>
+    Toast.makeText(<span class="hljs-keyword">this</span>, <span class="hljs-string">"마커 1 클릭"</span>, Toast.LENGTH_SHORT).show()
+    <span class="hljs-comment">// 이벤트 소비, OnMapClick 이벤트는 발생하지 않음</span>
     <span class="hljs-literal">true</span>
 }
 </code></pre>
@@ -1038,13 +1037,13 @@ naverMap.setOnSymbolClickListener { symbol -&gt;
       </div>
     </div>
   </div>
-</div></p>
-<p>&#xC624;&#xBC84;&#xB808;&#xC774;&#xC5D0;&#xC11C; &#xC774;&#xBCA4;&#xD2B8;&#xAC00; &#xC804;&#xD30C;&#xB418;&#xB294; &#xACF3;&#xC740; &#xC624;&#xC9C1; &#xC9C0;&#xB3C4;&#xBFD0;&#xC785;&#xB2C8;&#xB2E4;. &#xC989;, &#xC774;&#xBCA4;&#xD2B8;&#xAC00; &#xBC1C;&#xC0DD;&#xD55C; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC758; &#xC544;&#xB798;&#xC5D0; &#xB2E4;&#xB978; &#xC624;&#xBC84;&#xB808;&#xC774;&#xB098; &#xC2EC;&#xBC8C;&#xC774; &#xACB9;&#xCCD0;&#xC838; &#xC788;&#xB354;&#xB77C;&#xB3C4; &#xC774; &#xC624;&#xBC84;&#xB808;&#xC774;&#xB098; &#xC2EC;&#xBC8C;&#xB85C;&#xB294; &#xC774;&#xBCA4;&#xD2B8;&#xAC00; &#xC804;&#xD30C;&#xB418;&#xC9C0; &#xC54A;&#xC2B5;&#xB2C8;&#xB2E4;. &#xB610;&#xD55C; &#xC774;&#xBCA4;&#xD2B8; &#xB9AC;&#xC2A4;&#xB108;&#xAC00; &#xB4F1;&#xB85D;&#xB418;&#xC9C0; &#xC54A;&#xC740; &#xC624;&#xBC84;&#xB808;&#xC774;&#xB294; &#xD074;&#xB9AD; &#xC2DC; &#xBB34;&#xC2DC;&#xB429;&#xB2C8;&#xB2E4;. &#xC989;, &#xB450; &#xC624;&#xBC84;&#xB808;&#xC774;&#xAC00; &#xACB9;&#xCCD0;&#xC838; &#xC788;&#xACE0; &#xC704;&#xB97C; &#xB36E;&#xACE0; &#xC788;&#xB294; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC5D0; &#xC774;&#xBCA4;&#xD2B8; &#xB9AC;&#xC2A4;&#xB108;&#xAC00; &#xB4F1;&#xB85D;&#xB418;&#xC5B4; &#xC788;&#xC9C0; &#xC54A;&#xB2E4;&#xBA74; &#xC544;&#xB798;&#xC5D0; &#xB36E;&#xD78C; &#xC624;&#xBC84;&#xB808;&#xC774;&#xAC00; &#xC774;&#xBCA4;&#xD2B8;&#xB97C; &#xBC1B;&#xC2B5;&#xB2C8;&#xB2E4;. &#xB36E;&#xD78C; &#xC624;&#xBC84;&#xB808;&#xC774;&#xAC00; &#xC5C6;&#xAC70;&#xB098; &#xC774;&#xBCA4;&#xD2B8; &#xB9AC;&#xC2A4;&#xB108;&#xAC00; &#xB4F1;&#xB85D;&#xB418;&#xC5B4; &#xC788;&#xC9C0; &#xC54A;&#xB2E4;&#xBA74; &#xC9C0;&#xB3C4;&#xAC00; &#xD074;&#xB9AD;&#xB41C; &#xAC83;&#xC73C;&#xB85C; &#xAC04;&#xC8FC;&#xB429;&#xB2C8;&#xB2E4;.</p>
-<h3 id="&#xB354;&#xBE14;-&#xD0ED;&#xACFC;-&#xB450;-&#xC190;&#xAC00;&#xB77D;-&#xD0ED;">&#xB354;&#xBE14; &#xD0ED;&#xACFC; &#xB450; &#xC190;&#xAC00;&#xB77D; &#xD0ED;</h3>
-<p>&#xB354;&#xBE14; &#xD0ED;&#xACFC; &#xB450; &#xC190;&#xAC00;&#xB77D; &#xD0ED;&#xC740; &#xC90C; &#xC81C;&#xC2A4;&#xCC98;&#xB97C; &#xBE44;&#xD65C;&#xC131;&#xD654;&#xD558;&#xC9C0; &#xC54A;&#xB294; &#xD55C; &#xAC01;&#xAC01; &#xC9C0;&#xB3C4;&#xB97C; &#xD655;&#xB300; &#xB610;&#xB294; &#xCD95;&#xC18C;&#xD558;&#xB294; &#xAE30;&#xB2A5;&#xC744; &#xD569;&#xB2C8;&#xB2E4;. &#xC9C0;&#xB3C4;&#xC5D0; &#xC774;&#xBCA4;&#xD2B8; &#xB9AC;&#xC2A4;&#xB108;&#xB97C; &#xCD94;&#xAC00;&#xD558;&#xBA74; &#xC774;&#xB4E4; &#xC774;&#xBCA4;&#xD2B8;&#xB3C4; &#xBC1B;&#xC744; &#xC218; &#xC788;&#xC73C;&#xBA70;, &#xC774;&#xBCA4;&#xD2B8;&#xB97C; &#xC18C;&#xBE44;&#xD574; &#xAE30;&#xBCF8; &#xB3D9;&#xC791;&#xC744; &#xD558;&#xC9C0; &#xC54A;&#xB3C4;&#xB85D; &#xD560; &#xC218;&#xB3C4; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<p><a href="ref://../reference/com/naver/maps/map/NaverMap.html#setOnMapDoubleTapListener%28com.naver.maps.map.NaverMap.OnMapDoubleTapListener%29" target="_blank"><code>setOnMapDoubleTapListener()</code></a> &#xBA54;&#xC11C;&#xB4DC;&#xB85C; <a href="ref://../reference/com/naver/maps/map/NaverMap.OnMapDoubleTapListener.html" target="_blank"><code>OnMapDoubleTapListener</code></a>&#xB97C; &#xC9C0;&#xC815;&#xD558;&#xBA74; &#xB354;&#xBE14; &#xD0ED; &#xC774;&#xBCA4;&#xD2B8;&#xB97C; &#xBC1B;&#xC744; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xC9C0;&#xB3C4;&#xAC00; &#xB354;&#xBE14; &#xD0ED;&#xB418;&#xBA74; <a href="ref://../reference/com/naver/maps/map/NaverMap.OnMapDoubleTapListener.html#onMapDoubleTap%28android.graphics.PointF%2Ccom.naver.maps.geometry.LatLng%29" target="_blank"><code>onMapDoubleTap()</code></a> &#xCF5C;&#xBC31; &#xBA54;&#xC11C;&#xB4DC;&#xAC00; &#xD638;&#xCD9C;&#xB418;&#xBA70;, &#xB354;&#xBE14; &#xD0ED;&#xB41C; &#xC9C0;&#xC810;&#xC758; &#xD654;&#xBA74; &#xC88C;&#xD45C;&#xC640; &#xC9C0;&#xB3C4; &#xC88C;&#xD45C;&#xAC00; &#xD30C;&#xB77C;&#xBBF8;&#xD130;&#xB85C; &#xC804;&#xB2EC;&#xB429;&#xB2C8;&#xB2E4;. <code>onMapDoubleTap()</code>&#xC774; <code>true</code>&#xB97C; &#xBC18;&#xD658;&#xD558;&#xB3C4;&#xB85D; &#xAD6C;&#xD604;&#xD558;&#xBA74; &#xC774;&#xBCA4;&#xD2B8;&#xAC00; &#xC18C;&#xBE44;&#xB418;&#xC5B4; &#xD654;&#xBA74;&#xC774; &#xD655;&#xB300;&#xB418;&#xC9C0; &#xC54A;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xC9C0;&#xB3C4;&#xB97C; &#xB354;&#xBE14; &#xD0ED;&#xD588;&#xC744; &#xB54C; &#xB354;&#xBE14; &#xD0ED;&#xB41C; &#xC9C0;&#xC810;&#xC758; &#xC88C;&#xD45C;&#xB97C; &#xD1A0;&#xC2A4;&#xD2B8;&#xB85C; &#xD45C;&#xC2DC;&#xD558;&#xACE0; &#xC774;&#xBCA4;&#xD2B8;&#xB97C; &#xC18C;&#xBE44;&#xD574; &#xD654;&#xBA74;&#xC774; &#xD655;&#xB300;&#xB418;&#xC9C0; &#xC54A;&#xB3C4;&#xB85D; &#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="23d18b5eda4cb0651cf5e6dd1a8f6e3e" class="gbcg gbcg-codegroup">
+</div><p></p>
+<p>오버레이에서 이벤트가 전파되는 곳은 오직 지도뿐입니다. 즉, 이벤트가 발생한 오버레이의 아래에 다른 오버레이나 심벌이 겹쳐져 있더라도 이 오버레이나 심벌로는 이벤트가 전파되지 않습니다. 또한 이벤트 리스너가 등록되지 않은 오버레이는 클릭 시 무시됩니다. 즉, 두 오버레이가 겹쳐져 있고 위를 덮고 있는 오버레이에 이벤트 리스너가 등록되어 있지 않다면 아래에 덮힌 오버레이가 이벤트를 받습니다. 덮힌 오버레이가 없거나 이벤트 리스너가 등록되어 있지 않다면 지도가 클릭된 것으로 간주됩니다.</p>
+<h3 id="더블-탭과-두-손가락-탭">더블 탭과 두 손가락 탭</h3>
+<p>더블 탭과 두 손가락 탭은 줌 제스처를 비활성화하지 않는 한 각각 지도를 확대 또는 축소하는 기능을 합니다. 지도에 이벤트 리스너를 추가하면 이들 이벤트도 받을 수 있으며, 이벤트를 소비해 기본 동작을 하지 않도록 할 수도 있습니다.</p>
+<p><a href="ref://../reference/com/naver/maps/map/NaverMap.html#setOnMapDoubleTapListener%28com.naver.maps.map.NaverMap.OnMapDoubleTapListener%29" target="_blank"><code>setOnMapDoubleTapListener()</code></a> 메서드로 <a href="ref://../reference/com/naver/maps/map/NaverMap.OnMapDoubleTapListener.html" target="_blank"><code>OnMapDoubleTapListener</code></a>를 지정하면 더블 탭 이벤트를 받을 수 있습니다. 지도가 더블 탭되면 <a href="ref://../reference/com/naver/maps/map/NaverMap.OnMapDoubleTapListener.html#onMapDoubleTap%28android.graphics.PointF%2Ccom.naver.maps.geometry.LatLng%29" target="_blank"><code>onMapDoubleTap()</code></a> 콜백 메서드가 호출되며, 더블 탭된 지점의 화면 좌표와 지도 좌표가 파라미터로 전달됩니다. <code>onMapDoubleTap()</code>이 <code>true</code>를 반환하도록 구현하면 이벤트가 소비되어 화면이 확대되지 않습니다.</p>
+<p>다음은 지도를 더블 탭했을 때 더블 탭된 지점의 좌표를 토스트로 표시하고 이벤트를 소비해 화면이 확대되지 않도록 하는 예제입니다.</p>
+<p></p><div id="23d18b5eda4cb0651cf5e6dd1a8f6e3e" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-9e61d4fc1913d3816dba9aa255cd822e" class="gbcg-selector gbcg-active" data-tab="0-9e61d4fc1913d3816dba9aa255cd822e" data-tab-category="undefined">Java</a>
     <a id="select-1-d111c61f174df34a24e08e241b4018a3" class="gbcg-selector" data-tab="1-d111c61f174df34a24e08e241b4018a3" data-tab-category="undefined">Kotlin</a>
@@ -1053,9 +1052,9 @@ naverMap.setOnSymbolClickListener { symbol -&gt;
     <div id="gbcg-tab-container">
       <div id="0-9e61d4fc1913d3816dba9aa255cd822e" class="gbcg-tab-item gbcb-Java">
         <pre><code class="lang-Java">naverMap.setOnMapDoubleTapListener((point, coord) -&gt; {
-    Toast.makeText(<span class="hljs-keyword">this</span>, coord.latitude + <span class="hljs-string">&quot;, &quot;</span> + coord.longitude,
+    Toast.makeText(<span class="hljs-built_in">this</span>, coord.latitude + <span class="hljs-string">", "</span> + coord.longitude,
         Toast.LENGTH_SHORT).show();
-    <span class="hljs-keyword">return</span> <span class="hljs-keyword">true</span>;
+    <span class="hljs-keyword">return</span> <span class="hljs-literal">true</span>;
 });
 </code></pre>
       </div>
@@ -1065,9 +1064,9 @@ naverMap.setOnSymbolClickListener { symbol -&gt;
         <h3 class="gbcg-tabname 0-9e61d4fc1913d3816dba9aa255cd822e" id="java">Java</h3>
         <div id="0-9e61d4fc1913d3816dba9aa255cd822e" class="gbcg-tab-item gbcb-Java">
           <pre><code class="lang-Java">naverMap.setOnMapDoubleTapListener((point, coord) -&gt; {
-    Toast.makeText(<span class="hljs-keyword">this</span>, coord.latitude + <span class="hljs-string">&quot;, &quot;</span> + coord.longitude,
+    Toast.makeText(<span class="hljs-built_in">this</span>, coord.latitude + <span class="hljs-string">", "</span> + coord.longitude,
         Toast.LENGTH_SHORT).show();
-    <span class="hljs-keyword">return</span> <span class="hljs-keyword">true</span>;
+    <span class="hljs-keyword">return</span> <span class="hljs-literal">true</span>;
 });
 </code></pre>
         </div>
@@ -1077,8 +1076,8 @@ naverMap.setOnSymbolClickListener { symbol -&gt;
         <div id="1-d111c61f174df34a24e08e241b4018a3" class="gbcg-tab-item gbcb-Kotlin">
           <pre><code class="lang-Kotlin">naverMap.setOnMapDoubleTapListener { point, coord -&gt;
     Toast.makeText(
-        this,
-        <span class="hljs-string">&quot;${coord.latitude}, ${coord.longitude}&quot;</span>,
+        <span class="hljs-keyword">this</span>,
+        <span class="hljs-string">"<span class="hljs-subst">${coord.latitude}</span>, <span class="hljs-subst">${coord.longitude}</span>"</span>,
         Toast.LENGTH_SHORT
     ).show()
     <span class="hljs-literal">true</span>
@@ -1088,10 +1087,10 @@ naverMap.setOnSymbolClickListener { symbol -&gt;
       </div>
     </div>
   </div>
-</div></p>
-<p><a href="ref://../reference/com/naver/maps/map/NaverMap.html#setOnMapTwoFingerTapListener%28com.naver.maps.map.NaverMap.OnMapTwoFingerTapListener%29" target="_blank"><code>setOnMapTwoFingerTapListener</code></a> &#xBA54;&#xC11C;&#xB4DC;&#xB85C; <a href="ref://../reference/com/naver/maps/map/NaverMap.OnMapTwoFingerTapListener.html" target="_blank"><code>OnMapTwoFingerTapListener</code></a>&#xB97C; &#xC9C0;&#xC815;&#xD558;&#xBA74; &#xB450; &#xC190;&#xAC00;&#xB77D; &#xD0ED; &#xC774;&#xBCA4;&#xD2B8;&#xB97C; &#xBC1B;&#xC744; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xC9C0;&#xB3C4;&#xAC00; &#xB450; &#xC190;&#xAC00;&#xB77D; &#xD0ED;&#xB418;&#xBA74; <a href="ref://../reference/com/naver/maps/map/NaverMap.OnMapTwoFingerTapListener.html#onMapTwoFingerTap%28android.graphics.PointF%2Ccom.naver.maps.geometry.LatLng%29" target="_blank"><code>onMapTwoFingerTap()</code></a> &#xCF5C;&#xBC31; &#xBA54;&#xC11C;&#xB4DC;&#xAC00; &#xD638;&#xCD9C;&#xB418;&#xBA70;, &#xB450; &#xC190;&#xAC00;&#xB77D; &#xD0ED;&#xB41C; &#xB450; &#xC9C0;&#xC810;&#xC758; &#xC911;&#xC2EC;&#xC5D0; &#xD574;&#xB2F9;&#xD558;&#xB294; &#xD654;&#xBA74; &#xC88C;&#xD45C;&#xC640; &#xC9C0;&#xB3C4; &#xC88C;&#xD45C;&#xAC00; &#xD30C;&#xB77C;&#xBBF8;&#xD130;&#xB85C; &#xC804;&#xB2EC;&#xB429;&#xB2C8;&#xB2E4;. <code>onMapTwoFingerTap()</code>&#xC774; <code>true</code>&#xB97C; &#xBC18;&#xD658;&#xD558;&#xB3C4;&#xB85D; &#xAD6C;&#xD604;&#xD558;&#xBA74; &#xC774;&#xBCA4;&#xD2B8;&#xAC00; &#xC18C;&#xBE44;&#xB418;&#xC5B4; &#xD654;&#xBA74;&#xC774; &#xCD95;&#xC18C;&#xB418;&#xC9C0; &#xC54A;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xC9C0;&#xB3C4;&#xB97C; &#xB450; &#xC190;&#xAC00;&#xB77D; &#xD0ED;&#xD588;&#xC744; &#xB54C; &#xB450; &#xC190;&#xAC00;&#xB77D; &#xD0ED;&#xB41C; &#xC9C0;&#xC810;&#xC758; &#xC88C;&#xD45C;&#xB97C; &#xD1A0;&#xC2A4;&#xD2B8;&#xB85C; &#xD45C;&#xC2DC;&#xD558;&#xACE0; &#xC774;&#xBCA4;&#xD2B8;&#xB97C; &#xC18C;&#xBE44;&#xD574; &#xD654;&#xBA74;&#xC774; &#xCD95;&#xC18C;&#xB418;&#xC9C0; &#xC54A;&#xB3C4;&#xB85D; &#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="27bf45b3d8587da32d38ea3889c713a2" class="gbcg gbcg-codegroup">
+</div><p></p>
+<p><a href="ref://../reference/com/naver/maps/map/NaverMap.html#setOnMapTwoFingerTapListener%28com.naver.maps.map.NaverMap.OnMapTwoFingerTapListener%29" target="_blank"><code>setOnMapTwoFingerTapListener</code></a> 메서드로 <a href="ref://../reference/com/naver/maps/map/NaverMap.OnMapTwoFingerTapListener.html" target="_blank"><code>OnMapTwoFingerTapListener</code></a>를 지정하면 두 손가락 탭 이벤트를 받을 수 있습니다. 지도가 두 손가락 탭되면 <a href="ref://../reference/com/naver/maps/map/NaverMap.OnMapTwoFingerTapListener.html#onMapTwoFingerTap%28android.graphics.PointF%2Ccom.naver.maps.geometry.LatLng%29" target="_blank"><code>onMapTwoFingerTap()</code></a> 콜백 메서드가 호출되며, 두 손가락 탭된 두 지점의 중심에 해당하는 화면 좌표와 지도 좌표가 파라미터로 전달됩니다. <code>onMapTwoFingerTap()</code>이 <code>true</code>를 반환하도록 구현하면 이벤트가 소비되어 화면이 축소되지 않습니다.</p>
+<p>다음은 지도를 두 손가락 탭했을 때 두 손가락 탭된 지점의 좌표를 토스트로 표시하고 이벤트를 소비해 화면이 축소되지 않도록 하는 예제입니다.</p>
+<p></p><div id="27bf45b3d8587da32d38ea3889c713a2" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-25907bda8e6fd2a9c30cbaef488621c6" class="gbcg-selector gbcg-active" data-tab="0-25907bda8e6fd2a9c30cbaef488621c6" data-tab-category="undefined">Java</a>
     <a id="select-1-644440984dbf410fabc1e315234b1d0b" class="gbcg-selector" data-tab="1-644440984dbf410fabc1e315234b1d0b" data-tab-category="undefined">Kotlin</a>
@@ -1100,9 +1099,9 @@ naverMap.setOnSymbolClickListener { symbol -&gt;
     <div id="gbcg-tab-container">
       <div id="0-25907bda8e6fd2a9c30cbaef488621c6" class="gbcg-tab-item gbcb-Java">
         <pre><code class="lang-Java">naverMap.setOnMapTwoFingerTapListener((point, coord) -&gt; {
-    Toast.makeText(<span class="hljs-keyword">this</span>, coord.latitude + <span class="hljs-string">&quot;, &quot;</span> + coord.longitude,
+    Toast.makeText(<span class="hljs-built_in">this</span>, coord.latitude + <span class="hljs-string">", "</span> + coord.longitude,
         Toast.LENGTH_SHORT).show();
-    <span class="hljs-keyword">return</span> <span class="hljs-keyword">true</span>;
+    <span class="hljs-keyword">return</span> <span class="hljs-literal">true</span>;
 });
 </code></pre>
       </div>
@@ -1112,9 +1111,9 @@ naverMap.setOnSymbolClickListener { symbol -&gt;
         <h3 class="gbcg-tabname 0-25907bda8e6fd2a9c30cbaef488621c6" id="java">Java</h3>
         <div id="0-25907bda8e6fd2a9c30cbaef488621c6" class="gbcg-tab-item gbcb-Java">
           <pre><code class="lang-Java">naverMap.setOnMapTwoFingerTapListener((point, coord) -&gt; {
-    Toast.makeText(<span class="hljs-keyword">this</span>, coord.latitude + <span class="hljs-string">&quot;, &quot;</span> + coord.longitude,
+    Toast.makeText(<span class="hljs-built_in">this</span>, coord.latitude + <span class="hljs-string">", "</span> + coord.longitude,
         Toast.LENGTH_SHORT).show();
-    <span class="hljs-keyword">return</span> <span class="hljs-keyword">true</span>;
+    <span class="hljs-keyword">return</span> <span class="hljs-literal">true</span>;
 });
 </code></pre>
         </div>
@@ -1124,8 +1123,8 @@ naverMap.setOnSymbolClickListener { symbol -&gt;
         <div id="1-644440984dbf410fabc1e315234b1d0b" class="gbcg-tab-item gbcb-Kotlin">
           <pre><code class="lang-Kotlin">naverMap.setOnMapTwoFingerTapListener { point, coord -&gt;
     Toast.makeText(
-        this, 
-        <span class="hljs-string">&quot;${coord.latitude}, ${coord.longitude}&quot;</span>,
+        <span class="hljs-keyword">this</span>, 
+        <span class="hljs-string">"<span class="hljs-subst">${coord.latitude}</span>, <span class="hljs-subst">${coord.longitude}</span>"</span>,
         Toast.LENGTH_SHORT
     ).show()
     <span class="hljs-literal">true</span>
@@ -1135,7 +1134,7 @@ naverMap.setOnSymbolClickListener { symbol -&gt;
       </div>
     </div>
   </div>
-</div></p>
+</div><p></p>
 
                                 
                                 </section>
@@ -1175,12 +1174,56 @@ naverMap.setOnSymbolClickListener { symbol -&gt;
     <script>
         var gitbook = gitbook || [];
         gitbook.push(function() {
-            gitbook.page.hasChanged({"page":{"title":"사용자 인터페이스","level":"1.6.1","depth":2,"next":{"title":"위치","level":"1.6.2","depth":2,"path":"4-2.md","ref":"4-2.md","articles":[]},"previous":{"title":"상호작용","level":"1.6","depth":1,"ref":"","articles":[{"title":"사용자 인터페이스","level":"1.6.1","depth":2,"path":"4-1.md","ref":"4-1.md","articles":[]},{"title":"위치","level":"1.6.2","depth":2,"path":"4-2.md","ref":"4-2.md","articles":[]}]},"dir":"ltr"},"config":{"plugins":["otherlink","codegroup"],"styles":{"pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css","website":"styles/website.css"},"pluginsConfig":{"otherlink":{},"codegroup":{"defaultTabName":"Code","rememberTabs":"false","tabNameSeperator":"::"},"highlight":{},"search":{},"lunr":{"maxIndexSize":1000000,"ignoreSpecialCharacters":false},"sharing":{"facebook":true,"twitter":true,"google":false,"weibo":false,"instapaper":false,"vk":false,"all":["facebook","google","twitter","weibo","instapaper"]},"fontsettings":{"theme":"white","family":"sans","size":2},"theme-default":{"styles":{"pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css","website":"styles/website.css"},"showLevel":false}},"theme":"default","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56}},"structure":{"langs":"LANGS.md","readme":"home.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"네이버 지도 안드로이드 SDK","gitbook":"*"},"file":{"path":"4-1.md","mtime":"2026-11-09T00:10:36.648Z","type":"markdown"},"gitbook":{"version":"3.2.3","time":"2026-11-09T00:10:38.942Z"},"basePath":".","book":{"language":""}});
+            gitbook.page.hasChanged({"page":{"title":"사용자 인터페이스","level":"1.6.1","depth":2,"next":{"title":"위치","level":"1.6.2","depth":2,"path":"4-2.md","ref":"4-2.md","articles":[]},"previous":{"title":"상호작용","level":"1.6","depth":1,"ref":"","articles":[{"title":"사용자 인터페이스","level":"1.6.1","depth":2,"path":"4-1.md","ref":"4-1.md","articles":[]},{"title":"위치","level":"1.6.2","depth":2,"path":"4-2.md","ref":"4-2.md","articles":[]}]},"dir":"ltr"},"config":{"plugins":["otherlink","codegroup","sharing","br-end-tag"],"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"pluginsConfig":{"search":{},"otherlink":{},"br-end-tag":{},"lunr":{"maxIndexSize":1000000,"ignoreSpecialCharacters":false},"codegroup":{"defaultTabName":"Code","rememberTabs":"false","tabNameSeperator":"::"},"fontsettings":{"theme":"white","family":"sans","size":2},"highlight":{},"sharing":{"facebook":true,"twitter":true,"google":false,"weibo":false,"instapaper":false,"vk":false,"all":["facebook","google","twitter","weibo","instapaper"]},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"home.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"네이버 지도 안드로이드 SDK","gitbook":"*"},"file":{"path":"4-1.md","mtime":"2026-12-24T02:44:23.010Z","type":"markdown"},"gitbook":{"version":"6.2.2","time":"2026-12-24T02:44:25.512Z"},"basePath":".","book":{"language":""}});
         });
     </script>
 </div>
 
         
+    <noscript>
+        <style>
+            .honkit-cloak {
+                display: block !important;
+            }
+        </style>
+    </noscript>
+    <script>
+        // Restore sidebar state as critical path for prevent layout shift
+        function __init__getSidebarState(defaultValue){
+            var baseKey = "";
+            var key = baseKey + ":sidebar";
+            try {
+                var value = localStorage[key];
+                if (value === undefined) {
+                    return defaultValue;
+                }
+                var parsed = JSON.parse(value);
+                return parsed == null ? defaultValue : parsed;
+            } catch (e) {
+                return defaultValue;
+            }
+        }
+        function __init__restoreLastSidebarState() {
+            var isMobile = window.matchMedia("(max-width: 600px)").matches;
+            if (isMobile) {
+                // Init last state if not mobile
+                return;
+            }
+            var sidebarState = __init__getSidebarState(true);
+            var book = document.querySelector(".book");
+            // Show sidebar if it enabled
+            if (sidebarState && book) {
+                book.classList.add("without-animation", "with-summary");
+            }
+        }
+
+        try {
+            __init__restoreLastSidebarState();
+        } finally {
+            var book = document.querySelector(".book");
+            book.classList.remove("honkit-cloak");
+        }
+    </script>
     <script src="gitbook/gitbook.js"></script>
     <script src="gitbook/theme.js"></script>
     
@@ -1190,6 +1233,10 @@ naverMap.setOnSymbolClickListener { symbol -&gt;
     
         
         <script src="gitbook/gitbook-plugin-codegroup/code.group.js"></script>
+        
+    
+        
+        <script src="gitbook/gitbook-plugin-sharing/buttons.js"></script>
         
     
         
@@ -1209,11 +1256,7 @@ naverMap.setOnSymbolClickListener { symbol -&gt;
         
     
         
-        <script src="gitbook/gitbook-plugin-sharing/buttons.js"></script>
-        
-    
-        
-        <script src="gitbook/gitbook-plugin-fontsettings/fontsettings.js"></script>
+        <script src="gitbook/@honkit/honkit-plugin-fontsettings/fontsettings.js"></script>
         
     
 

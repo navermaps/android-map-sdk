@@ -3,11 +3,10 @@
 <html lang="" >
     <head>
         <meta charset="UTF-8">
-        <meta content="text/html; charset=utf-8" http-equiv="Content-Type">
         <title>오버레이 공통 · 네이버 지도 안드로이드 SDK</title>
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />
         <meta name="description" content="">
-        <meta name="generator" content="GitBook 3.2.3">
+        <meta name="generator" content="HonKit 6.2.2">
         
         
         
@@ -21,7 +20,7 @@
                 
             
                 
-                <link rel="stylesheet" href="gitbook/gitbook-plugin-highlight/website.css">
+                <link rel="stylesheet" href="gitbook/@honkit/honkit-plugin-highlight/website.css">
                 
             
                 
@@ -29,7 +28,7 @@
                 
             
                 
-                <link rel="stylesheet" href="gitbook/gitbook-plugin-fontsettings/website.css">
+                <link rel="stylesheet" href="gitbook/@honkit/honkit-plugin-fontsettings/website.css">
                 
             
         
@@ -68,7 +67,7 @@
     </head>
     <body>
         
-<div class="book">
+<div class="book honkit-cloak">
     <div class="book-summary">
         
             
@@ -525,8 +524,8 @@
     <li class="divider"></li>
 
     <li>
-        <a href="https://www.gitbook.com" target="blank" class="gitbook-link">
-            Published with GitBook
+        <a href="https://github.com/honkit/honkit" target="blank" class="gitbook-link">
+            Published with HonKit
         </a>
     </li>
 </ul>
@@ -564,13 +563,13 @@
     
                                 <section class="normal markdown-section">
                                 
-                                <h1 id="&#xC624;&#xBC84;&#xB808;&#xC774;-&#xACF5;&#xD1B5;">&#xC624;&#xBC84;&#xB808;&#xC774; &#xACF5;&#xD1B5;</h1>
-<p>&#xC624;&#xBC84;&#xB808;&#xC774;&#xB294; &#xC9C0;&#xB9AC;&#xC801; &#xC815;&#xBCF4;&#xB97C; &#xC2DC;&#xAC01;&#xC801;&#xC73C;&#xB85C; &#xB098;&#xD0C0;&#xB0B4;&#xB294; &#xC694;&#xC18C;&#xB85C;, &#xAC1C;&#xBC1C;&#xC790;&#xAC00; &#xC9C0;&#xB3C4; &#xC704;&#xC5D0; &#xC790;&#xC720;&#xB86D;&#xAC8C; &#xBC30;&#xCE58;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xB124;&#xC774;&#xBC84; &#xC9C0;&#xB3C4; SDK&#xB294; &#xB9C8;&#xCEE4;, &#xC815;&#xBCF4; &#xCC3D;, &#xC170;&#xC774;&#xD504; &#xB4F1; &#xB2E4;&#xC591;&#xD55C; &#xC720;&#xD615;&#xC758; &#xC624;&#xBC84;&#xB808;&#xC774;&#xB97C; &#xC81C;&#xACF5;&#xD569;&#xB2C8;&#xB2E4;. &#xC790;&#xC138;&#xD55C; &#xB0B4;&#xC6A9;&#xC740; &#xAC01; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC5D0; &#xB300;&#xD55C; &#xBB38;&#xC11C;&#xB97C; &#xCC38;&#xACE0;&#xD558;&#xC2ED;&#xC2DC;&#xC624;.</p>
-<h2 id="&#xCD94;&#xAC00;-&#xBC0F;-&#xC0AD;&#xC81C;">&#xCD94;&#xAC00; &#xBC0F; &#xC0AD;&#xC81C;</h2>
-<h3 id="&#xAC1D;&#xCCB4;-&#xC0DD;&#xC131;">&#xAC1D;&#xCCB4; &#xC0DD;&#xC131;</h3>
-<p>&#xC704;&#xCE58; &#xC624;&#xBC84;&#xB808;&#xC774;&#xB97C; &#xC81C;&#xC678;&#xD55C; &#xBAA8;&#xB4E0; &#xC624;&#xBC84;&#xB808;&#xC774;&#xB294; &#xC77C;&#xBC18;&#xC801;&#xC778; &#xC790;&#xBC14; &#xAC1D;&#xCCB4;&#xCC98;&#xB7FC; &#xC0DD;&#xC131;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xB9C8;&#xCEE4; &#xAC1D;&#xCCB4;&#xB97C; &#xC0DD;&#xC131;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="269a2a468d4f31197116da0507b356f1" class="gbcg gbcg-codegroup">
+                                <h1 id="오버레이-공통">오버레이 공통</h1>
+<p>오버레이는 지리적 정보를 시각적으로 나타내는 요소로, 개발자가 지도 위에 자유롭게 배치할 수 있습니다. 네이버 지도 SDK는 마커, 정보 창, 셰이프 등 다양한 유형의 오버레이를 제공합니다. 자세한 내용은 각 오버레이에 대한 문서를 참고하십시오.</p>
+<h2 id="추가-및-삭제">추가 및 삭제</h2>
+<h3 id="객체-생성">객체 생성</h3>
+<p>위치 오버레이를 제외한 모든 오버레이는 일반적인 자바 객체처럼 생성할 수 있습니다.</p>
+<p>다음은 마커 객체를 생성하는 예제입니다.</p>
+<p></p><div id="269a2a468d4f31197116da0507b356f1" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-d519071d20adef7b7d795b7f7c5f873c" class="gbcg-selector gbcg-active" data-tab="0-d519071d20adef7b7d795b7f7c5f873c" data-tab-category="undefined">Java</a>
     <a id="select-1-f8315d77714c11a8a628035552fb2ed6" class="gbcg-selector" data-tab="1-f8315d77714c11a8a628035552fb2ed6" data-tab-category="undefined">Kotlin</a>
@@ -578,7 +577,7 @@
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-d519071d20adef7b7d795b7f7c5f873c" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">Marker marker = <span class="hljs-keyword">new</span> Marker();
+        <pre><code class="lang-Java"><span class="hljs-type">Marker</span> <span class="hljs-variable">marker</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">Marker</span>();
 </code></pre>
       </div>
     </div>
@@ -586,23 +585,23 @@
       <div>
         <h3 class="gbcg-tabname 0-d519071d20adef7b7d795b7f7c5f873c" id="java">Java</h3>
         <div id="0-d519071d20adef7b7d795b7f7c5f873c" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">Marker marker = <span class="hljs-keyword">new</span> Marker();
+          <pre><code class="lang-Java"><span class="hljs-type">Marker</span> <span class="hljs-variable">marker</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">Marker</span>();
 </code></pre>
         </div>
       </div>
       <div>
         <h3 class="gbcg-tabname 1-f8315d77714c11a8a628035552fb2ed6" id="kotlin">Kotlin</h3>
         <div id="1-f8315d77714c11a8a628035552fb2ed6" class="gbcg-tab-item gbcb-Kotlin">
-          <pre><code class="lang-Kotlin"><span class="hljs-variable"><span class="hljs-keyword">val</span> marker</span> = Marker()
+          <pre><code class="lang-Kotlin"><span class="hljs-keyword">val</span> marker = Marker()
 </code></pre>
         </div>
       </div>
     </div>
   </div>
-</div></p>
-<p>&#xC704;&#xCE58; &#xC624;&#xBC84;&#xB808;&#xC774; &#xAC1D;&#xCCB4;&#xB294; <code>NaverMap</code>&#xC758; <a href="ref://../reference/com/naver/maps/map/NaverMap.html#getLocationOverlay%28%29" target="_blank"><code>locationOverlay</code></a> &#xC18D;&#xC131;&#xC744; &#xC0AC;&#xC6A9;&#xD574; &#xAC00;&#xC838;&#xC62C; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xC704;&#xCE58; &#xC624;&#xBC84;&#xB808;&#xC774; &#xAC1D;&#xCCB4;&#xB97C; &#xAC00;&#xC838;&#xC624;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="4206015c7295e01cb3ffd896491fe143" class="gbcg gbcg-codegroup">
+</div><p></p>
+<p>위치 오버레이 객체는 <code>NaverMap</code>의 <a href="ref://../reference/com/naver/maps/map/NaverMap.html#getLocationOverlay%28%29" target="_blank"><code>locationOverlay</code></a> 속성을 사용해 가져올 수 있습니다.</p>
+<p>다음은 위치 오버레이 객체를 가져오는 예제입니다.</p>
+<p></p><div id="4206015c7295e01cb3ffd896491fe143" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-0e495d9df913585271e6668ee19ad9e3" class="gbcg-selector gbcg-active" data-tab="0-0e495d9df913585271e6668ee19ad9e3" data-tab-category="undefined">Java</a>
     <a id="select-1-0f25141a82d49dbdc7ea485f6289237e" class="gbcg-selector" data-tab="1-0f25141a82d49dbdc7ea485f6289237e" data-tab-category="undefined">Kotlin</a>
@@ -610,7 +609,7 @@
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-0e495d9df913585271e6668ee19ad9e3" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">LocationOverlay locationOverlay = naverMap.getLocationOverlay();
+        <pre><code class="lang-Java"><span class="hljs-type">LocationOverlay</span> <span class="hljs-variable">locationOverlay</span> <span class="hljs-operator">=</span> naverMap.getLocationOverlay();
 </code></pre>
       </div>
     </div>
@@ -618,24 +617,24 @@
       <div>
         <h3 class="gbcg-tabname 0-0e495d9df913585271e6668ee19ad9e3" id="java">Java</h3>
         <div id="0-0e495d9df913585271e6668ee19ad9e3" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">LocationOverlay locationOverlay = naverMap.getLocationOverlay();
+          <pre><code class="lang-Java"><span class="hljs-type">LocationOverlay</span> <span class="hljs-variable">locationOverlay</span> <span class="hljs-operator">=</span> naverMap.getLocationOverlay();
 </code></pre>
         </div>
       </div>
       <div>
         <h3 class="gbcg-tabname 1-0f25141a82d49dbdc7ea485f6289237e" id="kotlin">Kotlin</h3>
         <div id="1-0f25141a82d49dbdc7ea485f6289237e" class="gbcg-tab-item gbcb-Kotlin">
-          <pre><code class="lang-Kotlin"><span class="hljs-variable"><span class="hljs-keyword">val</span> locationOverlay</span> = naverMap.locationOverlay
+          <pre><code class="lang-Kotlin"><span class="hljs-keyword">val</span> locationOverlay = naverMap.locationOverlay
 </code></pre>
         </div>
       </div>
     </div>
   </div>
-</div></p>
-<h3 id="&#xC624;&#xBC84;&#xB808;&#xC774;-&#xCD94;&#xAC00;">&#xC624;&#xBC84;&#xB808;&#xC774; &#xCD94;&#xAC00;</h3>
-<p>&#xC704;&#xCE58; &#xC624;&#xBC84;&#xB808;&#xC774;&#xB97C; &#xC81C;&#xC678;&#xD55C; &#xBAA8;&#xB4E0; &#xC624;&#xBC84;&#xB808;&#xC774;&#xB294; <a href="ref://../reference/com/naver/maps/map/overlay/Overlay.html#setMap%28com.naver.maps.map.NaverMap%29" target="_blank"><code>map</code></a> &#xC18D;&#xC131;&#xC744; &#xC9C0;&#xC815;&#xD574; &#xC624;&#xBC84;&#xB808;&#xC774;&#xB97C; &#xC9C0;&#xB3C4;&#xC5D0; &#xCD94;&#xAC00;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xC704;&#xCE58; &#xC624;&#xBC84;&#xB808;&#xC774;&#xB97C; &#xC9C0;&#xB3C4;&#xC5D0; &#xCD94;&#xAC00;&#xD558;&#xB294; &#xBC29;&#xBC95;&#xC740; <a href="5-5.html">&#xC704;&#xCE58; &#xC624;&#xBC84;&#xB808;&#xC774;</a> &#xBB38;&#xC11C;&#xB97C; &#xCC38;&#xC870;&#xD558;&#xC2ED;&#xC2DC;&#xC624;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xB9C8;&#xCEE4;&#xB97C; &#xC9C0;&#xB3C4;&#xC5D0; &#xCD94;&#xAC00;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="a45a491b57d0dcae5a632b7b773f165a" class="gbcg gbcg-codegroup">
+</div><p></p>
+<h3 id="오버레이-추가">오버레이 추가</h3>
+<p>위치 오버레이를 제외한 모든 오버레이는 <a href="ref://../reference/com/naver/maps/map/overlay/Overlay.html#setMap%28com.naver.maps.map.NaverMap%29" target="_blank"><code>map</code></a> 속성을 지정해 오버레이를 지도에 추가할 수 있습니다. 위치 오버레이를 지도에 추가하는 방법은 <a href="5-5.html">위치 오버레이</a> 문서를 참조하십시오.</p>
+<p>다음은 마커를 지도에 추가하는 예제입니다.</p>
+<p></p><div id="a45a491b57d0dcae5a632b7b773f165a" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-cb6c3212d74e02ca15a40fbb89bff624" class="gbcg-selector gbcg-active" data-tab="0-cb6c3212d74e02ca15a40fbb89bff624" data-tab-category="undefined">Java</a>
     <a id="select-1-0e0ab13e9b635b3795163f79d7e10df3" class="gbcg-selector" data-tab="1-0e0ab13e9b635b3795163f79d7e10df3" data-tab-category="undefined">Kotlin</a>
@@ -664,10 +663,10 @@
       </div>
     </div>
   </div>
-</div></p>
-<p>&#xC815;&#xBCF4; &#xCC3D;&#xC740; <code>map</code> &#xC18D;&#xC131; &#xC678;&#xC5D0;&#xB3C4; <a href="ref://../reference/com/naver/maps/map/overlay/InfoWindow.html#open%28com.naver.maps.map.overlay.Marker%29" target="_blank"><code>open()</code></a> &#xBA54;&#xC11C;&#xB4DC;&#xB97C; &#xC0AC;&#xC6A9;&#xD574; &#xC9C0;&#xB3C4; &#xB610;&#xB294; &#xB9C8;&#xCEE4;&#xB97C; &#xB300;&#xC0C1;&#xC73C;&#xB85C; &#xC5F4; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xB9C8;&#xCEE4;&#xB97C; &#xB300;&#xC0C1;&#xC73C;&#xB85C; &#xC815;&#xBCF4; &#xCC3D;&#xC744; &#xC5EC;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="a1aa559fb90464ff217a4f19ef90bf1f" class="gbcg gbcg-codegroup">
+</div><p></p>
+<p>정보 창은 <code>map</code> 속성 외에도 <a href="ref://../reference/com/naver/maps/map/overlay/InfoWindow.html#open%28com.naver.maps.map.overlay.Marker%29" target="_blank"><code>open()</code></a> 메서드를 사용해 지도 또는 마커를 대상으로 열 수 있습니다.</p>
+<p>다음은 마커를 대상으로 정보 창을 여는 예제입니다.</p>
+<p></p><div id="a1aa559fb90464ff217a4f19ef90bf1f" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-00fdf2b9284617da1533069e09ed90f6" class="gbcg-selector gbcg-active" data-tab="0-00fdf2b9284617da1533069e09ed90f6" data-tab-category="undefined">Java</a>
     <a id="select-1-7416abda0690200f51b7cca169aaf322" class="gbcg-selector" data-tab="1-7416abda0690200f51b7cca169aaf322" data-tab-category="undefined">Kotlin</a>
@@ -696,12 +695,12 @@
       </div>
     </div>
   </div>
-</div></p>
-<p><code>map</code>&#xC740; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC758; &#xC18D;&#xC131;&#xC774;&#xBBC0;&#xB85C;, &#xD558;&#xB098;&#xC758; &#xC624;&#xBC84;&#xB808;&#xC774;&#xB294; &#xB3D9;&#xC2DC;&#xC5D0; &#xB450; &#xAC1C; &#xC774;&#xC0C1;&#xC758; &#xC9C0;&#xB3C4;&#xC5D0; &#xB098;&#xD0C0;&#xB0A0; &#xC218; &#xC5C6;&#xC2B5;&#xB2C8;&#xB2E4;. &#xC774;&#xBBF8; &#xC9C0;&#xB3C4;&#xC5D0; &#xB098;&#xD0C0;&#xB098; &#xC788;&#xB294; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC5D0; &#xC0C8;&#xB85C;&#xC774; <code>map</code> &#xC18D;&#xC131;&#xC744; &#xC9C0;&#xC815;&#xD558;&#xBA74; &#xC624;&#xBC84;&#xB808;&#xC774;&#xB294; &#xAE30;&#xC874;&#xC758; &#xC9C0;&#xB3C4;&#xC5D0;&#xC11C; &#xC0AC;&#xB77C;&#xC9C0;&#xACE0; &#xC0C8;&#xB85C;&#xC6B4; &#xC9C0;&#xB3C4;&#xC5D0; &#xB098;&#xD0C0;&#xB0A9;&#xB2C8;&#xB2E4;.</p>
-<h3 id="&#xC624;&#xBC84;&#xB808;&#xC774;-&#xC81C;&#xAC70;">&#xC624;&#xBC84;&#xB808;&#xC774; &#xC81C;&#xAC70;</h3>
-<p>&#xC704;&#xCE58; &#xC624;&#xBC84;&#xB808;&#xC774;&#xB97C; &#xC81C;&#xC678;&#xD55C; &#xBAA8;&#xB4E0; &#xC624;&#xBC84;&#xB808;&#xC774;&#xB294; <code>map</code> &#xC18D;&#xC131;&#xC744; <code>null</code>&#xB85C; &#xC9C0;&#xC815;&#xD574; &#xC9C0;&#xB3C4;&#xC5D0;&#xC11C; &#xC81C;&#xAC70;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xC704;&#xCE58; &#xC624;&#xBC84;&#xB808;&#xC774;&#xB97C; &#xC9C0;&#xB3C4;&#xC5D0;&#xC11C; &#xC0AD;&#xC81C;&#xD558;&#xB294; &#xBC29;&#xBC95;&#xC740; <a href="5-5.html">&#xC704;&#xCE58; &#xC624;&#xBC84;&#xB808;&#xC774;</a> &#xBB38;&#xC11C;&#xB97C; &#xCC38;&#xC870;&#xD558;&#xC2ED;&#xC2DC;&#xC624;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xB9C8;&#xCEE4;&#xB97C; &#xC9C0;&#xB3C4;&#xC5D0;&#xC11C; &#xC81C;&#xAC70;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="86c8c61df0349a385a128bf1e0c22ff8" class="gbcg gbcg-codegroup">
+</div><p></p>
+<p><code>map</code>은 오버레이의 속성이므로, 하나의 오버레이는 동시에 두 개 이상의 지도에 나타날 수 없습니다. 이미 지도에 나타나 있는 오버레이에 새로이 <code>map</code> 속성을 지정하면 오버레이는 기존의 지도에서 사라지고 새로운 지도에 나타납니다.</p>
+<h3 id="오버레이-제거">오버레이 제거</h3>
+<p>위치 오버레이를 제외한 모든 오버레이는 <code>map</code> 속성을 <code>null</code>로 지정해 지도에서 제거할 수 있습니다. 위치 오버레이를 지도에서 삭제하는 방법은 <a href="5-5.html">위치 오버레이</a> 문서를 참조하십시오.</p>
+<p>다음은 마커를 지도에서 제거하는 예제입니다.</p>
+<p></p><div id="86c8c61df0349a385a128bf1e0c22ff8" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-cfebb007ba10b96dade880654b1f7719" class="gbcg-selector gbcg-active" data-tab="0-cfebb007ba10b96dade880654b1f7719" data-tab-category="undefined">Java</a>
     <a id="select-1-ec3e191dbb6ea4419eb32b99f84fac4d" class="gbcg-selector" data-tab="1-ec3e191dbb6ea4419eb32b99f84fac4d" data-tab-category="undefined">Kotlin</a>
@@ -709,7 +708,7 @@
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-cfebb007ba10b96dade880654b1f7719" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">marker.setMap(<span class="hljs-keyword">null</span>);
+        <pre><code class="lang-Java">marker.setMap(<span class="hljs-literal">null</span>);
 </code></pre>
       </div>
     </div>
@@ -717,7 +716,7 @@
       <div>
         <h3 class="gbcg-tabname 0-cfebb007ba10b96dade880654b1f7719" id="java">Java</h3>
         <div id="0-cfebb007ba10b96dade880654b1f7719" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">marker.setMap(<span class="hljs-keyword">null</span>);
+          <pre><code class="lang-Java">marker.setMap(<span class="hljs-literal">null</span>);
 </code></pre>
         </div>
       </div>
@@ -730,10 +729,10 @@
       </div>
     </div>
   </div>
-</div></p>
-<p>&#xC815;&#xBCF4; &#xCC3D;&#xC740; <code>map</code> &#xC18D;&#xC131; &#xC678;&#xC5D0;&#xB3C4; <a href="ref://../reference/com/naver/maps/map/overlay/InfoWindow.html#close%28%29" target="_blank"><code>close()</code></a> &#xBA54;&#xC11C;&#xB4DC;&#xB97C; &#xC0AC;&#xC6A9;&#xD574; &#xB2EB;&#xC744; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xC815;&#xBCF4; &#xCC3D;&#xC744; &#xB2EB;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="34121b202532c2a478f41e43b636aa19" class="gbcg gbcg-codegroup">
+</div><p></p>
+<p>정보 창은 <code>map</code> 속성 외에도 <a href="ref://../reference/com/naver/maps/map/overlay/InfoWindow.html#close%28%29" target="_blank"><code>close()</code></a> 메서드를 사용해 닫을 수 있습니다.</p>
+<p>다음은 정보 창을 닫는 예제입니다.</p>
+<p></p><div id="34121b202532c2a478f41e43b636aa19" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-ae2f5ce30adb0f2a48eae9678cbc566a" class="gbcg-selector gbcg-active" data-tab="0-ae2f5ce30adb0f2a48eae9678cbc566a" data-tab-category="undefined">Java</a>
     <a id="select-1-b6f07195a66f84ebdaebc26ae0d3d238" class="gbcg-selector" data-tab="1-b6f07195a66f84ebdaebc26ae0d3d238" data-tab-category="undefined">Kotlin</a>
@@ -762,11 +761,11 @@
       </div>
     </div>
   </div>
-</div></p>
-<h3 id="&#xBA40;&#xD2F0;&#xC2A4;&#xB808;&#xB529;">&#xBA40;&#xD2F0;&#xC2A4;&#xB808;&#xB529;</h3>
-<p>&#xC624;&#xBC84;&#xB808;&#xC774; &#xAC1D;&#xCCB4;&#xB294; &#xC544;&#xBB34; &#xC2A4;&#xB808;&#xB4DC;&#xC5D0;&#xC11C;&#xB098; &#xC0DD;&#xC131;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xADF8;&#xB7EC;&#xB098; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC758; &#xC18D;&#xC131;&#xC740; &#xC2A4;&#xB808;&#xB4DC; &#xC548;&#xC804;&#xC131;&#xC774; &#xBCF4;&#xC7A5;&#xB418;&#xC9C0; &#xC54A;&#xC73C;&#xBBC0;&#xB85C; &#xC5EC;&#xB7EC; &#xC2A4;&#xB808;&#xB4DC;&#xC5D0;&#xC11C; &#xB3D9;&#xC2DC;&#xC5D0; &#xC811;&#xADFC;&#xD574;&#xC11C;&#xB294; &#xC548;&#xB429;&#xB2C8;&#xB2E4;. &#xD2B9;&#xD788; &#xC9C0;&#xB3C4;&#xC5D0; &#xCD94;&#xAC00;&#xB41C; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC758; &#xC18D;&#xC131;&#xC740; &#xBA54;&#xC778; &#xC2A4;&#xB808;&#xB4DC;&#xC5D0;&#xC11C;&#xB9CC; &#xC811;&#xADFC;&#xD574;&#xC57C; &#xD558;&#xBA70;, &#xADF8;&#xB807;&#xC9C0; &#xC54A;&#xC73C;&#xBA74; <a href="ref://../reference/com/naver/maps/map/CalledFromWrongThreadException.html" target="_blank"><code>CalledFromWrongThreadException</code></a>&#xC774; &#xBC1C;&#xC0DD;&#xD569;&#xB2C8;&#xB2E4;. &#xB2E8;, &#xC624;&#xBC84;&#xB808;&#xC774;&#xAC00; &#xC9C0;&#xB3C4;&#xC5D0; &#xCD94;&#xAC00;&#xB418;&#xC9C0; &#xC54A;&#xC558;&#xB2E4;&#xBA74; &#xB2E4;&#xB978; &#xC2A4;&#xB808;&#xB4DC;&#xC5D0;&#xC11C; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC758; &#xC18D;&#xC131;&#xC5D0; &#xC811;&#xADFC;&#xD574;&#xB3C4; &#xC608;&#xC678;&#xAC00; &#xBC1C;&#xC0DD;&#xD558;&#xC9C0; &#xC54A;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB530;&#xB77C;&#xC11C; &#xB300;&#xB7C9;&#xC758; &#xC624;&#xBC84;&#xB808;&#xC774;&#xB97C; &#xB2E4;&#xB8F0; &#xACBD;&#xC6B0; &#xAC1D;&#xCCB4;&#xB97C; &#xC0DD;&#xC131;&#xD558;&#xACE0; &#xCD08;&#xAE30; &#xC635;&#xC158;&#xC744; &#xC9C0;&#xC815;&#xD558;&#xB294; &#xC791;&#xC5C5;&#xC740; &#xBC31;&#xADF8;&#xB77C;&#xC6B4;&#xB4DC; &#xC2A4;&#xB808;&#xB4DC;&#xC5D0;&#xC11C; &#xC218;&#xD589;&#xD558;&#xACE0; &#xC9C0;&#xB3C4;&#xC5D0; &#xCD94;&#xAC00;&#xD558;&#xB294; &#xC791;&#xC5C5;&#xB9CC;&#xC744; &#xBA54;&#xC778; &#xC2A4;&#xB808;&#xB4DC;&#xC5D0;&#xC11C; &#xC218;&#xD589;&#xD558;&#xBA74; &#xBA54;&#xC778; &#xC2A4;&#xB808;&#xB4DC;&#xB97C; &#xD6A8;&#xC728;&#xC801;&#xC73C;&#xB85C; &#xC0AC;&#xC6A9;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xB2E4;&#xC74C;&#xC740; 1000&#xAC1C;&#xC758; &#xB9C8;&#xCEE4;&#xB97C; &#xBC31;&#xADF8;&#xB77C;&#xC6B4;&#xB4DC; &#xC2A4;&#xB808;&#xB4DC;&#xC5D0;&#xC11C; &#xC0DD;&#xC131;&#xD558;&#xACE0; &#xC18D;&#xC131;&#xC744; &#xC9C0;&#xC815;&#xD55C; &#xD6C4; &#xBA54;&#xC778; &#xC2A4;&#xB808;&#xB4DC;&#xC5D0;&#xC11C; &#xC9C0;&#xB3C4;&#xC5D0; &#xCD94;&#xAC00;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="7ce2f130677c9b3ffc7e3125ce1b5352" class="gbcg gbcg-codegroup">
+</div><p></p>
+<h3 id="멀티스레딩">멀티스레딩</h3>
+<p>오버레이 객체는 아무 스레드에서나 생성할 수 있습니다. 그러나 오버레이의 속성은 스레드 안전성이 보장되지 않으므로 여러 스레드에서 동시에 접근해서는 안됩니다. 특히 지도에 추가된 오버레이의 속성은 메인 스레드에서만 접근해야 하며, 그렇지 않으면 <a href="ref://../reference/com/naver/maps/map/CalledFromWrongThreadException.html" target="_blank"><code>CalledFromWrongThreadException</code></a>이 발생합니다. 단, 오버레이가 지도에 추가되지 않았다면 다른 스레드에서 오버레이의 속성에 접근해도 예외가 발생하지 않습니다.</p>
+<p>따라서 대량의 오버레이를 다룰 경우 객체를 생성하고 초기 옵션을 지정하는 작업은 백그라운드 스레드에서 수행하고 지도에 추가하는 작업만을 메인 스레드에서 수행하면 메인 스레드를 효율적으로 사용할 수 있습니다. 다음은 1000개의 마커를 백그라운드 스레드에서 생성하고 속성을 지정한 후 메인 스레드에서 지도에 추가하는 예제입니다.</p>
+<p></p><div id="7ce2f130677c9b3ffc7e3125ce1b5352" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-dddf2d0668b82fa57e552f153947f70b" class="gbcg-selector gbcg-active" data-tab="0-dddf2d0668b82fa57e552f153947f70b" data-tab-category="undefined">Java</a>
     <a id="select-1-d92d03d7317a449ce102df66b37ed1c6" class="gbcg-selector" data-tab="1-d92d03d7317a449ce102df66b37ed1c6" data-tab-category="undefined">Kotlin</a>
@@ -774,15 +773,15 @@
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-dddf2d0668b82fa57e552f153947f70b" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">Executor executor = ...
-Handler handler = <span class="hljs-keyword">new</span> Handler(Looper.getMainLooper());
+        <pre><code class="lang-Java"><span class="hljs-type">Executor</span> <span class="hljs-variable">executor</span> <span class="hljs-operator">=</span> ...
+<span class="hljs-type">Handler</span> <span class="hljs-variable">handler</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">Handler</span>(Looper.getMainLooper());
 
 executor.execute(() -&gt; {
-    <span class="hljs-comment">// &#xBC31;&#xADF8;&#xB77C;&#xC6B4;&#xB4DC; &#xC2A4;&#xB808;&#xB4DC;</span>
-    List&lt;Marker&gt; markers = <span class="hljs-keyword">new</span> ArrayList&lt;&gt;();
+    <span class="hljs-comment">// 백그라운드 스레드</span>
+    <span class="hljs-type">List</span>&lt;Marker&gt; <span class="hljs-variable">markers</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">ArrayList</span>&lt;&gt;();
 
-    <span class="hljs-keyword">for</span> (<span class="hljs-keyword">int</span> i = <span class="hljs-number">0</span>; i &lt; <span class="hljs-number">1000</span>; ++i) {
-        Marker marker = <span class="hljs-keyword">new</span> Marker();
+    <span class="hljs-keyword">for</span> (<span class="hljs-type">int</span> <span class="hljs-variable">i</span> <span class="hljs-operator">=</span> <span class="hljs-number">0</span>; i &lt; <span class="hljs-number">1000</span>; ++i) {
+        <span class="hljs-type">Marker</span> <span class="hljs-variable">marker</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">Marker</span>();
         marker.setPosition(...);
         marker.setIcon(...);
         marker.setCaptionText(...);
@@ -790,7 +789,7 @@ executor.execute(() -&gt; {
     }
 
     handler.post(() -&gt; {
-        <span class="hljs-comment">// &#xBA54;&#xC778; &#xC2A4;&#xB808;&#xB4DC;</span>
+        <span class="hljs-comment">// 메인 스레드</span>
         <span class="hljs-keyword">for</span> (Marker marker : markers) {
             marker.setMap(naverMap);
         }
@@ -803,15 +802,15 @@ executor.execute(() -&gt; {
       <div>
         <h3 class="gbcg-tabname 0-dddf2d0668b82fa57e552f153947f70b" id="java">Java</h3>
         <div id="0-dddf2d0668b82fa57e552f153947f70b" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">Executor executor = ...
-Handler handler = <span class="hljs-keyword">new</span> Handler(Looper.getMainLooper());
+          <pre><code class="lang-Java"><span class="hljs-type">Executor</span> <span class="hljs-variable">executor</span> <span class="hljs-operator">=</span> ...
+<span class="hljs-type">Handler</span> <span class="hljs-variable">handler</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">Handler</span>(Looper.getMainLooper());
 
 executor.execute(() -&gt; {
-    <span class="hljs-comment">// &#xBC31;&#xADF8;&#xB77C;&#xC6B4;&#xB4DC; &#xC2A4;&#xB808;&#xB4DC;</span>
-    List&lt;Marker&gt; markers = <span class="hljs-keyword">new</span> ArrayList&lt;&gt;();
+    <span class="hljs-comment">// 백그라운드 스레드</span>
+    <span class="hljs-type">List</span>&lt;Marker&gt; <span class="hljs-variable">markers</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">ArrayList</span>&lt;&gt;();
 
-    <span class="hljs-keyword">for</span> (<span class="hljs-keyword">int</span> i = <span class="hljs-number">0</span>; i &lt; <span class="hljs-number">1000</span>; ++i) {
-        Marker marker = <span class="hljs-keyword">new</span> Marker();
+    <span class="hljs-keyword">for</span> (<span class="hljs-type">int</span> <span class="hljs-variable">i</span> <span class="hljs-operator">=</span> <span class="hljs-number">0</span>; i &lt; <span class="hljs-number">1000</span>; ++i) {
+        <span class="hljs-type">Marker</span> <span class="hljs-variable">marker</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">Marker</span>();
         marker.setPosition(...);
         marker.setIcon(...);
         marker.setCaptionText(...);
@@ -819,7 +818,7 @@ executor.execute(() -&gt; {
     }
 
     handler.post(() -&gt; {
-        <span class="hljs-comment">// &#xBA54;&#xC778; &#xC2A4;&#xB808;&#xB4DC;</span>
+        <span class="hljs-comment">// 메인 스레드</span>
         <span class="hljs-keyword">for</span> (Marker marker : markers) {
             marker.setMap(naverMap);
         }
@@ -831,12 +830,12 @@ executor.execute(() -&gt; {
       <div>
         <h3 class="gbcg-tabname 1-d92d03d7317a449ce102df66b37ed1c6" id="kotlin">Kotlin</h3>
         <div id="1-d92d03d7317a449ce102df66b37ed1c6" class="gbcg-tab-item gbcb-Kotlin">
-          <pre><code class="lang-Kotlin"><span class="hljs-variable"><span class="hljs-keyword">val</span> executor</span>: Executor = ...
-<span class="hljs-variable"><span class="hljs-keyword">val</span> handler</span> = Handler(Looper.getMainLooper())
+          <pre><code class="lang-Kotlin"><span class="hljs-keyword">val</span> executor: Executor = ...
+<span class="hljs-keyword">val</span> handler = Handler(Looper.getMainLooper())
 
 executor.execute {
-    <span class="hljs-comment">// &#xBC31;&#xADF8;&#xB77C;&#xC6B4;&#xB4DC; &#xC2A4;&#xB808;&#xB4DC;</span>
-    <span class="hljs-variable"><span class="hljs-keyword">val</span> markers</span> = List<span class="hljs-type">&lt;Marker&gt;</span>(<span class="hljs-number">1000</span>) {
+    <span class="hljs-comment">// 백그라운드 스레드</span>
+    <span class="hljs-keyword">val</span> markers = List&lt;Marker&gt;(<span class="hljs-number">1000</span>) {
         Marker().apply {
             position = ...
             icon = ...
@@ -845,7 +844,7 @@ executor.execute {
     }
 
     handler.post {
-        <span class="hljs-comment">// &#xBA54;&#xC778; &#xC2A4;&#xB808;&#xB4DC;</span>
+        <span class="hljs-comment">// 메인 스레드</span>
         markers.forEach { marker -&gt;
             marker.map = naverMap
         }
@@ -856,19 +855,19 @@ executor.execute {
       </div>
     </div>
   </div>
-</div></p>
-<h2 id="&#xBE44;&#xD2B8;&#xB9F5;-&#xC0AC;&#xC6A9;">&#xBE44;&#xD2B8;&#xB9F5; &#xC0AC;&#xC6A9;</h2>
-<p>&#xB9C8;&#xCEE4;, &#xC815;&#xBCF4; &#xCC3D;, &#xC704;&#xCE58; &#xC624;&#xBC84;&#xB808;&#xC774;, &#xC9C0;&#xC0C1; &#xC624;&#xBC84;&#xB808;&#xC774;, &#xACBD;&#xB85C;&#xC120; &#xC624;&#xBC84;&#xB808;&#xC774; &#xB4F1; &#xB9CE;&#xC740; &#xC624;&#xBC84;&#xB808;&#xC774;&#xB294; &#xBE44;&#xD2B8;&#xB9F5; &#xC774;&#xBBF8;&#xC9C0;&#xB97C; &#xC0AC;&#xC6A9;&#xD569;&#xB2C8;&#xB2E4;. &#xC624;&#xBC84;&#xB808;&#xC774;&#xC5D0;&#xC11C; &#xBE44;&#xD2B8;&#xB9F5; &#xC774;&#xBBF8;&#xC9C0;&#xB97C; &#xC0AC;&#xC6A9;&#xD558;&#xB824;&#xBA74; <code>OverlayImage</code> &#xAC1D;&#xCCB4;&#xB97C; &#xB9CC;&#xB4E4;&#xC5B4;&#xC57C; &#xD569;&#xB2C8;&#xB2E4;.</p>
-<h3 id="overlayimage-&#xAC1D;&#xCCB4;-&#xC0DD;&#xC131;">OverlayImage &#xAC1D;&#xCCB4; &#xC0DD;&#xC131;</h3>
-<p><a href="ref://../reference/com/naver/maps/map/overlay/OverlayImage.html" target="_blank"><code>OverlayImage</code></a>&#xB294; &#xC544;&#xC774;&#xCF58;&#xC73C;&#xB85C; &#xC0AC;&#xC6A9;&#xB420; &#xC218; &#xC788;&#xB294; &#xBE44;&#xD2B8;&#xB9F5; &#xC774;&#xBBF8;&#xC9C0;&#xB97C; &#xB098;&#xD0C0;&#xB0B4;&#xB294; &#xBD88;&#xBCC0; &#xD074;&#xB798;&#xC2A4;&#xC785;&#xB2C8;&#xB2E4;. <code>OverlayImage</code> &#xD074;&#xB798;&#xC2A4;&#xC5D0; &#xC815;&#xC758;&#xB41C; &#xD329;&#xD1A0;&#xB9AC; &#xBA54;&#xC11C;&#xB4DC;&#xB97C; &#xC774;&#xC6A9;&#xD574; <a href="https://developer.android.com/guide/topics/resources/drawable-resource" target="_blank">&#xB4DC;&#xB85C;&#xC5B4;&#xBE14; &#xB9AC;&#xC18C;&#xC2A4;</a>, &#xC5D0;&#xC14B;, &#xBE44;&#xD2B8;&#xB9F5; &#xB4F1;&#xC73C;&#xB85C;&#xBD80;&#xD130; &#xC778;&#xC2A4;&#xD134;&#xC2A4;&#xB97C; &#xC0DD;&#xC131;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xB2E4;&#xC74C;&#xC740; &#xBA87; &#xAC00;&#xC9C0; &#xD329;&#xD1A0;&#xB9AC; &#xBA54;&#xC11C;&#xB4DC;&#xC5D0; &#xB300;&#xD55C; &#xC124;&#xBA85;&#xC785;&#xB2C8;&#xB2E4;.</p>
+</div><p></p>
+<h2 id="비트맵-사용">비트맵 사용</h2>
+<p>마커, 정보 창, 위치 오버레이, 지상 오버레이, 경로선 오버레이 등 많은 오버레이는 비트맵 이미지를 사용합니다. 오버레이에서 비트맵 이미지를 사용하려면 <code>OverlayImage</code> 객체를 만들어야 합니다.</p>
+<h3 id="overlayimage-객체-생성">OverlayImage 객체 생성</h3>
+<p><a href="ref://../reference/com/naver/maps/map/overlay/OverlayImage.html" target="_blank"><code>OverlayImage</code></a>는 아이콘으로 사용될 수 있는 비트맵 이미지를 나타내는 불변 클래스입니다. <code>OverlayImage</code> 클래스에 정의된 팩토리 메서드를 이용해 <a href="https://developer.android.com/guide/topics/resources/drawable-resource" target="_blank">드로어블 리소스</a>, 에셋, 비트맵 등으로부터 인스턴스를 생성할 수 있습니다. 다음은 몇 가지 팩토리 메서드에 대한 설명입니다.</p>
 <ul>
-<li><a href="ref://../reference/com/naver/maps/map/overlay/OverlayImage.html#fromResource%28int%29" target="_blank"><code>fromResource()</code></a>: &#xB4DC;&#xB85C;&#xC5B4;&#xBE14; &#xB9AC;&#xC18C;&#xC2A4;&#xB85C;&#xBD80;&#xD130; &#xAC1D;&#xCCB4;&#xB97C; &#xC0DD;&#xC131;&#xD569;&#xB2C8;&#xB2E4;.</li>
-<li><a href="ref://../reference/com/naver/maps/map/overlay/OverlayImage.html#fromAsset%28java.lang.String%29" target="_blank"><code>fromAsset()</code></a>: &#xC5D0;&#xC14B;&#xC73C;&#xB85C;&#xBD80;&#xD130; &#xAC1D;&#xCCB4;&#xB97C; &#xC0DD;&#xC131;&#xD569;&#xB2C8;&#xB2E4;.</li>
-<li><a href="ref://../reference/com/naver/maps/map/overlay/OverlayImage.html#fromBitmap%28android.graphics.Bitmap%29" target="_blank"><code>fromBitmap()</code></a>: <a href="https://developer.android.com/reference/android/graphics/Bitmap" target="_blank"><code>Bitmap</code></a>&#xC73C;&#xB85C;&#xBD80;&#xD130; &#xAC1D;&#xCCB4;&#xB97C; &#xC0DD;&#xC131;&#xD569;&#xB2C8;&#xB2E4;.</li>
-<li><a href="ref://../reference/com/naver/maps/map/overlay/OverlayImage.html#fromView%28android.view.View%29" target="_blank"><code>fromView()</code></a>: <a href="https://developer.android.com/reference/android/view/View" target="_blank"><code>View</code></a>&#xB85C;&#xBD80;&#xD130; &#xAC1D;&#xCCB4;&#xB97C; &#xC0DD;&#xC131;&#xD569;&#xB2C8;&#xB2E4;. &#xBA54;&#xC11C;&#xB4DC;&#xB97C; &#xD638;&#xCD9C;&#xD558;&#xB294; &#xC21C;&#xAC04; &#xBDF0;&#xAC00; &#xB80C;&#xB354;&#xB9C1;&#xB418;&#xACE0;, &#xB80C;&#xB354;&#xB9C1;&#xB41C; &#xACB0;&#xACFC;&#xAC00; &#xBE44;&#xD2B8;&#xB9F5;&#xC73C;&#xB85C; &#xC800;&#xC7A5;&#xB429;&#xB2C8;&#xB2E4;.</li>
+<li><a href="ref://../reference/com/naver/maps/map/overlay/OverlayImage.html#fromResource%28int%29" target="_blank"><code>fromResource()</code></a>: 드로어블 리소스로부터 객체를 생성합니다.</li>
+<li><a href="ref://../reference/com/naver/maps/map/overlay/OverlayImage.html#fromAsset%28java.lang.String%29" target="_blank"><code>fromAsset()</code></a>: 에셋으로부터 객체를 생성합니다.</li>
+<li><a href="ref://../reference/com/naver/maps/map/overlay/OverlayImage.html#fromBitmap%28android.graphics.Bitmap%29" target="_blank"><code>fromBitmap()</code></a>: <a href="https://developer.android.com/reference/android/graphics/Bitmap" target="_blank"><code>Bitmap</code></a>으로부터 객체를 생성합니다.</li>
+<li><a href="ref://../reference/com/naver/maps/map/overlay/OverlayImage.html#fromView%28android.view.View%29" target="_blank"><code>fromView()</code></a>: <a href="https://developer.android.com/reference/android/view/View" target="_blank"><code>View</code></a>로부터 객체를 생성합니다. 메서드를 호출하는 순간 뷰가 렌더링되고, 렌더링된 결과가 비트맵으로 저장됩니다.</li>
 </ul>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xB4DC;&#xB85C;&#xC5B4;&#xBE14; &#xB9AC;&#xC18C;&#xC2A4;&#xB85C;&#xBD80;&#xD130; <code>OverlayImage</code> &#xAC1D;&#xCCB4;&#xB97C; &#xC0DD;&#xC131;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="0fec98fb3b7b5ca4cc3f217dcabc498f" class="gbcg gbcg-codegroup">
+<p>다음은 드로어블 리소스로부터 <code>OverlayImage</code> 객체를 생성하는 예제입니다.</p>
+<p></p><div id="0fec98fb3b7b5ca4cc3f217dcabc498f" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-c6601e072441b024b055f7f5b524132f" class="gbcg-selector gbcg-active" data-tab="0-c6601e072441b024b055f7f5b524132f" data-tab-category="undefined">Java</a>
     <a id="select-1-45cef2cfc1afccde83f60914cb263d5c" class="gbcg-selector" data-tab="1-45cef2cfc1afccde83f60914cb263d5c" data-tab-category="undefined">Kotlin</a>
@@ -876,7 +875,7 @@ executor.execute {
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-c6601e072441b024b055f7f5b524132f" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">OverlayImage image = OverlayImage.fromResource(R.drawable.marker_icon);
+        <pre><code class="lang-Java"><span class="hljs-type">OverlayImage</span> <span class="hljs-variable">image</span> <span class="hljs-operator">=</span> OverlayImage.fromResource(R.drawable.marker_icon);
 </code></pre>
       </div>
     </div>
@@ -884,23 +883,23 @@ executor.execute {
       <div>
         <h3 class="gbcg-tabname 0-c6601e072441b024b055f7f5b524132f" id="java">Java</h3>
         <div id="0-c6601e072441b024b055f7f5b524132f" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">OverlayImage image = OverlayImage.fromResource(R.drawable.marker_icon);
+          <pre><code class="lang-Java"><span class="hljs-type">OverlayImage</span> <span class="hljs-variable">image</span> <span class="hljs-operator">=</span> OverlayImage.fromResource(R.drawable.marker_icon);
 </code></pre>
         </div>
       </div>
       <div>
         <h3 class="gbcg-tabname 1-45cef2cfc1afccde83f60914cb263d5c" id="kotlin">Kotlin</h3>
         <div id="1-45cef2cfc1afccde83f60914cb263d5c" class="gbcg-tab-item gbcb-Kotlin">
-          <pre><code class="lang-Kotlin"><span class="hljs-variable"><span class="hljs-keyword">val</span> image</span> = OverlayImage.fromResource(R.drawable.marker_icon)
+          <pre><code class="lang-Kotlin"><span class="hljs-keyword">val</span> image = OverlayImage.fromResource(R.drawable.marker_icon)
 </code></pre>
         </div>
       </div>
     </div>
   </div>
-</div></p>
-<p>&#xBE44;&#xD2B8;&#xB9F5;&#xC744; &#xD544;&#xC694;&#xB85C; &#xD558;&#xB294; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC758; &#xC18D;&#xC131;&#xC5D0; <code>OverlayImage</code> &#xAC1D;&#xCCB4;&#xB97C; &#xC9C0;&#xC815;&#xD558;&#xBA74; &#xC774;&#xBBF8;&#xC9C0;&#xAC00; &#xBC18;&#xC601;&#xB429;&#xB2C8;&#xB2E4;. &#xC790;&#xC138;&#xD55C; &#xB0B4;&#xC6A9;&#xC740; &#xAC01; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC5D0; &#xB300;&#xD55C; &#xBB38;&#xC11C;&#xB97C; &#xCC38;&#xACE0;&#xD558;&#xC2ED;&#xC2DC;&#xC624;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xB9C8;&#xCEE4;&#xC758; &#xC544;&#xC774;&#xCF58;&#xC744; &#xC9C0;&#xC815;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="50b630c2779f3039b1ee912523cf8dd8" class="gbcg gbcg-codegroup">
+</div><p></p>
+<p>비트맵을 필요로 하는 오버레이의 속성에 <code>OverlayImage</code> 객체를 지정하면 이미지가 반영됩니다. 자세한 내용은 각 오버레이에 대한 문서를 참고하십시오.</p>
+<p>다음은 마커의 아이콘을 지정하는 예제입니다.</p>
+<p></p><div id="50b630c2779f3039b1ee912523cf8dd8" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-ccf0572e030e0b6594fe1c72269d0ef2" class="gbcg-selector gbcg-active" data-tab="0-ccf0572e030e0b6594fe1c72269d0ef2" data-tab-category="undefined">Java</a>
     <a id="select-1-af8912f1e07cf9d885cae2098781b2fa" class="gbcg-selector" data-tab="1-af8912f1e07cf9d885cae2098781b2fa" data-tab-category="undefined">Kotlin</a>
@@ -908,7 +907,7 @@ executor.execute {
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-ccf0572e030e0b6594fe1c72269d0ef2" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">OverlayImage image = OverlayImage.fromResource(R.drawable.marker_icon);
+        <pre><code class="lang-Java"><span class="hljs-type">OverlayImage</span> <span class="hljs-variable">image</span> <span class="hljs-operator">=</span> OverlayImage.fromResource(R.drawable.marker_icon);
 marker.setIcon(image);
 </code></pre>
       </div>
@@ -917,7 +916,7 @@ marker.setIcon(image);
       <div>
         <h3 class="gbcg-tabname 0-ccf0572e030e0b6594fe1c72269d0ef2" id="java">Java</h3>
         <div id="0-ccf0572e030e0b6594fe1c72269d0ef2" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">OverlayImage image = OverlayImage.fromResource(R.drawable.marker_icon);
+          <pre><code class="lang-Java"><span class="hljs-type">OverlayImage</span> <span class="hljs-variable">image</span> <span class="hljs-operator">=</span> OverlayImage.fromResource(R.drawable.marker_icon);
 marker.setIcon(image);
 </code></pre>
         </div>
@@ -925,18 +924,18 @@ marker.setIcon(image);
       <div>
         <h3 class="gbcg-tabname 1-af8912f1e07cf9d885cae2098781b2fa" id="kotlin">Kotlin</h3>
         <div id="1-af8912f1e07cf9d885cae2098781b2fa" class="gbcg-tab-item gbcb-Kotlin">
-          <pre><code class="lang-Kotlin"><span class="hljs-variable"><span class="hljs-keyword">val</span> image</span> = OverlayImage.fromResource(R.drawable.marker_icon)
+          <pre><code class="lang-Kotlin"><span class="hljs-keyword">val</span> image = OverlayImage.fromResource(R.drawable.marker_icon)
 marker.icon = image
 </code></pre>
         </div>
       </div>
     </div>
   </div>
-</div></p>
-<h3 id="&#xBA54;&#xBAA8;&#xB9AC;-&#xAD00;&#xB9AC;">&#xBA54;&#xBAA8;&#xB9AC; &#xAD00;&#xB9AC;</h3>
-<p><code>OverlayImage</code> &#xAC1D;&#xCCB4;&#xB294; &#xBE44;&#xD2B8;&#xB9F5;&#xC744; &#xB2E4;&#xB8E8;&#xBBC0;&#xB85C; &#xC0AC;&#xC6A9; &#xC2DC; &#xBA54;&#xBAA8;&#xB9AC; &#xAD00;&#xB9AC;&#xC5D0; &#xC720;&#xC758;&#xD574;&#xC57C; &#xD569;&#xB2C8;&#xB2E4;. &#xC5EC;&#xB7EC; &#xC624;&#xBC84;&#xB808;&#xC774;&#xAC00; &#xAC19;&#xC740; &#xC774;&#xBBF8;&#xC9C0;&#xB97C; &#xC0AC;&#xC6A9;&#xD560; &#xACBD;&#xC6B0; <code>OverlayImage</code> &#xC778;&#xC2A4;&#xD134;&#xC2A4;&#xB97C; &#xD558;&#xB098;&#xB9CC; &#xB9CC;&#xB4E4;&#xC5B4; &#xC0AC;&#xC6A9;&#xD574;&#xC57C; &#xD569;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; <code>marker1</code>&#xACFC; <code>marker2</code>&#xB294; &#xAC19;&#xC740; &#xBE44;&#xD2B8;&#xB9F5;&#xC744; &#xACF5;&#xC720;&#xD558;&#xC9C0;&#xB9CC;, <code>marker3</code>&#xACFC; <code>marker4</code>&#xB294; &#xB3D9;&#xC77C;&#xD55C; &#xBE44;&#xD2B8;&#xB9F5;&#xC744; &#xC911;&#xBCF5;&#xD574;&#xC11C; &#xC0AC;&#xC6A9;&#xD558;&#xB294; &#xC798;&#xBABB;&#xB41C; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="a9dc870f8fa3da2b33cceb981aeff2f0" class="gbcg gbcg-codegroup">
+</div><p></p>
+<h3 id="메모리-관리">메모리 관리</h3>
+<p><code>OverlayImage</code> 객체는 비트맵을 다루므로 사용 시 메모리 관리에 유의해야 합니다. 여러 오버레이가 같은 이미지를 사용할 경우 <code>OverlayImage</code> 인스턴스를 하나만 만들어 사용해야 합니다.</p>
+<p>다음은 <code>marker1</code>과 <code>marker2</code>는 같은 비트맵을 공유하지만, <code>marker3</code>과 <code>marker4</code>는 동일한 비트맵을 중복해서 사용하는 잘못된 예제입니다.</p>
+<p></p><div id="a9dc870f8fa3da2b33cceb981aeff2f0" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-778c3fc6b44bad1182714515198d2b3d" class="gbcg-selector gbcg-active" data-tab="0-778c3fc6b44bad1182714515198d2b3d" data-tab-category="undefined">Java</a>
     <a id="select-1-f98fe9b76fba05f1510979c483100ef7" class="gbcg-selector" data-tab="1-f98fe9b76fba05f1510979c483100ef7" data-tab-category="undefined">Kotlin</a>
@@ -944,12 +943,12 @@ marker.icon = image
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-778c3fc6b44bad1182714515198d2b3d" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java"><span class="hljs-comment">// Good: marker1, 2&#xAC00; &#xAC19;&#xC740; &#xBE44;&#xD2B8;&#xB9F5;&#xC744; &#xACF5;&#xC720;</span>
-OverlayImage image = OverlayImage.fromBitmap(bitmap)
+        <pre><code class="lang-Java"><span class="hljs-comment">// Good: marker1, 2가 같은 비트맵을 공유</span>
+<span class="hljs-type">OverlayImage</span> <span class="hljs-variable">image</span> <span class="hljs-operator">=</span> OverlayImage.fromBitmap(bitmap)
 marker1.setIcon(image);
 marker2.setIcon(image);
 
-<span class="hljs-comment">// Bad: marker3, 4&#xAC00; &#xBE44;&#xD2B8;&#xB9F5;&#xC744; &#xC911;&#xBCF5;&#xD574;&#xC11C; &#xC0AC;&#xC6A9;</span>
+<span class="hljs-comment">// Bad: marker3, 4가 비트맵을 중복해서 사용</span>
 marker3.setIcon(OverlayImage.fromBitmap(bitmap));
 marker4.setIcon(OverlayImage.fromBitmap(bitmap));
 </code></pre>
@@ -959,12 +958,12 @@ marker4.setIcon(OverlayImage.fromBitmap(bitmap));
       <div>
         <h3 class="gbcg-tabname 0-778c3fc6b44bad1182714515198d2b3d" id="java">Java</h3>
         <div id="0-778c3fc6b44bad1182714515198d2b3d" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java"><span class="hljs-comment">// Good: marker1, 2&#xAC00; &#xAC19;&#xC740; &#xBE44;&#xD2B8;&#xB9F5;&#xC744; &#xACF5;&#xC720;</span>
-OverlayImage image = OverlayImage.fromBitmap(bitmap)
+          <pre><code class="lang-Java"><span class="hljs-comment">// Good: marker1, 2가 같은 비트맵을 공유</span>
+<span class="hljs-type">OverlayImage</span> <span class="hljs-variable">image</span> <span class="hljs-operator">=</span> OverlayImage.fromBitmap(bitmap)
 marker1.setIcon(image);
 marker2.setIcon(image);
 
-<span class="hljs-comment">// Bad: marker3, 4&#xAC00; &#xBE44;&#xD2B8;&#xB9F5;&#xC744; &#xC911;&#xBCF5;&#xD574;&#xC11C; &#xC0AC;&#xC6A9;</span>
+<span class="hljs-comment">// Bad: marker3, 4가 비트맵을 중복해서 사용</span>
 marker3.setIcon(OverlayImage.fromBitmap(bitmap));
 marker4.setIcon(OverlayImage.fromBitmap(bitmap));
 </code></pre>
@@ -973,12 +972,12 @@ marker4.setIcon(OverlayImage.fromBitmap(bitmap));
       <div>
         <h3 class="gbcg-tabname 1-f98fe9b76fba05f1510979c483100ef7" id="kotlin">Kotlin</h3>
         <div id="1-f98fe9b76fba05f1510979c483100ef7" class="gbcg-tab-item gbcb-Kotlin">
-          <pre><code class="lang-Kotlin"><span class="hljs-comment">// Good: marker1, 2&#xAC00; &#xAC19;&#xC740; &#xBE44;&#xD2B8;&#xB9F5;&#xC744; &#xACF5;&#xC720;</span>
+          <pre><code class="lang-Kotlin"><span class="hljs-comment">// Good: marker1, 2가 같은 비트맵을 공유</span>
 OverlayImage image = OverlayImage.fromBitmap(bitmap)
 marker1.icon = image
 marker2.icon = image
 
-<span class="hljs-comment">// Bad: marker3, 4&#xAC00; &#xBE44;&#xD2B8;&#xB9F5;&#xC744; &#xC911;&#xBCF5;&#xD574;&#xC11C; &#xC0AC;&#xC6A9;</span>
+<span class="hljs-comment">// Bad: marker3, 4가 비트맵을 중복해서 사용</span>
 marker3.icon = OverlayImage.fromBitmap(bitmap)
 marker4.icon = OverlayImage.fromBitmap(bitmap)
 </code></pre>
@@ -986,10 +985,10 @@ marker4.icon = OverlayImage.fromBitmap(bitmap)
       </div>
     </div>
   </div>
-</div></p>
-<p>&#xB2E8;, &#xB9AC;&#xC18C;&#xC2A4;&#xC640; &#xC5D0;&#xC14B;&#xC73C;&#xB85C;&#xBD80;&#xD130; <code>OverlayImage</code> &#xAC1D;&#xCCB4;&#xB97C; &#xB9CC;&#xB4E4;&#xC5C8;&#xB2E4;&#xBA74;, <code>OverlayImage</code>&#xAC00; &#xB098;&#xD0C0;&#xB0B4;&#xB294; &#xB9AC;&#xC18C;&#xC2A4;&#xC640; &#xC5D0;&#xC14B;&#xC774; &#xB3D9;&#xC77C;&#xD560; &#xACBD;&#xC6B0; &#xC778;&#xC2A4;&#xD134;&#xC2A4;&#xAC00; &#xB2E4;&#xB974;&#xB354;&#xB77C;&#xB3C4; &#xB3D9;&#xC77C;&#xD55C; &#xBE44;&#xD2B8;&#xB9F5;&#xC744; &#xACF5;&#xC720;&#xD558;&#xAC8C; &#xB429;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; <code>marker1</code>, <code>marker2</code>, <code>marker3</code>, <code>marker4</code> &#xBAA8;&#xB450; &#xB3D9;&#xC77C;&#xD55C; &#xBE44;&#xD2B8;&#xB9F5;&#xC744; &#xACF5;&#xC720;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="ab003dd7d89ad8a9e445cc161cf78ad7" class="gbcg gbcg-codegroup">
+</div><p></p>
+<p>단, 리소스와 에셋으로부터 <code>OverlayImage</code> 객체를 만들었다면, <code>OverlayImage</code>가 나타내는 리소스와 에셋이 동일할 경우 인스턴스가 다르더라도 동일한 비트맵을 공유하게 됩니다.</p>
+<p>다음은 <code>marker1</code>, <code>marker2</code>, <code>marker3</code>, <code>marker4</code> 모두 동일한 비트맵을 공유하는 예제입니다.</p>
+<p></p><div id="ab003dd7d89ad8a9e445cc161cf78ad7" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-0edc41d7781370707fe28ad1ec8bb457" class="gbcg-selector gbcg-active" data-tab="0-0edc41d7781370707fe28ad1ec8bb457" data-tab-category="undefined">Java</a>
     <a id="select-1-8d8dd981dd536d9030c983c602f0a947" class="gbcg-selector" data-tab="1-8d8dd981dd536d9030c983c602f0a947" data-tab-category="undefined">Kotlin</a>
@@ -997,12 +996,12 @@ marker4.icon = OverlayImage.fromBitmap(bitmap)
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-0edc41d7781370707fe28ad1ec8bb457" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java"><span class="hljs-comment">// Good: marker1, 2&#xAC00; &#xAC19;&#xC740; &#xBE44;&#xD2B8;&#xB9F5;&#xC744; &#xACF5;&#xC720;</span>
-OverlayImage image = OverlayImage.fromResource(R.drawable.marker_icon);
+        <pre><code class="lang-Java"><span class="hljs-comment">// Good: marker1, 2가 같은 비트맵을 공유</span>
+<span class="hljs-type">OverlayImage</span> <span class="hljs-variable">image</span> <span class="hljs-operator">=</span> OverlayImage.fromResource(R.drawable.marker_icon);
 marker1.setIcon(image);
 marker2.setIcon(image);
 
-<span class="hljs-comment">// OK: marker3, 4&#xAC00; &#xB2E4;&#xB978; OverlayImage &#xAC1D;&#xCCB4;&#xB97C; &#xC0AC;&#xC6A9;&#xD558;&#xC9C0;&#xB9CC; &#xCC38;&#xC870;&#xD558;&#xB294; &#xB9AC;&#xC18C;&#xC2A4;&#xAC00; &#xAC19;&#xC73C;&#xBBC0;&#xB85C; &#xBE44;&#xD2B8;&#xB9F5;&#xB3C4; &#xACF5;&#xC720;</span>
+<span class="hljs-comment">// OK: marker3, 4가 다른 OverlayImage 객체를 사용하지만 참조하는 리소스가 같으므로 비트맵도 공유</span>
 marker3.setIcon(OverlayImage.fromResource(R.drawable.marker_icon));
 marker4.setIcon(OverlayImage.fromResource(R.drawable.marker_icon));
 </code></pre>
@@ -1012,12 +1011,12 @@ marker4.setIcon(OverlayImage.fromResource(R.drawable.marker_icon));
       <div>
         <h3 class="gbcg-tabname 0-0edc41d7781370707fe28ad1ec8bb457" id="java">Java</h3>
         <div id="0-0edc41d7781370707fe28ad1ec8bb457" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java"><span class="hljs-comment">// Good: marker1, 2&#xAC00; &#xAC19;&#xC740; &#xBE44;&#xD2B8;&#xB9F5;&#xC744; &#xACF5;&#xC720;</span>
-OverlayImage image = OverlayImage.fromResource(R.drawable.marker_icon);
+          <pre><code class="lang-Java"><span class="hljs-comment">// Good: marker1, 2가 같은 비트맵을 공유</span>
+<span class="hljs-type">OverlayImage</span> <span class="hljs-variable">image</span> <span class="hljs-operator">=</span> OverlayImage.fromResource(R.drawable.marker_icon);
 marker1.setIcon(image);
 marker2.setIcon(image);
 
-<span class="hljs-comment">// OK: marker3, 4&#xAC00; &#xB2E4;&#xB978; OverlayImage &#xAC1D;&#xCCB4;&#xB97C; &#xC0AC;&#xC6A9;&#xD558;&#xC9C0;&#xB9CC; &#xCC38;&#xC870;&#xD558;&#xB294; &#xB9AC;&#xC18C;&#xC2A4;&#xAC00; &#xAC19;&#xC73C;&#xBBC0;&#xB85C; &#xBE44;&#xD2B8;&#xB9F5;&#xB3C4; &#xACF5;&#xC720;</span>
+<span class="hljs-comment">// OK: marker3, 4가 다른 OverlayImage 객체를 사용하지만 참조하는 리소스가 같으므로 비트맵도 공유</span>
 marker3.setIcon(OverlayImage.fromResource(R.drawable.marker_icon));
 marker4.setIcon(OverlayImage.fromResource(R.drawable.marker_icon));
 </code></pre>
@@ -1026,12 +1025,12 @@ marker4.setIcon(OverlayImage.fromResource(R.drawable.marker_icon));
       <div>
         <h3 class="gbcg-tabname 1-8d8dd981dd536d9030c983c602f0a947" id="kotlin">Kotlin</h3>
         <div id="1-8d8dd981dd536d9030c983c602f0a947" class="gbcg-tab-item gbcb-Kotlin">
-          <pre><code class="lang-Kotlin"><span class="hljs-comment">// Good: marker1, 2&#xAC00; &#xAC19;&#xC740; &#xBE44;&#xD2B8;&#xB9F5;&#xC744; &#xACF5;&#xC720;</span>
-<span class="hljs-variable"><span class="hljs-keyword">val</span> image</span> = OverlayImage.fromResource(R.drawable.marker_icon)
+          <pre><code class="lang-Kotlin"><span class="hljs-comment">// Good: marker1, 2가 같은 비트맵을 공유</span>
+<span class="hljs-keyword">val</span> image = OverlayImage.fromResource(R.drawable.marker_icon)
 marker1.icon = image
 marker2.icon = image
 
-<span class="hljs-comment">// OK: marker3, 4&#xAC00; &#xB2E4;&#xB978; OverlayImage &#xAC1D;&#xCCB4;&#xB97C; &#xC0AC;&#xC6A9;&#xD558;&#xC9C0;&#xB9CC; &#xCC38;&#xC870;&#xD558;&#xB294; &#xB9AC;&#xC18C;&#xC2A4;&#xAC00; &#xAC19;&#xC73C;&#xBBC0;&#xB85C; &#xBE44;&#xD2B8;&#xB9F5;&#xB3C4; &#xACF5;&#xC720;</span>
+<span class="hljs-comment">// OK: marker3, 4가 다른 OverlayImage 객체를 사용하지만 참조하는 리소스가 같으므로 비트맵도 공유</span>
 marker3.icon = OverlayImage.fromResource(R.drawable.marker_icon)
 marker4.icon = OverlayImage.fromResource(R.drawable.marker_icon)
 </code></pre>
@@ -1039,26 +1038,26 @@ marker4.icon = OverlayImage.fromResource(R.drawable.marker_icon)
       </div>
     </div>
   </div>
-</div></p>
-<p>&#xC9C0;&#xB3C4;&#xAC00; &#xAC10;&#xB2F9;&#xD560; &#xC218; &#xC5C6;&#xC744; &#xC815;&#xB3C4;&#xB85C; &#xB9CE;&#xC740; &#xBE44;&#xD2B8;&#xB9F5;&#xC774; &#xC0AC;&#xC6A9;&#xB418;&#xBA74; Logcat&#xC5D0; &quot;Overlay image atlas overflow&quot;&#xB77C;&#xB294; &#xACBD;&#xACE0;&#xAC00; &#xB85C;&#xAE45;&#xB418;&#xACE0; &#xB80C;&#xB354;&#xB9C1;&#xC774; &#xBB34;&#xCC99; &#xB290;&#xB824;&#xC9D1;&#xB2C8;&#xB2E4;. &#xBA54;&#xBAA8;&#xB9AC; &#xC0AC;&#xC6A9;&#xB7C9;&#xC774; &#xB354;&#xC6B1; &#xC99D;&#xAC00;&#xD574; &#xC2DC;&#xC2A4;&#xD15C;&#xC774; &#xAC10;&#xB2F9;&#xD560; &#xC218; &#xC5C6;&#xC744; &#xC815;&#xB3C4;&#xAC00; &#xB418;&#xBA74; OOM(Out of memory)&#xC73C;&#xB85C; &#xD504;&#xB85C;&#xC138;&#xC2A4;&#xAC00; &#xC885;&#xB8CC;&#xB420; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<h2 id="&#xACB9;&#xCE68;-&#xC6B0;&#xC120;&#xC21C;&#xC704;">&#xACB9;&#xCE68; &#xC6B0;&#xC120;&#xC21C;&#xC704;</h2>
-<p>&#xC5EC;&#xB7EC; &#xC624;&#xBC84;&#xB808;&#xC774;&#xAC00; &#xD654;&#xBA74;&#xC5D0;&#xC11C; &#xACB9;&#xCCD0;&#xC9C0;&#xBA74; &#xC6B0;&#xC120;&#xC21C;&#xC704;&#xAC00; &#xB192;&#xC740; &#xC624;&#xBC84;&#xB808;&#xC774;&#xAC00; &#xB0AE;&#xC740; &#xC624;&#xBC84;&#xB808;&#xC774;&#xB97C; &#xB36E;&#xC2B5;&#xB2C8;&#xB2E4;. &#xACB9;&#xCE68; &#xC6B0;&#xC120;&#xC21C;&#xC704;&#xB294; &#xAE30;&#xBCF8;&#xC801;&#xC73C;&#xB85C; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC758; &#xC720;&#xD615;&#xC5D0; &#xB530;&#xB77C; &#xC9C0;&#xC815;&#xB418;&#xC9C0;&#xB9CC; &#xBCC0;&#xACBD;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<h3 id="&#xC804;&#xC5ED;-z-&#xC778;&#xB371;&#xC2A4;">&#xC804;&#xC5ED; Z &#xC778;&#xB371;&#xC2A4;</h3>
-<p><a href="ref://../reference/com/naver/maps/map/overlay/Overlay.html#setGlobalZIndex%28int%29" target="_blank"><code>globalZIndex</code></a> &#xC18D;&#xC131;&#xC744; &#xC0AC;&#xC6A9;&#xD558;&#xBA74; &#xACB9;&#xCE68; &#xC6B0;&#xC120;&#xC21C;&#xC704;&#xB97C; &#xC9C0;&#xC815;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. <code>globalZIndex</code>&#xAC00; <code>0</code> &#xC774;&#xC0C1;&#xC774;&#xBA74; &#xC2EC;&#xBC8C; &#xC704;&#xC5D0;, <code>0</code> &#xBBF8;&#xB9CC;&#xC774;&#xBA74; &#xC2EC;&#xBC8C; &#xC544;&#xB798;&#xC5D0; &#xADF8;&#xB824;&#xC9D1;&#xB2C8;&#xB2E4;. &#xB2E8;, <code>globalZIndex</code>&#xAC00; &#xC544;&#xBB34;&#xB9AC; &#xC791;&#xB354;&#xB77C;&#xB3C4; &#xC9C0;&#xB3C4; &#xBC30;&#xACBD;&#xBCF4;&#xB2E4;&#xB294; &#xC704;&#xC5D0; &#xADF8;&#xB824;&#xC9D1;&#xB2C8;&#xB2E4;. &#xAC01; &#xC624;&#xBC84;&#xB808;&#xC774; &#xC720;&#xD615;&#xBCC4; <code>globalZIndex</code> &#xAE30;&#xBCF8;&#xAC12;&#xC740; &#xB2E4;&#xC74C;&#xACFC; &#xAC19;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
+</div><p></p>
+<p>지도가 감당할 수 없을 정도로 많은 비트맵이 사용되면 Logcat에 "Overlay image atlas overflow"라는 경고가 로깅되고 렌더링이 무척 느려집니다. 메모리 사용량이 더욱 증가해 시스템이 감당할 수 없을 정도가 되면 OOM(Out of memory)으로 프로세스가 종료될 수 있습니다.</p>
+<h2 id="겹침-우선순위">겹침 우선순위</h2>
+<p>여러 오버레이가 화면에서 겹쳐지면 우선순위가 높은 오버레이가 낮은 오버레이를 덮습니다. 겹침 우선순위는 기본적으로 오버레이의 유형에 따라 지정되지만 변경할 수 있습니다.</p>
+<h3 id="전역-z-인덱스">전역 Z 인덱스</h3>
+<p><a href="ref://../reference/com/naver/maps/map/overlay/Overlay.html#setGlobalZIndex%28int%29" target="_blank"><code>globalZIndex</code></a> 속성을 사용하면 겹침 우선순위를 지정할 수 있습니다. <code>globalZIndex</code>가 <code>0</code> 이상이면 심벌 위에, <code>0</code> 미만이면 심벌 아래에 그려집니다. 단, <code>globalZIndex</code>가 아무리 작더라도 지도 배경보다는 위에 그려집니다. 각 오버레이 유형별 <code>globalZIndex</code> 기본값은 다음과 같습니다.</p>
 <ul>
-<li>&#xC815;&#xBCF4; &#xCC3D;: <code>400000</code></li>
-<li>&#xC704;&#xCE58; &#xC624;&#xBC84;&#xB808;&#xC774;: <code>300000</code></li>
-<li>&#xB9C8;&#xCEE4;: <code>200000</code></li>
-<li>&#xD654;&#xC0B4;&#xD45C; &#xC624;&#xBC84;&#xB808;&#xC774;: <code>100000</code></li>
-<li><em>(&#xC9C0;&#xB3C4; &#xC2EC;&#xBC8C;)</em></li>
-<li>&#xACBD;&#xB85C;&#xC120; &#xC624;&#xBC84;&#xB808;&#xC774;: <code>-100000</code></li>
-<li>&#xC170;&#xC774;&#xD504;(&#xD3F4;&#xB9AC;&#xACE4;, &#xD3F4;&#xB9AC;&#xB77C;&#xC778;, &#xC11C;&#xD074;): <code>-200000</code></li>
-<li>&#xC9C0;&#xC0C1; &#xC624;&#xBC84;&#xB808;&#xC774;: <code>-300000</code></li>
-<li><em>(&#xC9C0;&#xB3C4; &#xBC30;&#xACBD;)</em></li>
+<li>정보 창: <code>400000</code></li>
+<li>위치 오버레이: <code>300000</code></li>
+<li>마커: <code>200000</code></li>
+<li>화살표 오버레이: <code>100000</code></li>
+<li><em>(지도 심벌)</em></li>
+<li>경로선 오버레이: <code>-100000</code></li>
+<li>셰이프(폴리곤, 폴리라인, 서클): <code>-200000</code></li>
+<li>지상 오버레이: <code>-300000</code></li>
+<li><em>(지도 배경)</em></li>
 </ul>
-<p>&#xC608;&#xB97C; &#xB4E4;&#xC5B4; &#xACBD;&#xB85C;&#xC120;&#xC740; &#xAE30;&#xBCF8;&#xC801;&#xC73C;&#xB85C; &#xC170;&#xC774;&#xD504;&#xC758; &#xC704;, &#xC9C0;&#xB3C4; &#xC2EC;&#xBC8C;&#xC758; &#xC544;&#xB798;&#xC5D0; &#xADF8;&#xB824;&#xC9D1;&#xB2C8;&#xB2E4;. &#xADF8;&#xB7EC;&#xB098; &#xACBD;&#xB85C;&#xC120;&#xC758; <code>globalZIndex</code>&#xB97C; <code>250000</code>&#xC73C;&#xB85C; &#xC9C0;&#xC815;&#xD558;&#xBA74; &#xB9C8;&#xCEE4;&#xC758; &#xC704;, &#xC704;&#xCE58; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC758; &#xC544;&#xB798;&#xC5D0; &#xADF8;&#xB824;&#xC9D1;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xC138; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC758; &#xACB9;&#xCE68; &#xC6B0;&#xC120;&#xC21C;&#xC704;&#xB97C; &#xD3F4;&#xB9AC;&#xACE4; -&gt; &#xACBD;&#xB85C;&#xC120; -&gt; &#xB9C8;&#xCEE4; &#xC21C;&#xC73C;&#xB85C; &#xC9C0;&#xC815;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;. </p>
-<p><div id="b0fd38e3b6fe29d9b526fa7cf1622630" class="gbcg gbcg-codegroup">
+<p>예를 들어 경로선은 기본적으로 셰이프의 위, 지도 심벌의 아래에 그려집니다. 그러나 경로선의 <code>globalZIndex</code>를 <code>250000</code>으로 지정하면 마커의 위, 위치 오버레이의 아래에 그려집니다.</p>
+<p>다음은 세 오버레이의 겹침 우선순위를 폴리곤 -&gt; 경로선 -&gt; 마커 순으로 지정하는 예제입니다. </p>
+<p></p><div id="b0fd38e3b6fe29d9b526fa7cf1622630" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-0b360ed875895967420fa5502333bb4b" class="gbcg-selector gbcg-active" data-tab="0-0b360ed875895967420fa5502333bb4b" data-tab-category="undefined">Java</a>
     <a id="select-1-86fc7558372a203dba0e96f44a3284a0" class="gbcg-selector" data-tab="1-86fc7558372a203dba0e96f44a3284a0" data-tab-category="undefined">Kotlin</a>
@@ -1087,18 +1086,18 @@ marker.setGlobalZIndex(-<span class="hljs-number">50000</span>);
         <div id="1-86fc7558372a203dba0e96f44a3284a0" class="gbcg-tab-item gbcb-Kotlin">
           <pre><code class="lang-Kotlin">polygon.globalZIndex = <span class="hljs-number">150000</span>
 path.globalZIndex = <span class="hljs-number">50000</span>
-marker.globalZIndex = <span class="hljs-number">-50000</span>
+marker.globalZIndex = -<span class="hljs-number">50000</span>
 </code></pre>
         </div>
       </div>
     </div>
   </div>
-</div></p>
-<p><img src="../assets/5-1-z-index.png" alt="&#xC804;&#xC5ED; z-index&#xB97C; &#xC9C0;&#xC815;&#xD55C; &#xBAA8;&#xC2B5;"></p>
-<h3 id="&#xBCF4;&#xC870;-z-&#xC778;&#xB371;&#xC2A4;">&#xBCF4;&#xC870; Z &#xC778;&#xB371;&#xC2A4;</h3>
-<p><a href="ref://../reference/com/naver/maps/map/overlay/Overlay.html#setZIndex%28int%29" target="_blank"><code>zIndex</code></a> &#xC18D;&#xC131;&#xC744; &#xC0AC;&#xC6A9;&#xD558;&#xBA74; <code>globalZIndex</code>&#xAC00; &#xB3D9;&#xC77C;&#xD55C; &#xC624;&#xBC84;&#xB808;&#xC774;&#xAC04;&#xC758; &#xACB9;&#xCE68; &#xC6B0;&#xC120;&#xC21C;&#xC704;&#xB97C; &#xC9C0;&#xC815;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xC989;, &#xB450; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC758; <code>globalZIndex</code>&#xAC00; &#xB3D9;&#xC77C;&#xD558;&#xB2E4;&#xBA74; <code>zIndex</code>&#xAC00; &#xD070; &#xC624;&#xBC84;&#xB808;&#xC774;&#xAC00; &#xC791;&#xC740; &#xC624;&#xBC84;&#xB808;&#xC774;&#xB97C; &#xB36E;&#xC2B5;&#xB2C8;&#xB2E4;. &#xC608;&#xB97C; &#xB4E4;&#xC5B4; &#xB9C8;&#xCEE4;&#xC758; <code>zIndex</code>&#xB97C; <code>1</code>&#xB85C; &#xC9C0;&#xC815;&#xD558;&#xACE0;, &#xC9C0;&#xC0C1; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC758; <code>zIndex</code>&#xB97C; <code>2</code>&#xB85C; &#xC9C0;&#xC815;&#xD588;&#xB2E4; &#xD558;&#xB354;&#xB77C;&#xB3C4; &#xB9C8;&#xCEE4;&#xC758; &#xAE30;&#xBCF8; <code>globalZIndex</code>&#xB294; <code>200000</code>, &#xC9C0;&#xC0C1; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC758; &#xAE30;&#xBCF8; <code>globalZIndex</code>&#xB294; <code>-300000</code> &#xC774;&#xBBC0;&#xB85C; &#xB9C8;&#xCEE4;&#xAC00; &#xC9C0;&#xC0C1; &#xC624;&#xBC84;&#xB808;&#xC774;&#xB97C; &#xB36E;&#xC2B5;&#xB2C8;&#xB2E4;. <code>zIndex</code>&#xC758; &#xAE30;&#xBCF8;&#xAC12;&#xC740; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC758; &#xC720;&#xD615;&#xACFC; &#xBB34;&#xAD00;&#xD558;&#xAC8C; <code>0</code>&#xC774;&#xBBC0;&#xB85C;, &#xB3D9;&#xC77C;&#xD55C; &#xC720;&#xD615;&#xC758; &#xC624;&#xBC84;&#xB808;&#xC774;&#xAC04;&#xC758; &#xC6B0;&#xC120;&#xC21C;&#xC704;&#xB9CC;&#xC744; &#xC9C0;&#xC815;&#xD558;&#xACE0;&#xC790; &#xD558;&#xB294; &#xACBD;&#xC6B0; <code>globalZIndex</code>&#xBCF4;&#xB2E4; &#xC9C1;&#xAD00;&#xC801;&#xC73C;&#xB85C; &#xC0AC;&#xC6A9;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xC138; &#xB9C8;&#xCEE4;&#xC758; &#xB178;&#xCD9C; &#xC21C;&#xC11C;&#xB97C; &#xB178;&#xB780;&#xC0C9; -&gt; &#xB179;&#xC0C9; -&gt; &#xD30C;&#xB780;&#xC0C9; &#xC21C;&#xC73C;&#xB85C; &#xC9C0;&#xC815;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;. </p>
-<p><div id="a9adca4fc11f698116bb9c09d4e39bba" class="gbcg gbcg-codegroup">
+</div><p></p>
+<p><img src="../assets/5-1-z-index.png" alt="전역 z-index를 지정한 모습"></img></p>
+<h3 id="보조-z-인덱스">보조 Z 인덱스</h3>
+<p><a href="ref://../reference/com/naver/maps/map/overlay/Overlay.html#setZIndex%28int%29" target="_blank"><code>zIndex</code></a> 속성을 사용하면 <code>globalZIndex</code>가 동일한 오버레이간의 겹침 우선순위를 지정할 수 있습니다. 즉, 두 오버레이의 <code>globalZIndex</code>가 동일하다면 <code>zIndex</code>가 큰 오버레이가 작은 오버레이를 덮습니다. 예를 들어 마커의 <code>zIndex</code>를 <code>1</code>로 지정하고, 지상 오버레이의 <code>zIndex</code>를 <code>2</code>로 지정했다 하더라도 마커의 기본 <code>globalZIndex</code>는 <code>200000</code>, 지상 오버레이의 기본 <code>globalZIndex</code>는 <code>-300000</code> 이므로 마커가 지상 오버레이를 덮습니다. <code>zIndex</code>의 기본값은 오버레이의 유형과 무관하게 <code>0</code>이므로, 동일한 유형의 오버레이간의 우선순위만을 지정하고자 하는 경우 <code>globalZIndex</code>보다 직관적으로 사용할 수 있습니다.</p>
+<p>다음은 세 마커의 노출 순서를 노란색 -&gt; 녹색 -&gt; 파란색 순으로 지정하는 예제입니다. </p>
+<p></p><div id="a9adca4fc11f698116bb9c09d4e39bba" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-a2c044d4e5d997f3a10a31d4df0ec194" class="gbcg-selector gbcg-active" data-tab="0-a2c044d4e5d997f3a10a31d4df0ec194" data-tab-category="undefined">Java</a>
     <a id="select-1-cecb74536ab807f8dcd8bff86662494f" class="gbcg-selector" data-tab="1-cecb74536ab807f8dcd8bff86662494f" data-tab-category="undefined">Kotlin</a>
@@ -1127,20 +1126,20 @@ blueMarker.setZIndex(-<span class="hljs-number">10</span>);
         <div id="1-cecb74536ab807f8dcd8bff86662494f" class="gbcg-tab-item gbcb-Kotlin">
           <pre><code class="lang-Kotlin">yellowMarker.zIndex = <span class="hljs-number">100</span>
 greenMarker.zIndex = <span class="hljs-number">0</span>
-blueMarker.zIndex = <span class="hljs-number">-10</span>
+blueMarker.zIndex = -<span class="hljs-number">10</span>
 </code></pre>
         </div>
       </div>
     </div>
   </div>
-</div></p>
-<p><img src="../assets/5-2-use-zindex.png" alt="&#xB9C8;&#xCEE4;&#xC758; z-index&#xB97C; &#xC9C0;&#xC815;&#xD55C; &#xBAA8;&#xC2B5;"></p>
-<h2 id="&#xB178;&#xCD9C;-&#xC81C;&#xC5B4;">&#xB178;&#xCD9C; &#xC81C;&#xC5B4;</h2>
-<p>&#xBAA8;&#xB4E0; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC5D0;&#xB294; &#xAC00;&#xC2DC;&#xC131;, &#xCD5C;&#xC18C; &#xBC0F; &#xCD5C;&#xB300; &#xC90C; &#xB808;&#xBCA8;&#xC5D0; &#xB300;&#xD55C; &#xC18D;&#xC131;&#xC774; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xC624;&#xBC84;&#xB808;&#xC774;&#xB97C; &#xC77C;&#xC2DC;&#xC801;&#xC73C;&#xB85C; &#xB610;&#xB294; &#xD2B9;&#xC815;&#xD55C; &#xC0C1;&#xD669;&#xC5D0;&#xB9CC; &#xC228;&#xAE30;&#xACE0;&#xC790; &#xD560; &#xACBD;&#xC6B0; <code>map</code> &#xC18D;&#xC131;&#xC744; &#xBCC0;&#xACBD;&#xD558;&#xB294; &#xAC83;&#xBCF4;&#xB2E4; &#xC774;&#xB7EC;&#xD55C; &#xC18D;&#xC131;&#xC744; &#xC0AC;&#xC6A9;&#xD558;&#xBA74; &#xD6A8;&#xC728;&#xC801;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<h3 id="&#xAC00;&#xC2DC;&#xC131;">&#xAC00;&#xC2DC;&#xC131;</h3>
-<p><a href="ref://../reference/com/naver/maps/map/overlay/Overlay.html#setVisible%28boolean%29" target="_blank"><code>isVisible</code></a> &#xC18D;&#xC131;&#xC744; <code>false</code>&#xB85C; &#xC9C0;&#xC815;&#xD558;&#xBA74; &#xC624;&#xBC84;&#xB808;&#xC774;&#xAC00; &#xD654;&#xBA74;&#xC5D0;&#xC11C; &#xC228;&#xACA8;&#xC9D1;&#xB2C8;&#xB2E4;. &#xADF8;&#xB7EC;&#xB098; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC640; &#xC9C0;&#xB3C4; &#xAC04;&#xC758; &#xAD00;&#xACC4;&#xB294; &#xC5EC;&#xC804;&#xD788; &#xC720;&#xC9C0;&#xB429;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xC624;&#xBC84;&#xB808;&#xC774;&#xB97C; &#xC228;&#xAE30;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="5605b926b69928dc172f9568ebba3944" class="gbcg gbcg-codegroup">
+</div><p></p>
+<p><img src="../assets/5-2-use-zindex.png" alt="마커의 z-index를 지정한 모습"></img></p>
+<h2 id="노출-제어">노출 제어</h2>
+<p>모든 오버레이에는 가시성, 최소 및 최대 줌 레벨에 대한 속성이 있습니다. 오버레이를 일시적으로 또는 특정한 상황에만 숨기고자 할 경우 <code>map</code> 속성을 변경하는 것보다 이러한 속성을 사용하면 효율적입니다.</p>
+<h3 id="가시성">가시성</h3>
+<p><a href="ref://../reference/com/naver/maps/map/overlay/Overlay.html#setVisible%28boolean%29" target="_blank"><code>isVisible</code></a> 속성을 <code>false</code>로 지정하면 오버레이가 화면에서 숨겨집니다. 그러나 오버레이와 지도 간의 관계는 여전히 유지됩니다.</p>
+<p>다음은 오버레이를 숨기는 예제입니다.</p>
+<p></p><div id="5605b926b69928dc172f9568ebba3944" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-7516338c0632c31392374696cb219b8d" class="gbcg-selector gbcg-active" data-tab="0-7516338c0632c31392374696cb219b8d" data-tab-category="undefined">Java</a>
     <a id="select-1-947be0528b63f7205fbdfcfa2c9f18a3" class="gbcg-selector" data-tab="1-947be0528b63f7205fbdfcfa2c9f18a3" data-tab-category="undefined">Kotlin</a>
@@ -1148,7 +1147,7 @@ blueMarker.zIndex = <span class="hljs-number">-10</span>
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-7516338c0632c31392374696cb219b8d" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">overlay.setVisible(<span class="hljs-keyword">false</span>);
+        <pre><code class="lang-Java">overlay.setVisible(<span class="hljs-literal">false</span>);
 </code></pre>
       </div>
     </div>
@@ -1156,7 +1155,7 @@ blueMarker.zIndex = <span class="hljs-number">-10</span>
       <div>
         <h3 class="gbcg-tabname 0-7516338c0632c31392374696cb219b8d" id="java">Java</h3>
         <div id="0-7516338c0632c31392374696cb219b8d" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">overlay.setVisible(<span class="hljs-keyword">false</span>);
+          <pre><code class="lang-Java">overlay.setVisible(<span class="hljs-literal">false</span>);
 </code></pre>
         </div>
       </div>
@@ -1169,11 +1168,11 @@ blueMarker.zIndex = <span class="hljs-number">-10</span>
       </div>
     </div>
   </div>
-</div></p>
-<h3 id="&#xCD5C;&#xC18C;-&#xBC0F;-&#xCD5C;&#xB300;-&#xC90C;-&#xB808;&#xBCA8;">&#xCD5C;&#xC18C; &#xBC0F; &#xCD5C;&#xB300; &#xC90C; &#xB808;&#xBCA8;</h3>
-<p><a href="ref://../reference/com/naver/maps/map/overlay/Overlay.html#setMinZoom%28double%29" target="_blank"><code>minZoom</code></a> &#xBC0F; <a href="ref://../reference/com/naver/maps/map/overlay/Overlay.html#setMaxZoom%28double%29" target="_blank"><code>maxZoom</code></a> &#xC18D;&#xC131;&#xC744; &#xC774;&#xC6A9;&#xD558;&#xBA74; &#xD2B9;&#xC815; &#xC90C; &#xB808;&#xBCA8;&#xC5D0;&#xC11C;&#xB9CC; &#xC624;&#xBC84;&#xB808;&#xC774;&#xAC00; &#xB098;&#xD0C0;&#xB098;&#xB3C4;&#xB85D; &#xC9C0;&#xC815;&#xD560; &#xC218;&#xB3C4; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xCE74;&#xBA54;&#xB77C;&#xC758; &#xC90C; &#xB808;&#xBCA8;&#xC774; <code>minZoom</code>&#xACFC; <code>maxZoom</code> &#xBC94;&#xC704;&#xB97C; &#xBC97;&#xC5B4;&#xB098;&#xBA74; &#xC624;&#xBC84;&#xB808;&#xC774;&#xAC00; &#xC228;&#xACA8;&#xC9D1;&#xB2C8;&#xB2E4;. <a href="ref://../reference/com/naver/maps/map/overlay/Overlay.html#setMinZoomInclusive%28boolean%29" target="_blank"><code>minZoomInclusive</code></a> &#xBC0F; <a href="ref://../reference/com/naver/maps/map/overlay/Overlay.html#setMaxZoomInclusive%28boolean%29" target="_blank"><code>maxZoomInclusive</code></a> &#xC18D;&#xC131;&#xC744; &#xC774;&#xC6A9;&#xD558;&#xBA74; &#xCD5C;&#xC18C;/&#xCD5C;&#xB300; &#xC90C; &#xB808;&#xBCA8;&#xC5D0;&#xC11C; &#xC624;&#xBC84;&#xB808;&#xC774;&#xAC00; &#xB098;&#xD0C0;&#xB0A0;&#xC9C0; &#xC5EC;&#xBD80;&#xB97C; &#xC9C0;&#xC815;&#xD560; &#xC218;&#xB3C4; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xC608;&#xB97C; &#xB4E4;&#xC5B4; <code>minZoom</code>&#xC774; <code>15</code>&#xC774;&#xACE0; &#xC9C0;&#xB3C4;&#xC758; &#xC90C; &#xB808;&#xBCA8;&#xB3C4; <code>15</code>&#xC77C; &#xB54C;, <code>minZoomInclusive</code>&#xAC00; <code>true</code>&#xB77C;&#xBA74; &#xC624;&#xBC84;&#xB808;&#xC774;&#xAC00; &#xB098;&#xD0C0;&#xB098;&#xACE0; <code>false</code>&#xB77C;&#xBA74; &#xB098;&#xD0C0;&#xB098;&#xC9C0; &#xC54A;&#xC2B5;&#xB2C8;&#xB2E4;. </p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xC624;&#xBC84;&#xB808;&#xC774;&#xAC00; 12&#xB808;&#xBCA8; &#xC774;&#xC0C1;, 16&#xB808;&#xBCA8; &#xBBF8;&#xB9CC;&#xC5D0;&#xC11C;&#xB9CC; &#xB098;&#xD0C0;&#xB098;&#xB3C4;&#xB85D; &#xC9C0;&#xC815;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="f27932728b16ed8a53dd1c941c72d99f" class="gbcg gbcg-codegroup">
+</div><p></p>
+<h3 id="최소-및-최대-줌-레벨">최소 및 최대 줌 레벨</h3>
+<p><a href="ref://../reference/com/naver/maps/map/overlay/Overlay.html#setMinZoom%28double%29" target="_blank"><code>minZoom</code></a> 및 <a href="ref://../reference/com/naver/maps/map/overlay/Overlay.html#setMaxZoom%28double%29" target="_blank"><code>maxZoom</code></a> 속성을 이용하면 특정 줌 레벨에서만 오버레이가 나타나도록 지정할 수도 있습니다. 카메라의 줌 레벨이 <code>minZoom</code>과 <code>maxZoom</code> 범위를 벗어나면 오버레이가 숨겨집니다. <a href="ref://../reference/com/naver/maps/map/overlay/Overlay.html#setMinZoomInclusive%28boolean%29" target="_blank"><code>minZoomInclusive</code></a> 및 <a href="ref://../reference/com/naver/maps/map/overlay/Overlay.html#setMaxZoomInclusive%28boolean%29" target="_blank"><code>maxZoomInclusive</code></a> 속성을 이용하면 최소/최대 줌 레벨에서 오버레이가 나타날지 여부를 지정할 수도 있습니다. 예를 들어 <code>minZoom</code>이 <code>15</code>이고 지도의 줌 레벨도 <code>15</code>일 때, <code>minZoomInclusive</code>가 <code>true</code>라면 오버레이가 나타나고 <code>false</code>라면 나타나지 않습니다. </p>
+<p>다음은 오버레이가 12레벨 이상, 16레벨 미만에서만 나타나도록 지정하는 예제입니다.</p>
+<p></p><div id="f27932728b16ed8a53dd1c941c72d99f" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-7302949c99eae899d792ef4ff22ac220" class="gbcg-selector gbcg-active" data-tab="0-7302949c99eae899d792ef4ff22ac220" data-tab-category="undefined">Java</a>
     <a id="select-1-13f543e764edd18c62a484d28ca86f68" class="gbcg-selector" data-tab="1-13f543e764edd18c62a484d28ca86f68" data-tab-category="undefined">Kotlin</a>
@@ -1182,9 +1181,9 @@ blueMarker.zIndex = <span class="hljs-number">-10</span>
     <div id="gbcg-tab-container">
       <div id="0-7302949c99eae899d792ef4ff22ac220" class="gbcg-tab-item gbcb-Java">
         <pre><code class="lang-Java">overlay.setMinZoom(<span class="hljs-number">12</span>);
-overlay.setMinZoomInclusive(<span class="hljs-keyword">true</span>);
+overlay.setMinZoomInclusive(<span class="hljs-literal">true</span>);
 overlay.setMaxZoom(<span class="hljs-number">16</span>);
-overlay.setMaxZoomInclusive(<span class="hljs-keyword">false</span>);
+overlay.setMaxZoomInclusive(<span class="hljs-literal">false</span>);
 </code></pre>
       </div>
     </div>
@@ -1193,9 +1192,9 @@ overlay.setMaxZoomInclusive(<span class="hljs-keyword">false</span>);
         <h3 class="gbcg-tabname 0-7302949c99eae899d792ef4ff22ac220" id="java">Java</h3>
         <div id="0-7302949c99eae899d792ef4ff22ac220" class="gbcg-tab-item gbcb-Java">
           <pre><code class="lang-Java">overlay.setMinZoom(<span class="hljs-number">12</span>);
-overlay.setMinZoomInclusive(<span class="hljs-keyword">true</span>);
+overlay.setMinZoomInclusive(<span class="hljs-literal">true</span>);
 overlay.setMaxZoom(<span class="hljs-number">16</span>);
-overlay.setMaxZoomInclusive(<span class="hljs-keyword">false</span>);
+overlay.setMaxZoomInclusive(<span class="hljs-literal">false</span>);
 </code></pre>
         </div>
       </div>
@@ -1211,13 +1210,13 @@ overlay.maxZoomInclusive = <span class="hljs-literal">false</span>
       </div>
     </div>
   </div>
-</div></p>
-<h2 id="&#xC774;&#xBCA4;&#xD2B8;">&#xC774;&#xBCA4;&#xD2B8;</h2>
-<p>&#xBAA8;&#xB4E0; &#xC624;&#xBC84;&#xB808;&#xC774;&#xB294; &#xD074;&#xB9AD; &#xC774;&#xBCA4;&#xD2B8;&#xB97C; &#xBC1B;&#xACE0; &#xC18C;&#xBE44;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xC624;&#xBC84;&#xB808;&#xC774;&#xC5D0; &#xB300;&#xD55C; &#xD074;&#xB9AD; &#xC774;&#xBCA4;&#xD2B8; &#xB9AC;&#xC2A4;&#xB108;&#xB294; &#xC9C0;&#xB3C4;&#xAC00; &#xC544;&#xB2CC; &#xAC01; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC5D0; &#xC9C0;&#xC815;&#xD574;&#xC57C; &#xD569;&#xB2C8;&#xB2E4;.</p>
-<h3 id="&#xD074;&#xB9AD;-&#xC774;&#xBCA4;&#xD2B8;">&#xD074;&#xB9AD; &#xC774;&#xBCA4;&#xD2B8;</h3>
-<p><a href="ref://../reference/com/naver/maps/map/overlay/Overlay.html#setOnClickListener%28com.naver.maps.map.overlay.Overlay.OnClickListener%29" target="_blank"><code>setOnClickListener()</code></a> &#xBA54;&#xC11C;&#xB4DC;&#xB85C; <a href="ref://../reference/com/naver/maps/map/overlay/Overlay.OnClickListener.html" target="_blank"><code>Overlay.OnClickListener</code></a>&#xB97C; &#xC9C0;&#xC815;&#xD558;&#xBA74; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC5D0; &#xB300;&#xD55C; &#xD074;&#xB9AD; &#xC774;&#xBCA4;&#xD2B8;&#xB97C; &#xBC1B;&#xC744; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xC624;&#xBC84;&#xB808;&#xC774;&#xAC00; &#xD074;&#xB9AD;&#xB418;&#xBA74; <a href="ref://../reference/com/naver/maps/map/overlay/Overlay.OnClickListener.html#onClick%28com.naver.maps.map.overlay.Overlay%29" target="_blank"><code>onClick()</code></a> &#xCF5C;&#xBC31; &#xBA54;&#xC11C;&#xB4DC;&#xAC00; &#xD638;&#xCD9C;&#xB418;&#xBA70;, &#xD074;&#xB9AD;&#xB41C; &#xC624;&#xBC84;&#xB808;&#xC774; &#xAC1D;&#xCCB4;&#xAC00; &#xD30C;&#xB77C;&#xBBF8;&#xD130;&#xB85C; &#xC804;&#xB2EC;&#xB429;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xC624;&#xBC84;&#xB808;&#xC774;&#xAC00; &#xD074;&#xB9AD;&#xB420; &#xB54C;&#xB9C8;&#xB2E4; &quot;&#xC624;&#xBC84;&#xB808;&#xC774; &#xD074;&#xB9AD;&#xB428;&quot; &#xD1A0;&#xC2A4;&#xD2B8;&#xAC00; &#xB178;&#xCD9C;&#xB418;&#xB3C4;&#xB85D; &#xD074;&#xB9AD; &#xB9AC;&#xC2A4;&#xB108;&#xB97C; &#xC9C0;&#xC815;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;. </p>
-<p><div id="d2cd53e12b86e9e9939ab6e59173a686" class="gbcg gbcg-codegroup">
+</div><p></p>
+<h2 id="이벤트">이벤트</h2>
+<p>모든 오버레이는 클릭 이벤트를 받고 소비할 수 있습니다. 오버레이에 대한 클릭 이벤트 리스너는 지도가 아닌 각 오버레이에 지정해야 합니다.</p>
+<h3 id="클릭-이벤트">클릭 이벤트</h3>
+<p><a href="ref://../reference/com/naver/maps/map/overlay/Overlay.html#setOnClickListener%28com.naver.maps.map.overlay.Overlay.OnClickListener%29" target="_blank"><code>setOnClickListener()</code></a> 메서드로 <a href="ref://../reference/com/naver/maps/map/overlay/Overlay.OnClickListener.html" target="_blank"><code>Overlay.OnClickListener</code></a>를 지정하면 오버레이에 대한 클릭 이벤트를 받을 수 있습니다. 오버레이가 클릭되면 <a href="ref://../reference/com/naver/maps/map/overlay/Overlay.OnClickListener.html#onClick%28com.naver.maps.map.overlay.Overlay%29" target="_blank"><code>onClick()</code></a> 콜백 메서드가 호출되며, 클릭된 오버레이 객체가 파라미터로 전달됩니다.</p>
+<p>다음은 오버레이가 클릭될 때마다 "오버레이 클릭됨" 토스트가 노출되도록 클릭 리스너를 지정하는 예제입니다. </p>
+<p></p><div id="d2cd53e12b86e9e9939ab6e59173a686" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-c34c9832b0f8c4a748ebfd7fa4c40028" class="gbcg-selector gbcg-active" data-tab="0-c34c9832b0f8c4a748ebfd7fa4c40028" data-tab-category="undefined">Java</a>
     <a id="select-1-3c35d01b6fef12d145b2b8dd887f6d02" class="gbcg-selector" data-tab="1-3c35d01b6fef12d145b2b8dd887f6d02" data-tab-category="undefined">Kotlin</a>
@@ -1226,8 +1225,8 @@ overlay.maxZoomInclusive = <span class="hljs-literal">false</span>
     <div id="gbcg-tab-container">
       <div id="0-c34c9832b0f8c4a748ebfd7fa4c40028" class="gbcg-tab-item gbcb-Java">
         <pre><code class="lang-Java">overlay.setOnClickListener(o -&gt; {
-    Toast.makeText(context, <span class="hljs-string">&quot;&#xC624;&#xBC84;&#xB808;&#xC774; &#xD074;&#xB9AD;&#xB428;&quot;</span>, Toast.LENGTH_SHORT).show();
-    <span class="hljs-keyword">return</span> <span class="hljs-keyword">true</span>;
+    Toast.makeText(context, <span class="hljs-string">"오버레이 클릭됨"</span>, Toast.LENGTH_SHORT).show();
+    <span class="hljs-keyword">return</span> <span class="hljs-literal">true</span>;
 });
 </code></pre>
       </div>
@@ -1237,8 +1236,8 @@ overlay.maxZoomInclusive = <span class="hljs-literal">false</span>
         <h3 class="gbcg-tabname 0-c34c9832b0f8c4a748ebfd7fa4c40028" id="java">Java</h3>
         <div id="0-c34c9832b0f8c4a748ebfd7fa4c40028" class="gbcg-tab-item gbcb-Java">
           <pre><code class="lang-Java">overlay.setOnClickListener(o -&gt; {
-    Toast.makeText(context, <span class="hljs-string">&quot;&#xC624;&#xBC84;&#xB808;&#xC774; &#xD074;&#xB9AD;&#xB428;&quot;</span>, Toast.LENGTH_SHORT).show();
-    <span class="hljs-keyword">return</span> <span class="hljs-keyword">true</span>;
+    Toast.makeText(context, <span class="hljs-string">"오버레이 클릭됨"</span>, Toast.LENGTH_SHORT).show();
+    <span class="hljs-keyword">return</span> <span class="hljs-literal">true</span>;
 });
 </code></pre>
         </div>
@@ -1247,7 +1246,7 @@ overlay.maxZoomInclusive = <span class="hljs-literal">false</span>
         <h3 class="gbcg-tabname 1-3c35d01b6fef12d145b2b8dd887f6d02" id="kotlin">Kotlin</h3>
         <div id="1-3c35d01b6fef12d145b2b8dd887f6d02" class="gbcg-tab-item gbcb-Kotlin">
           <pre><code class="lang-Kotlin">overlay.setOnClickListener { o -&gt;
-    Toast.makeText(context, <span class="hljs-string">&quot;&#xC624;&#xBC84;&#xB808;&#xC774; &#xD074;&#xB9AD;&#xB428;&quot;</span>, Toast.LENGTH_SHORT).show()
+    Toast.makeText(context, <span class="hljs-string">"오버레이 클릭됨"</span>, Toast.LENGTH_SHORT).show()
     <span class="hljs-literal">true</span>
 }
 </code></pre>
@@ -1255,10 +1254,10 @@ overlay.maxZoomInclusive = <span class="hljs-literal">false</span>
       </div>
     </div>
   </div>
-</div></p>
-<p>&#xD558;&#xB098;&#xC758; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC5D0;&#xB294; &#xD558;&#xB098;&#xC758; &#xD074;&#xB9AD; &#xC774;&#xBCA4;&#xD2B8; &#xB9AC;&#xC2A4;&#xB108;&#xB9CC; &#xC9C0;&#xC815;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xD074;&#xB9AD; &#xC774;&#xBCA4;&#xD2B8; &#xB9AC;&#xC2A4;&#xB108;&#xB97C; &#xD574;&#xC81C;&#xD558;&#xB824;&#xBA74; <code>onClickListener</code> &#xC18D;&#xC131;&#xC5D0; <code>null</code>&#xC744; &#xC9C0;&#xC815;&#xD569;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC758; &#xD074;&#xB9AD; &#xB9AC;&#xC2A4;&#xB108;&#xB97C; &#xD574;&#xC81C;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="c369c7d3922f8c71afe9dfe4238c6d73" class="gbcg gbcg-codegroup">
+</div><p></p>
+<p>하나의 오버레이에는 하나의 클릭 이벤트 리스너만 지정할 수 있습니다. 클릭 이벤트 리스너를 해제하려면 <code>onClickListener</code> 속성에 <code>null</code>을 지정합니다.</p>
+<p>다음은 오버레이의 클릭 리스너를 해제하는 예제입니다.</p>
+<p></p><div id="c369c7d3922f8c71afe9dfe4238c6d73" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-40fdd4559b9d1744ae133359047f233b" class="gbcg-selector gbcg-active" data-tab="0-40fdd4559b9d1744ae133359047f233b" data-tab-category="undefined">Java</a>
     <a id="select-1-72df63aac14fc46d3c3a8fdd358f76b5" class="gbcg-selector" data-tab="1-72df63aac14fc46d3c3a8fdd358f76b5" data-tab-category="undefined">Kotlin</a>
@@ -1266,7 +1265,7 @@ overlay.maxZoomInclusive = <span class="hljs-literal">false</span>
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-40fdd4559b9d1744ae133359047f233b" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">overlay.setOnClickListener(<span class="hljs-keyword">null</span>);
+        <pre><code class="lang-Java">overlay.setOnClickListener(<span class="hljs-literal">null</span>);
 </code></pre>
       </div>
     </div>
@@ -1274,7 +1273,7 @@ overlay.maxZoomInclusive = <span class="hljs-literal">false</span>
       <div>
         <h3 class="gbcg-tabname 0-40fdd4559b9d1744ae133359047f233b" id="java">Java</h3>
         <div id="0-40fdd4559b9d1744ae133359047f233b" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">overlay.setOnClickListener(<span class="hljs-keyword">null</span>);
+          <pre><code class="lang-Java">overlay.setOnClickListener(<span class="hljs-literal">null</span>);
 </code></pre>
         </div>
       </div>
@@ -1287,12 +1286,12 @@ overlay.maxZoomInclusive = <span class="hljs-literal">false</span>
       </div>
     </div>
   </div>
-</div></p>
-<p>&#xC774;&#xBCA4;&#xD2B8; &#xB9AC;&#xC2A4;&#xB108;&#xB294; &#xC774;&#xBCA4;&#xD2B8;&#xB97C; &#xBC1B;&#xACE0;&#xC790; &#xD558;&#xB294; &#xBAA8;&#xB4E0; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC5D0; &#xCD94;&#xAC00;&#xD574;&#xC57C; &#xD569;&#xB2C8;&#xB2E4;. &#xB9CC;&#xC57D; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC5D0; &#xC774;&#xBCA4;&#xD2B8; &#xB9AC;&#xC2A4;&#xB108;&#xAC00; &#xB4F1;&#xB85D;&#xB418;&#xC5B4; &#xC788;&#xC9C0; &#xC54A;&#xB2E4;&#xBA74; &#xADF8; &#xC624;&#xBC84;&#xB808;&#xC774;&#xB294; &#xD074;&#xB9AD; &#xC2DC; &#xBB34;&#xC2DC;&#xB429;&#xB2C8;&#xB2E4;. &#xC989;, &#xB450; &#xC624;&#xBC84;&#xB808;&#xC774;&#xAC00; &#xACB9;&#xCCD0;&#xC838; &#xC788;&#xACE0; &#xC704;&#xC5D0; &#xC788;&#xB294; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC5D0; &#xC774;&#xBCA4;&#xD2B8; &#xB9AC;&#xC2A4;&#xB108;&#xAC00; &#xB4F1;&#xB85D;&#xB418;&#xC5B4; &#xC788;&#xC9C0; &#xC54A;&#xB2E4;&#xBA74; &#xC544;&#xB798;&#xC5D0; &#xC788;&#xB294; &#xC624;&#xBC84;&#xB808;&#xC774;&#xAC00; &#xC774;&#xBCA4;&#xD2B8;&#xB97C; &#xBC1B;&#xC2B5;&#xB2C8;&#xB2E4;. &#xC544;&#xB798;&#xC5D0; &#xC624;&#xBC84;&#xB808;&#xC774;&#xAC00; &#xC5C6;&#xAC70;&#xB098; &#xC774;&#xBCA4;&#xD2B8; &#xB9AC;&#xC2A4;&#xB108;&#xAC00; &#xB4F1;&#xB85D;&#xB418;&#xC5B4; &#xC788;&#xC9C0; &#xC54A;&#xB2E4;&#xBA74; &#xC9C0;&#xB3C4;&#xAC00; &#xD074;&#xB9AD;&#xB41C; &#xAC83;&#xC73C;&#xB85C; &#xAC04;&#xC8FC;&#xB429;&#xB2C8;&#xB2E4;.</p>
-<h3 id="&#xC774;&#xBCA4;&#xD2B8;-&#xC804;&#xD30C;-&#xBC0F;-&#xC18C;&#xBE44;">&#xC774;&#xBCA4;&#xD2B8; &#xC804;&#xD30C; &#xBC0F; &#xC18C;&#xBE44;</h3>
-<p>&#xC624;&#xBC84;&#xB808;&#xC774;&#xC758; &#xD074;&#xB9AD; &#xC774;&#xBCA4;&#xD2B8;&#xB294; &#xC9C0;&#xB3C4;&#xB85C; &#xC804;&#xD30C;&#xB420; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xC774;&#xBCA4;&#xD2B8;&#xB97C; &#xC9C0;&#xB3C4;&#xB85C; &#xC804;&#xD30C;&#xD558;&#xB824;&#xBA74; <code>Overlay.OnClickListener</code>&#xC758; <code>onClick()</code>&#xC774; <code>false</code>&#xB97C; &#xBC18;&#xD658;&#xD558;&#xB3C4;&#xB85D; &#xAD6C;&#xD604;&#xD574;&#xC57C; &#xD569;&#xB2C8;&#xB2E4;. &#xADF8;&#xB807;&#xAC8C; &#xD558;&#xBA74; <code>onClick()</code>&#xC774; &#xBC18;&#xD658;&#xB41C; &#xD6C4; &#xC9C0;&#xB3C4;&#xC758; <code>OnClickListener.onClick()</code>&#xC774; &#xD638;&#xCD9C;&#xB429;&#xB2C8;&#xB2E4;. &#xBC18;&#xB300;&#xB85C; <code>onClick()</code>&#xC774; <code>true</code>&#xB97C; &#xBC18;&#xD658;&#xD560; &#xACBD;&#xC6B0; &#xC624;&#xBC84;&#xB808;&#xC774;&#xAC00; &#xC774;&#xBCA4;&#xD2B8;&#xB97C; &#xC18C;&#xBE44;&#xD55C; &#xAC83;&#xC73C;&#xB85C; &#xAC04;&#xC8FC;&#xB418;&#xC5B4; &#xC9C0;&#xB3C4;&#xC758; <code>OnClickListener</code>&#xB294; &#xD638;&#xCD9C;&#xB418;&#xC9C0; &#xC54A;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; <code>marker1</code>&#xC740; &#xD074;&#xB9AD; &#xC774;&#xBCA4;&#xD2B8;&#xB97C; &#xC804;&#xD30C;&#xD558;&#xACE0; <code>marker2</code>&#xB294; &#xC18C;&#xBE44;&#xD558;&#xB3C4;&#xB85D; &#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;. <code>marker1</code>&#xC774; &#xD074;&#xB9AD;&#xB420; &#xB54C;&#xC5D0;&#xB294; &quot;&#xB9C8;&#xCEE4; &#xD074;&#xB9AD;&#xB428;&quot; &#xD1A0;&#xC2A4;&#xD2B8;&#xC640; &quot;&#xC9C0;&#xB3C4; &#xD074;&#xB9AD;&#xB428;&quot; &#xD1A0;&#xC2A4;&#xD2B8;&#xAC00; &#xBAA8;&#xB450; &#xB178;&#xCD9C;&#xB418;&#xC9C0;&#xB9CC;, <code>marker2</code>&#xAC00; &#xD074;&#xB9AD;&#xB420; &#xB54C;&#xC5D0;&#xB294; &quot;&#xB9C8;&#xCEE4; 2 &#xD074;&#xB9AD;&#xB428;&quot; &#xD1A0;&#xC2A4;&#xD2B8;&#xB9CC; &#xB178;&#xCD9C;&#xB429;&#xB2C8;&#xB2E4;.</p>
-<p><div id="8c5e530d29bc35e6ef8a374247b3a265" class="gbcg gbcg-codegroup">
+</div><p></p>
+<p>이벤트 리스너는 이벤트를 받고자 하는 모든 오버레이에 추가해야 합니다. 만약 오버레이에 이벤트 리스너가 등록되어 있지 않다면 그 오버레이는 클릭 시 무시됩니다. 즉, 두 오버레이가 겹쳐져 있고 위에 있는 오버레이에 이벤트 리스너가 등록되어 있지 않다면 아래에 있는 오버레이가 이벤트를 받습니다. 아래에 오버레이가 없거나 이벤트 리스너가 등록되어 있지 않다면 지도가 클릭된 것으로 간주됩니다.</p>
+<h3 id="이벤트-전파-및-소비">이벤트 전파 및 소비</h3>
+<p>오버레이의 클릭 이벤트는 지도로 전파될 수 있습니다. 이벤트를 지도로 전파하려면 <code>Overlay.OnClickListener</code>의 <code>onClick()</code>이 <code>false</code>를 반환하도록 구현해야 합니다. 그렇게 하면 <code>onClick()</code>이 반환된 후 지도의 <code>OnClickListener.onClick()</code>이 호출됩니다. 반대로 <code>onClick()</code>이 <code>true</code>를 반환할 경우 오버레이가 이벤트를 소비한 것으로 간주되어 지도의 <code>OnClickListener</code>는 호출되지 않습니다.</p>
+<p>다음은 <code>marker1</code>은 클릭 이벤트를 전파하고 <code>marker2</code>는 소비하도록 하는 예제입니다. <code>marker1</code>이 클릭될 때에는 "마커 클릭됨" 토스트와 "지도 클릭됨" 토스트가 모두 노출되지만, <code>marker2</code>가 클릭될 때에는 "마커 2 클릭됨" 토스트만 노출됩니다.</p>
+<p></p><div id="8c5e530d29bc35e6ef8a374247b3a265" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-921ec4452aca18daa082efeacd8e336b" class="gbcg-selector gbcg-active" data-tab="0-921ec4452aca18daa082efeacd8e336b" data-tab-category="undefined">Java</a>
     <a id="select-1-7c9643891be5c6507e035f6959b4dc2a" class="gbcg-selector" data-tab="1-7c9643891be5c6507e035f6959b4dc2a" data-tab-category="undefined">Kotlin</a>
@@ -1301,19 +1300,19 @@ overlay.maxZoomInclusive = <span class="hljs-literal">false</span>
     <div id="gbcg-tab-container">
       <div id="0-921ec4452aca18daa082efeacd8e336b" class="gbcg-tab-item gbcb-Java">
         <pre><code class="lang-Java">marker1.setOnClickListener(overlay -&gt; {
-    Toast.makeText(context, <span class="hljs-string">&quot;&#xB9C8;&#xCEE4; 1 &#xD074;&#xB9AD;&#xB428;&quot;</span>, Toast.LENGTH_SHORT).show();
-    <span class="hljs-comment">// &#xC774;&#xBCA4;&#xD2B8; &#xC804;&#xD30C;</span>
-    <span class="hljs-keyword">return</span> <span class="hljs-keyword">false</span>;
+    Toast.makeText(context, <span class="hljs-string">"마커 1 클릭됨"</span>, Toast.LENGTH_SHORT).show();
+    <span class="hljs-comment">// 이벤트 전파</span>
+    <span class="hljs-keyword">return</span> <span class="hljs-literal">false</span>;
 });
 
 marker2.setOnClickListener(overlay -&gt; {
-    Toast.makeText(context, <span class="hljs-string">&quot;&#xB9C8;&#xCEE4; 2 &#xD074;&#xB9AD;&#xB428;&quot;</span>, Toast.LENGTH_SHORT).show();
-    <span class="hljs-comment">// &#xC774;&#xBCA4;&#xD2B8; &#xC18C;&#xBE44;</span>
-    <span class="hljs-keyword">return</span> <span class="hljs-keyword">true</span>;
+    Toast.makeText(context, <span class="hljs-string">"마커 2 클릭됨"</span>, Toast.LENGTH_SHORT).show();
+    <span class="hljs-comment">// 이벤트 소비</span>
+    <span class="hljs-keyword">return</span> <span class="hljs-literal">true</span>;
 });
 
 naverMap.setOnMapClickListener((point, coord) -&gt; {
-    Toast.makeText(context, <span class="hljs-string">&quot;&#xC9C0;&#xB3C4; &#xD074;&#xB9AD;&#xB428;&quot;</span>, Toast.LENGTH_SHORT).show();
+    Toast.makeText(context, <span class="hljs-string">"지도 클릭됨"</span>, Toast.LENGTH_SHORT).show();
 });
 </code></pre>
       </div>
@@ -1323,19 +1322,19 @@ naverMap.setOnMapClickListener((point, coord) -&gt; {
         <h3 class="gbcg-tabname 0-921ec4452aca18daa082efeacd8e336b" id="java">Java</h3>
         <div id="0-921ec4452aca18daa082efeacd8e336b" class="gbcg-tab-item gbcb-Java">
           <pre><code class="lang-Java">marker1.setOnClickListener(overlay -&gt; {
-    Toast.makeText(context, <span class="hljs-string">&quot;&#xB9C8;&#xCEE4; 1 &#xD074;&#xB9AD;&#xB428;&quot;</span>, Toast.LENGTH_SHORT).show();
-    <span class="hljs-comment">// &#xC774;&#xBCA4;&#xD2B8; &#xC804;&#xD30C;</span>
-    <span class="hljs-keyword">return</span> <span class="hljs-keyword">false</span>;
+    Toast.makeText(context, <span class="hljs-string">"마커 1 클릭됨"</span>, Toast.LENGTH_SHORT).show();
+    <span class="hljs-comment">// 이벤트 전파</span>
+    <span class="hljs-keyword">return</span> <span class="hljs-literal">false</span>;
 });
 
 marker2.setOnClickListener(overlay -&gt; {
-    Toast.makeText(context, <span class="hljs-string">&quot;&#xB9C8;&#xCEE4; 2 &#xD074;&#xB9AD;&#xB428;&quot;</span>, Toast.LENGTH_SHORT).show();
-    <span class="hljs-comment">// &#xC774;&#xBCA4;&#xD2B8; &#xC18C;&#xBE44;</span>
-    <span class="hljs-keyword">return</span> <span class="hljs-keyword">true</span>;
+    Toast.makeText(context, <span class="hljs-string">"마커 2 클릭됨"</span>, Toast.LENGTH_SHORT).show();
+    <span class="hljs-comment">// 이벤트 소비</span>
+    <span class="hljs-keyword">return</span> <span class="hljs-literal">true</span>;
 });
 
 naverMap.setOnMapClickListener((point, coord) -&gt; {
-    Toast.makeText(context, <span class="hljs-string">&quot;&#xC9C0;&#xB3C4; &#xD074;&#xB9AD;&#xB428;&quot;</span>, Toast.LENGTH_SHORT).show();
+    Toast.makeText(context, <span class="hljs-string">"지도 클릭됨"</span>, Toast.LENGTH_SHORT).show();
 });
 </code></pre>
         </div>
@@ -1344,31 +1343,31 @@ naverMap.setOnMapClickListener((point, coord) -&gt; {
         <h3 class="gbcg-tabname 1-7c9643891be5c6507e035f6959b4dc2a" id="kotlin">Kotlin</h3>
         <div id="1-7c9643891be5c6507e035f6959b4dc2a" class="gbcg-tab-item gbcb-Kotlin">
           <pre><code class="lang-Kotlin">marker1.setOnClickListener {
-    Toast.makeText(context, <span class="hljs-string">&quot;&#xB9C8;&#xCEE4; 1 &#xD074;&#xB9AD;&#xB428;&quot;</span>, Toast.LENGTH_SHORT).show()
-    <span class="hljs-comment">// &#xC774;&#xBCA4;&#xD2B8; &#xC804;&#xD30C;</span>
+    Toast.makeText(context, <span class="hljs-string">"마커 1 클릭됨"</span>, Toast.LENGTH_SHORT).show()
+    <span class="hljs-comment">// 이벤트 전파</span>
     <span class="hljs-literal">false</span>
 }
 
 marker2.setOnClickListener {
-    Toast.makeText(context, <span class="hljs-string">&quot;&#xB9C8;&#xCEE4; 2 &#xD074;&#xB9AD;&#xB428;&quot;</span>, Toast.LENGTH_SHORT).show()
-    <span class="hljs-comment">// &#xC774;&#xBCA4;&#xD2B8; &#xC18C;&#xBE44;</span>
+    Toast.makeText(context, <span class="hljs-string">"마커 2 클릭됨"</span>, Toast.LENGTH_SHORT).show()
+    <span class="hljs-comment">// 이벤트 소비</span>
     <span class="hljs-literal">true</span>
 }
 
 naverMap.setOnMapClickListener {
-    Toast.makeText(context, <span class="hljs-string">&quot;&#xC9C0;&#xB3C4; &#xD074;&#xB9AD;&#xB428;&quot;</span>, Toast.LENGTH_SHORT).show()
+    Toast.makeText(context, <span class="hljs-string">"지도 클릭됨"</span>, Toast.LENGTH_SHORT).show()
 }
 </code></pre>
         </div>
       </div>
     </div>
   </div>
-</div></p>
-<p>&#xC624;&#xBC84;&#xB808;&#xC774;&#xC5D0;&#xC11C; &#xC774;&#xBCA4;&#xD2B8;&#xAC00; &#xC804;&#xD30C;&#xB418;&#xB294; &#xACF3;&#xC740; &#xC624;&#xC9C1; &#xC9C0;&#xB3C4;&#xBFD0;&#xC785;&#xB2C8;&#xB2E4;. &#xC989;, &#xC774;&#xBCA4;&#xD2B8;&#xAC00; &#xBC1C;&#xC0DD;&#xD55C; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC758; &#xC544;&#xB798;&#xC5D0; &#xB2E4;&#xB978; &#xC624;&#xBC84;&#xB808;&#xC774;&#xB098; &#xC2EC;&#xBC8C;&#xC774; &#xACB9;&#xCCD0;&#xC838; &#xC788;&#xB354;&#xB77C;&#xB3C4; &#xC774; &#xC624;&#xBC84;&#xB808;&#xC774;&#xB098; &#xC2EC;&#xBC8C;&#xB85C;&#xB294; &#xC774;&#xBCA4;&#xD2B8;&#xAC00; &#xC804;&#xD30C;&#xB418;&#xC9C0; &#xC54A;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<h2 id="&#xD0DC;&#xADF8;">&#xD0DC;&#xADF8;</h2>
-<p><a href="ref://../reference/com/naver/maps/map/overlay/Overlay.html#setTag%28java.lang.Object%29" target="_blank"><code>tag</code></a> &#xC18D;&#xC131;&#xC744; &#xC0AC;&#xC6A9;&#xD558;&#xBA74; &#xC624;&#xBC84;&#xB808;&#xC774;&#xC5D0; &#xCD94;&#xAC00;&#xC801;&#xC778; &#xC815;&#xBCF4;&#xB97C; &#xC9C0;&#xC815;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. &#xC774; &#xC18D;&#xC131;&#xC740; &#xD074;&#xB9AD; &#xC774;&#xBCA4;&#xD2B8; &#xB9AC;&#xC2A4;&#xB108;&#xC640; &#xACB0;&#xD569;&#xD574; &#xC0AC;&#xC6A9;&#xD558;&#xBA74; &#xD2B9;&#xD788; &#xC720;&#xC6A9;&#xD569;&#xB2C8;&#xB2E4;. <code>onClick()</code> &#xBA54;&#xC11C;&#xB4DC;&#xC5D0;&#xC11C; &#xD0DC;&#xADF8;&#xB97C; &#xD655;&#xC778;&#xD574; &#xC5B4;&#xB5A4; &#xC624;&#xBC84;&#xB808;&#xC774;&#xAC00; &#xD074;&#xB9AD;&#xB418;&#xC5C8;&#xB294;&#xC9C0;&#xB97C; &#xC2DD;&#xBCC4;&#xD560; &#xC218; &#xC788;&#xC73C;&#xBBC0;&#xB85C; &#xC5EC;&#xB7EC; &#xC624;&#xBC84;&#xB808;&#xC774;&#xAC00; &#xC774;&#xBCA4;&#xD2B8; &#xB9AC;&#xC2A4;&#xB108;&#xB97C; &#xACF5;&#xC720;&#xD558;&#xB3C4;&#xB85D; &#xAD6C;&#xD604;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; <code>marker1</code>&#xACFC; <code>marker2</code>&#xC5D0; &#xD0DC;&#xADF8;&#xB97C; &#xCD94;&#xAC00;&#xD558;&#xACE0; &#xD074;&#xB9AD; &#xC774;&#xBCA4;&#xD2B8; &#xB9AC;&#xC2A4;&#xB108;&#xB97C; &#xACF5;&#xC720;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="5a8e7f1b359816bd574d217bd79fb21b" class="gbcg gbcg-codegroup">
+</div><p></p>
+<p>오버레이에서 이벤트가 전파되는 곳은 오직 지도뿐입니다. 즉, 이벤트가 발생한 오버레이의 아래에 다른 오버레이나 심벌이 겹쳐져 있더라도 이 오버레이나 심벌로는 이벤트가 전파되지 않습니다.</p>
+<h2 id="태그">태그</h2>
+<p><a href="ref://../reference/com/naver/maps/map/overlay/Overlay.html#setTag%28java.lang.Object%29" target="_blank"><code>tag</code></a> 속성을 사용하면 오버레이에 추가적인 정보를 지정할 수 있습니다. 이 속성은 클릭 이벤트 리스너와 결합해 사용하면 특히 유용합니다. <code>onClick()</code> 메서드에서 태그를 확인해 어떤 오버레이가 클릭되었는지를 식별할 수 있으므로 여러 오버레이가 이벤트 리스너를 공유하도록 구현할 수 있습니다.</p>
+<p>다음은 <code>marker1</code>과 <code>marker2</code>에 태그를 추가하고 클릭 이벤트 리스너를 공유하는 예제입니다.</p>
+<p></p><div id="5a8e7f1b359816bd574d217bd79fb21b" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-ca70f49402c8b89601bfa2fe1f9f069f" class="gbcg-selector gbcg-active" data-tab="0-ca70f49402c8b89601bfa2fe1f9f069f" data-tab-category="undefined">Java</a>
     <a id="select-1-f9fcdf56843eda825e67931dc810bec2" class="gbcg-selector" data-tab="1-f9fcdf56843eda825e67931dc810bec2" data-tab-category="undefined">Kotlin</a>
@@ -1376,10 +1375,10 @@ naverMap.setOnMapClickListener {
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-ca70f49402c8b89601bfa2fe1f9f069f" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">Overlay.OnClickListener listener = overlay -&gt; {
-    Toast.makeText(context, <span class="hljs-string">&quot;&#xB9C8;&#xCEE4; &quot;</span> + overlay.getTag() + <span class="hljs-string">&quot; &#xD074;&#xB9AD;&#xB428;&quot;</span>,
+        <pre><code class="lang-Java">Overlay.<span class="hljs-type">OnClickListener</span> <span class="hljs-variable">listener</span> <span class="hljs-operator">=</span> overlay -&gt; {
+    Toast.makeText(context, <span class="hljs-string">"마커 "</span> + overlay.getTag() + <span class="hljs-string">" 클릭됨"</span>,
             Toast.LENGTH_SHORT).show();
-    <span class="hljs-keyword">return</span> <span class="hljs-keyword">false</span>;
+    <span class="hljs-keyword">return</span> <span class="hljs-literal">false</span>;
 };
 
 marker1.setTag(<span class="hljs-number">1</span>);
@@ -1394,10 +1393,10 @@ marker2.setOnClickListener(listener);
       <div>
         <h3 class="gbcg-tabname 0-ca70f49402c8b89601bfa2fe1f9f069f" id="java">Java</h3>
         <div id="0-ca70f49402c8b89601bfa2fe1f9f069f" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">Overlay.OnClickListener listener = overlay -&gt; {
-    Toast.makeText(context, <span class="hljs-string">&quot;&#xB9C8;&#xCEE4; &quot;</span> + overlay.getTag() + <span class="hljs-string">&quot; &#xD074;&#xB9AD;&#xB428;&quot;</span>,
+          <pre><code class="lang-Java">Overlay.<span class="hljs-type">OnClickListener</span> <span class="hljs-variable">listener</span> <span class="hljs-operator">=</span> overlay -&gt; {
+    Toast.makeText(context, <span class="hljs-string">"마커 "</span> + overlay.getTag() + <span class="hljs-string">" 클릭됨"</span>,
             Toast.LENGTH_SHORT).show();
-    <span class="hljs-keyword">return</span> <span class="hljs-keyword">false</span>;
+    <span class="hljs-keyword">return</span> <span class="hljs-literal">false</span>;
 };
 
 marker1.setTag(<span class="hljs-number">1</span>);
@@ -1411,10 +1410,10 @@ marker2.setOnClickListener(listener);
       <div>
         <h3 class="gbcg-tabname 1-f9fcdf56843eda825e67931dc810bec2" id="kotlin">Kotlin</h3>
         <div id="1-f9fcdf56843eda825e67931dc810bec2" class="gbcg-tab-item gbcb-Kotlin">
-          <pre><code class="lang-Kotlin"><span class="hljs-variable"><span class="hljs-keyword">val</span> listener</span> = Overlay.OnClickListener { overlay -&gt;
+          <pre><code class="lang-Kotlin"><span class="hljs-keyword">val</span> listener = Overlay.OnClickListener { overlay -&gt;
     Toast.makeText(
         context, 
-        <span class="hljs-string">&quot;&#xB9C8;&#xCEE4; ${overlay.tag} &#xD074;&#xB9AD;&#xB428;&quot;</span>, 
+        <span class="hljs-string">"마커 <span class="hljs-subst">${overlay.tag}</span> 클릭됨"</span>, 
         Toast.LENGTH_SHORT
     ).show()
     <span class="hljs-literal">false</span>
@@ -1430,7 +1429,7 @@ marker2.onClickListener = listener
       </div>
     </div>
   </div>
-</div></p>
+</div><p></p>
 
                                 
                                 </section>
@@ -1470,12 +1469,56 @@ marker2.onClickListener = listener
     <script>
         var gitbook = gitbook || [];
         gitbook.push(function() {
-            gitbook.page.hasChanged({"page":{"title":"오버레이 공통","level":"1.7.1","depth":2,"next":{"title":"마커","level":"1.7.2","depth":2,"path":"5-2.md","ref":"5-2.md","articles":[]},"previous":{"title":"오버레이","level":"1.7","depth":1,"ref":"","articles":[{"title":"오버레이 공통","level":"1.7.1","depth":2,"path":"5-1.md","ref":"5-1.md","articles":[]},{"title":"마커","level":"1.7.2","depth":2,"path":"5-2.md","ref":"5-2.md","articles":[]},{"title":"정보 창","level":"1.7.3","depth":2,"path":"5-3.md","ref":"5-3.md","articles":[]},{"title":"셰이프","level":"1.7.4","depth":2,"path":"5-4.md","ref":"5-4.md","articles":[]},{"title":"위치 오버레이","level":"1.7.5","depth":2,"path":"5-5.md","ref":"5-5.md","articles":[]},{"title":"지상 오버레이","level":"1.7.6","depth":2,"path":"5-6.md","ref":"5-6.md","articles":[]},{"title":"경로선과 화살표","level":"1.7.7","depth":2,"path":"5-7.md","ref":"5-7.md","articles":[]},{"title":"마커 클러스터링","level":"1.7.8","depth":2,"path":"5-8.md","ref":"5-8.md","articles":[]}]},"dir":"ltr"},"config":{"plugins":["otherlink","codegroup"],"styles":{"pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css","website":"styles/website.css"},"pluginsConfig":{"otherlink":{},"codegroup":{"defaultTabName":"Code","rememberTabs":"false","tabNameSeperator":"::"},"highlight":{},"search":{},"lunr":{"maxIndexSize":1000000,"ignoreSpecialCharacters":false},"sharing":{"facebook":true,"twitter":true,"google":false,"weibo":false,"instapaper":false,"vk":false,"all":["facebook","google","twitter","weibo","instapaper"]},"fontsettings":{"theme":"white","family":"sans","size":2},"theme-default":{"styles":{"pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css","website":"styles/website.css"},"showLevel":false}},"theme":"default","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56}},"structure":{"langs":"LANGS.md","readme":"home.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"네이버 지도 안드로이드 SDK","gitbook":"*"},"file":{"path":"5-1.md","mtime":"2026-11-09T00:10:36.912Z","type":"markdown"},"gitbook":{"version":"3.2.3","time":"2026-11-09T00:10:38.942Z"},"basePath":".","book":{"language":""}});
+            gitbook.page.hasChanged({"page":{"title":"오버레이 공통","level":"1.7.1","depth":2,"next":{"title":"마커","level":"1.7.2","depth":2,"path":"5-2.md","ref":"5-2.md","articles":[]},"previous":{"title":"오버레이","level":"1.7","depth":1,"ref":"","articles":[{"title":"오버레이 공통","level":"1.7.1","depth":2,"path":"5-1.md","ref":"5-1.md","articles":[]},{"title":"마커","level":"1.7.2","depth":2,"path":"5-2.md","ref":"5-2.md","articles":[]},{"title":"정보 창","level":"1.7.3","depth":2,"path":"5-3.md","ref":"5-3.md","articles":[]},{"title":"셰이프","level":"1.7.4","depth":2,"path":"5-4.md","ref":"5-4.md","articles":[]},{"title":"위치 오버레이","level":"1.7.5","depth":2,"path":"5-5.md","ref":"5-5.md","articles":[]},{"title":"지상 오버레이","level":"1.7.6","depth":2,"path":"5-6.md","ref":"5-6.md","articles":[]},{"title":"경로선과 화살표","level":"1.7.7","depth":2,"path":"5-7.md","ref":"5-7.md","articles":[]},{"title":"마커 클러스터링","level":"1.7.8","depth":2,"path":"5-8.md","ref":"5-8.md","articles":[]}]},"dir":"ltr"},"config":{"plugins":["otherlink","codegroup","sharing","br-end-tag"],"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"pluginsConfig":{"search":{},"otherlink":{},"br-end-tag":{},"lunr":{"maxIndexSize":1000000,"ignoreSpecialCharacters":false},"codegroup":{"defaultTabName":"Code","rememberTabs":"false","tabNameSeperator":"::"},"fontsettings":{"theme":"white","family":"sans","size":2},"highlight":{},"sharing":{"facebook":true,"twitter":true,"google":false,"weibo":false,"instapaper":false,"vk":false,"all":["facebook","google","twitter","weibo","instapaper"]},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"home.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"네이버 지도 안드로이드 SDK","gitbook":"*"},"file":{"path":"5-1.md","mtime":"2026-12-24T02:44:23.031Z","type":"markdown"},"gitbook":{"version":"6.2.2","time":"2026-12-24T02:44:25.512Z"},"basePath":".","book":{"language":""}});
         });
     </script>
 </div>
 
         
+    <noscript>
+        <style>
+            .honkit-cloak {
+                display: block !important;
+            }
+        </style>
+    </noscript>
+    <script>
+        // Restore sidebar state as critical path for prevent layout shift
+        function __init__getSidebarState(defaultValue){
+            var baseKey = "";
+            var key = baseKey + ":sidebar";
+            try {
+                var value = localStorage[key];
+                if (value === undefined) {
+                    return defaultValue;
+                }
+                var parsed = JSON.parse(value);
+                return parsed == null ? defaultValue : parsed;
+            } catch (e) {
+                return defaultValue;
+            }
+        }
+        function __init__restoreLastSidebarState() {
+            var isMobile = window.matchMedia("(max-width: 600px)").matches;
+            if (isMobile) {
+                // Init last state if not mobile
+                return;
+            }
+            var sidebarState = __init__getSidebarState(true);
+            var book = document.querySelector(".book");
+            // Show sidebar if it enabled
+            if (sidebarState && book) {
+                book.classList.add("without-animation", "with-summary");
+            }
+        }
+
+        try {
+            __init__restoreLastSidebarState();
+        } finally {
+            var book = document.querySelector(".book");
+            book.classList.remove("honkit-cloak");
+        }
+    </script>
     <script src="gitbook/gitbook.js"></script>
     <script src="gitbook/theme.js"></script>
     
@@ -1485,6 +1528,10 @@ marker2.onClickListener = listener
     
         
         <script src="gitbook/gitbook-plugin-codegroup/code.group.js"></script>
+        
+    
+        
+        <script src="gitbook/gitbook-plugin-sharing/buttons.js"></script>
         
     
         
@@ -1504,11 +1551,7 @@ marker2.onClickListener = listener
         
     
         
-        <script src="gitbook/gitbook-plugin-sharing/buttons.js"></script>
-        
-    
-        
-        <script src="gitbook/gitbook-plugin-fontsettings/fontsettings.js"></script>
+        <script src="gitbook/@honkit/honkit-plugin-fontsettings/fontsettings.js"></script>
         
     
 

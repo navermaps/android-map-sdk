@@ -3,11 +3,10 @@
 <html lang="" >
     <head>
         <meta charset="UTF-8">
-        <meta content="text/html; charset=utf-8" http-equiv="Content-Type">
         <title>커스텀 스타일링 · 네이버 지도 안드로이드 SDK</title>
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />
         <meta name="description" content="">
-        <meta name="generator" content="GitBook 3.2.3">
+        <meta name="generator" content="HonKit 6.2.2">
         
         
         
@@ -21,7 +20,7 @@
                 
             
                 
-                <link rel="stylesheet" href="gitbook/gitbook-plugin-highlight/website.css">
+                <link rel="stylesheet" href="gitbook/@honkit/honkit-plugin-highlight/website.css">
                 
             
                 
@@ -29,7 +28,7 @@
                 
             
                 
-                <link rel="stylesheet" href="gitbook/gitbook-plugin-fontsettings/website.css">
+                <link rel="stylesheet" href="gitbook/@honkit/honkit-plugin-fontsettings/website.css">
                 
             
         
@@ -68,7 +67,7 @@
     </head>
     <body>
         
-<div class="book">
+<div class="book honkit-cloak">
     <div class="book-summary">
         
             
@@ -525,8 +524,8 @@
     <li class="divider"></li>
 
     <li>
-        <a href="https://www.gitbook.com" target="blank" class="gitbook-link">
-            Published with GitBook
+        <a href="https://github.com/honkit/honkit" target="blank" class="gitbook-link">
+            Published with HonKit
         </a>
     </li>
 </ul>
@@ -564,19 +563,19 @@
     
                                 <section class="normal markdown-section">
                                 
-                                <h1 id="&#xCEE4;&#xC2A4;&#xD140;-&#xC2A4;&#xD0C0;&#xC77C;&#xB9C1;">&#xCEE4;&#xC2A4;&#xD140; &#xC2A4;&#xD0C0;&#xC77C;&#xB9C1;</h1>
-<p><a href="https://style-editor.map.naver.com" target="_blank">&#xC2A4;&#xD0C0;&#xC77C; &#xC5D0;&#xB514;&#xD130;</a>&#xB97C; &#xC774;&#xC6A9;&#xD558;&#xBA74; &#xC9C0;&#xB3C4; &#xC2A4;&#xD0C0;&#xC77C;&#xC744; &#xCEE4;&#xC2A4;&#xD130;&#xB9C8;&#xC774;&#xC9D5;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<h2 id="&#xCEE4;&#xC2A4;&#xD140;-&#xC2A4;&#xD0C0;&#xC77C;-&#xB9CC;&#xB4E4;&#xAE30;">&#xCEE4;&#xC2A4;&#xD140; &#xC2A4;&#xD0C0;&#xC77C; &#xB9CC;&#xB4E4;&#xAE30;</h2>
-<p>&#xCEE4;&#xC2A4;&#xD140; &#xC2A4;&#xD0C0;&#xC77C;&#xC744; &#xC0AC;&#xC6A9;&#xD558;&#xB824;&#xBA74; &#xC2A4;&#xD0C0;&#xC77C; &#xC5D0;&#xB514;&#xD130;&#xC5D0;&#xC11C; &#xC2A4;&#xD0C0;&#xC77C;&#xC744; &#xC0DD;&#xC131;&#xD558;&#xACE0; &#xC2A4;&#xD0C0;&#xC77C; ID&#xB97C; &#xBC1C;&#xAE09;&#xD574;&#xC57C; &#xD569;&#xB2C8;&#xB2E4;.</p>
+                                <h1 id="커스텀-스타일링">커스텀 스타일링</h1>
+<p><a href="https://style-editor.map.naver.com" target="_blank">스타일 에디터</a>를 이용하면 지도 스타일을 커스터마이징할 수 있습니다.</p>
+<h2 id="커스텀-스타일-만들기">커스텀 스타일 만들기</h2>
+<p>커스텀 스타일을 사용하려면 스타일 에디터에서 스타일을 생성하고 스타일 ID를 발급해야 합니다.</p>
 <ol>
-<li><a href="1.html#%ED%81%B4%EB%9D%BC%EC%9D%B4%EC%96%B8%ED%8A%B8-id-%EB%B0%9C%EA%B8%89">&#xD074;&#xB77C;&#xC774;&#xC5B8;&#xD2B8; ID&#xB97C; &#xBC1C;&#xAE09;</a>&#xBC1B;&#xC2B5;&#xB2C8;&#xB2E4;.</li>
-<li><a href="https://style-editor.map.naver.com" target="_blank">&#xC2A4;&#xD0C0;&#xC77C; &#xC5D0;&#xB514;&#xD130;</a>&#xC5D0;&#xC11C; &#xC9C0;&#xB3C4; &#xC2A4;&#xD0C0;&#xC77C;&#xC744; &#xC0DD;&#xC131;&#xD558;&#xACE0; &#xBC1C;&#xD589;&#xD569;&#xB2C8;&#xB2E4;. &#xC790;&#xC138;&#xD55C; &#xB0B4;&#xC6A9;&#xC740; <a href="https://guide.ncloud-docs.com/docs/application-maps-styleeditor-screen-vpc" target="_blank">&#xC2A4;&#xD0C0;&#xC77C; &#xC5D0;&#xB514;&#xD130; &#xAC00;&#xC774;&#xB4DC;</a>&#xB97C; &#xCC38;&#xACE0;&#xD558;&#xC138;&#xC694;.</li>
-<li>&#xC2A4;&#xD0C0;&#xC77C; &#xC5D0;&#xB514;&#xD130;&#xC758; <strong>My Style &gt; &#xBA54;&#xB274;(&#x22EE;) &gt; My Style ID &#xD655;&#xC778;</strong> &#xD654;&#xBA74;&#xC5D0;&#xC11C; <strong>My Style ID</strong>&#xB97C; &#xD655;&#xC778;&#xD569;&#xB2C8;&#xB2E4;.</li>
+<li><a href="1.html#%ED%81%B4%EB%9D%BC%EC%9D%B4%EC%96%B8%ED%8A%B8-id-%EB%B0%9C%EA%B8%89">클라이언트 ID를 발급</a>받습니다.</li>
+<li><a href="https://style-editor.map.naver.com" target="_blank">스타일 에디터</a>에서 지도 스타일을 생성하고 발행합니다. 자세한 내용은 <a href="https://guide.ncloud-docs.com/docs/application-maps-styleeditor-screen-vpc" target="_blank">스타일 에디터 가이드</a>를 참고하세요.</li>
+<li>스타일 에디터의 <strong>My Style &gt; 메뉴(⋮) &gt; My Style ID 확인</strong> 화면에서 <strong>My Style ID</strong>를 확인합니다.</li>
 </ol>
-<h2 id="&#xCEE4;&#xC2A4;&#xD140;-&#xC2A4;&#xD0C0;&#xC77C;-&#xC801;&#xC6A9;">&#xCEE4;&#xC2A4;&#xD140; &#xC2A4;&#xD0C0;&#xC77C; &#xC801;&#xC6A9;</h2>
-<p><code>NaverMap</code> &#xAC1D;&#xCCB4;&#xC758; <a href="ref://../reference/com/naver/maps/map/NaverMap.html#setCustomStyleId%28java.lang.String%29" target="_blank"><code>customStyleId</code></a> &#xC18D;&#xC131;&#xC5D0; My Style ID&#xB97C; &#xC9C0;&#xC815;&#xD558;&#xBA74; &#xCEE4;&#xC2A4;&#xD140; &#xC2A4;&#xD0C0;&#xC77C;&#xC774; &#xC801;&#xC6A9;&#xB429;&#xB2C8;&#xB2E4;. &#xB9CC;&#xC57D; &#xC874;&#xC7AC;&#xD558;&#xC9C0; &#xC54A;&#xC740; &#xC2A4;&#xD0C0;&#xC77C; ID&#xB97C; &#xC9C0;&#xC815;&#xD558;&#xBA74; &#xAE30;&#xBCF8; &#xC2A4;&#xD0C0;&#xC77C;&#xC774; &#xC801;&#xC6A9;&#xB429;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xC2A4;&#xD0C0;&#xC77C; ID&#xAC00; <code>MY_STYLE_ID</code>&#xC778; &#xC2A4;&#xD0C0;&#xC77C;&#xC744; &#xC9C0;&#xB3C4;&#xC5D0; &#xC9C0;&#xC815;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="80b61d445eb904b64c87dfe123899ec0" class="gbcg gbcg-codegroup">
+<h2 id="커스텀-스타일-적용">커스텀 스타일 적용</h2>
+<p><code>NaverMap</code> 객체의 <a href="ref://../reference/com/naver/maps/map/NaverMap.html#setCustomStyleId%28java.lang.String%29" target="_blank"><code>customStyleId</code></a> 속성에 My Style ID를 지정하면 커스텀 스타일이 적용됩니다. 만약 존재하지 않은 스타일 ID를 지정하면 기본 스타일이 적용됩니다.</p>
+<p>다음은 스타일 ID가 <code>MY_STYLE_ID</code>인 스타일을 지도에 지정하는 예제입니다.</p>
+<p></p><div id="80b61d445eb904b64c87dfe123899ec0" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-8ddd8b78ef9e6c85bb8f72fdf12a7c75" class="gbcg-selector gbcg-active" data-tab="0-8ddd8b78ef9e6c85bb8f72fdf12a7c75" data-tab-category="undefined">Java</a>
     <a id="select-1-78347d72539833f3417c1111e77f6295" class="gbcg-selector" data-tab="1-78347d72539833f3417c1111e77f6295" data-tab-category="undefined">Kotlin</a>
@@ -584,7 +583,7 @@
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-8ddd8b78ef9e6c85bb8f72fdf12a7c75" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">naverMap.setCustomStyleId(<span class="hljs-string">&quot;MY_STYLE_ID&quot;</span>);
+        <pre><code class="lang-Java">naverMap.setCustomStyleId(<span class="hljs-string">"MY_STYLE_ID"</span>);
 </code></pre>
       </div>
     </div>
@@ -592,23 +591,23 @@
       <div>
         <h3 class="gbcg-tabname 0-8ddd8b78ef9e6c85bb8f72fdf12a7c75" id="java">Java</h3>
         <div id="0-8ddd8b78ef9e6c85bb8f72fdf12a7c75" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">naverMap.setCustomStyleId(<span class="hljs-string">&quot;MY_STYLE_ID&quot;</span>);
+          <pre><code class="lang-Java">naverMap.setCustomStyleId(<span class="hljs-string">"MY_STYLE_ID"</span>);
 </code></pre>
         </div>
       </div>
       <div>
         <h3 class="gbcg-tabname 1-78347d72539833f3417c1111e77f6295" id="kotlin">Kotlin</h3>
         <div id="1-78347d72539833f3417c1111e77f6295" class="gbcg-tab-item gbcb-Kotlin">
-          <pre><code class="lang-Kotlin">naverMap.customStyleId = <span class="hljs-string">&quot;MY_STYLE_ID&quot;</span>
+          <pre><code class="lang-Kotlin">naverMap.customStyleId = <span class="hljs-string">"MY_STYLE_ID"</span>
 </code></pre>
         </div>
       </div>
     </div>
   </div>
-</div></p>
-<p><a href="ref://../reference/com/naver/maps/map/NaverMap.html#setCustomStyleId%28java.lang.String,com.naver.maps.map.NaverMap.OnCustomStyleLoadCallback%29" target="_blank"><code>setCustomStyleId()</code></a> &#xBA54;&#xC11C;&#xB4DC;&#xB97C; &#xD638;&#xCD9C;&#xD560; &#xB54C; <a href="ref://../reference/com/naver/maps/map/NaverMap.OnCustomStyleLoadCallback.html" target="_blank"><code>NaverMap.OnCustomStyleLoadCallback</code></a>&#xC744; &#xC9C0;&#xC815;&#xD558;&#xBA74; &#xCEE4;&#xC2A4;&#xD140; &#xC2A4;&#xD0C0;&#xC77C; &#xB85C;&#xB529;&#xC5D0; &#xC131;&#xACF5;&#xD588;&#xC744; &#xB54C; <a href="ref://../reference/com/naver/maps/map/NaverMap.OnCustomStyleLoadCallback.html#onCustomStyleLoaded%28%29" target="_blank"><code>onCustomStyleLoaded()</code></a> &#xCF5C;&#xBC31; &#xBA54;&#xC11C;&#xB4DC;&#xAC00;, &#xC2E4;&#xD328;&#xD588;&#xC744; &#xB54C; <a href="ref://../reference/com/naver/maps/map/NaverMap.OnCustomStyleLoadCallback.html#onCustomStyleLoadFailed%28java.lang.Exception%29" target="_blank"><code>onCustomStyleLoadFailed()</code></a> &#xCF5C;&#xBC31; &#xBA54;&#xC11C;&#xB4DC;&#xAC00; &#xD638;&#xCD9C;&#xB429;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xC2A4;&#xD0C0;&#xC77C; ID&#xAC00; <code>MY_STYLE_ID</code>&#xC778; &#xC2A4;&#xD0C0;&#xC77C;&#xC744; &#xC9C0;&#xB3C4;&#xC5D0; &#xC9C0;&#xC815;&#xD558;&#xACE0; &#xC2A4;&#xD0C0;&#xC77C; &#xB85C;&#xB529; &#xC131;&#xACF5; &#xBC0F; &#xC2E4;&#xD328;&#xC2DC; &#xAC01;&#xAC01; &#xD1A0;&#xC2A4;&#xD2B8;&#xB97C; &#xD45C;&#xC2DC;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="953318fdcb757bc574eae3028cd50cbe" class="gbcg gbcg-codegroup">
+</div><p></p>
+<p><a href="ref://../reference/com/naver/maps/map/NaverMap.html#setCustomStyleId%28java.lang.String,com.naver.maps.map.NaverMap.OnCustomStyleLoadCallback%29" target="_blank"><code>setCustomStyleId()</code></a> 메서드를 호출할 때 <a href="ref://../reference/com/naver/maps/map/NaverMap.OnCustomStyleLoadCallback.html" target="_blank"><code>NaverMap.OnCustomStyleLoadCallback</code></a>을 지정하면 커스텀 스타일 로딩에 성공했을 때 <a href="ref://../reference/com/naver/maps/map/NaverMap.OnCustomStyleLoadCallback.html#onCustomStyleLoaded%28%29" target="_blank"><code>onCustomStyleLoaded()</code></a> 콜백 메서드가, 실패했을 때 <a href="ref://../reference/com/naver/maps/map/NaverMap.OnCustomStyleLoadCallback.html#onCustomStyleLoadFailed%28java.lang.Exception%29" target="_blank"><code>onCustomStyleLoadFailed()</code></a> 콜백 메서드가 호출됩니다.</p>
+<p>다음은 스타일 ID가 <code>MY_STYLE_ID</code>인 스타일을 지도에 지정하고 스타일 로딩 성공 및 실패시 각각 토스트를 표시하는 예제입니다.</p>
+<p></p><div id="953318fdcb757bc574eae3028cd50cbe" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-7d8332b14299c96a75dab05ab8b3125d" class="gbcg-selector gbcg-active" data-tab="0-7d8332b14299c96a75dab05ab8b3125d" data-tab-category="undefined">Java</a>
     <a id="select-1-a454a69e371ce76354125feb4549b5a2" class="gbcg-selector" data-tab="1-a454a69e371ce76354125feb4549b5a2" data-tab-category="undefined">Kotlin</a>
@@ -616,17 +615,17 @@
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-7d8332b14299c96a75dab05ab8b3125d" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">naverMap.setCustomStyleId(<span class="hljs-string">&quot;MY_STYLE_ID&quot;</span>,
-    <span class="hljs-keyword">new</span> NaverMap.OnCustomStyleLoadCallback() {
+        <pre><code class="lang-Java">naverMap.setCustomStyleId(<span class="hljs-string">"MY_STYLE_ID"</span>,
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">NaverMap</span>.OnCustomStyleLoadCallback() {
         <span class="hljs-meta">@Override</span>
-        <span class="hljs-function"><span class="hljs-keyword">public</span> <span class="hljs-keyword">void</span> <span class="hljs-title">onCustomStyleLoaded</span><span class="hljs-params">()</span> </span>{
-            Toast.makeText(context, <span class="hljs-string">&quot;&#xC2A4;&#xD0C0;&#xC77C; &#xB85C;&#xB4DC; &#xC131;&#xACF5;&quot;</span>, Toast.LENGTH_SHORT)
+        <span class="hljs-keyword">public</span> <span class="hljs-type">void</span> <span class="hljs-title function_">onCustomStyleLoaded</span><span class="hljs-params">()</span> {
+            Toast.makeText(context, <span class="hljs-string">"스타일 로드 성공"</span>, Toast.LENGTH_SHORT)
                 .show();
         }
 
         <span class="hljs-meta">@Override</span>
-        <span class="hljs-function"><span class="hljs-keyword">public</span> <span class="hljs-keyword">void</span> <span class="hljs-title">onCustomStyleLoadFailed</span><span class="hljs-params">(@NonNull Exception exception)</span> </span>{
-            Toast.makeText(context, <span class="hljs-string">&quot;&#xC2A4;&#xD0C0;&#xC77C; &#xB85C;&#xB4DC; &#xC2E4;&#xD328;&quot;</span>, Toast.LENGTH_SHORT)
+        <span class="hljs-keyword">public</span> <span class="hljs-type">void</span> <span class="hljs-title function_">onCustomStyleLoadFailed</span><span class="hljs-params">(<span class="hljs-meta">@NonNull</span> Exception exception)</span> {
+            Toast.makeText(context, <span class="hljs-string">"스타일 로드 실패"</span>, Toast.LENGTH_SHORT)
                 .show();
         }
     });
@@ -637,17 +636,17 @@
       <div>
         <h3 class="gbcg-tabname 0-7d8332b14299c96a75dab05ab8b3125d" id="java">Java</h3>
         <div id="0-7d8332b14299c96a75dab05ab8b3125d" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">naverMap.setCustomStyleId(<span class="hljs-string">&quot;MY_STYLE_ID&quot;</span>,
-    <span class="hljs-keyword">new</span> NaverMap.OnCustomStyleLoadCallback() {
+          <pre><code class="lang-Java">naverMap.setCustomStyleId(<span class="hljs-string">"MY_STYLE_ID"</span>,
+    <span class="hljs-keyword">new</span> <span class="hljs-title class_">NaverMap</span>.OnCustomStyleLoadCallback() {
         <span class="hljs-meta">@Override</span>
-        <span class="hljs-function"><span class="hljs-keyword">public</span> <span class="hljs-keyword">void</span> <span class="hljs-title">onCustomStyleLoaded</span><span class="hljs-params">()</span> </span>{
-            Toast.makeText(context, <span class="hljs-string">&quot;&#xC2A4;&#xD0C0;&#xC77C; &#xB85C;&#xB4DC; &#xC131;&#xACF5;&quot;</span>, Toast.LENGTH_SHORT)
+        <span class="hljs-keyword">public</span> <span class="hljs-type">void</span> <span class="hljs-title function_">onCustomStyleLoaded</span><span class="hljs-params">()</span> {
+            Toast.makeText(context, <span class="hljs-string">"스타일 로드 성공"</span>, Toast.LENGTH_SHORT)
                 .show();
         }
 
         <span class="hljs-meta">@Override</span>
-        <span class="hljs-function"><span class="hljs-keyword">public</span> <span class="hljs-keyword">void</span> <span class="hljs-title">onCustomStyleLoadFailed</span><span class="hljs-params">(@NonNull Exception exception)</span> </span>{
-            Toast.makeText(context, <span class="hljs-string">&quot;&#xC2A4;&#xD0C0;&#xC77C; &#xB85C;&#xB4DC; &#xC2E4;&#xD328;&quot;</span>, Toast.LENGTH_SHORT)
+        <span class="hljs-keyword">public</span> <span class="hljs-type">void</span> <span class="hljs-title function_">onCustomStyleLoadFailed</span><span class="hljs-params">(<span class="hljs-meta">@NonNull</span> Exception exception)</span> {
+            Toast.makeText(context, <span class="hljs-string">"스타일 로드 실패"</span>, Toast.LENGTH_SHORT)
                 .show();
         }
     });
@@ -658,20 +657,20 @@
         <h3 class="gbcg-tabname 1-a454a69e371ce76354125feb4549b5a2" id="kotlin">Kotlin</h3>
         <div id="1-a454a69e371ce76354125feb4549b5a2" class="gbcg-tab-item gbcb-Kotlin">
           <pre><code class="lang-Kotlin">naverMap.setCustomStyleId(
-    <span class="hljs-string">&quot;MY_STYLE_ID&quot;</span>,
+    <span class="hljs-string">"MY_STYLE_ID"</span>,
     <span class="hljs-keyword">object</span> : NaverMap.OnCustomStyleLoadCallback {
-        <span class="hljs-keyword">override</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">onCustomStyleLoaded</span><span class="hljs-params">()</span> {</span>
+        <span class="hljs-keyword">override</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">onCustomStyleLoaded</span><span class="hljs-params">()</span></span> {
             Toast.makeText(
                 context, 
-                <span class="hljs-string">&quot;&#xC2A4;&#xD0C0;&#xC77C; &#xB85C;&#xB4DC; &#xC131;&#xACF5;&quot;</span>, 
+                <span class="hljs-string">"스타일 로드 성공"</span>, 
                 Toast.LENGTH_SHORT
             ).show()
         }
 
-        <span class="hljs-keyword">override</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">onCustomStyleLoadFailed</span><span class="hljs-params">(exception: <span class="hljs-type">Exception</span>)</span> {</span>
+        <span class="hljs-keyword">override</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">onCustomStyleLoadFailed</span><span class="hljs-params">(exception: <span class="hljs-type">Exception</span>)</span></span> {
             Toast.makeText(
                 context, 
-                <span class="hljs-string">&quot;&#xC2A4;&#xD0C0;&#xC77C; &#xB85C;&#xB4DC; &#xC2E4;&#xD328;&quot;</span>,
+                <span class="hljs-string">"스타일 로드 실패"</span>,
                 Toast.LENGTH_SHORT
             ).show()
         }
@@ -682,10 +681,10 @@
       </div>
     </div>
   </div>
-</div></p>
-<p><code>NaverMapOptions</code> &#xAC1D;&#xCCB4;&#xC758; <a href="ref://../reference/com/naver/maps/map/NaverMapOptions.html#customStyleId%28java.lang.String%29" target="_blank"><code>customStyleId()</code></a> &#xBA54;&#xC11C;&#xB4DC;&#xB97C; &#xD638;&#xCD9C;&#xD574; &#xCD08;&#xAE43;&#xAC12;&#xC744; &#xC9C0;&#xC815;&#xD560; &#xC218;&#xB3C4; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xC2A4;&#xD0C0;&#xC77C; ID&#xAC00; <code>MY_STYLE_ID</code>&#xC778; &#xC2A4;&#xD0C0;&#xC77C;&#xC744; &#xCD08;&#xAE43;&#xAC12;&#xC73C;&#xB85C; &#xC9C0;&#xC815;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;. </p>
-<p><div id="96bf4f3e8b6c053a42c8da48b08ae313" class="gbcg gbcg-codegroup">
+</div><p></p>
+<p><code>NaverMapOptions</code> 객체의 <a href="ref://../reference/com/naver/maps/map/NaverMapOptions.html#customStyleId%28java.lang.String%29" target="_blank"><code>customStyleId()</code></a> 메서드를 호출해 초깃값을 지정할 수도 있습니다.</p>
+<p>다음은 스타일 ID가 <code>MY_STYLE_ID</code>인 스타일을 초깃값으로 지정하는 예제입니다. </p>
+<p></p><div id="96bf4f3e8b6c053a42c8da48b08ae313" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-e05d04b89b9150837e437d362f9380d7" class="gbcg-selector gbcg-active" data-tab="0-e05d04b89b9150837e437d362f9380d7" data-tab-category="undefined">Java</a>
     <a id="select-1-742c527e58a819df6829740169d5bbe0" class="gbcg-selector" data-tab="1-742c527e58a819df6829740169d5bbe0" data-tab-category="undefined">Kotlin</a>
@@ -693,7 +692,7 @@
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-e05d04b89b9150837e437d362f9380d7" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">NaverMapOptions options = <span class="hljs-keyword">new</span> NaverMapOptions().customStyleId(<span class="hljs-string">&quot;MY_STYLE_ID&quot;</span>);
+        <pre><code class="lang-Java"><span class="hljs-type">NaverMapOptions</span> <span class="hljs-variable">options</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">NaverMapOptions</span>().customStyleId(<span class="hljs-string">"MY_STYLE_ID"</span>);
 </code></pre>
       </div>
     </div>
@@ -701,27 +700,27 @@
       <div>
         <h3 class="gbcg-tabname 0-e05d04b89b9150837e437d362f9380d7" id="java">Java</h3>
         <div id="0-e05d04b89b9150837e437d362f9380d7" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">NaverMapOptions options = <span class="hljs-keyword">new</span> NaverMapOptions().customStyleId(<span class="hljs-string">&quot;MY_STYLE_ID&quot;</span>);
+          <pre><code class="lang-Java"><span class="hljs-type">NaverMapOptions</span> <span class="hljs-variable">options</span> <span class="hljs-operator">=</span> <span class="hljs-keyword">new</span> <span class="hljs-title class_">NaverMapOptions</span>().customStyleId(<span class="hljs-string">"MY_STYLE_ID"</span>);
 </code></pre>
         </div>
       </div>
       <div>
         <h3 class="gbcg-tabname 1-742c527e58a819df6829740169d5bbe0" id="kotlin">Kotlin</h3>
         <div id="1-742c527e58a819df6829740169d5bbe0" class="gbcg-tab-item gbcb-Kotlin">
-          <pre><code class="lang-Kotlin"><span class="hljs-variable"><span class="hljs-keyword">val</span> options</span> = NaverMapOptions().customStyleId(<span class="hljs-string">&quot;MY_STYLE_ID&quot;</span>)
+          <pre><code class="lang-Kotlin"><span class="hljs-keyword">val</span> options = NaverMapOptions().customStyleId(<span class="hljs-string">"MY_STYLE_ID"</span>)
 </code></pre>
         </div>
       </div>
     </div>
   </div>
-</div></p>
-<h2 id="&#xC81C;&#xC57D;">&#xC81C;&#xC57D;</h2>
-<p>&#xCEE4;&#xC2A4;&#xD140; &#xC2A4;&#xD0C0;&#xC77C;&#xC744; &#xC801;&#xC6A9;&#xD558;&#xBA74; &#xC9C0;&#xB3C4; &#xC720;&#xD615;&#xACFC; &#xBD80;&#xAC00; &#xC815;&#xBCF4;&#xAC00; &#xC2A4;&#xD0C0;&#xC77C; &#xC5D0;&#xB514;&#xD130;&#xC5D0;&#xC11C; &#xD3B8;&#xC9D1;&#xD55C; &#xB300;&#xB85C; &#xACE0;&#xC815;&#xB418;&#xBA70;, &#xC774;&#xC640; &#xAD00;&#xB828;&#xB41C; &#xC635;&#xC158;&#xC744; &#xBCC0;&#xACBD;&#xD574;&#xB3C4; &#xC601;&#xD5A5;&#xC774; &#xC5C6;&#xC2B5;&#xB2C8;&#xB2E4;. &#xD574;&#xB2F9;&#xB418;&#xB294; &#xC635;&#xC158;&#xC740; &#xB2E4;&#xC74C;&#xACFC; &#xAC19;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
+</div><p></p>
+<h2 id="제약">제약</h2>
+<p>커스텀 스타일을 적용하면 지도 유형과 부가 정보가 스타일 에디터에서 편집한 대로 고정되며, 이와 관련된 옵션을 변경해도 영향이 없습니다. 해당되는 옵션은 다음과 같습니다.</p>
 <ul>
-<li>&#xC9C0;&#xB3C4; &#xC720;&#xD615;</li>
-<li>&#xB808;&#xC774;&#xC5B4; &#xADF8;&#xB8F9;</li>
-<li>&#xC2E4;&#xB0B4;&#xC9C0;&#xB3C4;</li>
-<li>&#xC57C;&#xAC04; &#xBAA8;&#xB4DC;</li>
+<li>지도 유형</li>
+<li>레이어 그룹</li>
+<li>실내지도</li>
+<li>야간 모드</li>
 </ul>
 
                                 
@@ -762,12 +761,56 @@
     <script>
         var gitbook = gitbook || [];
         gitbook.push(function() {
-            gitbook.page.hasChanged({"page":{"title":"커스텀 스타일링","level":"1.4.4","depth":2,"next":{"title":"카메라","level":"1.5","depth":1,"ref":"","articles":[{"title":"카메라와 투영","level":"1.5.1","depth":2,"path":"3-1.md","ref":"3-1.md","articles":[]},{"title":"카메라 이동","level":"1.5.2","depth":2,"path":"3-2.md","ref":"3-2.md","articles":[]}]},"previous":{"title":"지도 옵션","level":"1.4.3","depth":2,"path":"2-3.md","ref":"2-3.md","articles":[]},"dir":"ltr"},"config":{"plugins":["otherlink","codegroup"],"styles":{"pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css","website":"styles/website.css"},"pluginsConfig":{"otherlink":{},"codegroup":{"defaultTabName":"Code","rememberTabs":"false","tabNameSeperator":"::"},"highlight":{},"search":{},"lunr":{"maxIndexSize":1000000,"ignoreSpecialCharacters":false},"sharing":{"facebook":true,"twitter":true,"google":false,"weibo":false,"instapaper":false,"vk":false,"all":["facebook","google","twitter","weibo","instapaper"]},"fontsettings":{"theme":"white","family":"sans","size":2},"theme-default":{"styles":{"pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css","website":"styles/website.css"},"showLevel":false}},"theme":"default","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56}},"structure":{"langs":"LANGS.md","readme":"home.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"네이버 지도 안드로이드 SDK","gitbook":"*"},"file":{"path":"2-4.md","mtime":"2026-11-09T00:10:36.648Z","type":"markdown"},"gitbook":{"version":"3.2.3","time":"2026-11-09T00:10:38.942Z"},"basePath":".","book":{"language":""}});
+            gitbook.page.hasChanged({"page":{"title":"커스텀 스타일링","level":"1.4.4","depth":2,"next":{"title":"카메라","level":"1.5","depth":1,"ref":"","articles":[{"title":"카메라와 투영","level":"1.5.1","depth":2,"path":"3-1.md","ref":"3-1.md","articles":[]},{"title":"카메라 이동","level":"1.5.2","depth":2,"path":"3-2.md","ref":"3-2.md","articles":[]}]},"previous":{"title":"지도 옵션","level":"1.4.3","depth":2,"path":"2-3.md","ref":"2-3.md","articles":[]},"dir":"ltr"},"config":{"plugins":["otherlink","codegroup","sharing","br-end-tag"],"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"pluginsConfig":{"search":{},"otherlink":{},"br-end-tag":{},"lunr":{"maxIndexSize":1000000,"ignoreSpecialCharacters":false},"codegroup":{"defaultTabName":"Code","rememberTabs":"false","tabNameSeperator":"::"},"fontsettings":{"theme":"white","family":"sans","size":2},"highlight":{},"sharing":{"facebook":true,"twitter":true,"google":false,"weibo":false,"instapaper":false,"vk":false,"all":["facebook","google","twitter","weibo","instapaper"]},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"home.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"네이버 지도 안드로이드 SDK","gitbook":"*"},"file":{"path":"2-4.md","mtime":"2026-12-24T02:44:23.001Z","type":"markdown"},"gitbook":{"version":"6.2.2","time":"2026-12-24T02:44:25.512Z"},"basePath":".","book":{"language":""}});
         });
     </script>
 </div>
 
         
+    <noscript>
+        <style>
+            .honkit-cloak {
+                display: block !important;
+            }
+        </style>
+    </noscript>
+    <script>
+        // Restore sidebar state as critical path for prevent layout shift
+        function __init__getSidebarState(defaultValue){
+            var baseKey = "";
+            var key = baseKey + ":sidebar";
+            try {
+                var value = localStorage[key];
+                if (value === undefined) {
+                    return defaultValue;
+                }
+                var parsed = JSON.parse(value);
+                return parsed == null ? defaultValue : parsed;
+            } catch (e) {
+                return defaultValue;
+            }
+        }
+        function __init__restoreLastSidebarState() {
+            var isMobile = window.matchMedia("(max-width: 600px)").matches;
+            if (isMobile) {
+                // Init last state if not mobile
+                return;
+            }
+            var sidebarState = __init__getSidebarState(true);
+            var book = document.querySelector(".book");
+            // Show sidebar if it enabled
+            if (sidebarState && book) {
+                book.classList.add("without-animation", "with-summary");
+            }
+        }
+
+        try {
+            __init__restoreLastSidebarState();
+        } finally {
+            var book = document.querySelector(".book");
+            book.classList.remove("honkit-cloak");
+        }
+    </script>
     <script src="gitbook/gitbook.js"></script>
     <script src="gitbook/theme.js"></script>
     
@@ -777,6 +820,10 @@
     
         
         <script src="gitbook/gitbook-plugin-codegroup/code.group.js"></script>
+        
+    
+        
+        <script src="gitbook/gitbook-plugin-sharing/buttons.js"></script>
         
     
         
@@ -796,11 +843,7 @@
         
     
         
-        <script src="gitbook/gitbook-plugin-sharing/buttons.js"></script>
-        
-    
-        
-        <script src="gitbook/gitbook-plugin-fontsettings/fontsettings.js"></script>
+        <script src="gitbook/@honkit/honkit-plugin-fontsettings/fontsettings.js"></script>
         
     
 

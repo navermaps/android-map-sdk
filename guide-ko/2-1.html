@@ -3,11 +3,10 @@
 <html lang="" >
     <head>
         <meta charset="UTF-8">
-        <meta content="text/html; charset=utf-8" http-equiv="Content-Type">
         <title>지도 객체 · 네이버 지도 안드로이드 SDK</title>
         <meta http-equiv="X-UA-Compatible" content="IE=edge" />
         <meta name="description" content="">
-        <meta name="generator" content="GitBook 3.2.3">
+        <meta name="generator" content="HonKit 6.2.2">
         
         
         
@@ -21,7 +20,7 @@
                 
             
                 
-                <link rel="stylesheet" href="gitbook/gitbook-plugin-highlight/website.css">
+                <link rel="stylesheet" href="gitbook/@honkit/honkit-plugin-highlight/website.css">
                 
             
                 
@@ -29,7 +28,7 @@
                 
             
                 
-                <link rel="stylesheet" href="gitbook/gitbook-plugin-fontsettings/website.css">
+                <link rel="stylesheet" href="gitbook/@honkit/honkit-plugin-fontsettings/website.css">
                 
             
         
@@ -68,7 +67,7 @@
     </head>
     <body>
         
-<div class="book">
+<div class="book honkit-cloak">
     <div class="book-summary">
         
             
@@ -525,8 +524,8 @@
     <li class="divider"></li>
 
     <li>
-        <a href="https://www.gitbook.com" target="blank" class="gitbook-link">
-            Published with GitBook
+        <a href="https://github.com/honkit/honkit" target="blank" class="gitbook-link">
+            Published with HonKit
         </a>
     </li>
 </ul>
@@ -564,26 +563,26 @@
     
                                 <section class="normal markdown-section">
                                 
-                                <h1 id="&#xC9C0;&#xB3C4;-&#xAC1D;&#xCCB4;">&#xC9C0;&#xB3C4; &#xAC1D;&#xCCB4;</h1>
-<p>&#xD558;&#xB098;&#xC758; &#xC9C0;&#xB3C4;&#xB294; &#xBDF0; &#xC694;&#xC18C;&#xC640; &#xC778;&#xD130;&#xD398;&#xC774;&#xC2A4; &#xC694;&#xC18C;&#xB85C; &#xAD6C;&#xC131;&#xB429;&#xB2C8;&#xB2E4;. &#xBDF0; &#xC694;&#xC18C;&#xB294; &#xD654;&#xBA74;&#xC5D0; &#xC9C0;&#xB3C4;&#xB97C; &#xB098;&#xD0C0;&#xB0B4;&#xB294; &#xC5ED;&#xD560;&#xC744; &#xD558;&#xBA70;, <a href="ref://../reference/com/naver/maps/map/MapFragment.html" target="_blank"><code>MapFragment</code></a>&#xC640; <a href="ref://../reference/com/naver/maps/map/MapView.html" target="_blank"><code>MapView</code></a>&#xAC00; &#xC5EC;&#xAE30;&#xC5D0; &#xD574;&#xB2F9;&#xD569;&#xB2C8;&#xB2E4;. &#xC9C0;&#xB3C4;&#xB97C; &#xB2E4;&#xB8E8;&#xB294; &#xC778;&#xD130;&#xD398;&#xC774;&#xC2A4; &#xC5ED;&#xD560;&#xC744; &#xD558;&#xB294; &#xC778;&#xD130;&#xD398;&#xC774;&#xC2A4; &#xC694;&#xC18C;&#xB294;  <a href="ref://../reference/com/naver/maps/map/NaverMap.html" target="_blank"><code>NaverMap</code></a> &#xD074;&#xB798;&#xC2A4;&#xAC00; &#xB2F4;&#xB2F9;&#xD558;&#xBA70;, &#xC624;&#xBC84;&#xB808;&#xC774;&#xB97C; &#xCD94;&#xAC00;&#xD558;&#xACE0; &#xC0C1;&#xD638;&#xC791;&#xC6A9;&#xD558;&#xB294; &#xB4F1; &#xC9C0;&#xB3C4;&#xC640; &#xAD00;&#xB828;&#xB41C; &#xAE30;&#xB2A5; &#xB300;&#xBD80;&#xBD84;&#xC744; &#xC774; &#xD074;&#xB798;&#xC2A4;&#xC5D0;&#xC11C; &#xC81C;&#xACF5;&#xD569;&#xB2C8;&#xB2E4;. <code>MapFragment</code> &#xBC0F; <code>MapView</code>&#xB294; &#xAC1C;&#xBC1C;&#xC790;&#xAC00; &#xC9C1;&#xC811; &#xC0DD;&#xC131;&#xD560; &#xC218; &#xC788;&#xC73C;&#xB098; <code>NaverMap</code> &#xAC1D;&#xCCB4;&#xB294; &#xC624;&#xC9C1; &#xCF5C;&#xBC31; &#xBA54;&#xC11C;&#xB4DC;&#xB97C; &#xC774;&#xC6A9;&#xD574;&#xC11C; &#xC5BB;&#xC5B4;&#xC62C; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<h2 id="&#xC9C0;&#xB3C4;-&#xD45C;&#xC2DC;">&#xC9C0;&#xB3C4; &#xD45C;&#xC2DC;</h2>
-<p>&#xC9C0;&#xB3C4; &#xD654;&#xBA74;&#xC740; &#xD504;&#xB798;&#xADF8;&#xBA3C;&#xD2B8; &#xBC0F; &#xBDF0;&#xB85C; &#xC81C;&#xACF5;&#xB429;&#xB2C8;&#xB2E4;. &#xC774; &#xC911; &#xD55C; &#xAC00;&#xC9C0;&#xB97C; &#xB808;&#xC774;&#xC544;&#xC6C3;&#xC5D0; &#xCD94;&#xAC00;&#xD558;&#xBA74; &#xD654;&#xBA74;&#xC5D0; &#xC9C0;&#xB3C4;&#xAC00; &#xB098;&#xD0C0;&#xB0A9;&#xB2C8;&#xB2E4;.</p>
+                                <h1 id="지도-객체">지도 객체</h1>
+<p>하나의 지도는 뷰 요소와 인터페이스 요소로 구성됩니다. 뷰 요소는 화면에 지도를 나타내는 역할을 하며, <a href="ref://../reference/com/naver/maps/map/MapFragment.html" target="_blank"><code>MapFragment</code></a>와 <a href="ref://../reference/com/naver/maps/map/MapView.html" target="_blank"><code>MapView</code></a>가 여기에 해당합니다. 지도를 다루는 인터페이스 역할을 하는 인터페이스 요소는  <a href="ref://../reference/com/naver/maps/map/NaverMap.html" target="_blank"><code>NaverMap</code></a> 클래스가 담당하며, 오버레이를 추가하고 상호작용하는 등 지도와 관련된 기능 대부분을 이 클래스에서 제공합니다. <code>MapFragment</code> 및 <code>MapView</code>는 개발자가 직접 생성할 수 있으나 <code>NaverMap</code> 객체는 오직 콜백 메서드를 이용해서 얻어올 수 있습니다.</p>
+<h2 id="지도-표시">지도 표시</h2>
+<p>지도 화면은 프래그먼트 및 뷰로 제공됩니다. 이 중 한 가지를 레이아웃에 추가하면 화면에 지도가 나타납니다.</p>
 <h3 id="mapfragment">MapFragment</h3>
-<p>&#xC9C0;&#xB3C4;&#xB97C; &#xD654;&#xBA74;&#xC5D0; &#xB098;&#xD0C0;&#xB0B4;&#xB294; &#xBC29;&#xBC95; &#xC911; &#xAC00;&#xC7A5; &#xAD8C;&#xC7A5;&#xB418;&#xB294; &#xAC83;&#xC740; <a href="ref://../reference/com/naver/maps/map/MapFragment.html" target="_blank"><code>MapFragment</code></a>&#xB97C; &#xC0AC;&#xC6A9;&#xD558;&#xB294; &#xAC83;&#xC785;&#xB2C8;&#xB2E4;. <code>MapFragment</code>&#xB294; <a href="https://developer.android.com/reference/android/support/v4/app/Fragment" target="_blank"><code>androidx.fragment.app.Fragment</code></a>&#xC758; &#xD558;&#xC704; &#xD074;&#xB798;&#xC2A4;&#xB85C;, &#xC5EC;&#xD0C0; &#xD504;&#xB798;&#xADF8;&#xBA3C;&#xD2B8;&#xC640; &#xB9C8;&#xCC2C;&#xAC00;&#xC9C0;&#xB85C; &#xB808;&#xC774;&#xC544;&#xC6C3; XML &#xB610;&#xB294; <a href="https://developer.android.com/reference/android/support/v4/app/FragmentTransaction" target="_blank"><code>FragmentTransaction</code></a>&#xC744; &#xC0AC;&#xC6A9;&#xD574; &#xCD94;&#xAC00;&#xD560; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xB808;&#xC774;&#xC544;&#xC6C3; XML&#xC744; &#xC0AC;&#xC6A9;&#xD574; &#xC9C0;&#xB3C4;&#xB97C; &#xD654;&#xBA74;&#xC5D0; &#xB098;&#xD0C0;&#xB0B4;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
+<p>지도를 화면에 나타내는 방법 중 가장 권장되는 것은 <a href="ref://../reference/com/naver/maps/map/MapFragment.html" target="_blank"><code>MapFragment</code></a>를 사용하는 것입니다. <code>MapFragment</code>는 <a href="https://developer.android.com/reference/android/support/v4/app/Fragment" target="_blank"><code>androidx.fragment.app.Fragment</code></a>의 하위 클래스로, 여타 프래그먼트와 마찬가지로 레이아웃 XML 또는 <a href="https://developer.android.com/reference/android/support/v4/app/FragmentTransaction" target="_blank"><code>FragmentTransaction</code></a>을 사용해 추가할 수 있습니다.</p>
+<p>다음은 레이아웃 XML을 사용해 지도를 화면에 나타내는 예제입니다.</p>
 <pre><code class="lang-XML"><span class="hljs-tag">&lt;<span class="hljs-name">androidx.fragment.app.FragmentContainerView</span>
-    <span class="hljs-attr">android:id</span>=<span class="hljs-string">&quot;@+id/map&quot;</span>
-    <span class="hljs-attr">android:layout_width</span>=<span class="hljs-string">&quot;match_parent&quot;</span>
-    <span class="hljs-attr">android:layout_height</span>=<span class="hljs-string">&quot;match_parent&quot;</span>
-    <span class="hljs-attr">android:name</span>=<span class="hljs-string">&quot;com.naver.maps.map.MapFragment&quot;</span> /&gt;</span>
+    <span class="hljs-attr">android:id</span>=<span class="hljs-string">"@+id/map"</span>
+    <span class="hljs-attr">android:layout_width</span>=<span class="hljs-string">"match_parent"</span>
+    <span class="hljs-attr">android:layout_height</span>=<span class="hljs-string">"match_parent"</span>
+    <span class="hljs-attr">android:name</span>=<span class="hljs-string">"com.naver.maps.map.MapFragment"</span> /&gt;</span>
 </code></pre>
-<p>&#xB2E4;&#xC74C;&#xC740; <code>FragmentTransaction</code>&#xC744; &#xC0AC;&#xC6A9;&#xD574; &#xC9C0;&#xB3C4;&#xB97C; &#xD654;&#xBA74;&#xC5D0; &#xB098;&#xD0C0;&#xB0B4;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
+<p>다음은 <code>FragmentTransaction</code>을 사용해 지도를 화면에 나타내는 예제입니다.</p>
 <pre><code class="lang-XML"><span class="hljs-tag">&lt;<span class="hljs-name">FrameLayout</span>
-    <span class="hljs-attr">android:id</span>=<span class="hljs-string">&quot;@+id/map&quot;</span>
-    <span class="hljs-attr">android:layout_width</span>=<span class="hljs-string">&quot;match_parent&quot;</span>
-    <span class="hljs-attr">android:layout_height</span>=<span class="hljs-string">&quot;match_parent&quot;</span> /&gt;</span>
+    <span class="hljs-attr">android:id</span>=<span class="hljs-string">"@+id/map"</span>
+    <span class="hljs-attr">android:layout_width</span>=<span class="hljs-string">"match_parent"</span>
+    <span class="hljs-attr">android:layout_height</span>=<span class="hljs-string">"match_parent"</span> /&gt;</span>
 </code></pre>
-<p><div id="0257fd3d5d65b84cdd9c9d0a31e40f9a" class="gbcg gbcg-codegroup">
+<p></p><div id="0257fd3d5d65b84cdd9c9d0a31e40f9a" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-4eb4133c4d97b891dafc0f7c7b5128af" class="gbcg-selector gbcg-active" data-tab="0-4eb4133c4d97b891dafc0f7c7b5128af" data-tab-category="undefined">Java</a>
     <a id="select-1-e41ca018d9e93ab7970951658c941814" class="gbcg-selector" data-tab="1-e41ca018d9e93ab7970951658c941814" data-tab-category="undefined">Kotlin</a>
@@ -591,9 +590,9 @@
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-4eb4133c4d97b891dafc0f7c7b5128af" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">FragmentManager fm = getSupportFragmentManager();
-MapFragment mapFragment = (MapFragment)fm.findFragmentById(R.id.map);
-<span class="hljs-keyword">if</span> (mapFragment == <span class="hljs-keyword">null</span>) {
+        <pre><code class="lang-Java"><span class="hljs-type">FragmentManager</span> <span class="hljs-variable">fm</span> <span class="hljs-operator">=</span> getSupportFragmentManager();
+<span class="hljs-type">MapFragment</span> <span class="hljs-variable">mapFragment</span> <span class="hljs-operator">=</span> (MapFragment)fm.findFragmentById(R.id.map);
+<span class="hljs-keyword">if</span> (mapFragment == <span class="hljs-literal">null</span>) {
     mapFragment = MapFragment.newInstance();
     fm.beginTransaction().add(R.id.map, mapFragment).commit();
 }
@@ -604,9 +603,9 @@ MapFragment mapFragment = (MapFragment)fm.findFragmentById(R.id.map);
       <div>
         <h3 class="gbcg-tabname 0-4eb4133c4d97b891dafc0f7c7b5128af" id="java">Java</h3>
         <div id="0-4eb4133c4d97b891dafc0f7c7b5128af" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">FragmentManager fm = getSupportFragmentManager();
-MapFragment mapFragment = (MapFragment)fm.findFragmentById(R.id.map);
-<span class="hljs-keyword">if</span> (mapFragment == <span class="hljs-keyword">null</span>) {
+          <pre><code class="lang-Java"><span class="hljs-type">FragmentManager</span> <span class="hljs-variable">fm</span> <span class="hljs-operator">=</span> getSupportFragmentManager();
+<span class="hljs-type">MapFragment</span> <span class="hljs-variable">mapFragment</span> <span class="hljs-operator">=</span> (MapFragment)fm.findFragmentById(R.id.map);
+<span class="hljs-keyword">if</span> (mapFragment == <span class="hljs-literal">null</span>) {
     mapFragment = MapFragment.newInstance();
     fm.beginTransaction().add(R.id.map, mapFragment).commit();
 }
@@ -616,8 +615,8 @@ MapFragment mapFragment = (MapFragment)fm.findFragmentById(R.id.map);
       <div>
         <h3 class="gbcg-tabname 1-e41ca018d9e93ab7970951658c941814" id="kotlin">Kotlin</h3>
         <div id="1-e41ca018d9e93ab7970951658c941814" class="gbcg-tab-item gbcb-Kotlin">
-          <pre><code class="lang-Kotlin"><span class="hljs-variable"><span class="hljs-keyword">val</span> fm</span> = supportFragmentManager
-<span class="hljs-variable"><span class="hljs-keyword">val</span> mapFragment</span> = fm.findFragmentById(R.id.map) <span class="hljs-keyword">as</span> MapFragment?
+          <pre><code class="lang-Kotlin"><span class="hljs-keyword">val</span> fm = supportFragmentManager
+<span class="hljs-keyword">val</span> mapFragment = fm.findFragmentById(R.id.map) <span class="hljs-keyword">as</span> MapFragment?
         ?: MapFragment.newInstance().also {
             fm.beginTransaction().add(R.id.map, it).commit()
         }
@@ -626,10 +625,10 @@ MapFragment mapFragment = (MapFragment)fm.findFragmentById(R.id.map);
       </div>
     </div>
   </div>
-</div></p>
-<p><code>MapFragment</code>&#xB97C; &#xB2E4;&#xB978; &#xD504;&#xB798;&#xADF8;&#xBA3C;&#xD2B8; &#xB0B4;&#xC5D0; &#xBC30;&#xCE58;&#xD560; &#xACBD;&#xC6B0; <code>supportFragmentManager</code> &#xB300;&#xC2E0; <a href="https://developer.android.com/reference/android/support/v4/app/Fragment.html#getchildfragmentmanager" target="_blank"><code>childFragmentManager</code></a>&#xB97C; &#xC0AC;&#xC6A9;&#xD574; <code>MapFragment</code>&#xB97C; &#xC790;&#xC2DD; &#xD504;&#xB798;&#xADF8;&#xBA3C;&#xD2B8;&#xB85C; &#xB450;&#xC5B4;&#xC57C; &#xD569;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; <code>MapFragment</code>&#xB97C; &#xB2E4;&#xB978; &#xD504;&#xB798;&#xADF8;&#xBA3C;&#xD2B8; &#xB0B4;&#xC5D0; &#xBC30;&#xCE58;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="d1654aedf82c21c61915de8c68aae306" class="gbcg gbcg-codegroup">
+</div><p></p>
+<p><code>MapFragment</code>를 다른 프래그먼트 내에 배치할 경우 <code>supportFragmentManager</code> 대신 <a href="https://developer.android.com/reference/android/support/v4/app/Fragment.html#getchildfragmentmanager" target="_blank"><code>childFragmentManager</code></a>를 사용해 <code>MapFragment</code>를 자식 프래그먼트로 두어야 합니다.</p>
+<p>다음은 <code>MapFragment</code>를 다른 프래그먼트 내에 배치하는 예제입니다.</p>
+<p></p><div id="d1654aedf82c21c61915de8c68aae306" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-660e7233930c5b16d6dab60684543568" class="gbcg-selector gbcg-active" data-tab="0-660e7233930c5b16d6dab60684543568" data-tab-category="undefined">Java</a>
     <a id="select-1-174a2befdd9b227ddf59f00acd893945" class="gbcg-selector" data-tab="1-174a2befdd9b227ddf59f00acd893945" data-tab-category="undefined">Kotlin</a>
@@ -637,9 +636,9 @@ MapFragment mapFragment = (MapFragment)fm.findFragmentById(R.id.map);
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-660e7233930c5b16d6dab60684543568" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java">FragmentManager fm = getChildFragmentManager();
-MapFragment mapFragment = (MapFragment)fm.findFragmentById(R.id.map);
-<span class="hljs-keyword">if</span> (mapFragment == <span class="hljs-keyword">null</span>) {
+        <pre><code class="lang-Java"><span class="hljs-type">FragmentManager</span> <span class="hljs-variable">fm</span> <span class="hljs-operator">=</span> getChildFragmentManager();
+<span class="hljs-type">MapFragment</span> <span class="hljs-variable">mapFragment</span> <span class="hljs-operator">=</span> (MapFragment)fm.findFragmentById(R.id.map);
+<span class="hljs-keyword">if</span> (mapFragment == <span class="hljs-literal">null</span>) {
     mapFragment = MapFragment.newInstance();
     fm.beginTransaction().add(R.id.map, mapFragment).commit();
 }
@@ -650,9 +649,9 @@ MapFragment mapFragment = (MapFragment)fm.findFragmentById(R.id.map);
       <div>
         <h3 class="gbcg-tabname 0-660e7233930c5b16d6dab60684543568" id="java">Java</h3>
         <div id="0-660e7233930c5b16d6dab60684543568" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java">FragmentManager fm = getChildFragmentManager();
-MapFragment mapFragment = (MapFragment)fm.findFragmentById(R.id.map);
-<span class="hljs-keyword">if</span> (mapFragment == <span class="hljs-keyword">null</span>) {
+          <pre><code class="lang-Java"><span class="hljs-type">FragmentManager</span> <span class="hljs-variable">fm</span> <span class="hljs-operator">=</span> getChildFragmentManager();
+<span class="hljs-type">MapFragment</span> <span class="hljs-variable">mapFragment</span> <span class="hljs-operator">=</span> (MapFragment)fm.findFragmentById(R.id.map);
+<span class="hljs-keyword">if</span> (mapFragment == <span class="hljs-literal">null</span>) {
     mapFragment = MapFragment.newInstance();
     fm.beginTransaction().add(R.id.map, mapFragment).commit();
 }
@@ -662,8 +661,8 @@ MapFragment mapFragment = (MapFragment)fm.findFragmentById(R.id.map);
       <div>
         <h3 class="gbcg-tabname 1-174a2befdd9b227ddf59f00acd893945" id="kotlin">Kotlin</h3>
         <div id="1-174a2befdd9b227ddf59f00acd893945" class="gbcg-tab-item gbcb-Kotlin">
-          <pre><code class="lang-Kotlin"><span class="hljs-variable"><span class="hljs-keyword">val</span> fm</span> = childFragmentManager
-<span class="hljs-variable"><span class="hljs-keyword">val</span> mapFragment</span> = fm.findFragmentById(R.id.map) <span class="hljs-keyword">as</span> MapFragment?
+          <pre><code class="lang-Kotlin"><span class="hljs-keyword">val</span> fm = childFragmentManager
+<span class="hljs-keyword">val</span> mapFragment = fm.findFragmentById(R.id.map) <span class="hljs-keyword">as</span> MapFragment?
         ?: MapFragment.newInstance().also {
             fm.beginTransaction().add(R.id.map, it).commit()
         }
@@ -672,18 +671,18 @@ MapFragment mapFragment = (MapFragment)fm.findFragmentById(R.id.map);
       </div>
     </div>
   </div>
-</div></p>
+</div><p></p>
 <h3 id="mapview">MapView</h3>
-<p>&#xD504;&#xB798;&#xADF8;&#xBA3C;&#xD2B8;&#xB97C; &#xC0AC;&#xC6A9;&#xD558;&#xC9C0; &#xC54A;&#xACE0; &#xBDF0;&#xB97C; &#xBC14;&#xB85C; &#xC0AC;&#xC6A9;&#xD560; &#xC218;&#xB3C4; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. <a href="ref://../reference/com/naver/maps/map/MapView.html" target="_blank"><code>MapView</code></a>&#xB97C; &#xB808;&#xC774;&#xC544;&#xC6C3;&#xC5D0; &#xCD94;&#xAC00;&#xD558;&#xBA74; <code>MapFragment</code>&#xB97C; &#xC0AC;&#xC6A9;&#xD55C; &#xAC83;&#xACFC; &#xB9C8;&#xCC2C;&#xAC00;&#xC9C0;&#xB85C; &#xC9C0;&#xB3C4;&#xAC00; &#xD654;&#xBA74;&#xC5D0; &#xB098;&#xD0C0;&#xB0A9;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xB808;&#xC774;&#xC544;&#xC6C3; XML&#xC5D0; <code>MapView</code>&#xB97C; &#xCD94;&#xAC00;&#xD574; &#xC9C0;&#xB3C4;&#xB97C; &#xD654;&#xBA74;&#xC5D0; &#xB098;&#xD0C0;&#xB0B4;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
+<p>프래그먼트를 사용하지 않고 뷰를 바로 사용할 수도 있습니다. <a href="ref://../reference/com/naver/maps/map/MapView.html" target="_blank"><code>MapView</code></a>를 레이아웃에 추가하면 <code>MapFragment</code>를 사용한 것과 마찬가지로 지도가 화면에 나타납니다.</p>
+<p>다음은 레이아웃 XML에 <code>MapView</code>를 추가해 지도를 화면에 나타내는 예제입니다.</p>
 <pre><code class="lang-XML"><span class="hljs-tag">&lt;<span class="hljs-name">com.naver.maps.map.MapView</span>
-    <span class="hljs-attr">android:id</span>=<span class="hljs-string">&quot;@+id/map_view&quot;</span>
-    <span class="hljs-attr">android:layout_width</span>=<span class="hljs-string">&quot;match_parent&quot;</span>
-    <span class="hljs-attr">android:layout_height</span>=<span class="hljs-string">&quot;match_parent&quot;</span> /&gt;</span>
+    <span class="hljs-attr">android:id</span>=<span class="hljs-string">"@+id/map_view"</span>
+    <span class="hljs-attr">android:layout_width</span>=<span class="hljs-string">"match_parent"</span>
+    <span class="hljs-attr">android:layout_height</span>=<span class="hljs-string">"match_parent"</span> /&gt;</span>
 </code></pre>
-<p><code>MapView</code>&#xB97C; &#xC0AC;&#xC6A9;&#xD560; &#xB54C;&#xB294; &#xBC18;&#xB4DC;&#xC2DC; <code>MapView</code>&#xAC00; &#xD3EC;&#xD568;&#xB41C; &#xC561;&#xD2F0;&#xBE44;&#xD2F0;&#xC758; &#xB77C;&#xC774;&#xD504; &#xC0AC;&#xC774;&#xD074;&#xC5D0; &#xB9DE;&#xCD94;&#xC5B4; <code>onCreate()</code>, <code>onStart()</code>, <code>onResume()</code>, <code>onPause()</code>, <code>onStop()</code>, <code>onDestroy()</code>, <code>onSaveInstanceState()</code>, <code>onLowMemory()</code>&#xB97C; &#xD638;&#xCD9C;&#xD574;&#xC57C; &#xD569;&#xB2C8;&#xB2E4;. &#xB2E8;, <code>MapView</code>&#xAC00; &#xD504;&#xB798;&#xADF8;&#xBA3C;&#xD2B8;&#xC5D0; &#xD3EC;&#xD568;&#xB420; &#xACBD;&#xC6B0; &#xD504;&#xB798;&#xADF8;&#xBA3C;&#xD2B8;&#xC758; <code>onCreateView()</code> &#xB610;&#xB294; <code>onViewCreated()</code>&#xC5D0;&#xC11C; <code>onCreate()</code>&#xB97C;, <code>onDestroyView()</code>&#xC5D0;&#xC11C; <code>onDestroy()</code>&#xB97C; &#xD638;&#xCD9C;&#xD574;&#xC57C; &#xD569;&#xB2C8;&#xB2E4;. &#xADF8;&#xB807;&#xC9C0; &#xC54A;&#xC73C;&#xBA74; &#xC9C0;&#xB3C4;&#xAC00; &#xC815;&#xC0C1;&#xC801;&#xC73C;&#xB85C; &#xB3D9;&#xC791;&#xD558;&#xC9C0; &#xC54A;&#xC2B5;&#xB2C8;&#xB2E4;. <code>MapFragment</code>&#xB97C; &#xC0AC;&#xC6A9;&#xD558;&#xBA74; &#xC774;&#xB7EC;&#xD55C; &#xC808;&#xCC28;&#xAC00; &#xD544;&#xC694;&#xD558;&#xC9C0; &#xC54A;&#xC73C;&#xBBC0;&#xB85C; <code>MapFragment</code>&#xB97C; &#xC0AC;&#xC6A9;&#xD558;&#xB294; &#xAC83;&#xC744; &#xAD8C;&#xC7A5;&#xD569;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xD504;&#xB798;&#xADF8;&#xBA3C;&#xD2B8;&#xC5D0;&#xC11C; <code>MapView</code>&#xC758; &#xB77C;&#xC774;&#xD504; &#xC0AC;&#xC774;&#xD074; &#xBA54;&#xC11C;&#xB4DC;&#xB97C; &#xD638;&#xCD9C;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="d7eea1eb9e38e6c4d87aa75c9907b4cc" class="gbcg gbcg-codegroup">
+<p><code>MapView</code>를 사용할 때는 반드시 <code>MapView</code>가 포함된 액티비티의 라이프 사이클에 맞추어 <code>onCreate()</code>, <code>onStart()</code>, <code>onResume()</code>, <code>onPause()</code>, <code>onStop()</code>, <code>onDestroy()</code>, <code>onSaveInstanceState()</code>, <code>onLowMemory()</code>를 호출해야 합니다. 단, <code>MapView</code>가 프래그먼트에 포함될 경우 프래그먼트의 <code>onCreateView()</code> 또는 <code>onViewCreated()</code>에서 <code>onCreate()</code>를, <code>onDestroyView()</code>에서 <code>onDestroy()</code>를 호출해야 합니다. 그렇지 않으면 지도가 정상적으로 동작하지 않습니다. <code>MapFragment</code>를 사용하면 이러한 절차가 필요하지 않으므로 <code>MapFragment</code>를 사용하는 것을 권장합니다.</p>
+<p>다음은 프래그먼트에서 <code>MapView</code>의 라이프 사이클 메서드를 호출하는 예제입니다.</p>
+<p></p><div id="d7eea1eb9e38e6c4d87aa75c9907b4cc" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-1b45a5852293bb12faeebe51c9c367d8" class="gbcg-selector gbcg-active" data-tab="0-1b45a5852293bb12faeebe51c9c367d8" data-tab-category="undefined">Java</a>
     <a id="select-1-21c28f9964236a4b0dd71a31b015b954" class="gbcg-selector" data-tab="1-21c28f9964236a4b0dd71a31b015b954" data-tab-category="undefined">Kotlin</a>
@@ -691,62 +690,62 @@ MapFragment mapFragment = (MapFragment)fm.findFragmentById(R.id.map);
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-1b45a5852293bb12faeebe51c9c367d8" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java"><span class="hljs-keyword">public</span> <span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">MapViewFragment</span> <span class="hljs-keyword">extends</span> <span class="hljs-title">Fragment</span> </span>{
+        <pre><code class="lang-Java"><span class="hljs-keyword">public</span> <span class="hljs-keyword">class</span> <span class="hljs-title class_">MapViewFragment</span> <span class="hljs-keyword">extends</span> <span class="hljs-title class_">Fragment</span> {
     <span class="hljs-keyword">private</span> MapView mapView;
 
     <span class="hljs-meta">@Override</span>
-    <span class="hljs-function"><span class="hljs-keyword">public</span> View <span class="hljs-title">onCreateView</span><span class="hljs-params">(@NonNull LayoutInflater inflater,
-        @Nullable ViewGroup container, @Nullable Bundle savedInstanceState)</span> </span>{
+    <span class="hljs-keyword">public</span> <span class="hljs-type">View</span> <span class="hljs-title function_">onCreateView</span><span class="hljs-params">(<span class="hljs-meta">@NonNull</span> LayoutInflater inflater,
+        <span class="hljs-meta">@Nullable</span> ViewGroup container, <span class="hljs-meta">@Nullable</span> Bundle savedInstanceState)</span> {
         <span class="hljs-comment">// ...</span>
     }
 
     <span class="hljs-meta">@Override</span>
-    <span class="hljs-function"><span class="hljs-keyword">public</span> <span class="hljs-keyword">void</span> <span class="hljs-title">onViewCreated</span><span class="hljs-params">(@NonNull View view,
-        @Nullable Bundle savedInstanceState)</span> </span>{
-        <span class="hljs-keyword">super</span>.onViewCreated(view, savedInstanceState);
+    <span class="hljs-keyword">public</span> <span class="hljs-type">void</span> <span class="hljs-title function_">onViewCreated</span><span class="hljs-params">(<span class="hljs-meta">@NonNull</span> View view,
+        <span class="hljs-meta">@Nullable</span> Bundle savedInstanceState)</span> {
+        <span class="hljs-built_in">super</span>.onViewCreated(view, savedInstanceState);
         mapView = view.findViewById(R.id.map_view);
         mapView.onCreate(savedInstanceState);
     }
 
     <span class="hljs-meta">@Override</span>
-    <span class="hljs-function"><span class="hljs-keyword">public</span> <span class="hljs-keyword">void</span> <span class="hljs-title">onStart</span><span class="hljs-params">()</span> </span>{
-        <span class="hljs-keyword">super</span>.onStart();
+    <span class="hljs-keyword">public</span> <span class="hljs-type">void</span> <span class="hljs-title function_">onStart</span><span class="hljs-params">()</span> {
+        <span class="hljs-built_in">super</span>.onStart();
         mapView.onStart();
     }
 
     <span class="hljs-meta">@Override</span>
-    <span class="hljs-function"><span class="hljs-keyword">public</span> <span class="hljs-keyword">void</span> <span class="hljs-title">onResume</span><span class="hljs-params">()</span> </span>{
-        <span class="hljs-keyword">super</span>.onResume();
+    <span class="hljs-keyword">public</span> <span class="hljs-type">void</span> <span class="hljs-title function_">onResume</span><span class="hljs-params">()</span> {
+        <span class="hljs-built_in">super</span>.onResume();
         mapView.onResume();
     }
 
     <span class="hljs-meta">@Override</span>
-    <span class="hljs-function"><span class="hljs-keyword">public</span> <span class="hljs-keyword">void</span> <span class="hljs-title">onPause</span><span class="hljs-params">()</span> </span>{
-        <span class="hljs-keyword">super</span>.onPause();
+    <span class="hljs-keyword">public</span> <span class="hljs-type">void</span> <span class="hljs-title function_">onPause</span><span class="hljs-params">()</span> {
+        <span class="hljs-built_in">super</span>.onPause();
         mapView.onPause();
     }
 
     <span class="hljs-meta">@Override</span>
-    <span class="hljs-function"><span class="hljs-keyword">public</span> <span class="hljs-keyword">void</span> <span class="hljs-title">onSaveInstanceState</span><span class="hljs-params">(Bundle outState)</span> </span>{
-        <span class="hljs-keyword">super</span>.onSaveInstanceState(outState);
+    <span class="hljs-keyword">public</span> <span class="hljs-type">void</span> <span class="hljs-title function_">onSaveInstanceState</span><span class="hljs-params">(Bundle outState)</span> {
+        <span class="hljs-built_in">super</span>.onSaveInstanceState(outState);
         mapView.onSaveInstanceState(outState);
     }
 
     <span class="hljs-meta">@Override</span>
-    <span class="hljs-function"><span class="hljs-keyword">public</span> <span class="hljs-keyword">void</span> <span class="hljs-title">onStop</span><span class="hljs-params">()</span> </span>{
-        <span class="hljs-keyword">super</span>.onStop();
+    <span class="hljs-keyword">public</span> <span class="hljs-type">void</span> <span class="hljs-title function_">onStop</span><span class="hljs-params">()</span> {
+        <span class="hljs-built_in">super</span>.onStop();
         mapView.onStop();
     }
 
     <span class="hljs-meta">@Override</span>
-    <span class="hljs-function"><span class="hljs-keyword">public</span> <span class="hljs-keyword">void</span> <span class="hljs-title">onDestroyView</span><span class="hljs-params">()</span> </span>{
-        <span class="hljs-keyword">super</span>.onDestroyView();
+    <span class="hljs-keyword">public</span> <span class="hljs-type">void</span> <span class="hljs-title function_">onDestroyView</span><span class="hljs-params">()</span> {
+        <span class="hljs-built_in">super</span>.onDestroyView();
         mapView.onDestroy();
     }
 
     <span class="hljs-meta">@Override</span>
-    <span class="hljs-function"><span class="hljs-keyword">public</span> <span class="hljs-keyword">void</span> <span class="hljs-title">onLowMemory</span><span class="hljs-params">()</span> </span>{
-        <span class="hljs-keyword">super</span>.onLowMemory();
+    <span class="hljs-keyword">public</span> <span class="hljs-type">void</span> <span class="hljs-title function_">onLowMemory</span><span class="hljs-params">()</span> {
+        <span class="hljs-built_in">super</span>.onLowMemory();
         mapView.onLowMemory();
     }
 }
@@ -757,62 +756,62 @@ MapFragment mapFragment = (MapFragment)fm.findFragmentById(R.id.map);
       <div>
         <h3 class="gbcg-tabname 0-1b45a5852293bb12faeebe51c9c367d8" id="java">Java</h3>
         <div id="0-1b45a5852293bb12faeebe51c9c367d8" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java"><span class="hljs-keyword">public</span> <span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">MapViewFragment</span> <span class="hljs-keyword">extends</span> <span class="hljs-title">Fragment</span> </span>{
+          <pre><code class="lang-Java"><span class="hljs-keyword">public</span> <span class="hljs-keyword">class</span> <span class="hljs-title class_">MapViewFragment</span> <span class="hljs-keyword">extends</span> <span class="hljs-title class_">Fragment</span> {
     <span class="hljs-keyword">private</span> MapView mapView;
 
     <span class="hljs-meta">@Override</span>
-    <span class="hljs-function"><span class="hljs-keyword">public</span> View <span class="hljs-title">onCreateView</span><span class="hljs-params">(@NonNull LayoutInflater inflater,
-        @Nullable ViewGroup container, @Nullable Bundle savedInstanceState)</span> </span>{
+    <span class="hljs-keyword">public</span> <span class="hljs-type">View</span> <span class="hljs-title function_">onCreateView</span><span class="hljs-params">(<span class="hljs-meta">@NonNull</span> LayoutInflater inflater,
+        <span class="hljs-meta">@Nullable</span> ViewGroup container, <span class="hljs-meta">@Nullable</span> Bundle savedInstanceState)</span> {
         <span class="hljs-comment">// ...</span>
     }
 
     <span class="hljs-meta">@Override</span>
-    <span class="hljs-function"><span class="hljs-keyword">public</span> <span class="hljs-keyword">void</span> <span class="hljs-title">onViewCreated</span><span class="hljs-params">(@NonNull View view,
-        @Nullable Bundle savedInstanceState)</span> </span>{
-        <span class="hljs-keyword">super</span>.onViewCreated(view, savedInstanceState);
+    <span class="hljs-keyword">public</span> <span class="hljs-type">void</span> <span class="hljs-title function_">onViewCreated</span><span class="hljs-params">(<span class="hljs-meta">@NonNull</span> View view,
+        <span class="hljs-meta">@Nullable</span> Bundle savedInstanceState)</span> {
+        <span class="hljs-built_in">super</span>.onViewCreated(view, savedInstanceState);
         mapView = view.findViewById(R.id.map_view);
         mapView.onCreate(savedInstanceState);
     }
 
     <span class="hljs-meta">@Override</span>
-    <span class="hljs-function"><span class="hljs-keyword">public</span> <span class="hljs-keyword">void</span> <span class="hljs-title">onStart</span><span class="hljs-params">()</span> </span>{
-        <span class="hljs-keyword">super</span>.onStart();
+    <span class="hljs-keyword">public</span> <span class="hljs-type">void</span> <span class="hljs-title function_">onStart</span><span class="hljs-params">()</span> {
+        <span class="hljs-built_in">super</span>.onStart();
         mapView.onStart();
     }
 
     <span class="hljs-meta">@Override</span>
-    <span class="hljs-function"><span class="hljs-keyword">public</span> <span class="hljs-keyword">void</span> <span class="hljs-title">onResume</span><span class="hljs-params">()</span> </span>{
-        <span class="hljs-keyword">super</span>.onResume();
+    <span class="hljs-keyword">public</span> <span class="hljs-type">void</span> <span class="hljs-title function_">onResume</span><span class="hljs-params">()</span> {
+        <span class="hljs-built_in">super</span>.onResume();
         mapView.onResume();
     }
 
     <span class="hljs-meta">@Override</span>
-    <span class="hljs-function"><span class="hljs-keyword">public</span> <span class="hljs-keyword">void</span> <span class="hljs-title">onPause</span><span class="hljs-params">()</span> </span>{
-        <span class="hljs-keyword">super</span>.onPause();
+    <span class="hljs-keyword">public</span> <span class="hljs-type">void</span> <span class="hljs-title function_">onPause</span><span class="hljs-params">()</span> {
+        <span class="hljs-built_in">super</span>.onPause();
         mapView.onPause();
     }
 
     <span class="hljs-meta">@Override</span>
-    <span class="hljs-function"><span class="hljs-keyword">public</span> <span class="hljs-keyword">void</span> <span class="hljs-title">onSaveInstanceState</span><span class="hljs-params">(Bundle outState)</span> </span>{
-        <span class="hljs-keyword">super</span>.onSaveInstanceState(outState);
+    <span class="hljs-keyword">public</span> <span class="hljs-type">void</span> <span class="hljs-title function_">onSaveInstanceState</span><span class="hljs-params">(Bundle outState)</span> {
+        <span class="hljs-built_in">super</span>.onSaveInstanceState(outState);
         mapView.onSaveInstanceState(outState);
     }
 
     <span class="hljs-meta">@Override</span>
-    <span class="hljs-function"><span class="hljs-keyword">public</span> <span class="hljs-keyword">void</span> <span class="hljs-title">onStop</span><span class="hljs-params">()</span> </span>{
-        <span class="hljs-keyword">super</span>.onStop();
+    <span class="hljs-keyword">public</span> <span class="hljs-type">void</span> <span class="hljs-title function_">onStop</span><span class="hljs-params">()</span> {
+        <span class="hljs-built_in">super</span>.onStop();
         mapView.onStop();
     }
 
     <span class="hljs-meta">@Override</span>
-    <span class="hljs-function"><span class="hljs-keyword">public</span> <span class="hljs-keyword">void</span> <span class="hljs-title">onDestroyView</span><span class="hljs-params">()</span> </span>{
-        <span class="hljs-keyword">super</span>.onDestroyView();
+    <span class="hljs-keyword">public</span> <span class="hljs-type">void</span> <span class="hljs-title function_">onDestroyView</span><span class="hljs-params">()</span> {
+        <span class="hljs-built_in">super</span>.onDestroyView();
         mapView.onDestroy();
     }
 
     <span class="hljs-meta">@Override</span>
-    <span class="hljs-function"><span class="hljs-keyword">public</span> <span class="hljs-keyword">void</span> <span class="hljs-title">onLowMemory</span><span class="hljs-params">()</span> </span>{
-        <span class="hljs-keyword">super</span>.onLowMemory();
+    <span class="hljs-keyword">public</span> <span class="hljs-type">void</span> <span class="hljs-title function_">onLowMemory</span><span class="hljs-params">()</span> {
+        <span class="hljs-built_in">super</span>.onLowMemory();
         mapView.onLowMemory();
     }
 }
@@ -822,52 +821,52 @@ MapFragment mapFragment = (MapFragment)fm.findFragmentById(R.id.map);
       <div>
         <h3 class="gbcg-tabname 1-21c28f9964236a4b0dd71a31b015b954" id="kotlin">Kotlin</h3>
         <div id="1-21c28f9964236a4b0dd71a31b015b954" class="gbcg-tab-item gbcb-Kotlin">
-          <pre><code class="lang-Kotlin"><span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">MapViewFragment</span> : <span class="hljs-type">Fragment</span></span>() {
-    <span class="hljs-keyword">private</span> lateinit <span class="hljs-variable"><span class="hljs-keyword">var</span> mapView</span>: MapView
+          <pre><code class="lang-Kotlin"><span class="hljs-keyword">class</span> <span class="hljs-title class_">MapViewFragment</span> : <span class="hljs-type">Fragment</span>() {
+    <span class="hljs-keyword">private</span> <span class="hljs-keyword">lateinit</span> <span class="hljs-keyword">var</span> mapView: MapView
 
-    <span class="hljs-keyword">override</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">onCreateView</span><span class="hljs-params">(inflater: <span class="hljs-type">LayoutInflater, container: ViewGroup,
-                     savedInstanceState: Bundle</span>)</span>: View {</span>
+    <span class="hljs-keyword">override</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">onCreateView</span><span class="hljs-params">(inflater: <span class="hljs-type">LayoutInflater</span>, container: <span class="hljs-type">ViewGroup</span>,
+                     savedInstanceState: <span class="hljs-type">Bundle</span>)</span></span>: View {
         <span class="hljs-comment">// ...</span>
     }
 
-    <span class="hljs-keyword">override</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">onViewCreated</span><span class="hljs-params">(view: <span class="hljs-type">View, @Nullable savedInstanceState: Bundle</span>)</span> {</span>
-        super.onViewCreated(view, savedInstanceState)
+    <span class="hljs-keyword">override</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">onViewCreated</span><span class="hljs-params">(view: <span class="hljs-type">View</span>, <span class="hljs-meta">@Nullable</span> savedInstanceState: <span class="hljs-type">Bundle</span>)</span></span> {
+        <span class="hljs-keyword">super</span>.onViewCreated(view, savedInstanceState)
         mapView = view.findViewById(R.id.map_view)
         mapView.onCreate(savedInstanceState)
     }
 
-    <span class="hljs-keyword">override</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">onStart</span><span class="hljs-params">()</span> {</span>
-        super.onStart()
+    <span class="hljs-keyword">override</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">onStart</span><span class="hljs-params">()</span></span> {
+        <span class="hljs-keyword">super</span>.onStart()
         mapView.onStart()
     }
 
-    <span class="hljs-keyword">override</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">onResume</span><span class="hljs-params">()</span> {</span>
-        super.onResume()
+    <span class="hljs-keyword">override</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">onResume</span><span class="hljs-params">()</span></span> {
+        <span class="hljs-keyword">super</span>.onResume()
         mapView.onResume()
     }
 
-    <span class="hljs-keyword">override</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">onPause</span><span class="hljs-params">()</span> {</span>
-        super.onPause()
+    <span class="hljs-keyword">override</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">onPause</span><span class="hljs-params">()</span></span> {
+        <span class="hljs-keyword">super</span>.onPause()
         mapView.onPause()
     }
 
-    <span class="hljs-keyword">override</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">onSaveInstanceState</span><span class="hljs-params">(outState: <span class="hljs-type">Bundle</span>)</span> {</span>
-        super.onSaveInstanceState(outState)
+    <span class="hljs-keyword">override</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">onSaveInstanceState</span><span class="hljs-params">(outState: <span class="hljs-type">Bundle</span>)</span></span> {
+        <span class="hljs-keyword">super</span>.onSaveInstanceState(outState)
         mapView.onSaveInstanceState(outState)
     }
 
-    <span class="hljs-keyword">override</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">onStop</span><span class="hljs-params">()</span> {</span>
-        super.onStop()
+    <span class="hljs-keyword">override</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">onStop</span><span class="hljs-params">()</span></span> {
+        <span class="hljs-keyword">super</span>.onStop()
         mapView.onStop()
     }
 
-    <span class="hljs-keyword">override</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">onDestroyView</span><span class="hljs-params">()</span> {</span>
-        super.onDestroyView()
+    <span class="hljs-keyword">override</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">onDestroyView</span><span class="hljs-params">()</span></span> {
+        <span class="hljs-keyword">super</span>.onDestroyView()
         mapView.onDestroy()
     }
 
-    <span class="hljs-keyword">override</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">onLowMemory</span><span class="hljs-params">()</span> {</span>
-        super.onLowMemory()
+    <span class="hljs-keyword">override</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">onLowMemory</span><span class="hljs-params">()</span></span> {
+        <span class="hljs-keyword">super</span>.onLowMemory()
         mapView.onLowMemory()
     }
 }
@@ -876,9 +875,9 @@ MapFragment mapFragment = (MapFragment)fm.findFragmentById(R.id.map);
       </div>
     </div>
   </div>
-</div></p>
-<p>&#xB2E4;&#xC74C;&#xC740; &#xC561;&#xD2F0;&#xBE44;&#xD2F0;&#xC5D0;&#xC11C; <code>MapView</code>&#xC758; &#xB77C;&#xC774;&#xD504; &#xC0AC;&#xC774;&#xD074; &#xBA54;&#xC11C;&#xB4DC;&#xB97C; &#xD638;&#xCD9C;&#xD558;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="e3ea4d1712cf34e4d16d0e1aed9a4f3c" class="gbcg gbcg-codegroup">
+</div><p></p>
+<p>다음은 액티비티에서 <code>MapView</code>의 라이프 사이클 메서드를 호출하는 예제입니다.</p>
+<p></p><div id="e3ea4d1712cf34e4d16d0e1aed9a4f3c" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-57f93dd0db9ee6d0495541c134443bbc" class="gbcg-selector gbcg-active" data-tab="0-57f93dd0db9ee6d0495541c134443bbc" data-tab-category="undefined">Java</a>
     <a id="select-1-14ce701f117736e798e1942afc8e3b88" class="gbcg-selector" data-tab="1-14ce701f117736e798e1942afc8e3b88" data-tab-category="undefined">Kotlin</a>
@@ -886,12 +885,12 @@ MapFragment mapFragment = (MapFragment)fm.findFragmentById(R.id.map);
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-57f93dd0db9ee6d0495541c134443bbc" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java"><span class="hljs-keyword">public</span> <span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">MapViewActivity</span> <span class="hljs-keyword">extends</span> <span class="hljs-title">Activity</span> </span>{
+        <pre><code class="lang-Java"><span class="hljs-keyword">public</span> <span class="hljs-keyword">class</span> <span class="hljs-title class_">MapViewActivity</span> <span class="hljs-keyword">extends</span> <span class="hljs-title class_">Activity</span> {
     <span class="hljs-keyword">private</span> MapView mapView;
 
     <span class="hljs-meta">@Override</span>
-    <span class="hljs-function"><span class="hljs-keyword">protected</span> <span class="hljs-keyword">void</span> <span class="hljs-title">onCreate</span><span class="hljs-params">(Bundle savedInstanceState)</span> </span>{
-        <span class="hljs-keyword">super</span>.onCreate(savedInstanceState);
+    <span class="hljs-keyword">protected</span> <span class="hljs-type">void</span> <span class="hljs-title function_">onCreate</span><span class="hljs-params">(Bundle savedInstanceState)</span> {
+        <span class="hljs-built_in">super</span>.onCreate(savedInstanceState);
 
         <span class="hljs-comment">// ...</span>
 
@@ -900,44 +899,44 @@ MapFragment mapFragment = (MapFragment)fm.findFragmentById(R.id.map);
     }
 
     <span class="hljs-meta">@Override</span>
-    <span class="hljs-function"><span class="hljs-keyword">protected</span> <span class="hljs-keyword">void</span> <span class="hljs-title">onStart</span><span class="hljs-params">()</span> </span>{
-        <span class="hljs-keyword">super</span>.onStart();
+    <span class="hljs-keyword">protected</span> <span class="hljs-type">void</span> <span class="hljs-title function_">onStart</span><span class="hljs-params">()</span> {
+        <span class="hljs-built_in">super</span>.onStart();
         mapView.onStart();
     }
 
     <span class="hljs-meta">@Override</span>
-    <span class="hljs-function"><span class="hljs-keyword">protected</span> <span class="hljs-keyword">void</span> <span class="hljs-title">onResume</span><span class="hljs-params">()</span> </span>{
-        <span class="hljs-keyword">super</span>.onResume();
+    <span class="hljs-keyword">protected</span> <span class="hljs-type">void</span> <span class="hljs-title function_">onResume</span><span class="hljs-params">()</span> {
+        <span class="hljs-built_in">super</span>.onResume();
         mapView.onResume();
     }
 
     <span class="hljs-meta">@Override</span>
-    <span class="hljs-function"><span class="hljs-keyword">protected</span> <span class="hljs-keyword">void</span> <span class="hljs-title">onPause</span><span class="hljs-params">()</span> </span>{
-        <span class="hljs-keyword">super</span>.onPause();
+    <span class="hljs-keyword">protected</span> <span class="hljs-type">void</span> <span class="hljs-title function_">onPause</span><span class="hljs-params">()</span> {
+        <span class="hljs-built_in">super</span>.onPause();
         mapView.onPause();
     }
 
     <span class="hljs-meta">@Override</span>
-    <span class="hljs-function"><span class="hljs-keyword">protected</span> <span class="hljs-keyword">void</span> <span class="hljs-title">onSaveInstanceState</span><span class="hljs-params">(Bundle outState)</span> </span>{
-        <span class="hljs-keyword">super</span>.onSaveInstanceState(outState);
+    <span class="hljs-keyword">protected</span> <span class="hljs-type">void</span> <span class="hljs-title function_">onSaveInstanceState</span><span class="hljs-params">(Bundle outState)</span> {
+        <span class="hljs-built_in">super</span>.onSaveInstanceState(outState);
         mapView.onSaveInstanceState(outState);
     }
 
     <span class="hljs-meta">@Override</span>
-    <span class="hljs-function"><span class="hljs-keyword">protected</span> <span class="hljs-keyword">void</span> <span class="hljs-title">onStop</span><span class="hljs-params">()</span> </span>{
-        <span class="hljs-keyword">super</span>.onStop();
+    <span class="hljs-keyword">protected</span> <span class="hljs-type">void</span> <span class="hljs-title function_">onStop</span><span class="hljs-params">()</span> {
+        <span class="hljs-built_in">super</span>.onStop();
         mapView.onStop();
     }
 
     <span class="hljs-meta">@Override</span>
-    <span class="hljs-function"><span class="hljs-keyword">protected</span> <span class="hljs-keyword">void</span> <span class="hljs-title">onDestroy</span><span class="hljs-params">()</span> </span>{
-        <span class="hljs-keyword">super</span>.onDestroy();
+    <span class="hljs-keyword">protected</span> <span class="hljs-type">void</span> <span class="hljs-title function_">onDestroy</span><span class="hljs-params">()</span> {
+        <span class="hljs-built_in">super</span>.onDestroy();
         mapView.onDestroy();
     }
 
     <span class="hljs-meta">@Override</span>
-    <span class="hljs-function"><span class="hljs-keyword">public</span> <span class="hljs-keyword">void</span> <span class="hljs-title">onLowMemory</span><span class="hljs-params">()</span> </span>{
-        <span class="hljs-keyword">super</span>.onLowMemory();
+    <span class="hljs-keyword">public</span> <span class="hljs-type">void</span> <span class="hljs-title function_">onLowMemory</span><span class="hljs-params">()</span> {
+        <span class="hljs-built_in">super</span>.onLowMemory();
         mapView.onLowMemory();
     }
 }
@@ -948,12 +947,12 @@ MapFragment mapFragment = (MapFragment)fm.findFragmentById(R.id.map);
       <div>
         <h3 class="gbcg-tabname 0-57f93dd0db9ee6d0495541c134443bbc" id="java">Java</h3>
         <div id="0-57f93dd0db9ee6d0495541c134443bbc" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java"><span class="hljs-keyword">public</span> <span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">MapViewActivity</span> <span class="hljs-keyword">extends</span> <span class="hljs-title">Activity</span> </span>{
+          <pre><code class="lang-Java"><span class="hljs-keyword">public</span> <span class="hljs-keyword">class</span> <span class="hljs-title class_">MapViewActivity</span> <span class="hljs-keyword">extends</span> <span class="hljs-title class_">Activity</span> {
     <span class="hljs-keyword">private</span> MapView mapView;
 
     <span class="hljs-meta">@Override</span>
-    <span class="hljs-function"><span class="hljs-keyword">protected</span> <span class="hljs-keyword">void</span> <span class="hljs-title">onCreate</span><span class="hljs-params">(Bundle savedInstanceState)</span> </span>{
-        <span class="hljs-keyword">super</span>.onCreate(savedInstanceState);
+    <span class="hljs-keyword">protected</span> <span class="hljs-type">void</span> <span class="hljs-title function_">onCreate</span><span class="hljs-params">(Bundle savedInstanceState)</span> {
+        <span class="hljs-built_in">super</span>.onCreate(savedInstanceState);
 
         <span class="hljs-comment">// ...</span>
 
@@ -962,44 +961,44 @@ MapFragment mapFragment = (MapFragment)fm.findFragmentById(R.id.map);
     }
 
     <span class="hljs-meta">@Override</span>
-    <span class="hljs-function"><span class="hljs-keyword">protected</span> <span class="hljs-keyword">void</span> <span class="hljs-title">onStart</span><span class="hljs-params">()</span> </span>{
-        <span class="hljs-keyword">super</span>.onStart();
+    <span class="hljs-keyword">protected</span> <span class="hljs-type">void</span> <span class="hljs-title function_">onStart</span><span class="hljs-params">()</span> {
+        <span class="hljs-built_in">super</span>.onStart();
         mapView.onStart();
     }
 
     <span class="hljs-meta">@Override</span>
-    <span class="hljs-function"><span class="hljs-keyword">protected</span> <span class="hljs-keyword">void</span> <span class="hljs-title">onResume</span><span class="hljs-params">()</span> </span>{
-        <span class="hljs-keyword">super</span>.onResume();
+    <span class="hljs-keyword">protected</span> <span class="hljs-type">void</span> <span class="hljs-title function_">onResume</span><span class="hljs-params">()</span> {
+        <span class="hljs-built_in">super</span>.onResume();
         mapView.onResume();
     }
 
     <span class="hljs-meta">@Override</span>
-    <span class="hljs-function"><span class="hljs-keyword">protected</span> <span class="hljs-keyword">void</span> <span class="hljs-title">onPause</span><span class="hljs-params">()</span> </span>{
-        <span class="hljs-keyword">super</span>.onPause();
+    <span class="hljs-keyword">protected</span> <span class="hljs-type">void</span> <span class="hljs-title function_">onPause</span><span class="hljs-params">()</span> {
+        <span class="hljs-built_in">super</span>.onPause();
         mapView.onPause();
     }
 
     <span class="hljs-meta">@Override</span>
-    <span class="hljs-function"><span class="hljs-keyword">protected</span> <span class="hljs-keyword">void</span> <span class="hljs-title">onSaveInstanceState</span><span class="hljs-params">(Bundle outState)</span> </span>{
-        <span class="hljs-keyword">super</span>.onSaveInstanceState(outState);
+    <span class="hljs-keyword">protected</span> <span class="hljs-type">void</span> <span class="hljs-title function_">onSaveInstanceState</span><span class="hljs-params">(Bundle outState)</span> {
+        <span class="hljs-built_in">super</span>.onSaveInstanceState(outState);
         mapView.onSaveInstanceState(outState);
     }
 
     <span class="hljs-meta">@Override</span>
-    <span class="hljs-function"><span class="hljs-keyword">protected</span> <span class="hljs-keyword">void</span> <span class="hljs-title">onStop</span><span class="hljs-params">()</span> </span>{
-        <span class="hljs-keyword">super</span>.onStop();
+    <span class="hljs-keyword">protected</span> <span class="hljs-type">void</span> <span class="hljs-title function_">onStop</span><span class="hljs-params">()</span> {
+        <span class="hljs-built_in">super</span>.onStop();
         mapView.onStop();
     }
 
     <span class="hljs-meta">@Override</span>
-    <span class="hljs-function"><span class="hljs-keyword">protected</span> <span class="hljs-keyword">void</span> <span class="hljs-title">onDestroy</span><span class="hljs-params">()</span> </span>{
-        <span class="hljs-keyword">super</span>.onDestroy();
+    <span class="hljs-keyword">protected</span> <span class="hljs-type">void</span> <span class="hljs-title function_">onDestroy</span><span class="hljs-params">()</span> {
+        <span class="hljs-built_in">super</span>.onDestroy();
         mapView.onDestroy();
     }
 
     <span class="hljs-meta">@Override</span>
-    <span class="hljs-function"><span class="hljs-keyword">public</span> <span class="hljs-keyword">void</span> <span class="hljs-title">onLowMemory</span><span class="hljs-params">()</span> </span>{
-        <span class="hljs-keyword">super</span>.onLowMemory();
+    <span class="hljs-keyword">public</span> <span class="hljs-type">void</span> <span class="hljs-title function_">onLowMemory</span><span class="hljs-params">()</span> {
+        <span class="hljs-built_in">super</span>.onLowMemory();
         mapView.onLowMemory();
     }
 }
@@ -1009,11 +1008,11 @@ MapFragment mapFragment = (MapFragment)fm.findFragmentById(R.id.map);
       <div>
         <h3 class="gbcg-tabname 1-14ce701f117736e798e1942afc8e3b88" id="kotlin">Kotlin</h3>
         <div id="1-14ce701f117736e798e1942afc8e3b88" class="gbcg-tab-item gbcb-Kotlin">
-          <pre><code class="lang-Kotlin"><span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">MapViewActivity</span> : <span class="hljs-type">Activity</span></span>() {
-    <span class="hljs-keyword">private</span> lateinit <span class="hljs-variable"><span class="hljs-keyword">var</span> mapView</span>: MapView
+          <pre><code class="lang-Kotlin"><span class="hljs-keyword">class</span> <span class="hljs-title class_">MapViewActivity</span> : <span class="hljs-type">Activity</span>() {
+    <span class="hljs-keyword">private</span> <span class="hljs-keyword">lateinit</span> <span class="hljs-keyword">var</span> mapView: MapView
 
-    <span class="hljs-keyword">override</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">onCreate</span><span class="hljs-params">(savedInstanceState: <span class="hljs-type">Bundle?</span>)</span> {</span>
-        super.onCreate(savedInstanceState)
+    <span class="hljs-keyword">override</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">onCreate</span><span class="hljs-params">(savedInstanceState: <span class="hljs-type">Bundle</span>?)</span></span> {
+        <span class="hljs-keyword">super</span>.onCreate(savedInstanceState)
 
         <span class="hljs-comment">// ...</span>
 
@@ -1021,38 +1020,38 @@ MapFragment mapFragment = (MapFragment)fm.findFragmentById(R.id.map);
         mapView.onCreate(savedInstanceState)
     }
 
-    <span class="hljs-keyword">override</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">onStart</span><span class="hljs-params">()</span> {</span>
-        super.onStart()
+    <span class="hljs-keyword">override</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">onStart</span><span class="hljs-params">()</span></span> {
+        <span class="hljs-keyword">super</span>.onStart()
         mapView.onStart()
     }
 
-    <span class="hljs-keyword">override</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">onResume</span><span class="hljs-params">()</span> {</span>
-        super.onResume()
+    <span class="hljs-keyword">override</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">onResume</span><span class="hljs-params">()</span></span> {
+        <span class="hljs-keyword">super</span>.onResume()
         mapView.onResume()
     }
 
-    <span class="hljs-keyword">override</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">onPause</span><span class="hljs-params">()</span> {</span>
-        super.onPause()
+    <span class="hljs-keyword">override</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">onPause</span><span class="hljs-params">()</span></span> {
+        <span class="hljs-keyword">super</span>.onPause()
         mapView.onPause()
     }
 
-    <span class="hljs-keyword">override</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">onSaveInstanceState</span><span class="hljs-params">(outState: <span class="hljs-type">Bundle</span>)</span> {</span>
-        super.onSaveInstanceState(outState)
+    <span class="hljs-keyword">override</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">onSaveInstanceState</span><span class="hljs-params">(outState: <span class="hljs-type">Bundle</span>)</span></span> {
+        <span class="hljs-keyword">super</span>.onSaveInstanceState(outState)
         mapView.onSaveInstanceState(outState)
     }
 
-    <span class="hljs-keyword">override</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">onStop</span><span class="hljs-params">()</span> {</span>
-        super.onStop()
+    <span class="hljs-keyword">override</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">onStop</span><span class="hljs-params">()</span></span> {
+        <span class="hljs-keyword">super</span>.onStop()
         mapView.onStop()
     }
 
-    <span class="hljs-keyword">override</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">onDestroy</span><span class="hljs-params">()</span> {</span>
-        super.onDestroy()
+    <span class="hljs-keyword">override</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">onDestroy</span><span class="hljs-params">()</span></span> {
+        <span class="hljs-keyword">super</span>.onDestroy()
         mapView.onDestroy()
     }
 
-    <span class="hljs-keyword">override</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">onLowMemory</span><span class="hljs-params">()</span> {</span>
-        super.onLowMemory()
+    <span class="hljs-keyword">override</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">onLowMemory</span><span class="hljs-params">()</span></span> {
+        <span class="hljs-keyword">super</span>.onLowMemory()
         mapView.onLowMemory()
     }
 }
@@ -1061,11 +1060,11 @@ MapFragment mapFragment = (MapFragment)fm.findFragmentById(R.id.map);
       </div>
     </div>
   </div>
-</div></p>
-<h2 id="navermap-&#xAC1D;&#xCCB4;-&#xC5BB;&#xC5B4;&#xC624;&#xAE30;">NaverMap &#xAC1D;&#xCCB4; &#xC5BB;&#xC5B4;&#xC624;&#xAE30;</h2>
-<p><code>MapFragment</code> &#xBC0F; <code>MapView</code>&#xB294; &#xC9C0;&#xB3C4;&#xC5D0; &#xB300;&#xD55C; &#xBDF0; &#xC5ED;&#xD560;&#xB9CC;&#xC744; &#xB2F4;&#xB2F9;&#xD558;&#xBBC0;&#xB85C; API&#xB97C; &#xD638;&#xCD9C;&#xD558;&#xB824;&#xBA74; &#xC778;&#xD130;&#xD398;&#xC774;&#xC2A4; &#xC5ED;&#xD560;&#xC744; &#xD558;&#xB294; <a href="ref://../reference/com/naver/maps/map/NaverMap.html" target="_blank"><code>NaverMap</code></a> &#xAC1D;&#xCCB4;&#xAC00; &#xD544;&#xC694;&#xD569;&#xB2C8;&#xB2E4;. <code>MapFragment</code> &#xB610;&#xB294; <code>MapView</code>&#xC758; <a href="ref://../reference/com/naver/maps/map/MapFragment.html#getMapAsync%28com.naver.maps.map.OnMapReadyCallback%29" target="_blank"><code>getMapAsync()</code></a> &#xBA54;&#xC11C;&#xB4DC;&#xB85C; <a href="ref://../reference/com/naver/maps/map/OnMapReadyCallback.html" target="_blank"><code>OnMapReadyCallback</code></a>&#xC744; &#xB4F1;&#xB85D;&#xD558;&#xBA74; &#xBE44;&#xB3D9;&#xAE30;&#xB85C; <code>NaverMap</code> &#xAC1D;&#xCCB4;&#xB97C; &#xC5BB;&#xC744; &#xC218; &#xC788;&#xC2B5;&#xB2C8;&#xB2E4;. <code>NaverMap</code> &#xAC1D;&#xCCB4;&#xAC00; &#xC900;&#xBE44;&#xB418;&#xBA74; <a href="ref://../reference/com/naver/maps/map/OnMapReadyCallback.html#onMapReady%28com.naver.maps.map.NaverMap%29" target="_blank"><code>onMapReady()</code></a> &#xCF5C;&#xBC31; &#xBA54;&#xC11C;&#xB4DC;&#xAC00; &#xD638;&#xCD9C;&#xB429;&#xB2C8;&#xB2E4;.</p>
-<p>&#xB2E4;&#xC74C;&#xC740; <code>OnMapReadyCallback</code>&#xC744; &#xB4F1;&#xB85D;&#xD574; <code>NaverMap</code> &#xAC1D;&#xCCB4;&#xB97C; &#xC5BB;&#xC5B4;&#xC624;&#xB294; &#xC608;&#xC81C;&#xC785;&#xB2C8;&#xB2E4;.</p>
-<p><div id="46b4d007b57a6e22592f28716fd6d9d3" class="gbcg gbcg-codegroup">
+</div><p></p>
+<h2 id="navermap-객체-얻어오기">NaverMap 객체 얻어오기</h2>
+<p><code>MapFragment</code> 및 <code>MapView</code>는 지도에 대한 뷰 역할만을 담당하므로 API를 호출하려면 인터페이스 역할을 하는 <a href="ref://../reference/com/naver/maps/map/NaverMap.html" target="_blank"><code>NaverMap</code></a> 객체가 필요합니다. <code>MapFragment</code> 또는 <code>MapView</code>의 <a href="ref://../reference/com/naver/maps/map/MapFragment.html#getMapAsync%28com.naver.maps.map.OnMapReadyCallback%29" target="_blank"><code>getMapAsync()</code></a> 메서드로 <a href="ref://../reference/com/naver/maps/map/OnMapReadyCallback.html" target="_blank"><code>OnMapReadyCallback</code></a>을 등록하면 비동기로 <code>NaverMap</code> 객체를 얻을 수 있습니다. <code>NaverMap</code> 객체가 준비되면 <a href="ref://../reference/com/naver/maps/map/OnMapReadyCallback.html#onMapReady%28com.naver.maps.map.NaverMap%29" target="_blank"><code>onMapReady()</code></a> 콜백 메서드가 호출됩니다.</p>
+<p>다음은 <code>OnMapReadyCallback</code>을 등록해 <code>NaverMap</code> 객체를 얻어오는 예제입니다.</p>
+<p></p><div id="46b4d007b57a6e22592f28716fd6d9d3" class="gbcg gbcg-codegroup">
   <div class="gbcg-tab-selectors">
     <a id="select-0-1751c1fd2ff58e47f4adfea6344c5fe1" class="gbcg-selector gbcg-active" data-tab="0-1751c1fd2ff58e47f4adfea6344c5fe1" data-tab-category="undefined">Java</a>
     <a id="select-1-eab7452f33e5afb2f074b911aa961893" class="gbcg-selector" data-tab="1-eab7452f33e5afb2f074b911aa961893" data-tab-category="undefined">Kotlin</a>
@@ -1073,27 +1072,27 @@ MapFragment mapFragment = (MapFragment)fm.findFragmentById(R.id.map);
   <div class="gbcg-tab-contents">
     <div id="gbcg-tab-container">
       <div id="0-1751c1fd2ff58e47f4adfea6344c5fe1" class="gbcg-tab-item gbcb-Java">
-        <pre><code class="lang-Java"><span class="hljs-keyword">public</span> <span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">MapFragmentActivity</span> <span class="hljs-keyword">extends</span> <span class="hljs-title">FragmentActivity</span>
-    <span class="hljs-keyword">implements</span> <span class="hljs-title">OnMapReadyCallback</span> </span>{
+        <pre><code class="lang-Java"><span class="hljs-keyword">public</span> <span class="hljs-keyword">class</span> <span class="hljs-title class_">MapFragmentActivity</span> <span class="hljs-keyword">extends</span> <span class="hljs-title class_">FragmentActivity</span>
+    <span class="hljs-keyword">implements</span> <span class="hljs-title class_">OnMapReadyCallback</span> {
     <span class="hljs-meta">@Override</span>
-    <span class="hljs-function"><span class="hljs-keyword">public</span> <span class="hljs-keyword">void</span> <span class="hljs-title">onCreate</span><span class="hljs-params">(Bundle savedInstanceState)</span> </span>{
-        <span class="hljs-keyword">super</span>.onCreate(savedInstanceState);
+    <span class="hljs-keyword">public</span> <span class="hljs-type">void</span> <span class="hljs-title function_">onCreate</span><span class="hljs-params">(Bundle savedInstanceState)</span> {
+        <span class="hljs-built_in">super</span>.onCreate(savedInstanceState);
 
         setContentView(R.layout.map_fragment_activity);
 
-        FragmentManager fm = getSupportFragmentManager();
-        MapFragment mapFragment = (MapFragment)fm.findFragmentById(R.id.map);
-        <span class="hljs-keyword">if</span> (mapFragment == <span class="hljs-keyword">null</span>) {
+        <span class="hljs-type">FragmentManager</span> <span class="hljs-variable">fm</span> <span class="hljs-operator">=</span> getSupportFragmentManager();
+        <span class="hljs-type">MapFragment</span> <span class="hljs-variable">mapFragment</span> <span class="hljs-operator">=</span> (MapFragment)fm.findFragmentById(R.id.map);
+        <span class="hljs-keyword">if</span> (mapFragment == <span class="hljs-literal">null</span>) {
             mapFragment = MapFragment.newInstance();
             fm.beginTransaction().add(R.id.map, mapFragment).commit();
         }
 
-        mapFragment.getMapAsync(<span class="hljs-keyword">this</span>);
+        mapFragment.getMapAsync(<span class="hljs-built_in">this</span>);
     }
 
     <span class="hljs-meta">@UiThread</span>
     <span class="hljs-meta">@Override</span>
-    <span class="hljs-function"><span class="hljs-keyword">public</span> <span class="hljs-keyword">void</span> <span class="hljs-title">onMapReady</span><span class="hljs-params">(@NonNull NaverMap naverMap)</span> </span>{
+    <span class="hljs-keyword">public</span> <span class="hljs-type">void</span> <span class="hljs-title function_">onMapReady</span><span class="hljs-params">(<span class="hljs-meta">@NonNull</span> NaverMap naverMap)</span> {
         <span class="hljs-comment">// ...</span>
     }
 }
@@ -1104,27 +1103,27 @@ MapFragment mapFragment = (MapFragment)fm.findFragmentById(R.id.map);
       <div>
         <h3 class="gbcg-tabname 0-1751c1fd2ff58e47f4adfea6344c5fe1" id="java">Java</h3>
         <div id="0-1751c1fd2ff58e47f4adfea6344c5fe1" class="gbcg-tab-item gbcb-Java">
-          <pre><code class="lang-Java"><span class="hljs-keyword">public</span> <span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">MapFragmentActivity</span> <span class="hljs-keyword">extends</span> <span class="hljs-title">FragmentActivity</span>
-    <span class="hljs-keyword">implements</span> <span class="hljs-title">OnMapReadyCallback</span> </span>{
+          <pre><code class="lang-Java"><span class="hljs-keyword">public</span> <span class="hljs-keyword">class</span> <span class="hljs-title class_">MapFragmentActivity</span> <span class="hljs-keyword">extends</span> <span class="hljs-title class_">FragmentActivity</span>
+    <span class="hljs-keyword">implements</span> <span class="hljs-title class_">OnMapReadyCallback</span> {
     <span class="hljs-meta">@Override</span>
-    <span class="hljs-function"><span class="hljs-keyword">public</span> <span class="hljs-keyword">void</span> <span class="hljs-title">onCreate</span><span class="hljs-params">(Bundle savedInstanceState)</span> </span>{
-        <span class="hljs-keyword">super</span>.onCreate(savedInstanceState);
+    <span class="hljs-keyword">public</span> <span class="hljs-type">void</span> <span class="hljs-title function_">onCreate</span><span class="hljs-params">(Bundle savedInstanceState)</span> {
+        <span class="hljs-built_in">super</span>.onCreate(savedInstanceState);
 
         setContentView(R.layout.map_fragment_activity);
 
-        FragmentManager fm = getSupportFragmentManager();
-        MapFragment mapFragment = (MapFragment)fm.findFragmentById(R.id.map);
-        <span class="hljs-keyword">if</span> (mapFragment == <span class="hljs-keyword">null</span>) {
+        <span class="hljs-type">FragmentManager</span> <span class="hljs-variable">fm</span> <span class="hljs-operator">=</span> getSupportFragmentManager();
+        <span class="hljs-type">MapFragment</span> <span class="hljs-variable">mapFragment</span> <span class="hljs-operator">=</span> (MapFragment)fm.findFragmentById(R.id.map);
+        <span class="hljs-keyword">if</span> (mapFragment == <span class="hljs-literal">null</span>) {
             mapFragment = MapFragment.newInstance();
             fm.beginTransaction().add(R.id.map, mapFragment).commit();
         }
 
-        mapFragment.getMapAsync(<span class="hljs-keyword">this</span>);
+        mapFragment.getMapAsync(<span class="hljs-built_in">this</span>);
     }
 
     <span class="hljs-meta">@UiThread</span>
     <span class="hljs-meta">@Override</span>
-    <span class="hljs-function"><span class="hljs-keyword">public</span> <span class="hljs-keyword">void</span> <span class="hljs-title">onMapReady</span><span class="hljs-params">(@NonNull NaverMap naverMap)</span> </span>{
+    <span class="hljs-keyword">public</span> <span class="hljs-type">void</span> <span class="hljs-title function_">onMapReady</span><span class="hljs-params">(<span class="hljs-meta">@NonNull</span> NaverMap naverMap)</span> {
         <span class="hljs-comment">// ...</span>
     }
 }
@@ -1134,23 +1133,23 @@ MapFragment mapFragment = (MapFragment)fm.findFragmentById(R.id.map);
       <div>
         <h3 class="gbcg-tabname 1-eab7452f33e5afb2f074b911aa961893" id="kotlin">Kotlin</h3>
         <div id="1-eab7452f33e5afb2f074b911aa961893" class="gbcg-tab-item gbcb-Kotlin">
-          <pre><code class="lang-Kotlin"><span class="hljs-class"><span class="hljs-keyword">class</span> <span class="hljs-title">MapFragmentActivity</span> : <span class="hljs-type">FragmentActivity</span></span>(), OnMapReadyCallback {
-    <span class="hljs-keyword">override</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">onCreate</span><span class="hljs-params">(savedInstanceState: <span class="hljs-type">Bundle?</span>)</span> {</span>
-        super.onCreate(savedInstanceState)
+          <pre><code class="lang-Kotlin"><span class="hljs-keyword">class</span> <span class="hljs-title class_">MapFragmentActivity</span> : <span class="hljs-type">FragmentActivity</span>(), OnMapReadyCallback {
+    <span class="hljs-keyword">override</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">onCreate</span><span class="hljs-params">(savedInstanceState: <span class="hljs-type">Bundle</span>?)</span></span> {
+        <span class="hljs-keyword">super</span>.onCreate(savedInstanceState)
 
         setContentView(R.layout.map_fragment_activity)
 
-        <span class="hljs-variable"><span class="hljs-keyword">val</span> fm</span> = supportFragmentManager
-        <span class="hljs-variable"><span class="hljs-keyword">val</span> mapFragment</span> = fm.findFragmentById(R.id.map) <span class="hljs-keyword">as</span> MapFragment?
+        <span class="hljs-keyword">val</span> fm = supportFragmentManager
+        <span class="hljs-keyword">val</span> mapFragment = fm.findFragmentById(R.id.map) <span class="hljs-keyword">as</span> MapFragment?
             ?: MapFragment.newInstance().also {
                 fm.beginTransaction().add(R.id.map, it).commit()
             }
 
-        mapFragment.getMapAsync(this)
+        mapFragment.getMapAsync(<span class="hljs-keyword">this</span>)
     }
 
-    @UiThread
-    <span class="hljs-keyword">override</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">onMapReady</span><span class="hljs-params">(naverMap: <span class="hljs-type">NaverMap</span>)</span> {</span>
+    <span class="hljs-meta">@UiThread</span>
+    <span class="hljs-keyword">override</span> <span class="hljs-function"><span class="hljs-keyword">fun</span> <span class="hljs-title">onMapReady</span><span class="hljs-params">(naverMap: <span class="hljs-type">NaverMap</span>)</span></span> {
         <span class="hljs-comment">// ...</span>
     }
 }
@@ -1159,7 +1158,7 @@ MapFragment mapFragment = (MapFragment)fm.findFragmentById(R.id.map);
       </div>
     </div>
   </div>
-</div></p>
+</div><p></p>
 
                                 
                                 </section>
@@ -1199,12 +1198,56 @@ MapFragment mapFragment = (MapFragment)fm.findFragmentById(R.id.map);
     <script>
         var gitbook = gitbook || [];
         gitbook.push(function() {
-            gitbook.page.hasChanged({"page":{"title":"지도 객체","level":"1.4.1","depth":2,"next":{"title":"좌표 객체","level":"1.4.2","depth":2,"path":"2-2.md","ref":"2-2.md","articles":[]},"previous":{"title":"지도와 좌표","level":"1.4","depth":1,"ref":"","articles":[{"title":"지도 객체","level":"1.4.1","depth":2,"path":"2-1.md","ref":"2-1.md","articles":[]},{"title":"좌표 객체","level":"1.4.2","depth":2,"path":"2-2.md","ref":"2-2.md","articles":[]},{"title":"지도 옵션","level":"1.4.3","depth":2,"path":"2-3.md","ref":"2-3.md","articles":[]},{"title":"커스텀 스타일링","level":"1.4.4","depth":2,"path":"2-4.md","ref":"2-4.md","articles":[]}]},"dir":"ltr"},"config":{"plugins":["otherlink","codegroup"],"styles":{"pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css","website":"styles/website.css"},"pluginsConfig":{"otherlink":{},"codegroup":{"defaultTabName":"Code","rememberTabs":"false","tabNameSeperator":"::"},"highlight":{},"search":{},"lunr":{"maxIndexSize":1000000,"ignoreSpecialCharacters":false},"sharing":{"facebook":true,"twitter":true,"google":false,"weibo":false,"instapaper":false,"vk":false,"all":["facebook","google","twitter","weibo","instapaper"]},"fontsettings":{"theme":"white","family":"sans","size":2},"theme-default":{"styles":{"pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css","website":"styles/website.css"},"showLevel":false}},"theme":"default","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56}},"structure":{"langs":"LANGS.md","readme":"home.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"네이버 지도 안드로이드 SDK","gitbook":"*"},"file":{"path":"2-1.md","mtime":"2026-11-09T00:10:36.647Z","type":"markdown"},"gitbook":{"version":"3.2.3","time":"2026-11-09T00:10:38.942Z"},"basePath":".","book":{"language":""}});
+            gitbook.page.hasChanged({"page":{"title":"지도 객체","level":"1.4.1","depth":2,"next":{"title":"좌표 객체","level":"1.4.2","depth":2,"path":"2-2.md","ref":"2-2.md","articles":[]},"previous":{"title":"지도와 좌표","level":"1.4","depth":1,"ref":"","articles":[{"title":"지도 객체","level":"1.4.1","depth":2,"path":"2-1.md","ref":"2-1.md","articles":[]},{"title":"좌표 객체","level":"1.4.2","depth":2,"path":"2-2.md","ref":"2-2.md","articles":[]},{"title":"지도 옵션","level":"1.4.3","depth":2,"path":"2-3.md","ref":"2-3.md","articles":[]},{"title":"커스텀 스타일링","level":"1.4.4","depth":2,"path":"2-4.md","ref":"2-4.md","articles":[]}]},"dir":"ltr"},"config":{"plugins":["otherlink","codegroup","sharing","br-end-tag"],"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"pluginsConfig":{"search":{},"otherlink":{},"br-end-tag":{},"lunr":{"maxIndexSize":1000000,"ignoreSpecialCharacters":false},"codegroup":{"defaultTabName":"Code","rememberTabs":"false","tabNameSeperator":"::"},"fontsettings":{"theme":"white","family":"sans","size":2},"highlight":{},"sharing":{"facebook":true,"twitter":true,"google":false,"weibo":false,"instapaper":false,"vk":false,"all":["facebook","google","twitter","weibo","instapaper"]},"theme-default":{"styles":{"website":"styles/website.css","pdf":"styles/pdf.css","epub":"styles/epub.css","mobi":"styles/mobi.css","ebook":"styles/ebook.css","print":"styles/print.css"},"showLevel":false}},"theme":"default","pdf":{"pageNumbers":true,"fontSize":12,"fontFamily":"Arial","paperSize":"a4","chapterMark":"pagebreak","pageBreaksBefore":"/","margin":{"right":62,"left":62,"top":56,"bottom":56},"embedFonts":false},"structure":{"langs":"LANGS.md","readme":"home.md","glossary":"GLOSSARY.md","summary":"SUMMARY.md"},"variables":{},"title":"네이버 지도 안드로이드 SDK","gitbook":"*"},"file":{"path":"2-1.md","mtime":"2026-12-24T02:44:22.984Z","type":"markdown"},"gitbook":{"version":"6.2.2","time":"2026-12-24T02:44:25.512Z"},"basePath":".","book":{"language":""}});
         });
     </script>
 </div>
 
         
+    <noscript>
+        <style>
+            .honkit-cloak {
+                display: block !important;
+            }
+        </style>
+    </noscript>
+    <script>
+        // Restore sidebar state as critical path for prevent layout shift
+        function __init__getSidebarState(defaultValue){
+            var baseKey = "";
+            var key = baseKey + ":sidebar";
+            try {
+                var value = localStorage[key];
+                if (value === undefined) {
+                    return defaultValue;
+                }
+                var parsed = JSON.parse(value);
+                return parsed == null ? defaultValue : parsed;
+            } catch (e) {
+                return defaultValue;
+            }
+        }
+        function __init__restoreLastSidebarState() {
+            var isMobile = window.matchMedia("(max-width: 600px)").matches;
+            if (isMobile) {
+                // Init last state if not mobile
+                return;
+            }
+            var sidebarState = __init__getSidebarState(true);
+            var book = document.querySelector(".book");
+            // Show sidebar if it enabled
+            if (sidebarState && book) {
+                book.classList.add("without-animation", "with-summary");
+            }
+        }
+
+        try {
+            __init__restoreLastSidebarState();
+        } finally {
+            var book = document.querySelector(".book");
+            book.classList.remove("honkit-cloak");
+        }
+    </script>
     <script src="gitbook/gitbook.js"></script>
     <script src="gitbook/theme.js"></script>
     
@@ -1214,6 +1257,10 @@ MapFragment mapFragment = (MapFragment)fm.findFragmentById(R.id.map);
     
         
         <script src="gitbook/gitbook-plugin-codegroup/code.group.js"></script>
+        
+    
+        
+        <script src="gitbook/gitbook-plugin-sharing/buttons.js"></script>
         
     
         
@@ -1233,11 +1280,7 @@ MapFragment mapFragment = (MapFragment)fm.findFragmentById(R.id.map);
         
     
         
-        <script src="gitbook/gitbook-plugin-sharing/buttons.js"></script>
-        
-    
-        
-        <script src="gitbook/gitbook-plugin-fontsettings/fontsettings.js"></script>
+        <script src="gitbook/@honkit/honkit-plugin-fontsettings/fontsettings.js"></script>
         
     
 
